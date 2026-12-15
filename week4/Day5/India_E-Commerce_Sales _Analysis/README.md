@@ -358,7 +358,7 @@ git commit -m "feat: complete end-to-end e-commerce sales analysis"
 git push origin main
 ```
 
-## 17. Learning Outcomes
+## 17. Learning Outcomesfeat: complete end-to-end e-commerce sales analysis"
 
 Through this project, I aim to demonstrate practical knowledge of:
 
