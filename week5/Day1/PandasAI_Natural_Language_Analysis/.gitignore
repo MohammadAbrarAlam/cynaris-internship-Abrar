@@ -1,0 +1,115 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Log files
+logs/*.log
+
+# Generated analysis outputs
+outputs/*.txt
+outputs/*.csv
+
+# Large datasets (keep sample dataset)
+data/*.xlsx
+data/*.xls
+data/*.json
+
+# Keep required project files
+!data/sample_sales.csv
+
+# Model-generated temporary files
+.cache/
+```
+
+## Step 2: Why are these important?
+
+| Rule | Purpose |
+|---|---|
+| `__pycache__/` | Ignore Python cache |
+| `.env` | Protect API keys |
+| `.venv/` | Ignore virtual environment |
+| `*.log` | Avoid uploading logs |
+| `.pytest_cache/` | Ignore testing cache |
+| `.vscode/` | Ignore editor settings |
+| `outputs/*.txt` | Ignore generated output |
+
+**Important:** Your `sample_sales.csv` remains included in Git because we explicitly keep it.
+
+## Step 3: Verify Git status
+
+Run from your project root:
+
+```powershell
+git status
+```
+
+Check that `.gitignore` appears as an untracked file or modified file.
+
+## Step 4: Updated project structure
+
+```text
+PandasAI_Natural_Language_Analysis/
+│
+├── data/
+│   └── sample_sales.csv
+│
+├── src/
+│   ├── __init__.py
+│   ├── load_data.py
+│   ├── pandasai_analysis.py
+│   ├── manual_pandas_analysis.py
+│   └── error_handler.py
+│
+├── logs/
+│   ├── pandasai_errors.log
+│   └── application_errors.log
+│
+├── outputs/
+├── tests/
+│   └── test_analysis.py
+│
+├── screenshots/
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+<badge color="success">.gitignore prepared</badge>
+
+**Next file:** `requirements.txt` — we'll specify the Python libraries and dependencies required to run your PandasAI project.
