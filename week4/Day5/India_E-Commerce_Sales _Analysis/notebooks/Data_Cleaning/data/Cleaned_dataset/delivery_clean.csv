@@ -1,0 +1,1002 @@
+Delivery_ID,Order_ID,Customer_ID,Delivery_Partner,Warehouse_Location,Shipping_Method,Order_Date,Dispatch_Date,Expected_Delivery_Date,Actual_Delivery_Date,Delivery_Days,Delivery_Status,Shipping_Cost,Delivery_Rating,Delivery_Remarks,Year,Month,Month_Name,Day,Day_Name,Dispatch_Year,Dispatch_Month_Name,Dispatch_Day_Name,Delivery_Delay_Days
+DEL00001,ORD0001,CUST0001,Blue Dart,Mumbai,Same Day,2026-04-13,2026-04-15,2026-04-19,2026-04-21,6.0,Delivered,248.82,5.0,Package Returned,2026,4,April,13,Monday,2026,April,Wednesday,2.0
+DEL00002,ORD0002,CUST0002,Delhivery,Delhi,Standard,2026-09-28,2026-09-29,2026-10-05,2026-10-01,2.0,Delivered,178.76,4.0,Customer Unavailable,2026,9,September,28,Monday,2026,September,Tuesday,-4.0
+DEL00003,ORD0003,CUST0003,Xpressbees,Lucknow,Standard,2026-04-17,2026-04-18,2026-04-23,,,Returned,216.65,,Customer Satisfied,2026,4,April,17,Friday,2026,April,Saturday,
+DEL00004,ORD0004,CUST0004,Gati,Jaipur,Standard,2026-03-13,2026-03-16,2026-03-19,,,In Transit,433.02,,Delivered Successfully,2026,3,March,13,Friday,2026,March,Monday,
+DEL00005,ORD0005,CUST0005,Amazon Logistics,Jaipur,Standard,2026-07-08,2026-07-09,2026-07-13,2026-07-10,1.0,Delayed,384.54,,Customer Satisfied,2026,7,July,8,Wednesday,2026,July,Thursday,-3.0
+DEL00006,ORD0006,CUST0006,Delhivery,Lucknow,Standard,2026-01-21,2026-01-22,2026-01-25,2026-01-25,3.0,Delivered,165.27,2.0,Delivered Successfully,2026,1,January,21,Wednesday,2026,January,Thursday,0.0
+DEL00007,ORD0007,CUST0007,Gati,Mumbai,Same Day,2026-04-13,2026-04-14,2026-04-20,2026-04-19,5.0,Delivered,94.05,1.0,Package Delayed,2026,4,April,13,Monday,2026,April,Tuesday,-1.0
+DEL00008,ORD0008,CUST0008,Xpressbees,Delhi,Standard,2026-05-02,2026-05-04,2026-05-07,2026-05-06,2.0,Delivered,155.92,2.0,Ontime Delivery,2026,5,May,2,Saturday,2026,May,Monday,-1.0
+DEL00009,ORD0009,CUST0009,Ecom Express,Hyderabad,Standard,2026-08-03,2026-08-05,2026-08-10,,,Cancelled,463.55,,Delivery Attempted,2026,8,August,3,Monday,2026,August,Wednesday,
+DEL00010,ORD0010,CUST0010,Delhivery,Jaipur,Express,2026-03-29,2026-04-01,2026-04-06,,,Out For Delivery,307.53,,Package Delayed,2026,3,March,29,Sunday,2026,April,Wednesday,
+DEL00011,ORD0011,CUST0011,Dtdc,Delhi,Standard,2026-04-10,2026-04-11,2026-04-17,2026-04-13,2.0,Delivered,285.4,3.0,Waiting For Dispatch,2026,4,April,10,Friday,2026,April,Saturday,-4.0
+DEL00012,ORD0012,CUST0012,Blue Dart,Kolkata,Express,2026-06-01,2026-06-02,2026-06-05,,,In Transit,314.34,,Delivery Rescheduled,2026,6,June,1,Monday,2026,June,Tuesday,
+DEL00013,ORD0013,CUST0013,Dtdc,Delhi,Standard,2026-05-11,2026-05-14,2026-05-20,2026-05-18,4.0,Delivered,208.37,5.0,Waiting For Dispatch,2026,5,May,11,Monday,2026,May,Thursday,-2.0
+DEL00014,ORD0014,CUST0014,Blue Dart,Kolkata,Standard,2026-05-30,2026-05-31,2026-06-03,2026-06-05,5.0,Delivered,411.27,5.0,Customer Unavailable,2026,5,May,30,Saturday,2026,May,Sunday,2.0
+DEL00015,ORD0015,CUST0015,Fedex,Kolkata,Standard,2026-09-15,2026-09-16,2026-09-20,2026-09-21,5.0,Delivered,280.71,3.0,Package Returned,2026,9,September,15,Tuesday,2026,September,Wednesday,1.0
+DEL00016,ORD0016,CUST0016,Gati,Jaipur,Standard,2026-10-21,2026-10-23,2026-10-28,2026-10-25,2.0,Delivered,93.7,2.0,Delivery Attempted,2026,10,October,21,Wednesday,2026,October,Friday,-3.0
+DEL00017,ORD0017,CUST0017,Delhivery,Mumbai,Same Day,2026-07-11,2026-07-14,2026-07-20,2026-07-15,1.0,Delivered,99.37,3.0,Package Delayed,2026,7,July,11,Saturday,2026,July,Tuesday,-5.0
+DEL00018,ORD0018,CUST0018,Delhivery,Pune,Standard,2026-10-04,2026-10-07,2026-10-11,2026-10-11,4.0,Delivered,286.96,5.0,Customer Satisfied,2026,10,October,4,Sunday,2026,October,Wednesday,0.0
+DEL00019,ORD0019,CUST0019,Fedex,Jaipur,Standard,2026-06-10,2026-06-13,2026-06-17,2026-06-18,5.0,Delivered,470.82,3.0,Customer Satisfied,2026,6,June,10,Wednesday,2026,June,Saturday,1.0
+DEL00020,ORD0020,CUST0020,Blue Dart,Mumbai,Standard,2026-01-22,2026-01-25,2026-01-31,,,In Transit,181.84,,Customer Unavailable,2026,1,January,22,Thursday,2026,January,Sunday,
+DEL00021,ORD0021,CUST0021,Ecom Express,Mumbai,Standard,2026-09-10,2026-09-12,2026-09-18,2026-09-20,8.0,Delivered,439.99,3.0,Delivered Successfully,2026,9,September,10,Thursday,2026,September,Saturday,2.0
+DEL00022,ORD0022,CUST0022,Xpressbees,Chennai,Same Day,2026-08-24,2026-08-26,2026-08-30,2026-08-31,5.0,Delivered,391.48,2.0,Customer Satisfied,2026,8,August,24,Monday,2026,August,Wednesday,1.0
+DEL00023,ORD0023,CUST0023,Dtdc,Lucknow,Standard,2026-02-18,2026-02-19,2026-02-22,2026-02-26,7.0,Delayed,153.99,,Delivery Rescheduled,2026,2,February,18,Wednesday,2026,February,Thursday,4.0
+DEL00024,ORD0024,CUST0024,Fedex,Lucknow,Express,2026-02-28,2026-03-01,2026-03-05,2026-03-05,4.0,Delivered,56.72,4.0,Package Returned,2026,2,February,28,Saturday,2026,March,Sunday,0.0
+DEL00025,ORD0025,CUST0025,Amazon Logistics,Lucknow,Same Day,2026-06-19,2026-06-20,2026-06-26,2026-06-24,4.0,Delivered,86.85,5.0,Ontime Delivery,2026,6,June,19,Friday,2026,June,Saturday,-2.0
+DEL00026,ORD0026,CUST0026,Amazon Logistics,Ahmedabad,Express,2026-07-07,2026-07-08,2026-07-12,,,In Transit,375.11,,Delivery Rescheduled,2026,7,July,7,Tuesday,2026,July,Wednesday,
+DEL00027,ORD0027,CUST0027,Gati,Jaipur,Same Day,2026-09-28,2026-09-30,2026-10-03,2026-10-03,3.0,Delivered,131.85,3.0,Package Returned,2026,9,September,28,Monday,2026,September,Wednesday,0.0
+DEL00028,ORD0028,CUST0028,Fedex,Mumbai,Standard,2026-07-09,2026-07-12,2026-07-17,2026-07-20,8.0,Delivered,210.78,1.0,Customer Unavailable,2026,7,July,9,Thursday,2026,July,Sunday,3.0
+DEL00029,ORD0029,CUST0029,Dtdc,Chennai,Standard,2026-06-24,2026-06-26,2026-07-01,2026-07-03,7.0,Delivered,270.78,4.0,Delivery Rescheduled,2026,6,June,24,Wednesday,2026,June,Friday,2.0
+DEL00030,ORD0030,CUST0030,Dtdc,Kolkata,Standard,2026-02-20,2026-02-21,2026-02-25,,,Failed Attempt,373.72,,Ontime Delivery,2026,2,February,20,Friday,2026,February,Saturday,
+DEL00031,ORD0031,CUST0031,Gati,Pune,Express,2026-02-24,2026-02-26,2026-03-01,2026-03-04,6.0,Delivered,92.09,5.0,Ontime Delivery,2026,2,February,24,Tuesday,2026,February,Thursday,3.0
+DEL00032,ORD0032,CUST0032,Gati,Pune,Same Day,2026-09-01,2026-09-04,2026-09-09,,,In Transit,226.93,,Address Verified,2026,9,September,1,Tuesday,2026,September,Friday,
+DEL00033,ORD0033,CUST0033,Delhivery,Kolkata,Standard,2026-05-11,2026-05-14,2026-05-18,2026-05-18,4.0,Delivered,263.13,4.0,Delivered Successfully,2026,5,May,11,Monday,2026,May,Thursday,0.0
+DEL00034,ORD0034,CUST0034,Dtdc,Delhi,Express,2026-05-15,2026-05-17,2026-05-21,2026-05-20,3.0,Delivered,288.78,3.0,Customer Unavailable,2026,5,May,15,Friday,2026,May,Sunday,-1.0
+DEL00035,ORD0035,CUST0035,Xpressbees,Delhi,Standard,2026-01-21,2026-01-23,2026-01-26,2026-01-26,3.0,Delivered,416.45,2.0,Delivery Rescheduled,2026,1,January,21,Wednesday,2026,January,Friday,0.0
+DEL00036,ORD0036,CUST0036,Amazon Logistics,Lucknow,Express,2026-06-16,2026-06-18,2026-06-24,2026-06-23,5.0,Delayed,118.97,,Delivery Attempted,2026,6,June,16,Tuesday,2026,June,Thursday,-1.0
+DEL00037,ORD0037,CUST0037,Xpressbees,Jaipur,Standard,2026-10-01,2026-10-02,2026-10-06,2026-10-07,5.0,Delivered,411.6,2.0,Delivery Attempted,2026,10,October,1,Thursday,2026,October,Friday,1.0
+DEL00038,ORD0038,CUST0038,Blue Dart,Ahmedabad,Same Day,2026-03-30,2026-04-01,2026-04-07,2026-04-08,7.0,Delivered,358.72,5.0,Customer Unavailable,2026,3,March,30,Monday,2026,April,Wednesday,1.0
+DEL00039,ORD0039,CUST0039,Fedex,Chennai,Express,2026-01-14,2026-01-16,2026-01-22,2026-01-19,3.0,Delivered,295.7,3.0,Delivery Rescheduled,2026,1,January,14,Wednesday,2026,January,Friday,-3.0
+DEL00040,ORD0040,CUST0040,Gati,Pune,Standard,2026-08-30,2026-09-01,2026-09-06,2026-09-08,7.0,Delivered,361.78,3.0,Package Delayed,2026,8,August,30,Sunday,2026,September,Tuesday,2.0
+DEL00041,ORD0041,CUST0041,Delhivery,Lucknow,Standard,2026-09-22,2026-09-25,2026-10-01,,,Pending,229.53,,Package Delayed,2026,9,September,22,Tuesday,2026,September,Friday,
+DEL00042,ORD0042,CUST0042,Xpressbees,Bengaluru,Standard,2026-02-22,2026-02-25,2026-02-28,2026-03-04,7.0,Delivered,103.66,3.0,Delivered Successfully,2026,2,February,22,Sunday,2026,February,Wednesday,4.0
+DEL00043,ORD0043,CUST0043,Ecom Express,Lucknow,Standard,2026-04-02,2026-04-03,2026-04-08,2026-04-08,5.0,Delivered,346.25,1.0,Delivery Rescheduled,2026,4,April,2,Thursday,2026,April,Friday,0.0
+DEL00044,ORD0044,CUST0044,Amazon Logistics,Bengaluru,Standard,2026-09-21,2026-09-22,2026-09-27,2026-09-26,4.0,Delivered,281.35,1.0,Ontime Delivery,2026,9,September,21,Monday,2026,September,Tuesday,-1.0
+DEL00045,ORD0045,CUST0045,Delhivery,Hyderabad,Same Day,2026-02-04,2026-02-07,2026-02-12,,,Rescheduled,334.11,,Customer Satisfied,2026,2,February,4,Wednesday,2026,February,Saturday,
+DEL00046,ORD0046,CUST0046,Delhivery,Mumbai,Express,2026-07-25,2026-07-28,2026-08-01,2026-07-29,1.0,Delivered,195.48,3.0,Delivery Attempted,2026,7,July,25,Saturday,2026,July,Tuesday,-3.0
+DEL00047,ORD0047,CUST0047,Xpressbees,Kolkata,Standard,2026-03-22,2026-03-25,2026-03-29,2026-03-29,4.0,Delivered,457.16,1.0,Delivery Rescheduled,2026,3,March,22,Sunday,2026,March,Wednesday,0.0
+DEL00048,ORD0048,CUST0048,Ecom Express,Mumbai,Standard,2026-02-19,2026-02-21,2026-02-27,,,In Transit,310.19,,Delivery Rescheduled,2026,2,February,19,Thursday,2026,February,Saturday,
+DEL00049,ORD0049,CUST0049,Blue Dart,Lucknow,Same Day,2026-01-02,2026-01-04,2026-01-09,,,In Transit,79.29,,Customer Satisfied,2026,1,January,2,Friday,2026,January,Sunday,
+DEL00050,ORD0050,CUST0050,Xpressbees,Mumbai,Express,2026-02-23,2026-02-26,2026-03-03,2026-03-05,7.0,Delivered,246.91,2.0,Customer Satisfied,2026,2,February,23,Monday,2026,February,Thursday,2.0
+DEL00051,ORD0051,CUST0051,Ecom Express,Chennai,Standard,2026-04-16,2026-04-18,2026-04-21,2026-04-22,4.0,Delivered,387.92,2.0,Package Returned,2026,4,April,16,Thursday,2026,April,Saturday,1.0
+DEL00052,ORD0052,CUST0052,Delhivery,Hyderabad,Express,2026-09-17,2026-09-19,2026-09-25,2026-09-24,5.0,Delivered,405.3,1.0,Address Verified,2026,9,September,17,Thursday,2026,September,Saturday,-1.0
+DEL00053,ORD0053,CUST0053,Amazon Logistics,Ahmedabad,Standard,2026-07-10,2026-07-11,2026-07-14,2026-07-16,5.0,Delivered,267.51,5.0,Delivered Successfully,2026,7,July,10,Friday,2026,July,Saturday,2.0
+DEL00054,ORD0054,CUST0054,Ecom Express,Hyderabad,Standard,2026-08-06,2026-08-09,2026-08-15,2026-08-15,6.0,Delivered,451.58,5.0,Delivery Attempted,2026,8,August,6,Thursday,2026,August,Sunday,0.0
+DEL00055,ORD0055,CUST0055,Delhivery,Pune,Standard,2026-02-13,2026-02-16,2026-02-22,2026-02-19,3.0,Delivered,163.13,5.0,Customer Satisfied,2026,2,February,13,Friday,2026,February,Monday,-3.0
+DEL00056,ORD0056,CUST0056,Fedex,Chennai,Standard,2026-06-11,2026-06-13,2026-06-17,2026-06-15,2.0,Delivered,228.88,2.0,Package Delayed,2026,6,June,11,Thursday,2026,June,Saturday,-2.0
+DEL00057,ORD0057,CUST0057,Xpressbees,Mumbai,Standard,2026-07-21,2026-07-24,2026-07-28,2026-07-30,6.0,Delivered,453.35,1.0,Customer Unavailable,2026,7,July,21,Tuesday,2026,July,Friday,2.0
+DEL00058,ORD0058,CUST0058,Gati,Ahmedabad,Same Day,2026-09-27,2026-09-28,2026-10-01,,,In Transit,452.28,,Package Delayed,2026,9,September,27,Sunday,2026,September,Monday,
+DEL00059,ORD0059,CUST0059,Xpressbees,Mumbai,Express,2026-10-31,2026-11-01,2026-11-07,,,Rescheduled,355.43,,Package Returned,2026,10,October,31,Saturday,2026,November,Sunday,
+DEL00060,ORD0060,CUST0060,Fedex,Jaipur,Express,2026-09-28,2026-09-29,2026-10-04,2026-10-07,8.0,Delivered,435.13,2.0,Package Returned,2026,9,September,28,Monday,2026,September,Tuesday,3.0
+DEL00061,ORD0061,CUST0061,Dtdc,Jaipur,Standard,2026-08-03,2026-08-06,2026-08-10,2026-08-11,5.0,Delivered,80.84,1.0,Customer Satisfied,2026,8,August,3,Monday,2026,August,Thursday,1.0
+DEL00062,ORD0062,CUST0062,Dtdc,Delhi,Standard,2026-09-09,2026-09-12,2026-09-17,2026-09-16,4.0,Delivered,437.9,4.0,Package Returned,2026,9,September,9,Wednesday,2026,September,Saturday,-1.0
+DEL00063,ORD0063,CUST0063,Dtdc,Hyderabad,Express,2026-07-09,2026-07-12,2026-07-15,,,Failed Attempt,187.49,,Ontime Delivery,2026,7,July,9,Thursday,2026,July,Sunday,
+DEL00064,ORD0064,CUST0064,Xpressbees,Ahmedabad,Standard,2026-10-23,2026-10-26,2026-10-30,2026-10-29,3.0,Delivered,122.03,4.0,Waiting For Dispatch,2026,10,October,23,Friday,2026,October,Monday,-1.0
+DEL00065,ORD0065,CUST0065,Blue Dart,Jaipur,Standard,2026-08-01,2026-08-04,2026-08-08,2026-08-09,5.0,Delivered,150.11,4.0,Delivery Rescheduled,2026,8,August,1,Saturday,2026,August,Tuesday,1.0
+DEL00066,ORD0066,CUST0066,Xpressbees,Delhi,Standard,2026-07-27,2026-07-28,2026-08-03,2026-08-04,7.0,Delivered,232.27,5.0,Delivery Rescheduled,2026,7,July,27,Monday,2026,July,Tuesday,1.0
+DEL00067,ORD0067,CUST0067,Amazon Logistics,Chennai,Express,2026-08-25,2026-08-27,2026-08-30,2026-08-31,4.0,Delivered,155.55,1.0,Customer Satisfied,2026,8,August,25,Tuesday,2026,August,Thursday,1.0
+DEL00068,ORD0068,CUST0068,Fedex,Ahmedabad,Standard,2026-02-22,2026-02-23,2026-03-01,2026-02-26,3.0,Delivered,187.46,4.0,Package Returned,2026,2,February,22,Sunday,2026,February,Monday,-3.0
+DEL00069,ORD0069,CUST0069,Amazon Logistics,Delhi,Standard,2026-10-07,2026-10-10,2026-10-14,2026-10-18,8.0,Delivered,102.09,1.0,Customer Unavailable,2026,10,October,7,Wednesday,2026,October,Saturday,4.0
+DEL00070,ORD0070,CUST0070,Fedex,Kolkata,Express,2026-08-05,2026-08-06,2026-08-09,2026-08-14,8.0,Delivered,176.24,5.0,Ontime Delivery,2026,8,August,5,Wednesday,2026,August,Thursday,5.0
+DEL00071,ORD0071,CUST0071,Gati,Ahmedabad,Standard,2026-09-09,2026-09-12,2026-09-16,,,Rescheduled,303.25,,Delivered Successfully,2026,9,September,9,Wednesday,2026,September,Saturday,
+DEL00072,ORD0072,CUST0072,Ecom Express,Lucknow,Standard,2026-07-07,2026-07-10,2026-07-13,2026-07-14,4.0,Delivered,243.25,2.0,Package Returned,2026,7,July,7,Tuesday,2026,July,Friday,1.0
+DEL00073,ORD0073,CUST0073,Xpressbees,Delhi,Standard,2026-02-10,2026-02-11,2026-02-15,,,In Transit,199.49,,Ontime Delivery,2026,2,February,10,Tuesday,2026,February,Wednesday,
+DEL00074,ORD0074,CUST0074,Xpressbees,Mumbai,Standard,2026-06-06,2026-06-09,2026-06-14,,,In Transit,383.37,,Address Verified,2026,6,June,6,Saturday,2026,June,Tuesday,
+DEL00075,ORD0075,CUST0075,Delhivery,Lucknow,Express,2026-01-15,2026-01-17,2026-01-22,2026-01-19,2.0,Delivered,451.01,3.0,Delivered Successfully,2026,1,January,15,Thursday,2026,January,Saturday,-3.0
+DEL00076,ORD0076,CUST0076,Fedex,Kolkata,Standard,2026-10-28,2026-10-31,2026-11-06,2026-11-01,1.0,Delivered,388.12,1.0,Delivery Rescheduled,2026,10,October,28,Wednesday,2026,October,Saturday,-5.0
+DEL00077,ORD0077,CUST0077,Delhivery,Jaipur,Standard,2026-03-06,2026-03-08,2026-03-13,2026-03-13,5.0,Delivered,192.72,4.0,Address Verified,2026,3,March,6,Friday,2026,March,Sunday,0.0
+DEL00078,ORD0078,CUST0078,Delhivery,Bengaluru,Same Day,2026-01-09,2026-01-11,2026-01-15,2026-01-15,4.0,Delivered,382.44,5.0,Customer Satisfied,2026,1,January,9,Friday,2026,January,Sunday,0.0
+DEL00079,ORD0079,CUST0079,Xpressbees,Delhi,Same Day,2026-05-09,2026-05-12,2026-05-16,,,Cancelled,109.91,,Delivery Attempted,2026,5,May,9,Saturday,2026,May,Tuesday,
+DEL00080,ORD0080,CUST0080,Blue Dart,Chennai,Same Day,2026-05-16,2026-05-17,2026-05-22,,,Failed Attempt,99.95,,Customer Satisfied,2026,5,May,16,Saturday,2026,May,Sunday,
+DEL00081,ORD0081,CUST0081,Ecom Express,Delhi,Standard,2026-03-04,2026-03-06,2026-03-12,2026-03-12,6.0,Delivered,198.99,2.0,Customer Unavailable,2026,3,March,4,Wednesday,2026,March,Friday,0.0
+DEL00082,ORD0082,CUST0082,Ecom Express,Bengaluru,Standard,2026-05-19,2026-05-20,2026-05-25,2026-05-23,3.0,Delivered,411.54,2.0,Ontime Delivery,2026,5,May,19,Tuesday,2026,May,Wednesday,-2.0
+DEL00083,ORD0083,CUST0083,Amazon Logistics,Kolkata,Same Day,2026-03-22,2026-03-24,2026-03-27,,,Failed Attempt,153.32,,Delivery Attempted,2026,3,March,22,Sunday,2026,March,Tuesday,
+DEL00084,ORD0084,CUST0084,Fedex,Kolkata,Express,2026-06-12,2026-06-15,2026-06-18,,,In Transit,69.1,,Delivered Successfully,2026,6,June,12,Friday,2026,June,Monday,
+DEL00085,ORD0085,CUST0085,Gati,Lucknow,Standard,2026-10-16,2026-10-19,2026-10-22,,,Returned,100.59,,Delivered Successfully,2026,10,October,16,Friday,2026,October,Monday,
+DEL00086,ORD0086,CUST0086,Fedex,Ahmedabad,Standard,2026-09-18,2026-09-20,2026-09-25,2026-09-22,2.0,Delivered,435.02,2.0,Address Verified,2026,9,September,18,Friday,2026,September,Sunday,-3.0
+DEL00087,ORD0087,CUST0087,Blue Dart,Chennai,Standard,2026-08-19,2026-08-22,2026-08-27,2026-08-29,7.0,Delivered,331.54,5.0,Customer Unavailable,2026,8,August,19,Wednesday,2026,August,Saturday,2.0
+DEL00088,ORD0088,CUST0088,Blue Dart,Lucknow,Same Day,2026-02-10,2026-02-12,2026-02-17,,,In Transit,156.47,,Delivery Rescheduled,2026,2,February,10,Tuesday,2026,February,Thursday,
+DEL00089,ORD0089,CUST0089,Ecom Express,Chennai,Standard,2026-01-28,2026-01-31,2026-02-03,,,In Transit,295.44,,Package Returned,2026,1,January,28,Wednesday,2026,January,Saturday,
+DEL00090,ORD0090,CUST0090,Dtdc,Chennai,Standard,2026-05-15,2026-05-16,2026-05-22,2026-05-23,7.0,Delivered,282.69,1.0,Package Returned,2026,5,May,15,Friday,2026,May,Saturday,1.0
+DEL00091,ORD0091,CUST0091,Delhivery,Bengaluru,Standard,2026-07-20,2026-07-23,2026-07-27,2026-07-30,7.0,Delivered,341.5,3.0,Delivery Attempted,2026,7,July,20,Monday,2026,July,Thursday,3.0
+DEL00092,ORD0092,CUST0092,Delhivery,Lucknow,Express,2026-09-25,2026-09-26,2026-10-01,2026-10-04,8.0,Delivered,147.27,1.0,Customer Unavailable,2026,9,September,25,Friday,2026,September,Saturday,3.0
+DEL00093,ORD0093,CUST0093,Ecom Express,Chennai,Express,2026-02-02,2026-02-05,2026-02-11,2026-02-06,1.0,Delivered,437.63,5.0,Customer Unavailable,2026,2,February,2,Monday,2026,February,Thursday,-5.0
+DEL00094,ORD0094,CUST0094,Fedex,Pune,Standard,2026-02-17,2026-02-18,2026-02-22,2026-02-20,2.0,Delivered,182.31,3.0,Delivered Successfully,2026,2,February,17,Tuesday,2026,February,Wednesday,-2.0
+DEL00095,ORD0095,CUST0095,Blue Dart,Bengaluru,Express,2026-03-03,2026-03-06,2026-03-10,,,Failed Attempt,359.3,,Delivery Rescheduled,2026,3,March,3,Tuesday,2026,March,Friday,
+DEL00096,ORD0096,CUST0096,Fedex,Kolkata,Same Day,2026-08-04,2026-08-05,2026-08-09,2026-08-07,2.0,Delivered,47.42,5.0,Ontime Delivery,2026,8,August,4,Tuesday,2026,August,Wednesday,-2.0
+DEL00097,ORD0097,CUST0097,Gati,Bengaluru,Standard,2026-10-20,2026-10-22,2026-10-28,,,Cancelled,211.42,,Delivery Rescheduled,2026,10,October,20,Tuesday,2026,October,Thursday,
+DEL00098,ORD0098,CUST0098,Dtdc,Mumbai,Standard,2026-04-09,2026-04-11,2026-04-17,2026-04-15,4.0,Delivered,201.79,2.0,Package Delayed,2026,4,April,9,Thursday,2026,April,Saturday,-2.0
+DEL00099,ORD0099,CUST0099,Ecom Express,Mumbai,Standard,2026-06-21,2026-06-22,2026-06-25,,,In Transit,290.0,,Customer Unavailable,2026,6,June,21,Sunday,2026,June,Monday,
+DEL00100,ORD0100,CUST0100,Delhivery,Chennai,Express,2026-08-02,2026-08-05,2026-08-11,,,Rescheduled,73.46,,Customer Satisfied,2026,8,August,2,Sunday,2026,August,Wednesday,
+DEL00101,ORD0101,CUST0101,Xpressbees,Lucknow,Express,2026-02-04,2026-02-05,2026-02-11,2026-02-11,6.0,Delivered,403.46,5.0,Waiting For Dispatch,2026,2,February,4,Wednesday,2026,February,Thursday,0.0
+DEL00102,ORD0102,CUST0102,Fedex,Kolkata,Express,2026-08-15,2026-08-18,2026-08-24,2026-08-25,7.0,Delivered,140.18,4.0,Customer Unavailable,2026,8,August,15,Saturday,2026,August,Tuesday,1.0
+DEL00103,ORD0103,CUST0103,Blue Dart,Bengaluru,Express,2026-04-11,2026-04-13,2026-04-17,2026-04-19,6.0,Delivered,351.44,5.0,Delivery Attempted,2026,4,April,11,Saturday,2026,April,Monday,2.0
+DEL00104,ORD0104,CUST0104,Xpressbees,Lucknow,Standard,2026-05-11,2026-05-14,2026-05-19,2026-05-15,1.0,Delivered,409.48,2.0,Customer Satisfied,2026,5,May,11,Monday,2026,May,Thursday,-4.0
+DEL00105,ORD0105,CUST0105,Gati,Bengaluru,Same Day,2026-09-14,2026-09-16,2026-09-19,,,In Transit,298.46,,Delivery Attempted,2026,9,September,14,Monday,2026,September,Wednesday,
+DEL00106,ORD0106,CUST0106,Ecom Express,Bengaluru,Standard,2026-01-05,2026-01-08,2026-01-13,,,Out For Delivery,380.81,,Address Verified,2026,1,January,5,Monday,2026,January,Thursday,
+DEL00107,ORD0107,CUST0107,Fedex,Pune,Standard,2026-08-06,2026-08-09,2026-08-14,2026-08-14,5.0,Delivered,344.46,4.0,Waiting For Dispatch,2026,8,August,6,Thursday,2026,August,Sunday,0.0
+DEL00108,ORD0108,CUST0108,Delhivery,Mumbai,Express,2026-09-12,2026-09-15,2026-09-21,2026-09-17,2.0,Delivered,203.54,2.0,Waiting For Dispatch,2026,9,September,12,Saturday,2026,September,Tuesday,-4.0
+DEL00109,ORD0109,CUST0109,Fedex,Bengaluru,Express,2026-10-10,2026-10-11,2026-10-14,2026-10-18,7.0,Delivered,412.07,4.0,Delivered Successfully,2026,10,October,10,Saturday,2026,October,Sunday,4.0
+DEL00110,ORD0110,CUST0110,Dtdc,Pune,Standard,2026-07-26,2026-07-27,2026-08-01,,,In Transit,175.56,,Customer Unavailable,2026,7,July,26,Sunday,2026,July,Monday,
+DEL00111,ORD0111,CUST0111,Amazon Logistics,Mumbai,Same Day,2026-01-15,2026-01-17,2026-01-22,2026-01-22,5.0,Delivered,302.76,5.0,Delivered Successfully,2026,1,January,15,Thursday,2026,January,Saturday,0.0
+DEL00112,ORD0112,CUST0112,Xpressbees,Pune,Same Day,2026-02-11,2026-02-13,2026-02-16,2026-02-20,7.0,Delivered,382.88,2.0,Package Returned,2026,2,February,11,Wednesday,2026,February,Friday,4.0
+DEL00113,ORD0113,CUST0113,Dtdc,Lucknow,Standard,2026-06-28,2026-06-29,2026-07-05,2026-07-05,6.0,Delivered,214.32,3.0,Delivery Attempted,2026,6,June,28,Sunday,2026,June,Monday,0.0
+DEL00114,ORD0114,CUST0114,Gati,Ahmedabad,Same Day,2026-03-04,2026-03-06,2026-03-11,2026-03-12,6.0,Delivered,179.27,5.0,Package Delayed,2026,3,March,4,Wednesday,2026,March,Friday,1.0
+DEL00115,ORD0115,CUST0115,Delhivery,Mumbai,Standard,2026-08-19,2026-08-20,2026-08-24,2026-08-25,5.0,Delivered,251.3,1.0,Package Delayed,2026,8,August,19,Wednesday,2026,August,Thursday,1.0
+DEL00116,ORD0116,CUST0116,Xpressbees,Jaipur,Standard,2026-08-29,2026-09-01,2026-09-06,,,In Transit,416.26,,Package Returned,2026,8,August,29,Saturday,2026,September,Tuesday,
+DEL00117,ORD0117,CUST0117,Gati,Ahmedabad,Standard,2026-02-21,2026-02-23,2026-02-27,2026-02-27,4.0,Delivered,467.76,4.0,Address Verified,2026,2,February,21,Saturday,2026,February,Monday,0.0
+DEL00118,ORD0118,CUST0118,Dtdc,Lucknow,Same Day,2026-04-06,2026-04-08,2026-04-14,2026-04-09,1.0,Delivered,290.74,4.0,Package Delayed,2026,4,April,6,Monday,2026,April,Wednesday,-5.0
+DEL00119,ORD0119,CUST0119,Dtdc,Bengaluru,Express,2026-08-10,2026-08-11,2026-08-16,,,Returned,344.27,,Delivery Attempted,2026,8,August,10,Monday,2026,August,Tuesday,
+DEL00120,ORD0120,CUST0120,Amazon Logistics,Kolkata,Standard,2026-08-19,2026-08-21,2026-08-24,,,In Transit,455.51,,Package Delayed,2026,8,August,19,Wednesday,2026,August,Friday,
+DEL00121,ORD0121,CUST0121,Xpressbees,Lucknow,Standard,2026-08-25,2026-08-27,2026-08-30,2026-09-03,7.0,Delivered,85.33,2.0,Package Returned,2026,8,August,25,Tuesday,2026,August,Thursday,4.0
+DEL00122,ORD0122,CUST0122,Delhivery,Pune,Express,2026-05-23,2026-05-26,2026-05-31,2026-05-28,2.0,Delivered,146.76,1.0,Customer Satisfied,2026,5,May,23,Saturday,2026,May,Tuesday,-3.0
+DEL00123,ORD0123,CUST0123,Dtdc,Pune,Standard,2026-06-20,2026-06-22,2026-06-28,2026-06-30,8.0,Delivered,366.09,5.0,Delivered Successfully,2026,6,June,20,Saturday,2026,June,Monday,2.0
+DEL00124,ORD0124,CUST0124,Ecom Express,Pune,Same Day,2026-01-29,2026-02-01,2026-02-07,2026-02-03,2.0,Delivered,418.92,2.0,Ontime Delivery,2026,1,January,29,Thursday,2026,February,Sunday,-4.0
+DEL00125,ORD0125,CUST0125,Amazon Logistics,Pune,Express,2026-02-05,2026-02-06,2026-02-09,2026-02-07,1.0,Delivered,434.23,4.0,Delivery Attempted,2026,2,February,5,Thursday,2026,February,Friday,-2.0
+DEL00126,ORD0126,CUST0126,Gati,Lucknow,Standard,2026-01-13,2026-01-15,2026-01-20,2026-01-20,5.0,Delivered,230.95,2.0,Delivered Successfully,2026,1,January,13,Tuesday,2026,January,Thursday,0.0
+DEL00127,ORD0127,CUST0127,Xpressbees,Kolkata,Same Day,2026-06-09,2026-06-12,2026-06-18,2026-06-14,2.0,Delivered,81.1,3.0,Waiting For Dispatch,2026,6,June,9,Tuesday,2026,June,Friday,-4.0
+DEL00128,ORD0128,CUST0128,Blue Dart,Delhi,Standard,2026-07-06,2026-07-07,2026-07-10,,,In Transit,241.38,,Delivery Rescheduled,2026,7,July,6,Monday,2026,July,Tuesday,
+DEL00129,ORD0129,CUST0129,Blue Dart,Pune,Same Day,2026-08-31,2026-09-02,2026-09-06,2026-09-10,8.0,Delivered,146.14,3.0,Package Delayed,2026,8,August,31,Monday,2026,September,Wednesday,4.0
+DEL00130,ORD0130,CUST0130,Delhivery,Delhi,Express,2026-03-27,2026-03-28,2026-04-02,,,In Transit,173.95,,Package Delayed,2026,3,March,27,Friday,2026,March,Saturday,
+DEL00131,ORD0131,CUST0131,Ecom Express,Kolkata,Express,2026-10-11,2026-10-13,2026-10-17,2026-10-14,1.0,Delivered,395.24,3.0,Address Verified,2026,10,October,11,Sunday,2026,October,Tuesday,-3.0
+DEL00132,ORD0132,CUST0132,Dtdc,Kolkata,Standard,2026-03-07,2026-03-08,2026-03-12,,,Failed Attempt,74.74,,Delivered Successfully,2026,3,March,7,Saturday,2026,March,Sunday,
+DEL00133,ORD0133,CUST0133,Blue Dart,Ahmedabad,Same Day,2026-06-19,2026-06-20,2026-06-26,,,Cancelled,420.69,,Delivery Rescheduled,2026,6,June,19,Friday,2026,June,Saturday,
+DEL00134,ORD0134,CUST0134,Delhivery,Mumbai,Standard,2026-02-14,2026-02-17,2026-02-23,2026-02-22,5.0,Delayed,236.73,,Package Delayed,2026,2,February,14,Saturday,2026,February,Tuesday,-1.0
+DEL00135,ORD0135,CUST0135,Gati,Jaipur,Standard,2026-03-03,2026-03-04,2026-03-10,2026-03-08,4.0,Delayed,314.19,,Waiting For Dispatch,2026,3,March,3,Tuesday,2026,March,Wednesday,-2.0
+DEL00136,ORD0136,CUST0136,Amazon Logistics,Chennai,Standard,2026-05-14,2026-05-16,2026-05-21,,,Out For Delivery,81.24,,Address Verified,2026,5,May,14,Thursday,2026,May,Saturday,
+DEL00137,ORD0137,CUST0137,Ecom Express,Jaipur,Express,2026-10-11,2026-10-13,2026-10-17,2026-10-21,8.0,Delivered,195.19,3.0,Delivered Successfully,2026,10,October,11,Sunday,2026,October,Tuesday,4.0
+DEL00138,ORD0138,CUST0138,Ecom Express,Lucknow,Standard,2026-01-28,2026-01-31,2026-02-05,2026-02-03,3.0,Delivered,81.26,1.0,Address Verified,2026,1,January,28,Wednesday,2026,January,Saturday,-2.0
+DEL00139,ORD0139,CUST0139,Fedex,Chennai,Express,2026-04-18,2026-04-20,2026-04-26,2026-04-24,4.0,Delivered,482.31,4.0,Delivered Successfully,2026,4,April,18,Saturday,2026,April,Monday,-2.0
+DEL00140,ORD0140,CUST0140,Delhivery,Kolkata,Same Day,2026-02-13,2026-02-15,2026-02-19,,,In Transit,411.34,,Customer Unavailable,2026,2,February,13,Friday,2026,February,Sunday,
+DEL00141,ORD0141,CUST0141,Delhivery,Jaipur,Standard,2026-10-13,2026-10-15,2026-10-20,,,In Transit,251.43,,Customer Unavailable,2026,10,October,13,Tuesday,2026,October,Thursday,
+DEL00142,ORD0142,CUST0142,Fedex,Hyderabad,Express,2026-05-08,2026-05-09,2026-05-14,2026-05-11,2.0,Delivered,142.86,3.0,Package Returned,2026,5,May,8,Friday,2026,May,Saturday,-3.0
+DEL00143,ORD0143,CUST0143,Amazon Logistics,Mumbai,Standard,2026-08-19,2026-08-20,2026-08-23,2026-08-21,1.0,Delivered,469.39,1.0,Delivery Attempted,2026,8,August,19,Wednesday,2026,August,Thursday,-2.0
+DEL00144,ORD0144,CUST0144,Dtdc,Jaipur,Same Day,2026-07-09,2026-07-11,2026-07-16,2026-07-13,2.0,Delivered,198.51,3.0,Address Verified,2026,7,July,9,Thursday,2026,July,Saturday,-3.0
+DEL00145,ORD0145,CUST0145,Delhivery,Mumbai,Express,2026-08-13,2026-08-16,2026-08-22,,,Out For Delivery,114.05,,Package Returned,2026,8,August,13,Thursday,2026,August,Sunday,
+DEL00146,ORD0146,CUST0146,Fedex,Delhi,Standard,2026-10-10,2026-10-11,2026-10-16,2026-10-15,4.0,Delivered,299.06,3.0,Address Verified,2026,10,October,10,Saturday,2026,October,Sunday,-1.0
+DEL00147,ORD0147,CUST0147,Dtdc,Lucknow,Express,2026-05-01,2026-05-04,2026-05-08,2026-05-06,2.0,Delivered,474.14,1.0,Package Delayed,2026,5,May,1,Friday,2026,May,Monday,-2.0
+DEL00148,ORD0148,CUST0148,Amazon Logistics,Mumbai,Standard,2026-04-26,2026-04-28,2026-05-03,2026-04-29,1.0,Delivered,41.76,1.0,Ontime Delivery,2026,4,April,26,Sunday,2026,April,Tuesday,-4.0
+DEL00149,ORD0149,CUST0149,Dtdc,Delhi,Standard,2026-08-21,2026-08-23,2026-08-26,2026-08-30,7.0,Delivered,149.54,3.0,Address Verified,2026,8,August,21,Friday,2026,August,Sunday,4.0
+DEL00150,ORD0150,CUST0150,Xpressbees,Pune,Express,2026-09-16,2026-09-17,2026-09-21,,,Returned,471.69,,Package Delayed,2026,9,September,16,Wednesday,2026,September,Thursday,
+DEL00151,ORD0151,CUST0151,Ecom Express,Delhi,Standard,2026-07-17,2026-07-19,2026-07-23,,,In Transit,118.7,,Delivery Rescheduled,2026,7,July,17,Friday,2026,July,Sunday,
+DEL00152,ORD0152,CUST0152,Gati,Lucknow,Standard,2026-05-17,2026-05-18,2026-05-21,2026-05-25,7.0,Delayed,92.09,,Customer Unavailable,2026,5,May,17,Sunday,2026,May,Monday,4.0
+DEL00153,ORD0153,CUST0153,Ecom Express,Ahmedabad,Standard,2026-06-14,2026-06-16,2026-06-22,2026-06-17,1.0,Delivered,302.29,3.0,Package Returned,2026,6,June,14,Sunday,2026,June,Tuesday,-5.0
+DEL00154,ORD0154,CUST0154,Ecom Express,Pune,Express,2026-08-13,2026-08-15,2026-08-19,2026-08-18,3.0,Delivered,436.45,2.0,Ontime Delivery,2026,8,August,13,Thursday,2026,August,Saturday,-1.0
+DEL00155,ORD0155,CUST0155,Xpressbees,Kolkata,Standard,2026-08-22,2026-08-23,2026-08-29,2026-08-27,4.0,Delivered,259.47,1.0,Waiting For Dispatch,2026,8,August,22,Saturday,2026,August,Sunday,-2.0
+DEL00156,ORD0156,CUST0156,Dtdc,Bengaluru,Standard,2026-06-21,2026-06-22,2026-06-26,,,In Transit,497.5,,Customer Unavailable,2026,6,June,21,Sunday,2026,June,Monday,
+DEL00157,ORD0157,CUST0157,Dtdc,Delhi,Express,2026-06-01,2026-06-02,2026-06-06,2026-06-03,1.0,Delivered,352.42,5.0,Package Returned,2026,6,June,1,Monday,2026,June,Tuesday,-3.0
+DEL00158,ORD0158,CUST0158,Delhivery,Delhi,Express,2026-06-09,2026-06-11,2026-06-17,2026-06-18,7.0,Delivered,74.07,3.0,Ontime Delivery,2026,6,June,9,Tuesday,2026,June,Thursday,1.0
+DEL00159,ORD0159,CUST0159,Xpressbees,Mumbai,Standard,2026-04-06,2026-04-08,2026-04-12,2026-04-13,5.0,Delivered,496.7,2.0,Waiting For Dispatch,2026,4,April,6,Monday,2026,April,Wednesday,1.0
+DEL00160,ORD0160,CUST0160,Delhivery,Kolkata,Standard,2026-08-21,2026-08-24,2026-08-30,,,Out For Delivery,227.63,,Customer Satisfied,2026,8,August,21,Friday,2026,August,Monday,
+DEL00161,ORD0161,CUST0161,Xpressbees,Jaipur,Standard,2026-06-29,2026-06-30,2026-07-03,2026-07-06,6.0,Delivered,172.21,4.0,Package Delayed,2026,6,June,29,Monday,2026,June,Tuesday,3.0
+DEL00162,ORD0162,CUST0162,Delhivery,Hyderabad,Standard,2026-04-23,2026-04-25,2026-05-01,2026-05-03,8.0,Delayed,296.62,,Customer Satisfied,2026,4,April,23,Thursday,2026,April,Saturday,2.0
+DEL00163,ORD0163,CUST0163,Blue Dart,Chennai,Standard,2026-02-21,2026-02-23,2026-02-26,2026-02-28,5.0,Delivered,179.98,2.0,Package Delayed,2026,2,February,21,Saturday,2026,February,Monday,2.0
+DEL00164,ORD0164,CUST0164,Fedex,Delhi,Express,2026-09-25,2026-09-26,2026-09-30,2026-10-03,7.0,Delivered,79.77,5.0,Delivered Successfully,2026,9,September,25,Friday,2026,September,Saturday,3.0
+DEL00165,ORD0165,CUST0165,Ecom Express,Jaipur,Express,2026-10-22,2026-10-25,2026-10-31,2026-10-28,3.0,Delivered,40.66,1.0,Delivery Attempted,2026,10,October,22,Thursday,2026,October,Sunday,-3.0
+DEL00166,ORD0166,CUST0166,Ecom Express,Hyderabad,Express,2026-04-23,2026-04-24,2026-04-28,2026-04-28,4.0,Delivered,246.81,1.0,Ontime Delivery,2026,4,April,23,Thursday,2026,April,Friday,0.0
+DEL00167,ORD0167,CUST0167,Amazon Logistics,Chennai,Standard,2026-04-11,2026-04-14,2026-04-20,2026-04-21,7.0,Delivered,424.96,3.0,Customer Satisfied,2026,4,April,11,Saturday,2026,April,Tuesday,1.0
+DEL00168,ORD0168,CUST0168,Gati,Bengaluru,Express,2026-04-23,2026-04-25,2026-04-28,2026-05-03,8.0,Delivered,303.26,2.0,Delivery Attempted,2026,4,April,23,Thursday,2026,April,Saturday,5.0
+DEL00169,ORD0169,CUST0169,Fedex,Mumbai,Standard,2026-03-22,2026-03-25,2026-03-28,2026-03-28,3.0,Delivered,499.64,3.0,Ontime Delivery,2026,3,March,22,Sunday,2026,March,Wednesday,0.0
+DEL00170,ORD0170,CUST0170,Dtdc,Jaipur,Same Day,2026-07-06,2026-07-08,2026-07-14,,,Out For Delivery,171.95,,Package Returned,2026,7,July,6,Monday,2026,July,Wednesday,
+DEL00171,ORD0171,CUST0171,Gati,Mumbai,Express,2026-04-23,2026-04-24,2026-04-27,2026-04-25,1.0,Delivered,169.01,4.0,Delivered Successfully,2026,4,April,23,Thursday,2026,April,Friday,-2.0
+DEL00172,ORD0172,CUST0172,Blue Dart,Chennai,Standard,2026-01-02,2026-01-03,2026-01-07,2026-01-09,6.0,Delayed,113.48,,Package Returned,2026,1,January,2,Friday,2026,January,Saturday,2.0
+DEL00173,ORD0173,CUST0173,Amazon Logistics,Ahmedabad,Express,2026-05-10,2026-05-11,2026-05-15,2026-05-16,5.0,Delivered,115.47,3.0,Package Delayed,2026,5,May,10,Sunday,2026,May,Monday,1.0
+DEL00174,ORD0174,CUST0174,Gati,Delhi,Standard,2026-08-08,2026-08-11,2026-08-16,,,In Transit,171.19,,Delivery Attempted,2026,8,August,8,Saturday,2026,August,Tuesday,
+DEL00175,ORD0175,CUST0175,Amazon Logistics,Pune,Express,2026-02-23,2026-02-25,2026-02-28,2026-02-26,1.0,Delivered,404.71,3.0,Ontime Delivery,2026,2,February,23,Monday,2026,February,Wednesday,-2.0
+DEL00176,ORD0176,CUST0176,Ecom Express,Hyderabad,Standard,2026-08-12,2026-08-13,2026-08-17,2026-08-19,6.0,Delivered,456.65,2.0,Address Verified,2026,8,August,12,Wednesday,2026,August,Thursday,2.0
+DEL00177,ORD0177,CUST0177,Dtdc,Kolkata,Standard,2026-08-13,2026-08-14,2026-08-20,2026-08-15,1.0,Delivered,488.54,5.0,Delivery Attempted,2026,8,August,13,Thursday,2026,August,Friday,-5.0
+DEL00178,ORD0178,CUST0178,Blue Dart,Lucknow,Same Day,2026-05-06,2026-05-08,2026-05-11,2026-05-10,2.0,Delivered,146.85,3.0,Delivery Rescheduled,2026,5,May,6,Wednesday,2026,May,Friday,-1.0
+DEL00179,ORD0179,CUST0179,Ecom Express,Delhi,Standard,2026-05-10,2026-05-11,2026-05-15,2026-05-19,8.0,Delivered,445.4,3.0,Waiting For Dispatch,2026,5,May,10,Sunday,2026,May,Monday,4.0
+DEL00180,ORD0180,CUST0180,Fedex,Pune,Express,2026-02-22,2026-02-24,2026-02-27,,,In Transit,191.0,,Customer Satisfied,2026,2,February,22,Sunday,2026,February,Tuesday,
+DEL00181,ORD0181,CUST0181,Delhivery,Lucknow,Standard,2026-06-21,2026-06-23,2026-06-29,,,Returned,91.91,,Ontime Delivery,2026,6,June,21,Sunday,2026,June,Tuesday,
+DEL00182,ORD0182,CUST0182,Xpressbees,Jaipur,Express,2026-08-06,2026-08-08,2026-08-12,2026-08-13,5.0,Delayed,440.21,,Customer Unavailable,2026,8,August,6,Thursday,2026,August,Saturday,1.0
+DEL00183,ORD0183,CUST0183,Blue Dart,Lucknow,Express,2026-06-09,2026-06-11,2026-06-16,,,In Transit,332.61,,Customer Unavailable,2026,6,June,9,Tuesday,2026,June,Thursday,
+DEL00184,ORD0184,CUST0184,Dtdc,Bengaluru,Standard,2026-07-17,2026-07-19,2026-07-24,2026-07-22,3.0,Delivered,115.78,1.0,Waiting For Dispatch,2026,7,July,17,Friday,2026,July,Sunday,-2.0
+DEL00185,ORD0185,CUST0185,Amazon Logistics,Delhi,Standard,2026-09-04,2026-09-07,2026-09-10,2026-09-09,2.0,Delivered,237.72,5.0,Package Delayed,2026,9,September,4,Friday,2026,September,Monday,-1.0
+DEL00186,ORD0186,CUST0186,Gati,Mumbai,Standard,2026-07-22,2026-07-23,2026-07-29,2026-07-29,6.0,Delivered,172.14,4.0,Delivery Attempted,2026,7,July,22,Wednesday,2026,July,Thursday,0.0
+DEL00187,ORD0187,CUST0187,Fedex,Ahmedabad,Standard,2026-07-03,2026-07-06,2026-07-10,2026-07-11,5.0,Delivered,378.93,3.0,Delivery Attempted,2026,7,July,3,Friday,2026,July,Monday,1.0
+DEL00188,ORD0188,CUST0188,Gati,Kolkata,Standard,2026-05-03,2026-05-04,2026-05-10,2026-05-11,7.0,Delivered,248.57,3.0,Customer Unavailable,2026,5,May,3,Sunday,2026,May,Monday,1.0
+DEL00189,ORD0189,CUST0189,Blue Dart,Mumbai,Express,2026-09-12,2026-09-15,2026-09-19,2026-09-16,1.0,Delivered,495.07,3.0,Delivery Attempted,2026,9,September,12,Saturday,2026,September,Tuesday,-3.0
+DEL00190,ORD0190,CUST0190,Fedex,Pune,Same Day,2026-10-21,2026-10-23,2026-10-26,2026-10-24,1.0,Delivered,65.18,5.0,Waiting For Dispatch,2026,10,October,21,Wednesday,2026,October,Friday,-2.0
+DEL00191,ORD0191,CUST0191,Dtdc,Delhi,Same Day,2026-10-07,2026-10-08,2026-10-12,2026-10-11,3.0,Delivered,203.31,3.0,Delivery Attempted,2026,10,October,7,Wednesday,2026,October,Thursday,-1.0
+DEL00192,ORD0192,CUST0192,Blue Dart,Ahmedabad,Express,2026-04-08,2026-04-09,2026-04-15,2026-04-16,7.0,Delayed,261.67,,Package Delayed,2026,4,April,8,Wednesday,2026,April,Thursday,1.0
+DEL00193,ORD0193,CUST0193,Dtdc,Lucknow,Express,2026-07-17,2026-07-20,2026-07-26,2026-07-28,8.0,Delayed,271.44,,Customer Satisfied,2026,7,July,17,Friday,2026,July,Monday,2.0
+DEL00194,ORD0194,CUST0194,Gati,Delhi,Express,2026-08-28,2026-08-31,2026-09-03,2026-09-04,4.0,Delivered,185.33,4.0,Delivery Rescheduled,2026,8,August,28,Friday,2026,August,Monday,1.0
+DEL00195,ORD0195,CUST0195,Ecom Express,Lucknow,Standard,2026-05-24,2026-05-25,2026-05-31,,,Out For Delivery,375.45,,Customer Satisfied,2026,5,May,24,Sunday,2026,May,Monday,
+DEL00196,ORD0196,CUST0196,Fedex,Jaipur,Same Day,2026-04-07,2026-04-10,2026-04-14,,,Failed Attempt,442.38,,Delivery Rescheduled,2026,4,April,7,Tuesday,2026,April,Friday,
+DEL00197,ORD0197,CUST0197,Delhivery,Bengaluru,Express,2026-07-20,2026-07-23,2026-07-26,2026-07-27,4.0,Delivered,471.81,3.0,Address Verified,2026,7,July,20,Monday,2026,July,Thursday,1.0
+DEL00198,ORD0198,CUST0198,Ecom Express,Chennai,Express,2026-05-04,2026-05-07,2026-05-11,2026-05-09,2.0,Delivered,410.34,2.0,Customer Satisfied,2026,5,May,4,Monday,2026,May,Thursday,-2.0
+DEL00199,ORD0199,CUST0199,Delhivery,Delhi,Standard,2026-07-06,2026-07-08,2026-07-14,2026-07-14,6.0,Delivered,431.27,5.0,Waiting For Dispatch,2026,7,July,6,Monday,2026,July,Wednesday,0.0
+DEL00200,ORD0200,CUST0200,Gati,Pune,Standard,2026-09-16,2026-09-18,2026-09-21,,,Failed Attempt,293.25,,Delivered Successfully,2026,9,September,16,Wednesday,2026,September,Friday,
+DEL00201,ORD0201,CUST0201,Amazon Logistics,Lucknow,Standard,2026-05-28,2026-05-31,2026-06-04,,,Returned,419.91,,Address Verified,2026,5,May,28,Thursday,2026,May,Sunday,
+DEL00202,ORD0202,CUST0202,Fedex,Mumbai,Same Day,2026-09-09,2026-09-12,2026-09-18,2026-09-19,7.0,Delivered,179.61,4.0,Delivery Rescheduled,2026,9,September,9,Wednesday,2026,September,Saturday,1.0
+DEL00203,ORD0203,CUST0203,Ecom Express,Jaipur,Standard,2026-05-27,2026-05-29,2026-06-04,2026-06-03,5.0,Delivered,223.3,5.0,Delivery Rescheduled,2026,5,May,27,Wednesday,2026,May,Friday,-1.0
+DEL00204,ORD0204,CUST0204,Ecom Express,Pune,Standard,2026-05-28,2026-05-30,2026-06-04,2026-06-05,6.0,Delivered,185.78,1.0,Address Verified,2026,5,May,28,Thursday,2026,May,Saturday,1.0
+DEL00205,ORD0205,CUST0205,Blue Dart,Kolkata,Same Day,2026-07-18,2026-07-19,2026-07-25,2026-07-23,4.0,Delivered,255.0,3.0,Delivery Rescheduled,2026,7,July,18,Saturday,2026,July,Sunday,-2.0
+DEL00206,ORD0206,CUST0206,Xpressbees,Chennai,Standard,2026-05-08,2026-05-09,2026-05-13,2026-05-17,8.0,Delivered,171.37,1.0,Ontime Delivery,2026,5,May,8,Friday,2026,May,Saturday,4.0
+DEL00207,ORD0207,CUST0207,Gati,Jaipur,Standard,2026-02-08,2026-02-10,2026-02-13,,,Cancelled,482.34,,Delivered Successfully,2026,2,February,8,Sunday,2026,February,Tuesday,
+DEL00208,ORD0208,CUST0208,Dtdc,Bengaluru,Standard,2026-05-09,2026-05-12,2026-05-17,,,In Transit,183.91,,Waiting For Dispatch,2026,5,May,9,Saturday,2026,May,Tuesday,
+DEL00209,ORD0209,CUST0209,Gati,Chennai,Express,2026-09-24,2026-09-27,2026-10-03,,,Cancelled,85.1,,Ontime Delivery,2026,9,September,24,Thursday,2026,September,Sunday,
+DEL00210,ORD0210,CUST0210,Dtdc,Lucknow,Same Day,2026-05-31,2026-06-03,2026-06-09,,,Cancelled,282.34,,Delivery Rescheduled,2026,5,May,31,Sunday,2026,June,Wednesday,
+DEL00211,ORD0211,CUST0211,Fedex,Pune,Standard,2026-10-25,2026-10-28,2026-11-03,,,In Transit,66.27,,Customer Satisfied,2026,10,October,25,Sunday,2026,October,Wednesday,
+DEL00212,ORD0212,CUST0212,Dtdc,Kolkata,Same Day,2026-04-09,2026-04-10,2026-04-14,2026-04-18,8.0,Delivered,90.85,4.0,Ontime Delivery,2026,4,April,9,Thursday,2026,April,Friday,4.0
+DEL00213,ORD0213,CUST0213,Amazon Logistics,Hyderabad,Standard,2026-09-20,2026-09-22,2026-09-27,2026-09-23,1.0,Delivered,140.92,5.0,Customer Satisfied,2026,9,September,20,Sunday,2026,September,Tuesday,-4.0
+DEL00214,ORD0214,CUST0214,Delhivery,Bengaluru,Same Day,2026-09-09,2026-09-12,2026-09-16,2026-09-15,3.0,Delivered,253.6,5.0,Address Verified,2026,9,September,9,Wednesday,2026,September,Saturday,-1.0
+DEL00215,ORD0215,CUST0215,Dtdc,Ahmedabad,Express,2026-05-24,2026-05-25,2026-05-30,,,In Transit,239.3,,Delivery Attempted,2026,5,May,24,Sunday,2026,May,Monday,
+DEL00216,ORD0216,CUST0216,Dtdc,Lucknow,Express,2026-04-22,2026-04-25,2026-04-28,2026-04-26,1.0,Delivered,407.86,4.0,Package Returned,2026,4,April,22,Wednesday,2026,April,Saturday,-2.0
+DEL00217,ORD0217,CUST0217,Blue Dart,Hyderabad,Standard,2026-03-01,2026-03-03,2026-03-07,,,In Transit,380.16,,Delivery Rescheduled,2026,3,March,1,Sunday,2026,March,Tuesday,
+DEL00218,ORD0218,CUST0218,Ecom Express,Delhi,Same Day,2026-01-02,2026-01-03,2026-01-07,2026-01-07,4.0,Delivered,236.11,2.0,Package Returned,2026,1,January,2,Friday,2026,January,Saturday,0.0
+DEL00219,ORD0219,CUST0219,Gati,Kolkata,Express,2026-10-31,2026-11-02,2026-11-05,2026-11-07,5.0,Delivered,193.5,2.0,Delivered Successfully,2026,10,October,31,Saturday,2026,November,Monday,2.0
+DEL00220,ORD0220,CUST0220,Gati,Mumbai,Standard,2026-09-11,2026-09-13,2026-09-18,2026-09-14,1.0,Delivered,185.58,2.0,Customer Satisfied,2026,9,September,11,Friday,2026,September,Sunday,-4.0
+DEL00221,ORD0221,CUST0221,Fedex,Ahmedabad,Express,2026-05-20,2026-05-21,2026-05-27,2026-05-25,4.0,Delivered,396.04,3.0,Ontime Delivery,2026,5,May,20,Wednesday,2026,May,Thursday,-2.0
+DEL00222,ORD0222,CUST0222,Fedex,Pune,Standard,2026-02-06,2026-02-07,2026-02-10,,,In Transit,63.95,,Package Returned,2026,2,February,6,Friday,2026,February,Saturday,
+DEL00223,ORD0223,CUST0223,Amazon Logistics,Kolkata,Same Day,2026-06-09,2026-06-10,2026-06-16,,,In Transit,45.9,,Package Delayed,2026,6,June,9,Tuesday,2026,June,Wednesday,
+DEL00224,ORD0224,CUST0224,Dtdc,Chennai,Standard,2026-01-09,2026-01-10,2026-01-16,2026-01-15,5.0,Delivered,405.95,3.0,Delivery Rescheduled,2026,1,January,9,Friday,2026,January,Saturday,-1.0
+DEL00225,ORD0225,CUST0225,Xpressbees,Jaipur,Express,2026-08-21,2026-08-22,2026-08-25,2026-08-26,4.0,Delivered,259.49,5.0,Package Returned,2026,8,August,21,Friday,2026,August,Saturday,1.0
+DEL00226,ORD0226,CUST0226,Gati,Chennai,Standard,2026-04-09,2026-04-10,2026-04-15,2026-04-13,3.0,Delivered,100.21,1.0,Ontime Delivery,2026,4,April,9,Thursday,2026,April,Friday,-2.0
+DEL00227,ORD0227,CUST0227,Fedex,Chennai,Standard,2026-05-27,2026-05-28,2026-06-03,2026-06-05,8.0,Delivered,148.36,2.0,Ontime Delivery,2026,5,May,27,Wednesday,2026,May,Thursday,2.0
+DEL00228,ORD0228,CUST0228,Dtdc,Delhi,Standard,2026-10-31,2026-11-03,2026-11-06,2026-11-08,5.0,Delivered,468.95,5.0,Delivered Successfully,2026,10,October,31,Saturday,2026,November,Tuesday,2.0
+DEL00229,ORD0229,CUST0229,Fedex,Bengaluru,Standard,2026-07-27,2026-07-29,2026-08-02,,,Returned,435.37,,Customer Unavailable,2026,7,July,27,Monday,2026,July,Wednesday,
+DEL00230,ORD0230,CUST0230,Amazon Logistics,Mumbai,Standard,2026-05-11,2026-05-12,2026-05-16,2026-05-18,6.0,Delivered,366.5,1.0,Waiting For Dispatch,2026,5,May,11,Monday,2026,May,Tuesday,2.0
+DEL00231,ORD0231,CUST0231,Delhivery,Ahmedabad,Standard,2026-06-01,2026-06-04,2026-06-08,2026-06-12,8.0,Delivered,261.82,5.0,Package Delayed,2026,6,June,1,Monday,2026,June,Thursday,4.0
+DEL00232,ORD0232,CUST0232,Delhivery,Bengaluru,Express,2026-02-23,2026-02-26,2026-03-01,2026-02-28,2.0,Delivered,279.35,1.0,Package Returned,2026,2,February,23,Monday,2026,February,Thursday,-1.0
+DEL00233,ORD0233,CUST0233,Fedex,Kolkata,Standard,2026-04-30,2026-05-03,2026-05-07,2026-05-06,3.0,Delivered,488.61,2.0,Waiting For Dispatch,2026,4,April,30,Thursday,2026,May,Sunday,-1.0
+DEL00234,ORD0234,CUST0234,Delhivery,Chennai,Standard,2026-06-10,2026-06-12,2026-06-18,2026-06-18,6.0,Delivered,484.25,4.0,Package Delayed,2026,6,June,10,Wednesday,2026,June,Friday,0.0
+DEL00235,ORD0235,CUST0235,Fedex,Delhi,Express,2026-04-26,2026-04-27,2026-05-01,2026-05-01,4.0,Delivered,139.02,1.0,Customer Unavailable,2026,4,April,26,Sunday,2026,April,Monday,0.0
+DEL00236,ORD0236,CUST0236,Dtdc,Kolkata,Standard,2026-03-16,2026-03-19,2026-03-23,2026-03-24,5.0,Delivered,413.11,5.0,Package Returned,2026,3,March,16,Monday,2026,March,Thursday,1.0
+DEL00237,ORD0237,CUST0237,Blue Dart,Jaipur,Same Day,2026-04-23,2026-04-25,2026-05-01,2026-04-27,2.0,Delivered,130.73,2.0,Package Delayed,2026,4,April,23,Thursday,2026,April,Saturday,-4.0
+DEL00238,ORD0238,CUST0238,Xpressbees,Mumbai,Same Day,2026-04-14,2026-04-16,2026-04-20,2026-04-19,3.0,Delivered,138.23,2.0,Waiting For Dispatch,2026,4,April,14,Tuesday,2026,April,Thursday,-1.0
+DEL00239,ORD0239,CUST0239,Dtdc,Ahmedabad,Express,2026-09-11,2026-09-13,2026-09-19,2026-09-19,6.0,Delivered,351.0,5.0,Customer Satisfied,2026,9,September,11,Friday,2026,September,Sunday,0.0
+DEL00240,ORD0240,CUST0240,Blue Dart,Jaipur,Express,2026-08-15,2026-08-18,2026-08-22,2026-08-24,6.0,Delivered,226.3,5.0,Ontime Delivery,2026,8,August,15,Saturday,2026,August,Tuesday,2.0
+DEL00241,ORD0241,CUST0241,Blue Dart,Delhi,Same Day,2026-04-22,2026-04-23,2026-04-29,,,Failed Attempt,468.51,,Delivery Attempted,2026,4,April,22,Wednesday,2026,April,Thursday,
+DEL00242,ORD0242,CUST0242,Gati,Mumbai,Standard,2026-04-09,2026-04-12,2026-04-16,2026-04-19,7.0,Delivered,80.94,3.0,Address Verified,2026,4,April,9,Thursday,2026,April,Sunday,3.0
+DEL00243,ORD0243,CUST0243,Dtdc,Kolkata,Standard,2026-06-02,2026-06-05,2026-06-11,2026-06-09,4.0,Delivered,275.3,2.0,Delivery Rescheduled,2026,6,June,2,Tuesday,2026,June,Friday,-2.0
+DEL00244,ORD0244,CUST0244,Dtdc,Chennai,Standard,2026-07-13,2026-07-14,2026-07-17,2026-07-16,2.0,Delivered,462.52,1.0,Delivery Attempted,2026,7,July,13,Monday,2026,July,Tuesday,-1.0
+DEL00245,ORD0245,CUST0245,Fedex,Chennai,Express,2026-06-12,2026-06-13,2026-06-19,2026-06-19,6.0,Delivered,455.89,5.0,Package Returned,2026,6,June,12,Friday,2026,June,Saturday,0.0
+DEL00246,ORD0246,CUST0246,Blue Dart,Lucknow,Standard,2026-07-27,2026-07-28,2026-08-01,2026-07-29,1.0,Delivered,112.0,1.0,Package Returned,2026,7,July,27,Monday,2026,July,Tuesday,-3.0
+DEL00247,ORD0247,CUST0247,Blue Dart,Chennai,Express,2026-06-18,2026-06-20,2026-06-24,,,In Transit,208.65,,Package Delayed,2026,6,June,18,Thursday,2026,June,Saturday,
+DEL00248,ORD0248,CUST0248,Blue Dart,Hyderabad,Same Day,2026-06-10,2026-06-11,2026-06-16,,,In Transit,324.8,,Ontime Delivery,2026,6,June,10,Wednesday,2026,June,Thursday,
+DEL00249,ORD0249,CUST0249,Fedex,Chennai,Same Day,2026-03-09,2026-03-12,2026-03-18,2026-03-19,7.0,Delivered,113.32,5.0,Customer Unavailable,2026,3,March,9,Monday,2026,March,Thursday,1.0
+DEL00250,ORD0250,CUST0250,Gati,Hyderabad,Standard,2026-10-16,2026-10-17,2026-10-20,2026-10-23,6.0,Delivered,485.29,5.0,Delivered Successfully,2026,10,October,16,Friday,2026,October,Saturday,3.0
+DEL00251,ORD0251,CUST0251,Dtdc,Pune,Standard,2026-10-04,2026-10-07,2026-10-13,2026-10-11,4.0,Delivered,460.78,5.0,Package Delayed,2026,10,October,4,Sunday,2026,October,Wednesday,-2.0
+DEL00252,ORD0252,CUST0252,Blue Dart,Hyderabad,Express,2026-10-31,2026-11-02,2026-11-08,,,Returned,116.8,,Delivered Successfully,2026,10,October,31,Saturday,2026,November,Monday,
+DEL00253,ORD0253,CUST0253,Delhivery,Mumbai,Express,2026-05-15,2026-05-18,2026-05-21,2026-05-24,6.0,Delivered,95.73,5.0,Address Verified,2026,5,May,15,Friday,2026,May,Monday,3.0
+DEL00254,ORD0254,CUST0254,Dtdc,Jaipur,Standard,2026-07-14,2026-07-17,2026-07-23,2026-07-21,4.0,Delivered,79.29,2.0,Waiting For Dispatch,2026,7,July,14,Tuesday,2026,July,Friday,-2.0
+DEL00255,ORD0255,CUST0255,Fedex,Mumbai,Standard,2026-05-08,2026-05-09,2026-05-12,2026-05-11,2.0,Delivered,458.34,2.0,Package Delayed,2026,5,May,8,Friday,2026,May,Saturday,-1.0
+DEL00256,ORD0256,CUST0256,Gati,Jaipur,Same Day,2026-02-02,2026-02-03,2026-02-06,2026-02-07,4.0,Delivered,129.07,1.0,Address Verified,2026,2,February,2,Monday,2026,February,Tuesday,1.0
+DEL00257,ORD0257,CUST0257,Delhivery,Lucknow,Express,2026-06-25,2026-06-28,2026-07-04,2026-07-03,5.0,Delivered,231.49,3.0,Delivery Rescheduled,2026,6,June,25,Thursday,2026,June,Sunday,-1.0
+DEL00258,ORD0258,CUST0258,Fedex,Pune,Express,2026-01-22,2026-01-23,2026-01-29,2026-01-28,5.0,Delivered,246.47,1.0,Package Delayed,2026,1,January,22,Thursday,2026,January,Friday,-1.0
+DEL00259,ORD0259,CUST0259,Ecom Express,Jaipur,Same Day,2026-08-26,2026-08-28,2026-09-01,2026-09-02,5.0,Delivered,315.55,2.0,Ontime Delivery,2026,8,August,26,Wednesday,2026,August,Friday,1.0
+DEL00260,ORD0260,CUST0260,Dtdc,Jaipur,Express,2026-06-07,2026-06-09,2026-06-13,,,In Transit,73.0,,Ontime Delivery,2026,6,June,7,Sunday,2026,June,Tuesday,
+DEL00261,ORD0261,CUST0261,Ecom Express,Delhi,Standard,2026-02-07,2026-02-08,2026-02-13,2026-02-15,7.0,Delivered,144.31,4.0,Package Returned,2026,2,February,7,Saturday,2026,February,Sunday,2.0
+DEL00262,ORD0262,CUST0262,Fedex,Bengaluru,Standard,2026-08-18,2026-08-20,2026-08-25,2026-08-21,1.0,Delivered,468.49,5.0,Delivery Rescheduled,2026,8,August,18,Tuesday,2026,August,Thursday,-4.0
+DEL00263,ORD0263,CUST0263,Fedex,Bengaluru,Standard,2026-02-20,2026-02-21,2026-02-27,,,Returned,457.87,,Package Returned,2026,2,February,20,Friday,2026,February,Saturday,
+DEL00264,ORD0264,CUST0264,Fedex,Delhi,Standard,2026-09-21,2026-09-24,2026-09-27,2026-10-02,8.0,Delivered,399.39,1.0,Delivered Successfully,2026,9,September,21,Monday,2026,September,Thursday,5.0
+DEL00265,ORD0265,CUST0265,Blue Dart,Chennai,Express,2026-10-10,2026-10-13,2026-10-18,2026-10-15,2.0,Delivered,48.92,1.0,Delivery Attempted,2026,10,October,10,Saturday,2026,October,Tuesday,-3.0
+DEL00266,ORD0266,CUST0266,Gati,Delhi,Express,2026-01-27,2026-01-29,2026-02-04,2026-02-04,6.0,Delivered,190.42,5.0,Customer Unavailable,2026,1,January,27,Tuesday,2026,January,Thursday,0.0
+DEL00267,ORD0267,CUST0267,Blue Dart,Jaipur,Same Day,2026-08-14,2026-08-15,2026-08-20,2026-08-21,6.0,Delivered,328.86,5.0,Delivery Rescheduled,2026,8,August,14,Friday,2026,August,Saturday,1.0
+DEL00268,ORD0268,CUST0268,Gati,Jaipur,Standard,2026-10-04,2026-10-05,2026-10-08,2026-10-06,1.0,Delayed,166.59,,Waiting For Dispatch,2026,10,October,4,Sunday,2026,October,Monday,-2.0
+DEL00269,ORD0269,CUST0269,Xpressbees,Delhi,Express,2026-10-13,2026-10-15,2026-10-21,2026-10-22,7.0,Delivered,458.41,3.0,Customer Unavailable,2026,10,October,13,Tuesday,2026,October,Thursday,1.0
+DEL00270,ORD0270,CUST0270,Blue Dart,Delhi,Express,2026-04-07,2026-04-10,2026-04-13,2026-04-18,8.0,Delivered,331.59,1.0,Customer Unavailable,2026,4,April,7,Tuesday,2026,April,Friday,5.0
+DEL00271,ORD0271,CUST0271,Ecom Express,Chennai,Express,2026-10-11,2026-10-13,2026-10-19,2026-10-17,4.0,Delivered,73.08,5.0,Customer Satisfied,2026,10,October,11,Sunday,2026,October,Tuesday,-2.0
+DEL00272,ORD0272,CUST0272,Gati,Mumbai,Express,2026-10-31,2026-11-03,2026-11-08,2026-11-04,1.0,Delivered,458.14,1.0,Package Delayed,2026,10,October,31,Saturday,2026,November,Tuesday,-4.0
+DEL00273,ORD0273,CUST0273,Blue Dart,Pune,Standard,2026-05-27,2026-05-28,2026-06-01,,,In Transit,480.57,,Waiting For Dispatch,2026,5,May,27,Wednesday,2026,May,Thursday,
+DEL00274,ORD0274,CUST0274,Dtdc,Kolkata,Standard,2026-01-04,2026-01-07,2026-01-12,2026-01-11,4.0,Delivered,75.75,2.0,Delivery Rescheduled,2026,1,January,4,Sunday,2026,January,Wednesday,-1.0
+DEL00275,ORD0275,CUST0275,Fedex,Jaipur,Standard,2026-02-04,2026-02-06,2026-02-11,2026-02-14,8.0,Delivered,284.89,1.0,Package Returned,2026,2,February,4,Wednesday,2026,February,Friday,3.0
+DEL00276,ORD0276,CUST0276,Gati,Pune,Standard,2026-07-11,2026-07-12,2026-07-16,,,In Transit,179.55,,Delivered Successfully,2026,7,July,11,Saturday,2026,July,Sunday,
+DEL00277,ORD0277,CUST0277,Gati,Delhi,Standard,2026-02-18,2026-02-20,2026-02-24,2026-02-23,3.0,Delivered,220.71,1.0,Package Delayed,2026,2,February,18,Wednesday,2026,February,Friday,-1.0
+DEL00278,ORD0278,CUST0278,Blue Dart,Chennai,Express,2026-01-17,2026-01-19,2026-01-25,,,Cancelled,122.64,,Customer Satisfied,2026,1,January,17,Saturday,2026,January,Monday,
+DEL00279,ORD0279,CUST0279,Xpressbees,Hyderabad,Same Day,2026-06-21,2026-06-24,2026-06-30,2026-06-30,6.0,Delayed,305.91,,Delivered Successfully,2026,6,June,21,Sunday,2026,June,Wednesday,0.0
+DEL00280,ORD0280,CUST0280,Blue Dart,Chennai,Express,2026-08-08,2026-08-10,2026-08-13,,,Cancelled,480.67,,Delivery Rescheduled,2026,8,August,8,Saturday,2026,August,Monday,
+DEL00281,ORD0281,CUST0281,Amazon Logistics,Ahmedabad,Express,2026-06-07,2026-06-10,2026-06-13,2026-06-17,7.0,Delivered,271.41,5.0,Delivery Attempted,2026,6,June,7,Sunday,2026,June,Wednesday,4.0
+DEL00282,ORD0282,CUST0282,Ecom Express,Ahmedabad,Standard,2026-02-15,2026-02-16,2026-02-21,2026-02-20,4.0,Delivered,78.14,3.0,Customer Unavailable,2026,2,February,15,Sunday,2026,February,Monday,-1.0
+DEL00283,ORD0283,CUST0283,Ecom Express,Pune,Express,2026-01-06,2026-01-09,2026-01-13,2026-01-12,3.0,Delayed,325.2,,Customer Satisfied,2026,1,January,6,Tuesday,2026,January,Friday,-1.0
+DEL00284,ORD0284,CUST0284,Gati,Bengaluru,Standard,2026-04-09,2026-04-10,2026-04-13,2026-04-18,8.0,Delivered,196.5,2.0,Delivered Successfully,2026,4,April,9,Thursday,2026,April,Friday,5.0
+DEL00285,ORD0285,CUST0285,Gati,Ahmedabad,Standard,2026-08-21,2026-08-24,2026-08-29,2026-08-30,6.0,Delivered,433.73,1.0,Package Returned,2026,8,August,21,Friday,2026,August,Monday,1.0
+DEL00286,ORD0286,CUST0286,Blue Dart,Ahmedabad,Standard,2026-02-06,2026-02-08,2026-02-12,,,Cancelled,239.95,,Customer Satisfied,2026,2,February,6,Friday,2026,February,Sunday,
+DEL00287,ORD0287,CUST0287,Ecom Express,Mumbai,Standard,2026-10-07,2026-10-10,2026-10-16,,,Returned,128.71,,Delivered Successfully,2026,10,October,7,Wednesday,2026,October,Saturday,
+DEL00288,ORD0288,CUST0288,Ecom Express,Hyderabad,Standard,2026-10-29,2026-11-01,2026-11-06,2026-11-09,8.0,Delivered,127.91,4.0,Customer Satisfied,2026,10,October,29,Thursday,2026,November,Sunday,3.0
+DEL00289,ORD0289,CUST0289,Xpressbees,Mumbai,Standard,2026-06-30,2026-07-01,2026-07-07,2026-07-09,8.0,Delivered,393.63,4.0,Package Returned,2026,6,June,30,Tuesday,2026,July,Wednesday,2.0
+DEL00290,ORD0290,CUST0290,Dtdc,Hyderabad,Standard,2026-04-05,2026-04-07,2026-04-10,2026-04-11,4.0,Delivered,162.17,5.0,Package Returned,2026,4,April,5,Sunday,2026,April,Tuesday,1.0
+DEL00291,ORD0291,CUST0291,Xpressbees,Lucknow,Same Day,2026-04-09,2026-04-12,2026-04-15,2026-04-13,1.0,Delayed,392.93,,Waiting For Dispatch,2026,4,April,9,Thursday,2026,April,Sunday,-2.0
+DEL00292,ORD0292,CUST0292,Amazon Logistics,Kolkata,Standard,2026-07-07,2026-07-09,2026-07-13,,,Out For Delivery,134.71,,Ontime Delivery,2026,7,July,7,Tuesday,2026,July,Thursday,
+DEL00293,ORD0293,CUST0293,Delhivery,Jaipur,Standard,2026-04-26,2026-04-29,2026-05-04,2026-05-05,6.0,Delivered,187.98,3.0,Customer Unavailable,2026,4,April,26,Sunday,2026,April,Wednesday,1.0
+DEL00294,ORD0294,CUST0294,Fedex,Ahmedabad,Standard,2026-07-10,2026-07-13,2026-07-19,2026-07-18,5.0,Delivered,254.12,3.0,Package Delayed,2026,7,July,10,Friday,2026,July,Monday,-1.0
+DEL00295,ORD0295,CUST0295,Xpressbees,Jaipur,Express,2026-09-10,2026-09-12,2026-09-16,,,Returned,473.87,,Package Delayed,2026,9,September,10,Thursday,2026,September,Saturday,
+DEL00296,ORD0296,CUST0296,Amazon Logistics,Ahmedabad,Standard,2026-06-10,2026-06-13,2026-06-16,2026-06-19,6.0,Delivered,468.6,4.0,Delivery Rescheduled,2026,6,June,10,Wednesday,2026,June,Saturday,3.0
+DEL00297,ORD0297,CUST0297,Blue Dart,Mumbai,Standard,2026-09-13,2026-09-15,2026-09-18,2026-09-21,6.0,Delivered,135.16,2.0,Address Verified,2026,9,September,13,Sunday,2026,September,Tuesday,3.0
+DEL00298,ORD0298,CUST0298,Dtdc,Kolkata,Standard,2026-05-08,2026-05-11,2026-05-16,,,Rescheduled,204.78,,Delivery Rescheduled,2026,5,May,8,Friday,2026,May,Monday,
+DEL00299,ORD0299,CUST0299,Blue Dart,Mumbai,Standard,2026-01-18,2026-01-19,2026-01-25,2026-01-27,8.0,Delivered,108.72,4.0,Address Verified,2026,1,January,18,Sunday,2026,January,Monday,2.0
+DEL00300,ORD0300,CUST0300,Fedex,Mumbai,Standard,2026-10-08,2026-10-10,2026-10-15,2026-10-17,7.0,Delivered,274.59,4.0,Customer Satisfied,2026,10,October,8,Thursday,2026,October,Saturday,2.0
+DEL00301,ORD0301,CUST0301,Amazon Logistics,Hyderabad,Standard,2026-08-11,2026-08-14,2026-08-20,2026-08-22,8.0,Delivered,251.87,2.0,Address Verified,2026,8,August,11,Tuesday,2026,August,Friday,2.0
+DEL00302,ORD0302,CUST0302,Delhivery,Bengaluru,Standard,2026-02-23,2026-02-26,2026-03-04,2026-02-27,1.0,Delivered,454.35,2.0,Ontime Delivery,2026,2,February,23,Monday,2026,February,Thursday,-5.0
+DEL00303,ORD0303,CUST0303,Dtdc,Chennai,Standard,2026-02-27,2026-02-28,2026-03-05,2026-03-05,5.0,Delayed,467.8,,Ontime Delivery,2026,2,February,27,Friday,2026,February,Saturday,0.0
+DEL00304,ORD0304,CUST0304,Gati,Pune,Standard,2026-06-23,2026-06-25,2026-06-29,2026-07-03,8.0,Delivered,216.44,1.0,Customer Unavailable,2026,6,June,23,Tuesday,2026,June,Thursday,4.0
+DEL00305,ORD0305,CUST0305,Ecom Express,Jaipur,Express,2026-10-07,2026-10-10,2026-10-15,,,Pending,266.2,,Delivered Successfully,2026,10,October,7,Wednesday,2026,October,Saturday,
+DEL00306,ORD0306,CUST0306,Xpressbees,Lucknow,Express,2026-04-24,2026-04-25,2026-04-30,2026-05-01,6.0,Delivered,452.27,2.0,Package Delayed,2026,4,April,24,Friday,2026,April,Saturday,1.0
+DEL00307,ORD0307,CUST0307,Amazon Logistics,Ahmedabad,Standard,2026-10-15,2026-10-18,2026-10-21,2026-10-22,4.0,Delivered,411.09,5.0,Customer Unavailable,2026,10,October,15,Thursday,2026,October,Sunday,1.0
+DEL00308,ORD0308,CUST0308,Blue Dart,Mumbai,Standard,2026-05-31,2026-06-02,2026-06-05,2026-06-04,2.0,Delivered,41.68,1.0,Ontime Delivery,2026,5,May,31,Sunday,2026,June,Tuesday,-1.0
+DEL00309,ORD0309,CUST0309,Delhivery,Bengaluru,Same Day,2026-05-07,2026-05-10,2026-05-15,2026-05-15,5.0,Delivered,187.23,5.0,Delivered Successfully,2026,5,May,7,Thursday,2026,May,Sunday,0.0
+DEL00310,ORD0310,CUST0310,Ecom Express,Mumbai,Standard,2026-06-04,2026-06-07,2026-06-12,2026-06-13,6.0,Delivered,234.02,3.0,Delivery Rescheduled,2026,6,June,4,Thursday,2026,June,Sunday,1.0
+DEL00311,ORD0311,CUST0311,Xpressbees,Kolkata,Standard,2026-09-30,2026-10-03,2026-10-06,2026-10-07,4.0,Delivered,145.67,5.0,Package Delayed,2026,9,September,30,Wednesday,2026,October,Saturday,1.0
+DEL00312,ORD0312,CUST0312,Ecom Express,Hyderabad,Express,2026-04-14,2026-04-17,2026-04-23,2026-04-18,1.0,Delivered,131.8,2.0,Waiting For Dispatch,2026,4,April,14,Tuesday,2026,April,Friday,-5.0
+DEL00313,ORD0313,CUST0313,Xpressbees,Lucknow,Standard,2026-10-26,2026-10-27,2026-11-01,2026-11-03,7.0,Delivered,57.38,1.0,Package Delayed,2026,10,October,26,Monday,2026,October,Tuesday,2.0
+DEL00314,ORD0314,CUST0314,Amazon Logistics,Chennai,Standard,2026-09-03,2026-09-04,2026-09-08,,,In Transit,335.95,,Customer Satisfied,2026,9,September,3,Thursday,2026,September,Friday,
+DEL00315,ORD0315,CUST0315,Gati,Kolkata,Standard,2026-06-25,2026-06-27,2026-07-01,,,In Transit,160.75,,Delivery Attempted,2026,6,June,25,Thursday,2026,June,Saturday,
+DEL00316,ORD0316,CUST0316,Dtdc,Delhi,Same Day,2026-02-08,2026-02-09,2026-02-13,,,In Transit,64.08,,Package Delayed,2026,2,February,8,Sunday,2026,February,Monday,
+DEL00317,ORD0317,CUST0317,Amazon Logistics,Lucknow,Standard,2026-06-19,2026-06-20,2026-06-25,2026-06-21,1.0,Delivered,146.25,2.0,Ontime Delivery,2026,6,June,19,Friday,2026,June,Saturday,-4.0
+DEL00318,ORD0318,CUST0318,Ecom Express,Mumbai,Express,2026-09-04,2026-09-06,2026-09-12,2026-09-11,5.0,Delivered,408.88,2.0,Customer Satisfied,2026,9,September,4,Friday,2026,September,Sunday,-1.0
+DEL00319,ORD0319,CUST0319,Ecom Express,Kolkata,Same Day,2026-01-26,2026-01-27,2026-02-02,,,In Transit,431.69,,Package Returned,2026,1,January,26,Monday,2026,January,Tuesday,
+DEL00320,ORD0320,CUST0320,Ecom Express,Chennai,Standard,2026-01-13,2026-01-14,2026-01-17,2026-01-17,3.0,Delivered,262.21,3.0,Address Verified,2026,1,January,13,Tuesday,2026,January,Wednesday,0.0
+DEL00321,ORD0321,CUST0321,Dtdc,Bengaluru,Standard,2026-02-05,2026-02-07,2026-02-12,2026-02-08,1.0,Delivered,231.39,2.0,Delivery Rescheduled,2026,2,February,5,Thursday,2026,February,Saturday,-4.0
+DEL00322,ORD0322,CUST0322,Delhivery,Bengaluru,Standard,2026-06-22,2026-06-24,2026-06-30,2026-06-25,1.0,Delayed,489.81,,Waiting For Dispatch,2026,6,June,22,Monday,2026,June,Wednesday,-5.0
+DEL00323,ORD0323,CUST0323,Xpressbees,Jaipur,Standard,2026-01-20,2026-01-22,2026-01-27,2026-01-23,1.0,Delayed,132.26,,Delivery Rescheduled,2026,1,January,20,Tuesday,2026,January,Thursday,-4.0
+DEL00324,ORD0324,CUST0324,Amazon Logistics,Chennai,Standard,2026-09-21,2026-09-24,2026-09-27,2026-09-27,3.0,Delivered,139.07,1.0,Package Returned,2026,9,September,21,Monday,2026,September,Thursday,0.0
+DEL00325,ORD0325,CUST0325,Amazon Logistics,Bengaluru,Same Day,2026-05-22,2026-05-25,2026-05-28,2026-05-28,3.0,Delivered,174.26,4.0,Delivery Attempted,2026,5,May,22,Friday,2026,May,Monday,0.0
+DEL00326,ORD0326,CUST0326,Gati,Kolkata,Express,2026-05-23,2026-05-25,2026-05-28,2026-05-29,4.0,Delayed,119.47,,Package Delayed,2026,5,May,23,Saturday,2026,May,Monday,1.0
+DEL00327,ORD0327,CUST0327,Ecom Express,Jaipur,Express,2026-04-02,2026-04-04,2026-04-08,2026-04-10,6.0,Delivered,214.51,4.0,Customer Unavailable,2026,4,April,2,Thursday,2026,April,Saturday,2.0
+DEL00328,ORD0328,CUST0328,Fedex,Bengaluru,Standard,2026-10-15,2026-10-17,2026-10-22,2026-10-24,7.0,Delayed,458.98,,Customer Satisfied,2026,10,October,15,Thursday,2026,October,Saturday,2.0
+DEL00329,ORD0329,CUST0329,Amazon Logistics,Lucknow,Express,2026-08-03,2026-08-06,2026-08-09,2026-08-08,2.0,Delayed,323.06,,Waiting For Dispatch,2026,8,August,3,Monday,2026,August,Thursday,-1.0
+DEL00330,ORD0330,CUST0330,Dtdc,Hyderabad,Same Day,2026-02-20,2026-02-23,2026-02-28,2026-02-27,4.0,Delayed,229.5,,Package Returned,2026,2,February,20,Friday,2026,February,Monday,-1.0
+DEL00331,ORD0331,CUST0331,Delhivery,Delhi,Express,2026-06-02,2026-06-03,2026-06-07,2026-06-05,2.0,Delivered,469.83,5.0,Delivery Attempted,2026,6,June,2,Tuesday,2026,June,Wednesday,-2.0
+DEL00332,ORD0332,CUST0332,Amazon Logistics,Chennai,Standard,2026-07-05,2026-07-06,2026-07-10,2026-07-13,7.0,Delivered,62.29,2.0,Delivery Rescheduled,2026,7,July,5,Sunday,2026,July,Monday,3.0
+DEL00333,ORD0333,CUST0333,Xpressbees,Kolkata,Express,2026-03-04,2026-03-06,2026-03-09,,,In Transit,136.73,,Package Returned,2026,3,March,4,Wednesday,2026,March,Friday,
+DEL00334,ORD0334,CUST0334,Dtdc,Ahmedabad,Standard,2026-07-09,2026-07-12,2026-07-15,2026-07-15,3.0,Delivered,300.31,3.0,Waiting For Dispatch,2026,7,July,9,Thursday,2026,July,Sunday,0.0
+DEL00335,ORD0335,CUST0335,Gati,Mumbai,Standard,2026-05-05,2026-05-08,2026-05-14,,,In Transit,323.15,,Waiting For Dispatch,2026,5,May,5,Tuesday,2026,May,Friday,
+DEL00336,ORD0336,CUST0336,Gati,Kolkata,Standard,2026-05-30,2026-06-02,2026-06-07,2026-06-05,3.0,Delivered,58.2,2.0,Delivery Attempted,2026,5,May,30,Saturday,2026,June,Tuesday,-2.0
+DEL00337,ORD0337,CUST0337,Xpressbees,Bengaluru,Express,2026-02-27,2026-03-01,2026-03-04,2026-03-08,7.0,Delivered,225.4,3.0,Delivery Rescheduled,2026,2,February,27,Friday,2026,March,Sunday,4.0
+DEL00338,ORD0338,CUST0338,Ecom Express,Kolkata,Express,2026-06-29,2026-06-30,2026-07-06,,,Returned,338.61,,Ontime Delivery,2026,6,June,29,Monday,2026,June,Tuesday,
+DEL00339,ORD0339,CUST0339,Gati,Ahmedabad,Standard,2026-06-19,2026-06-21,2026-06-26,,,In Transit,361.11,,Waiting For Dispatch,2026,6,June,19,Friday,2026,June,Sunday,
+DEL00340,ORD0340,CUST0340,Delhivery,Mumbai,Standard,2026-09-28,2026-09-29,2026-10-02,,,Out For Delivery,333.54,,Customer Satisfied,2026,9,September,28,Monday,2026,September,Tuesday,
+DEL00341,ORD0341,CUST0341,Dtdc,Jaipur,Standard,2026-02-23,2026-02-24,2026-03-02,2026-02-28,4.0,Delayed,187.46,,Customer Satisfied,2026,2,February,23,Monday,2026,February,Tuesday,-2.0
+DEL00342,ORD0342,CUST0342,Amazon Logistics,Bengaluru,Standard,2026-04-11,2026-04-13,2026-04-19,2026-04-15,2.0,Delivered,83.02,1.0,Address Verified,2026,4,April,11,Saturday,2026,April,Monday,-4.0
+DEL00343,ORD0343,CUST0343,Delhivery,Pune,Standard,2026-09-21,2026-09-22,2026-09-27,,,In Transit,236.47,,Delivery Rescheduled,2026,9,September,21,Monday,2026,September,Tuesday,
+DEL00344,ORD0344,CUST0344,Ecom Express,Bengaluru,Standard,2026-02-22,2026-02-23,2026-03-01,,,Returned,99.23,,Package Returned,2026,2,February,22,Sunday,2026,February,Monday,
+DEL00345,ORD0345,CUST0345,Delhivery,Delhi,Express,2026-03-01,2026-03-04,2026-03-09,2026-03-05,1.0,Delivered,475.91,1.0,Customer Satisfied,2026,3,March,1,Sunday,2026,March,Wednesday,-4.0
+DEL00346,ORD0346,CUST0346,Delhivery,Pune,Standard,2026-04-18,2026-04-19,2026-04-24,2026-04-21,2.0,Delivered,258.58,4.0,Delivery Attempted,2026,4,April,18,Saturday,2026,April,Sunday,-3.0
+DEL00347,ORD0347,CUST0347,Blue Dart,Delhi,Standard,2026-01-05,2026-01-07,2026-01-12,2026-01-13,6.0,Delivered,185.94,3.0,Package Returned,2026,1,January,5,Monday,2026,January,Wednesday,1.0
+DEL00348,ORD0348,CUST0348,Delhivery,Ahmedabad,Standard,2026-04-13,2026-04-15,2026-04-19,2026-04-17,2.0,Delivered,392.5,5.0,Delivery Rescheduled,2026,4,April,13,Monday,2026,April,Wednesday,-2.0
+DEL00349,ORD0349,CUST0349,Xpressbees,Chennai,Same Day,2026-07-15,2026-07-16,2026-07-22,,,In Transit,269.06,,Delivery Attempted,2026,7,July,15,Wednesday,2026,July,Thursday,
+DEL00350,ORD0350,CUST0350,Dtdc,Mumbai,Express,2026-09-19,2026-09-22,2026-09-27,2026-09-25,3.0,Delivered,182.62,4.0,Package Delayed,2026,9,September,19,Saturday,2026,September,Tuesday,-2.0
+DEL00351,ORD0351,CUST0351,Blue Dart,Hyderabad,Express,2026-02-16,2026-02-19,2026-02-22,2026-02-25,6.0,Delivered,413.51,5.0,Delivered Successfully,2026,2,February,16,Monday,2026,February,Thursday,3.0
+DEL00352,ORD0352,CUST0352,Dtdc,Jaipur,Standard,2026-05-24,2026-05-25,2026-05-29,2026-06-02,8.0,Delivered,438.89,3.0,Customer Satisfied,2026,5,May,24,Sunday,2026,May,Monday,4.0
+DEL00353,ORD0353,CUST0353,Dtdc,Hyderabad,Express,2026-09-26,2026-09-27,2026-10-01,2026-09-29,2.0,Delivered,349.58,1.0,Customer Satisfied,2026,9,September,26,Saturday,2026,September,Sunday,-2.0
+DEL00354,ORD0354,CUST0354,Ecom Express,Lucknow,Standard,2026-05-04,2026-05-06,2026-05-12,2026-05-12,6.0,Delivered,61.6,2.0,Address Verified,2026,5,May,4,Monday,2026,May,Wednesday,0.0
+DEL00355,ORD0355,CUST0355,Ecom Express,Lucknow,Express,2026-04-16,2026-04-17,2026-04-22,2026-04-23,6.0,Delivered,300.51,2.0,Ontime Delivery,2026,4,April,16,Thursday,2026,April,Friday,1.0
+DEL00356,ORD0356,CUST0356,Blue Dart,Ahmedabad,Same Day,2026-06-07,2026-06-10,2026-06-16,,,Out For Delivery,391.12,,Address Verified,2026,6,June,7,Sunday,2026,June,Wednesday,
+DEL00357,ORD0357,CUST0357,Gati,Chennai,Express,2026-05-27,2026-05-28,2026-06-01,2026-05-31,3.0,Delivered,102.79,2.0,Delivery Rescheduled,2026,5,May,27,Wednesday,2026,May,Thursday,-1.0
+DEL00358,ORD0358,CUST0358,Fedex,Lucknow,Same Day,2026-05-25,2026-05-27,2026-06-01,2026-06-04,8.0,Delivered,145.19,2.0,Address Verified,2026,5,May,25,Monday,2026,May,Wednesday,3.0
+DEL00359,ORD0359,CUST0359,Ecom Express,Bengaluru,Express,2026-04-30,2026-05-02,2026-05-05,2026-05-09,7.0,Delivered,445.95,1.0,Ontime Delivery,2026,4,April,30,Thursday,2026,May,Saturday,4.0
+DEL00360,ORD0360,CUST0360,Fedex,Kolkata,Standard,2026-10-02,2026-10-04,2026-10-09,,,In Transit,49.26,,Ontime Delivery,2026,10,October,2,Friday,2026,October,Sunday,
+DEL00361,ORD0361,CUST0361,Ecom Express,Delhi,Same Day,2026-04-02,2026-04-04,2026-04-08,2026-04-10,6.0,Delivered,386.25,3.0,Waiting For Dispatch,2026,4,April,2,Thursday,2026,April,Saturday,2.0
+DEL00362,ORD0362,CUST0362,Ecom Express,Lucknow,Standard,2026-02-27,2026-03-01,2026-03-04,2026-03-02,1.0,Delayed,257.94,,Waiting For Dispatch,2026,2,February,27,Friday,2026,March,Sunday,-2.0
+DEL00363,ORD0363,CUST0363,Dtdc,Ahmedabad,Standard,2026-08-17,2026-08-18,2026-08-23,,,In Transit,245.52,,Delivered Successfully,2026,8,August,17,Monday,2026,August,Tuesday,
+DEL00364,ORD0364,CUST0364,Blue Dart,Delhi,Standard,2026-04-27,2026-04-28,2026-05-01,2026-05-03,5.0,Delayed,43.26,,Delivery Attempted,2026,4,April,27,Monday,2026,April,Tuesday,2.0
+DEL00365,ORD0365,CUST0365,Dtdc,Bengaluru,Standard,2026-10-06,2026-10-07,2026-10-10,2026-10-10,3.0,Delivered,416.92,2.0,Package Delayed,2026,10,October,6,Tuesday,2026,October,Wednesday,0.0
+DEL00366,ORD0366,CUST0366,Amazon Logistics,Chennai,Standard,2026-05-07,2026-05-08,2026-05-12,,,In Transit,205.52,,Ontime Delivery,2026,5,May,7,Thursday,2026,May,Friday,
+DEL00367,ORD0367,CUST0367,Xpressbees,Mumbai,Standard,2026-05-09,2026-05-11,2026-05-14,2026-05-14,3.0,Delivered,288.75,2.0,Package Delayed,2026,5,May,9,Saturday,2026,May,Monday,0.0
+DEL00368,ORD0368,CUST0368,Dtdc,Hyderabad,Standard,2026-02-27,2026-03-02,2026-03-08,,,Out For Delivery,351.56,,Customer Satisfied,2026,2,February,27,Friday,2026,March,Monday,
+DEL00369,ORD0369,CUST0369,Fedex,Bengaluru,Express,2026-05-02,2026-05-03,2026-05-07,2026-05-06,3.0,Delivered,363.21,1.0,Customer Unavailable,2026,5,May,2,Saturday,2026,May,Sunday,-1.0
+DEL00370,ORD0370,CUST0370,Fedex,Jaipur,Standard,2026-01-01,2026-01-04,2026-01-10,2026-01-06,2.0,Delivered,479.75,4.0,Delivered Successfully,2026,1,January,1,Thursday,2026,January,Sunday,-4.0
+DEL00371,ORD0371,CUST0371,Xpressbees,Pune,Standard,2026-08-27,2026-08-28,2026-08-31,2026-09-03,6.0,Delivered,284.42,5.0,Delivery Rescheduled,2026,8,August,27,Thursday,2026,August,Friday,3.0
+DEL00372,ORD0372,CUST0372,Delhivery,Ahmedabad,Express,2026-10-17,2026-10-18,2026-10-24,2026-10-22,4.0,Delivered,223.87,5.0,Package Returned,2026,10,October,17,Saturday,2026,October,Sunday,-2.0
+DEL00373,ORD0373,CUST0373,Delhivery,Hyderabad,Standard,2026-04-06,2026-04-09,2026-04-14,,,In Transit,478.7,,Package Delayed,2026,4,April,6,Monday,2026,April,Thursday,
+DEL00374,ORD0374,CUST0374,Xpressbees,Jaipur,Express,2026-05-06,2026-05-08,2026-05-11,2026-05-16,8.0,Delivered,335.37,1.0,Address Verified,2026,5,May,6,Wednesday,2026,May,Friday,5.0
+DEL00375,ORD0375,CUST0375,Xpressbees,Mumbai,Express,2026-04-28,2026-04-29,2026-05-04,2026-05-01,2.0,Delivered,177.15,3.0,Ontime Delivery,2026,4,April,28,Tuesday,2026,April,Wednesday,-3.0
+DEL00376,ORD0376,CUST0376,Dtdc,Jaipur,Express,2026-02-17,2026-02-18,2026-02-24,2026-02-19,1.0,Delivered,98.17,1.0,Package Delayed,2026,2,February,17,Tuesday,2026,February,Wednesday,-5.0
+DEL00377,ORD0377,CUST0377,Xpressbees,Chennai,Express,2026-03-30,2026-03-31,2026-04-05,,,In Transit,427.58,,Package Returned,2026,3,March,30,Monday,2026,March,Tuesday,
+DEL00378,ORD0378,CUST0378,Amazon Logistics,Pune,Standard,2026-08-25,2026-08-28,2026-08-31,2026-08-29,1.0,Delayed,206.6,,Ontime Delivery,2026,8,August,25,Tuesday,2026,August,Friday,-2.0
+DEL00379,ORD0379,CUST0379,Blue Dart,Delhi,Express,2026-09-29,2026-10-01,2026-10-06,2026-10-06,5.0,Delayed,343.82,,Delivery Rescheduled,2026,9,September,29,Tuesday,2026,October,Thursday,0.0
+DEL00380,ORD0380,CUST0380,Delhivery,Hyderabad,Standard,2026-07-08,2026-07-11,2026-07-17,2026-07-17,6.0,Delayed,256.58,,Customer Unavailable,2026,7,July,8,Wednesday,2026,July,Saturday,0.0
+DEL00381,ORD0381,CUST0381,Delhivery,Pune,Standard,2026-07-11,2026-07-14,2026-07-20,2026-07-15,1.0,Delivered,131.51,3.0,Address Verified,2026,7,July,11,Saturday,2026,July,Tuesday,-5.0
+DEL00382,ORD0382,CUST0382,Amazon Logistics,Kolkata,Express,2026-03-10,2026-03-12,2026-03-18,2026-03-16,4.0,Delivered,316.78,5.0,Package Delayed,2026,3,March,10,Tuesday,2026,March,Thursday,-2.0
+DEL00383,ORD0383,CUST0383,Gati,Bengaluru,Standard,2026-10-05,2026-10-08,2026-10-11,,,In Transit,67.91,,Waiting For Dispatch,2026,10,October,5,Monday,2026,October,Thursday,
+DEL00384,ORD0384,CUST0384,Amazon Logistics,Kolkata,Express,2026-09-04,2026-09-06,2026-09-12,2026-09-12,6.0,Delivered,230.14,4.0,Delivered Successfully,2026,9,September,4,Friday,2026,September,Sunday,0.0
+DEL00385,ORD0385,CUST0385,Amazon Logistics,Bengaluru,Express,2026-03-17,2026-03-18,2026-03-21,2026-03-19,1.0,Delivered,291.44,1.0,Package Delayed,2026,3,March,17,Tuesday,2026,March,Wednesday,-2.0
+DEL00386,ORD0386,CUST0386,Xpressbees,Chennai,Same Day,2026-06-03,2026-06-05,2026-06-10,2026-06-11,6.0,Delivered,240.58,4.0,Package Delayed,2026,6,June,3,Wednesday,2026,June,Friday,1.0
+DEL00387,ORD0387,CUST0387,Ecom Express,Pune,Same Day,2026-05-24,2026-05-25,2026-05-31,2026-06-02,8.0,Delivered,384.39,2.0,Package Returned,2026,5,May,24,Sunday,2026,May,Monday,2.0
+DEL00388,ORD0388,CUST0388,Ecom Express,Mumbai,Standard,2026-03-27,2026-03-30,2026-04-04,2026-04-05,6.0,Delivered,420.85,3.0,Package Returned,2026,3,March,27,Friday,2026,March,Monday,1.0
+DEL00389,ORD0389,CUST0389,Amazon Logistics,Lucknow,Standard,2026-07-04,2026-07-07,2026-07-11,,,Returned,394.77,,Delivered Successfully,2026,7,July,4,Saturday,2026,July,Tuesday,
+DEL00390,ORD0390,CUST0390,Xpressbees,Jaipur,Express,2026-10-12,2026-10-13,2026-10-18,2026-10-18,5.0,Delivered,57.85,1.0,Package Delayed,2026,10,October,12,Monday,2026,October,Tuesday,0.0
+DEL00391,ORD0391,CUST0391,Blue Dart,Lucknow,Standard,2026-08-08,2026-08-11,2026-08-15,2026-08-15,4.0,Delivered,129.3,3.0,Delivery Attempted,2026,8,August,8,Saturday,2026,August,Tuesday,0.0
+DEL00392,ORD0392,CUST0392,Ecom Express,Pune,Express,2026-03-10,2026-03-12,2026-03-17,2026-03-15,3.0,Delivered,286.84,4.0,Delivery Rescheduled,2026,3,March,10,Tuesday,2026,March,Thursday,-2.0
+DEL00393,ORD0393,CUST0393,Gati,Kolkata,Express,2026-02-16,2026-02-17,2026-02-20,,,In Transit,470.02,,Package Returned,2026,2,February,16,Monday,2026,February,Tuesday,
+DEL00394,ORD0394,CUST0394,Fedex,Lucknow,Express,2026-04-04,2026-04-07,2026-04-12,2026-04-08,1.0,Delivered,424.08,4.0,Package Returned,2026,4,April,4,Saturday,2026,April,Tuesday,-4.0
+DEL00395,ORD0395,CUST0395,Xpressbees,Ahmedabad,Standard,2026-08-26,2026-08-27,2026-08-30,,,Returned,427.57,,Delivery Attempted,2026,8,August,26,Wednesday,2026,August,Thursday,
+DEL00396,ORD0396,CUST0396,Amazon Logistics,Lucknow,Standard,2026-07-23,2026-07-25,2026-07-28,,,Returned,179.48,,Ontime Delivery,2026,7,July,23,Thursday,2026,July,Saturday,
+DEL00397,ORD0397,CUST0397,Blue Dart,Bengaluru,Standard,2026-08-06,2026-08-08,2026-08-14,2026-08-13,5.0,Delivered,237.55,4.0,Package Delayed,2026,8,August,6,Thursday,2026,August,Saturday,-1.0
+DEL00398,ORD0398,CUST0398,Blue Dart,Ahmedabad,Standard,2026-02-08,2026-02-11,2026-02-14,,,Out For Delivery,256.52,,Delivered Successfully,2026,2,February,8,Sunday,2026,February,Wednesday,
+DEL00399,ORD0399,CUST0399,Dtdc,Hyderabad,Same Day,2026-04-10,2026-04-12,2026-04-16,,,Pending,112.39,,Package Returned,2026,4,April,10,Friday,2026,April,Sunday,
+DEL00400,ORD0400,CUST0400,Blue Dart,Lucknow,Standard,2026-10-16,2026-10-17,2026-10-23,2026-10-25,8.0,Delayed,54.29,,Delivered Successfully,2026,10,October,16,Friday,2026,October,Saturday,2.0
+DEL00401,ORD0401,CUST0401,Ecom Express,Ahmedabad,Standard,2026-09-11,2026-09-13,2026-09-19,,,Cancelled,475.58,,Delivered Successfully,2026,9,September,11,Friday,2026,September,Sunday,
+DEL00402,ORD0402,CUST0402,Amazon Logistics,Pune,Standard,2026-08-10,2026-08-11,2026-08-16,2026-08-13,2.0,Delivered,150.73,5.0,Delivery Rescheduled,2026,8,August,10,Monday,2026,August,Tuesday,-3.0
+DEL00403,ORD0403,CUST0403,Fedex,Jaipur,Express,2026-01-23,2026-01-24,2026-01-27,2026-01-28,4.0,Delivered,150.38,1.0,Waiting For Dispatch,2026,1,January,23,Friday,2026,January,Saturday,1.0
+DEL00404,ORD0404,CUST0404,Ecom Express,Hyderabad,Express,2026-09-07,2026-09-09,2026-09-12,2026-09-10,1.0,Delivered,78.35,5.0,Package Returned,2026,9,September,7,Monday,2026,September,Wednesday,-2.0
+DEL00405,ORD0405,CUST0405,Xpressbees,Mumbai,Standard,2026-01-10,2026-01-13,2026-01-17,2026-01-20,7.0,Delivered,467.11,4.0,Address Verified,2026,1,January,10,Saturday,2026,January,Tuesday,3.0
+DEL00406,ORD0406,CUST0406,Fedex,Mumbai,Standard,2026-09-03,2026-09-05,2026-09-10,,,Pending,306.68,,Ontime Delivery,2026,9,September,3,Thursday,2026,September,Saturday,
+DEL00407,ORD0407,CUST0407,Xpressbees,Chennai,Standard,2026-04-10,2026-04-11,2026-04-16,2026-04-16,5.0,Delivered,346.84,4.0,Delivered Successfully,2026,4,April,10,Friday,2026,April,Saturday,0.0
+DEL00408,ORD0408,CUST0408,Blue Dart,Lucknow,Standard,2026-10-17,2026-10-18,2026-10-24,,,In Transit,459.33,,Package Returned,2026,10,October,17,Saturday,2026,October,Sunday,
+DEL00409,ORD0409,CUST0409,Gati,Jaipur,Express,2026-06-29,2026-07-01,2026-07-07,2026-07-05,4.0,Delayed,198.99,,Ontime Delivery,2026,6,June,29,Monday,2026,July,Wednesday,-2.0
+DEL00410,ORD0410,CUST0410,Delhivery,Delhi,Express,2026-08-11,2026-08-14,2026-08-20,,,Cancelled,325.89,,Address Verified,2026,8,August,11,Tuesday,2026,August,Friday,
+DEL00411,ORD0411,CUST0411,Fedex,Ahmedabad,Standard,2026-09-07,2026-09-10,2026-09-14,,,Pending,57.85,,Package Returned,2026,9,September,7,Monday,2026,September,Thursday,
+DEL00412,ORD0412,CUST0412,Amazon Logistics,Hyderabad,Standard,2026-05-27,2026-05-28,2026-06-01,2026-06-05,8.0,Delivered,125.92,2.0,Package Delayed,2026,5,May,27,Wednesday,2026,May,Thursday,4.0
+DEL00413,ORD0413,CUST0413,Dtdc,Pune,Same Day,2026-04-06,2026-04-07,2026-04-13,2026-04-11,4.0,Delivered,422.37,5.0,Delivered Successfully,2026,4,April,6,Monday,2026,April,Tuesday,-2.0
+DEL00414,ORD0414,CUST0414,Delhivery,Lucknow,Standard,2026-09-14,2026-09-17,2026-09-22,2026-09-22,5.0,Delivered,392.71,1.0,Address Verified,2026,9,September,14,Monday,2026,September,Thursday,0.0
+DEL00415,ORD0415,CUST0415,Blue Dart,Pune,Express,2026-01-04,2026-01-06,2026-01-10,2026-01-13,7.0,Delivered,201.3,2.0,Package Delayed,2026,1,January,4,Sunday,2026,January,Tuesday,3.0
+DEL00416,ORD0416,CUST0416,Blue Dart,Delhi,Standard,2026-01-16,2026-01-17,2026-01-22,2026-01-23,6.0,Delivered,213.33,5.0,Delivered Successfully,2026,1,January,16,Friday,2026,January,Saturday,1.0
+DEL00417,ORD0417,CUST0417,Amazon Logistics,Chennai,Standard,2026-10-07,2026-10-08,2026-10-13,2026-10-12,4.0,Delivered,285.44,4.0,Customer Satisfied,2026,10,October,7,Wednesday,2026,October,Thursday,-1.0
+DEL00418,ORD0418,CUST0418,Delhivery,Delhi,Standard,2026-09-04,2026-09-07,2026-09-10,2026-09-09,2.0,Delayed,40.11,,Customer Unavailable,2026,9,September,4,Friday,2026,September,Monday,-1.0
+DEL00419,ORD0419,CUST0419,Dtdc,Bengaluru,Standard,2026-09-15,2026-09-17,2026-09-23,2026-09-22,5.0,Delivered,150.97,2.0,Delivery Attempted,2026,9,September,15,Tuesday,2026,September,Thursday,-1.0
+DEL00420,ORD0420,CUST0420,Fedex,Kolkata,Same Day,2026-06-09,2026-06-12,2026-06-15,2026-06-16,4.0,Delivered,135.79,1.0,Delivered Successfully,2026,6,June,9,Tuesday,2026,June,Friday,1.0
+DEL00421,ORD0421,CUST0421,Fedex,Hyderabad,Standard,2026-06-01,2026-06-03,2026-06-09,,,In Transit,155.22,,Address Verified,2026,6,June,1,Monday,2026,June,Wednesday,
+DEL00422,ORD0422,CUST0422,Delhivery,Kolkata,Standard,2026-06-27,2026-06-29,2026-07-05,2026-07-05,6.0,Delivered,410.72,5.0,Address Verified,2026,6,June,27,Saturday,2026,June,Monday,0.0
+DEL00423,ORD0423,CUST0423,Xpressbees,Delhi,Standard,2026-06-12,2026-06-14,2026-06-19,2026-06-22,8.0,Delivered,168.65,3.0,Customer Unavailable,2026,6,June,12,Friday,2026,June,Sunday,3.0
+DEL00424,ORD0424,CUST0424,Ecom Express,Chennai,Standard,2026-02-02,2026-02-03,2026-02-09,2026-02-08,5.0,Delayed,128.1,,Package Returned,2026,2,February,2,Monday,2026,February,Tuesday,-1.0
+DEL00425,ORD0425,CUST0425,Gati,Chennai,Standard,2026-06-28,2026-07-01,2026-07-06,2026-07-04,3.0,Delivered,271.96,5.0,Delivery Attempted,2026,6,June,28,Sunday,2026,July,Wednesday,-2.0
+DEL00426,ORD0426,CUST0426,Xpressbees,Mumbai,Standard,2026-04-11,2026-04-14,2026-04-19,2026-04-20,6.0,Delayed,438.2,,Ontime Delivery,2026,4,April,11,Saturday,2026,April,Tuesday,1.0
+DEL00427,ORD0427,CUST0427,Fedex,Lucknow,Express,2026-09-25,2026-09-27,2026-10-03,2026-09-29,2.0,Delivered,151.02,2.0,Delivered Successfully,2026,9,September,25,Friday,2026,September,Sunday,-4.0
+DEL00428,ORD0428,CUST0428,Ecom Express,Mumbai,Standard,2026-03-06,2026-03-07,2026-03-12,,,Cancelled,76.13,,Package Returned,2026,3,March,6,Friday,2026,March,Saturday,
+DEL00429,ORD0429,CUST0429,Gati,Hyderabad,Standard,2026-06-17,2026-06-18,2026-06-23,2026-06-25,7.0,Delivered,203.95,1.0,Package Delayed,2026,6,June,17,Wednesday,2026,June,Thursday,2.0
+DEL00430,ORD0430,CUST0430,Gati,Hyderabad,Same Day,2026-02-12,2026-02-15,2026-02-20,2026-02-18,3.0,Delivered,383.92,5.0,Ontime Delivery,2026,2,February,12,Thursday,2026,February,Sunday,-2.0
+DEL00431,ORD0431,CUST0431,Gati,Hyderabad,Standard,2026-02-13,2026-02-14,2026-02-18,2026-02-21,7.0,Delivered,293.32,2.0,Delivery Attempted,2026,2,February,13,Friday,2026,February,Saturday,3.0
+DEL00432,ORD0432,CUST0432,Blue Dart,Pune,Same Day,2026-10-12,2026-10-13,2026-10-18,,,Cancelled,415.72,,Package Returned,2026,10,October,12,Monday,2026,October,Tuesday,
+DEL00433,ORD0433,CUST0433,Amazon Logistics,Mumbai,Standard,2026-01-12,2026-01-14,2026-01-18,2026-01-19,5.0,Delivered,481.41,3.0,Waiting For Dispatch,2026,1,January,12,Monday,2026,January,Wednesday,1.0
+DEL00434,ORD0434,CUST0434,Gati,Pune,Same Day,2026-04-05,2026-04-06,2026-04-10,2026-04-09,3.0,Delivered,404.62,5.0,Ontime Delivery,2026,4,April,5,Sunday,2026,April,Monday,-1.0
+DEL00435,ORD0435,CUST0435,Dtdc,Kolkata,Express,2026-10-29,2026-10-31,2026-11-05,,,Pending,317.75,,Delivery Rescheduled,2026,10,October,29,Thursday,2026,October,Saturday,
+DEL00436,ORD0436,CUST0436,Delhivery,Lucknow,Express,2026-09-10,2026-09-13,2026-09-18,2026-09-15,2.0,Delayed,266.94,,Delivery Rescheduled,2026,9,September,10,Thursday,2026,September,Sunday,-3.0
+DEL00437,ORD0437,CUST0437,Fedex,Delhi,Same Day,2026-08-30,2026-08-31,2026-09-04,2026-09-01,1.0,Delivered,58.43,1.0,Delivered Successfully,2026,8,August,30,Sunday,2026,August,Monday,-3.0
+DEL00438,ORD0438,CUST0438,Dtdc,Ahmedabad,Standard,2026-02-04,2026-02-07,2026-02-11,,,In Transit,492.79,,Delivered Successfully,2026,2,February,4,Wednesday,2026,February,Saturday,
+DEL00439,ORD0439,CUST0439,Delhivery,Mumbai,Same Day,2026-08-03,2026-08-06,2026-08-11,2026-08-12,6.0,Delivered,216.4,3.0,Delivered Successfully,2026,8,August,3,Monday,2026,August,Thursday,1.0
+DEL00440,ORD0440,CUST0440,Xpressbees,Ahmedabad,Standard,2026-03-31,2026-04-01,2026-04-06,2026-04-04,3.0,Delivered,110.02,2.0,Delivery Attempted,2026,3,March,31,Tuesday,2026,April,Wednesday,-2.0
+DEL00441,ORD0441,CUST0441,Amazon Logistics,Chennai,Standard,2026-09-21,2026-09-22,2026-09-28,2026-09-24,2.0,Delivered,346.69,2.0,Waiting For Dispatch,2026,9,September,21,Monday,2026,September,Tuesday,-4.0
+DEL00442,ORD0442,CUST0442,Xpressbees,Mumbai,Standard,2026-04-03,2026-04-06,2026-04-10,,,Out For Delivery,170.77,,Package Returned,2026,4,April,3,Friday,2026,April,Monday,
+DEL00443,ORD0443,CUST0443,Delhivery,Kolkata,Standard,2026-03-31,2026-04-01,2026-04-05,,,Out For Delivery,309.46,,Package Delayed,2026,3,March,31,Tuesday,2026,April,Wednesday,
+DEL00444,ORD0444,CUST0444,Dtdc,Mumbai,Standard,2026-04-25,2026-04-27,2026-05-03,2026-05-05,8.0,Delivered,309.91,1.0,Customer Satisfied,2026,4,April,25,Saturday,2026,April,Monday,2.0
+DEL00445,ORD0445,CUST0445,Delhivery,Pune,Express,2026-04-15,2026-04-17,2026-04-21,2026-04-24,7.0,Delivered,245.04,5.0,Address Verified,2026,4,April,15,Wednesday,2026,April,Friday,3.0
+DEL00446,ORD0446,CUST0446,Gati,Lucknow,Standard,2026-07-15,2026-07-16,2026-07-19,2026-07-17,1.0,Delivered,424.61,4.0,Package Delayed,2026,7,July,15,Wednesday,2026,July,Thursday,-2.0
+DEL00447,ORD0447,CUST0447,Blue Dart,Delhi,Express,2026-04-24,2026-04-27,2026-05-01,,,Pending,161.88,,Package Returned,2026,4,April,24,Friday,2026,April,Monday,
+DEL00448,ORD0448,CUST0448,Fedex,Jaipur,Express,2026-03-16,2026-03-17,2026-03-23,,,Pending,246.37,,Waiting For Dispatch,2026,3,March,16,Monday,2026,March,Tuesday,
+DEL00449,ORD0449,CUST0449,Xpressbees,Delhi,Standard,2026-08-05,2026-08-06,2026-08-09,2026-08-07,1.0,Delivered,287.34,2.0,Delivery Attempted,2026,8,August,5,Wednesday,2026,August,Thursday,-2.0
+DEL00450,ORD0450,CUST0450,Fedex,Delhi,Standard,2026-10-04,2026-10-07,2026-10-12,2026-10-10,3.0,Delayed,345.27,,Ontime Delivery,2026,10,October,4,Sunday,2026,October,Wednesday,-2.0
+DEL00451,ORD0451,CUST0451,Blue Dart,Chennai,Standard,2026-09-06,2026-09-09,2026-09-15,,,In Transit,400.63,,Package Delayed,2026,9,September,6,Sunday,2026,September,Wednesday,
+DEL00452,ORD0452,CUST0452,Gati,Kolkata,Standard,2026-06-13,2026-06-15,2026-06-21,2026-06-16,1.0,Delivered,221.61,4.0,Ontime Delivery,2026,6,June,13,Saturday,2026,June,Monday,-5.0
+DEL00453,ORD0453,CUST0453,Gati,Ahmedabad,Standard,2026-07-11,2026-07-14,2026-07-19,2026-07-18,4.0,Delivered,337.18,1.0,Customer Satisfied,2026,7,July,11,Saturday,2026,July,Tuesday,-1.0
+DEL00454,ORD0454,CUST0454,Xpressbees,Kolkata,Standard,2026-08-15,2026-08-17,2026-08-23,2026-08-23,6.0,Delivered,109.28,1.0,Package Returned,2026,8,August,15,Saturday,2026,August,Monday,0.0
+DEL00455,ORD0455,CUST0455,Xpressbees,Jaipur,Standard,2026-06-26,2026-06-29,2026-07-03,,,In Transit,469.02,,Waiting For Dispatch,2026,6,June,26,Friday,2026,June,Monday,
+DEL00456,ORD0456,CUST0456,Gati,Chennai,Same Day,2026-04-09,2026-04-10,2026-04-15,,,In Transit,216.21,,Package Returned,2026,4,April,9,Thursday,2026,April,Friday,
+DEL00457,ORD0457,CUST0457,Ecom Express,Lucknow,Express,2026-02-05,2026-02-07,2026-02-13,2026-02-14,7.0,Delivered,375.58,2.0,Address Verified,2026,2,February,5,Thursday,2026,February,Saturday,1.0
+DEL00458,ORD0458,CUST0458,Fedex,Delhi,Standard,2026-04-06,2026-04-08,2026-04-13,,,Failed Attempt,49.36,,Delivery Attempted,2026,4,April,6,Monday,2026,April,Wednesday,
+DEL00459,ORD0459,CUST0459,Amazon Logistics,Pune,Express,2026-06-01,2026-06-03,2026-06-08,2026-06-11,8.0,Delivered,134.39,4.0,Address Verified,2026,6,June,1,Monday,2026,June,Wednesday,3.0
+DEL00460,ORD0460,CUST0460,Blue Dart,Chennai,Standard,2026-05-31,2026-06-01,2026-06-06,2026-06-05,4.0,Delivered,264.06,1.0,Package Returned,2026,5,May,31,Sunday,2026,June,Monday,-1.0
+DEL00461,ORD0461,CUST0461,Fedex,Hyderabad,Standard,2026-07-09,2026-07-10,2026-07-13,,,In Transit,444.0,,Address Verified,2026,7,July,9,Thursday,2026,July,Friday,
+DEL00462,ORD0462,CUST0462,Blue Dart,Mumbai,Express,2026-08-12,2026-08-13,2026-08-19,,,In Transit,282.54,,Customer Unavailable,2026,8,August,12,Wednesday,2026,August,Thursday,
+DEL00463,ORD0463,CUST0463,Ecom Express,Kolkata,Standard,2026-02-06,2026-02-07,2026-02-10,2026-02-11,4.0,Delivered,467.74,1.0,Package Returned,2026,2,February,6,Friday,2026,February,Saturday,1.0
+DEL00464,ORD0464,CUST0464,Amazon Logistics,Chennai,Standard,2026-09-25,2026-09-26,2026-10-02,2026-10-03,7.0,Delivered,262.55,3.0,Waiting For Dispatch,2026,9,September,25,Friday,2026,September,Saturday,1.0
+DEL00465,ORD0465,CUST0465,Dtdc,Hyderabad,Same Day,2026-07-02,2026-07-04,2026-07-08,2026-07-12,8.0,Delivered,265.61,2.0,Package Delayed,2026,7,July,2,Thursday,2026,July,Saturday,4.0
+DEL00466,ORD0466,CUST0466,Blue Dart,Ahmedabad,Same Day,2026-01-13,2026-01-14,2026-01-18,2026-01-15,1.0,Delivered,95.08,2.0,Waiting For Dispatch,2026,1,January,13,Tuesday,2026,January,Wednesday,-3.0
+DEL00467,ORD0467,CUST0467,Fedex,Jaipur,Express,2026-10-06,2026-10-08,2026-10-12,2026-10-13,5.0,Delivered,409.22,2.0,Customer Unavailable,2026,10,October,6,Tuesday,2026,October,Thursday,1.0
+DEL00468,ORD0468,CUST0468,Delhivery,Jaipur,Express,2026-08-05,2026-08-06,2026-08-12,2026-08-13,7.0,Delivered,153.6,4.0,Package Delayed,2026,8,August,5,Wednesday,2026,August,Thursday,1.0
+DEL00469,ORD0469,CUST0469,Amazon Logistics,Delhi,Express,2026-10-13,2026-10-16,2026-10-21,,,In Transit,453.82,,Customer Unavailable,2026,10,October,13,Tuesday,2026,October,Friday,
+DEL00470,ORD0470,CUST0470,Gati,Delhi,Standard,2026-09-30,2026-10-02,2026-10-07,2026-10-06,4.0,Delivered,458.98,5.0,Package Delayed,2026,9,September,30,Wednesday,2026,October,Friday,-1.0
+DEL00471,ORD0471,CUST0471,Gati,Chennai,Standard,2026-03-03,2026-03-06,2026-03-09,,,In Transit,473.92,,Waiting For Dispatch,2026,3,March,3,Tuesday,2026,March,Friday,
+DEL00472,ORD0472,CUST0472,Ecom Express,Chennai,Standard,2026-03-25,2026-03-27,2026-03-30,,,Cancelled,279.31,,Package Returned,2026,3,March,25,Wednesday,2026,March,Friday,
+DEL00473,ORD0473,CUST0473,Blue Dart,Lucknow,Standard,2026-08-05,2026-08-08,2026-08-12,2026-08-12,4.0,Delivered,351.46,2.0,Delivered Successfully,2026,8,August,5,Wednesday,2026,August,Saturday,0.0
+DEL00474,ORD0474,CUST0474,Dtdc,Mumbai,Standard,2026-07-06,2026-07-07,2026-07-10,2026-07-11,4.0,Delivered,398.12,1.0,Delivery Rescheduled,2026,7,July,6,Monday,2026,July,Tuesday,1.0
+DEL00475,ORD0475,CUST0475,Blue Dart,Bengaluru,Standard,2026-01-19,2026-01-20,2026-01-26,2026-01-26,6.0,Delayed,100.27,,Delivery Rescheduled,2026,1,January,19,Monday,2026,January,Tuesday,0.0
+DEL00476,ORD0476,CUST0476,Gati,Ahmedabad,Same Day,2026-06-26,2026-06-27,2026-07-03,2026-07-04,7.0,Delivered,316.44,2.0,Customer Unavailable,2026,6,June,26,Friday,2026,June,Saturday,1.0
+DEL00477,ORD0477,CUST0477,Xpressbees,Delhi,Same Day,2026-04-10,2026-04-12,2026-04-15,,,In Transit,55.78,,Delivery Rescheduled,2026,4,April,10,Friday,2026,April,Sunday,
+DEL00478,ORD0478,CUST0478,Delhivery,Bengaluru,Express,2026-08-21,2026-08-24,2026-08-27,,,Cancelled,268.88,,Waiting For Dispatch,2026,8,August,21,Friday,2026,August,Monday,
+DEL00479,ORD0479,CUST0479,Amazon Logistics,Bengaluru,Standard,2026-03-17,2026-03-18,2026-03-21,2026-03-23,5.0,Delayed,111.23,,Ontime Delivery,2026,3,March,17,Tuesday,2026,March,Wednesday,2.0
+DEL00480,ORD0480,CUST0480,Ecom Express,Mumbai,Same Day,2026-09-22,2026-09-25,2026-09-28,,,Rescheduled,124.14,,Customer Unavailable,2026,9,September,22,Tuesday,2026,September,Friday,
+DEL00481,ORD0481,CUST0481,Xpressbees,Pune,Standard,2026-10-11,2026-10-14,2026-10-18,2026-10-21,7.0,Delivered,207.92,1.0,Package Delayed,2026,10,October,11,Sunday,2026,October,Wednesday,3.0
+DEL00482,ORD0482,CUST0482,Fedex,Pune,Express,2026-07-25,2026-07-26,2026-07-30,2026-08-01,6.0,Delivered,238.92,5.0,Delivery Attempted,2026,7,July,25,Saturday,2026,July,Sunday,2.0
+DEL00483,ORD0483,CUST0483,Dtdc,Delhi,Standard,2026-08-11,2026-08-12,2026-08-15,2026-08-20,8.0,Delivered,326.66,1.0,Address Verified,2026,8,August,11,Tuesday,2026,August,Wednesday,5.0
+DEL00484,ORD0484,CUST0484,Xpressbees,Hyderabad,Express,2026-02-21,2026-02-24,2026-03-02,2026-03-01,5.0,Delivered,74.24,1.0,Waiting For Dispatch,2026,2,February,21,Saturday,2026,February,Tuesday,-1.0
+DEL00485,ORD0485,CUST0485,Fedex,Mumbai,Standard,2026-05-24,2026-05-25,2026-05-29,2026-05-28,3.0,Delivered,271.7,5.0,Package Delayed,2026,5,May,24,Sunday,2026,May,Monday,-1.0
+DEL00486,ORD0486,CUST0486,Xpressbees,Mumbai,Same Day,2026-03-10,2026-03-11,2026-03-17,2026-03-18,7.0,Delivered,124.01,1.0,Ontime Delivery,2026,3,March,10,Tuesday,2026,March,Wednesday,1.0
+DEL00487,ORD0487,CUST0487,Dtdc,Kolkata,Same Day,2026-04-09,2026-04-10,2026-04-15,,,Out For Delivery,304.03,,Delivery Attempted,2026,4,April,9,Thursday,2026,April,Friday,
+DEL00488,ORD0488,CUST0488,Amazon Logistics,Bengaluru,Standard,2026-01-25,2026-01-27,2026-02-02,2026-01-31,4.0,Delivered,333.21,1.0,Delivery Rescheduled,2026,1,January,25,Sunday,2026,January,Tuesday,-2.0
+DEL00489,ORD0489,CUST0489,Xpressbees,Kolkata,Standard,2026-02-22,2026-02-25,2026-02-28,2026-03-03,6.0,Delivered,296.09,4.0,Ontime Delivery,2026,2,February,22,Sunday,2026,February,Wednesday,3.0
+DEL00490,ORD0490,CUST0490,Ecom Express,Bengaluru,Same Day,2026-05-31,2026-06-03,2026-06-08,2026-06-09,6.0,Delivered,379.62,1.0,Customer Unavailable,2026,5,May,31,Sunday,2026,June,Wednesday,1.0
+DEL00491,ORD0491,CUST0491,Gati,Pune,Standard,2026-05-24,2026-05-26,2026-05-30,2026-06-02,7.0,Delivered,194.38,4.0,Customer Satisfied,2026,5,May,24,Sunday,2026,May,Tuesday,3.0
+DEL00492,ORD0492,CUST0492,Blue Dart,Delhi,Same Day,2026-02-26,2026-03-01,2026-03-05,2026-03-06,5.0,Delivered,391.95,1.0,Customer Satisfied,2026,2,February,26,Thursday,2026,March,Sunday,1.0
+DEL00493,ORD0493,CUST0493,Xpressbees,Ahmedabad,Express,2026-02-08,2026-02-09,2026-02-14,2026-02-14,5.0,Delivered,239.07,1.0,Delivery Rescheduled,2026,2,February,8,Sunday,2026,February,Monday,0.0
+DEL00494,ORD0494,CUST0494,Ecom Express,Pune,Standard,2026-04-19,2026-04-22,2026-04-28,2026-04-28,6.0,Delivered,262.72,5.0,Customer Satisfied,2026,4,April,19,Sunday,2026,April,Wednesday,0.0
+DEL00495,ORD0495,CUST0495,Blue Dart,Mumbai,Standard,2026-06-30,2026-07-01,2026-07-05,2026-07-06,5.0,Delivered,338.13,2.0,Customer Satisfied,2026,6,June,30,Tuesday,2026,July,Wednesday,1.0
+DEL00496,ORD0496,CUST0496,Amazon Logistics,Ahmedabad,Standard,2026-02-11,2026-02-13,2026-02-16,,,Returned,48.44,,Package Delayed,2026,2,February,11,Wednesday,2026,February,Friday,
+DEL00497,ORD0497,CUST0497,Fedex,Chennai,Express,2026-07-05,2026-07-06,2026-07-11,,,Returned,340.84,,Package Delayed,2026,7,July,5,Sunday,2026,July,Monday,
+DEL00498,ORD0498,CUST0498,Blue Dart,Ahmedabad,Standard,2026-08-11,2026-08-14,2026-08-17,,,In Transit,324.55,,Address Verified,2026,8,August,11,Tuesday,2026,August,Friday,
+DEL00499,ORD0499,CUST0499,Fedex,Ahmedabad,Standard,2026-05-02,2026-05-05,2026-05-10,2026-05-11,6.0,Delivered,182.53,5.0,Package Returned,2026,5,May,2,Saturday,2026,May,Tuesday,1.0
+DEL00500,ORD0500,CUST0500,Xpressbees,Pune,Standard,2026-05-13,2026-05-16,2026-05-20,,,Cancelled,79.47,,Delivery Rescheduled,2026,5,May,13,Wednesday,2026,May,Saturday,
+DEL00501,ORD0501,CUST0501,Ecom Express,Mumbai,Express,2026-06-12,2026-06-14,2026-06-20,,,Returned,81.83,,Customer Satisfied,2026,6,June,12,Friday,2026,June,Sunday,
+DEL00502,ORD0502,CUST0502,Gati,Ahmedabad,Same Day,2026-08-03,2026-08-05,2026-08-10,2026-08-11,6.0,Delivered,464.68,2.0,Address Verified,2026,8,August,3,Monday,2026,August,Wednesday,1.0
+DEL00503,ORD0503,CUST0503,Xpressbees,Pune,Same Day,2026-08-09,2026-08-12,2026-08-17,,,In Transit,357.07,,Delivery Rescheduled,2026,8,August,9,Sunday,2026,August,Wednesday,
+DEL00504,ORD0504,CUST0504,Fedex,Pune,Standard,2026-08-23,2026-08-24,2026-08-27,2026-08-31,7.0,Delivered,98.47,1.0,Customer Satisfied,2026,8,August,23,Sunday,2026,August,Monday,4.0
+DEL00505,ORD0505,CUST0505,Dtdc,Ahmedabad,Express,2026-05-26,2026-05-28,2026-06-01,2026-06-02,5.0,Delayed,204.09,,Waiting For Dispatch,2026,5,May,26,Tuesday,2026,May,Thursday,1.0
+DEL00506,ORD0506,CUST0506,Blue Dart,Bengaluru,Express,2026-08-27,2026-08-30,2026-09-02,,,Pending,312.54,,Delivered Successfully,2026,8,August,27,Thursday,2026,August,Sunday,
+DEL00507,ORD0507,CUST0507,Xpressbees,Mumbai,Express,2026-03-17,2026-03-20,2026-03-24,2026-03-27,7.0,Delivered,424.36,4.0,Waiting For Dispatch,2026,3,March,17,Tuesday,2026,March,Friday,3.0
+DEL00508,ORD0508,CUST0508,Fedex,Jaipur,Same Day,2026-01-09,2026-01-11,2026-01-14,,,Returned,60.08,,Delivery Attempted,2026,1,January,9,Friday,2026,January,Sunday,
+DEL00509,ORD0509,CUST0509,Amazon Logistics,Ahmedabad,Standard,2026-03-15,2026-03-17,2026-03-22,2026-03-25,8.0,Delivered,148.85,5.0,Delivery Rescheduled,2026,3,March,15,Sunday,2026,March,Tuesday,3.0
+DEL00510,ORD0510,CUST0510,Blue Dart,Kolkata,Standard,2026-09-10,2026-09-12,2026-09-15,,,Rescheduled,449.28,,Package Returned,2026,9,September,10,Thursday,2026,September,Saturday,
+DEL00511,ORD0511,CUST0511,Amazon Logistics,Kolkata,Same Day,2026-08-18,2026-08-19,2026-08-25,2026-08-24,5.0,Delivered,44.22,1.0,Delivery Attempted,2026,8,August,18,Tuesday,2026,August,Wednesday,-1.0
+DEL00512,ORD0512,CUST0512,Fedex,Chennai,Standard,2026-01-07,2026-01-08,2026-01-12,,,Cancelled,132.64,,Address Verified,2026,1,January,7,Wednesday,2026,January,Thursday,
+DEL00513,ORD0513,CUST0513,Ecom Express,Mumbai,Express,2026-06-23,2026-06-26,2026-06-30,2026-07-01,5.0,Delivered,481.15,1.0,Address Verified,2026,6,June,23,Tuesday,2026,June,Friday,1.0
+DEL00514,ORD0514,CUST0514,Delhivery,Pune,Same Day,2026-05-21,2026-05-23,2026-05-28,2026-05-28,5.0,Delivered,322.16,5.0,Customer Satisfied,2026,5,May,21,Thursday,2026,May,Saturday,0.0
+DEL00515,ORD0515,CUST0515,Amazon Logistics,Lucknow,Standard,2026-06-17,2026-06-18,2026-06-22,2026-06-20,2.0,Delivered,160.37,4.0,Delivery Attempted,2026,6,June,17,Wednesday,2026,June,Thursday,-2.0
+DEL00516,ORD0516,CUST0516,Xpressbees,Delhi,Same Day,2026-06-19,2026-06-21,2026-06-27,,,Rescheduled,70.82,,Customer Satisfied,2026,6,June,19,Friday,2026,June,Sunday,
+DEL00517,ORD0517,CUST0517,Gati,Hyderabad,Standard,2026-10-10,2026-10-13,2026-10-16,2026-10-18,5.0,Delayed,52.97,,Delivery Rescheduled,2026,10,October,10,Saturday,2026,October,Tuesday,2.0
+DEL00518,ORD0518,CUST0518,Xpressbees,Lucknow,Standard,2026-05-02,2026-05-03,2026-05-08,,,Cancelled,152.58,,Address Verified,2026,5,May,2,Saturday,2026,May,Sunday,
+DEL00519,ORD0519,CUST0519,Blue Dart,Mumbai,Express,2026-07-13,2026-07-14,2026-07-20,,,Out For Delivery,445.48,,Delivered Successfully,2026,7,July,13,Monday,2026,July,Tuesday,
+DEL00520,ORD0520,CUST0520,Ecom Express,Mumbai,Same Day,2026-01-05,2026-01-06,2026-01-10,2026-01-08,2.0,Delivered,231.32,4.0,Address Verified,2026,1,January,5,Monday,2026,January,Tuesday,-2.0
+DEL00521,ORD0521,CUST0521,Fedex,Ahmedabad,Standard,2026-01-29,2026-02-01,2026-02-05,2026-02-06,5.0,Delivered,371.35,1.0,Package Delayed,2026,1,January,29,Thursday,2026,February,Sunday,1.0
+DEL00522,ORD0522,CUST0522,Dtdc,Ahmedabad,Standard,2026-06-14,2026-06-16,2026-06-22,2026-06-21,5.0,Delivered,462.41,5.0,Ontime Delivery,2026,6,June,14,Sunday,2026,June,Tuesday,-1.0
+DEL00523,ORD0523,CUST0523,Gati,Lucknow,Express,2026-05-16,2026-05-17,2026-05-20,2026-05-25,8.0,Delivered,227.7,3.0,Package Returned,2026,5,May,16,Saturday,2026,May,Sunday,5.0
+DEL00524,ORD0524,CUST0524,Ecom Express,Pune,Express,2026-05-25,2026-05-28,2026-05-31,2026-06-01,4.0,Delivered,127.99,4.0,Delivery Attempted,2026,5,May,25,Monday,2026,May,Thursday,1.0
+DEL00525,ORD0525,CUST0525,Amazon Logistics,Chennai,Express,2026-08-05,2026-08-07,2026-08-12,2026-08-08,1.0,Delivered,277.87,5.0,Customer Satisfied,2026,8,August,5,Wednesday,2026,August,Friday,-4.0
+DEL00526,ORD0526,CUST0526,Amazon Logistics,Ahmedabad,Standard,2026-10-28,2026-10-31,2026-11-04,2026-11-03,3.0,Delivered,457.72,3.0,Ontime Delivery,2026,10,October,28,Wednesday,2026,October,Saturday,-1.0
+DEL00527,ORD0527,CUST0527,Xpressbees,Hyderabad,Standard,2026-05-12,2026-05-14,2026-05-20,2026-05-15,1.0,Delivered,410.01,2.0,Ontime Delivery,2026,5,May,12,Tuesday,2026,May,Thursday,-5.0
+DEL00528,ORD0528,CUST0528,Dtdc,Hyderabad,Standard,2026-10-19,2026-10-22,2026-10-25,2026-10-26,4.0,Delivered,70.28,4.0,Waiting For Dispatch,2026,10,October,19,Monday,2026,October,Thursday,1.0
+DEL00529,ORD0529,CUST0529,Ecom Express,Chennai,Express,2026-03-11,2026-03-13,2026-03-18,2026-03-16,3.0,Delivered,358.58,2.0,Customer Unavailable,2026,3,March,11,Wednesday,2026,March,Friday,-2.0
+DEL00530,ORD0530,CUST0530,Delhivery,Bengaluru,Standard,2026-09-09,2026-09-10,2026-09-14,,,Rescheduled,303.07,,Waiting For Dispatch,2026,9,September,9,Wednesday,2026,September,Thursday,
+DEL00531,ORD0531,CUST0531,Gati,Bengaluru,Standard,2026-10-02,2026-10-04,2026-10-08,2026-10-09,5.0,Delayed,457.43,,Waiting For Dispatch,2026,10,October,2,Friday,2026,October,Sunday,1.0
+DEL00532,ORD0532,CUST0532,Blue Dart,Mumbai,Same Day,2026-07-01,2026-07-04,2026-07-09,,,Rescheduled,96.34,,Package Returned,2026,7,July,1,Wednesday,2026,July,Saturday,
+DEL00533,ORD0533,CUST0533,Ecom Express,Ahmedabad,Standard,2026-06-16,2026-06-19,2026-06-24,2026-06-27,8.0,Delivered,285.66,4.0,Package Delayed,2026,6,June,16,Tuesday,2026,June,Friday,3.0
+DEL00534,ORD0534,CUST0534,Ecom Express,Kolkata,Same Day,2026-04-01,2026-04-03,2026-04-06,2026-04-10,7.0,Delivered,444.55,1.0,Address Verified,2026,4,April,1,Wednesday,2026,April,Friday,4.0
+DEL00535,ORD0535,CUST0535,Delhivery,Lucknow,Express,2026-07-21,2026-07-22,2026-07-28,2026-07-27,5.0,Delayed,228.61,,Waiting For Dispatch,2026,7,July,21,Tuesday,2026,July,Wednesday,-1.0
+DEL00536,ORD0536,CUST0536,Xpressbees,Jaipur,Express,2026-01-19,2026-01-20,2026-01-24,2026-01-22,2.0,Delivered,261.72,5.0,Delivery Rescheduled,2026,1,January,19,Monday,2026,January,Tuesday,-2.0
+DEL00537,ORD0537,CUST0537,Fedex,Chennai,Standard,2026-02-08,2026-02-10,2026-02-16,2026-02-16,6.0,Delivered,72.41,3.0,Address Verified,2026,2,February,8,Sunday,2026,February,Tuesday,0.0
+DEL00538,ORD0538,CUST0538,Fedex,Mumbai,Standard,2026-05-06,2026-05-08,2026-05-12,2026-05-12,4.0,Delivered,167.95,2.0,Package Delayed,2026,5,May,6,Wednesday,2026,May,Friday,0.0
+DEL00539,ORD0539,CUST0539,Gati,Kolkata,Express,2026-06-22,2026-06-25,2026-06-29,2026-06-27,2.0,Delivered,189.27,1.0,Customer Satisfied,2026,6,June,22,Monday,2026,June,Thursday,-2.0
+DEL00540,ORD0540,CUST0540,Gati,Ahmedabad,Express,2026-05-21,2026-05-22,2026-05-28,2026-05-26,4.0,Delivered,474.76,2.0,Customer Unavailable,2026,5,May,21,Thursday,2026,May,Friday,-2.0
+DEL00541,ORD0541,CUST0541,Blue Dart,Kolkata,Express,2026-08-30,2026-09-01,2026-09-06,2026-09-09,8.0,Delivered,170.03,3.0,Address Verified,2026,8,August,30,Sunday,2026,September,Tuesday,3.0
+DEL00542,ORD0542,CUST0542,Ecom Express,Kolkata,Standard,2026-08-08,2026-08-09,2026-08-12,,,In Transit,252.0,,Delivery Attempted,2026,8,August,8,Saturday,2026,August,Sunday,
+DEL00543,ORD0543,CUST0543,Dtdc,Chennai,Express,2026-05-06,2026-05-08,2026-05-12,2026-05-10,2.0,Delivered,348.8,4.0,Package Returned,2026,5,May,6,Wednesday,2026,May,Friday,-2.0
+DEL00544,ORD0544,CUST0544,Ecom Express,Mumbai,Express,2026-02-27,2026-03-01,2026-03-06,2026-03-09,8.0,Delivered,114.6,1.0,Ontime Delivery,2026,2,February,27,Friday,2026,March,Sunday,3.0
+DEL00545,ORD0545,CUST0545,Fedex,Pune,Express,2026-05-28,2026-05-29,2026-06-02,2026-06-01,3.0,Delayed,263.76,,Customer Satisfied,2026,5,May,28,Thursday,2026,May,Friday,-1.0
+DEL00546,ORD0546,CUST0546,Blue Dart,Hyderabad,Express,2026-01-01,2026-01-03,2026-01-06,2026-01-04,1.0,Delivered,379.73,1.0,Package Delayed,2026,1,January,1,Thursday,2026,January,Saturday,-2.0
+DEL00547,ORD0547,CUST0547,Ecom Express,Lucknow,Express,2026-07-09,2026-07-11,2026-07-15,2026-07-16,5.0,Delivered,438.75,3.0,Waiting For Dispatch,2026,7,July,9,Thursday,2026,July,Saturday,1.0
+DEL00548,ORD0548,CUST0548,Delhivery,Mumbai,Express,2026-07-10,2026-07-13,2026-07-16,,,Cancelled,328.08,,Delivery Rescheduled,2026,7,July,10,Friday,2026,July,Monday,
+DEL00549,ORD0549,CUST0549,Fedex,Jaipur,Standard,2026-04-27,2026-04-29,2026-05-02,2026-05-04,5.0,Delivered,347.76,1.0,Delivery Rescheduled,2026,4,April,27,Monday,2026,April,Wednesday,2.0
+DEL00550,ORD0550,CUST0550,Ecom Express,Kolkata,Standard,2026-05-14,2026-05-16,2026-05-20,2026-05-22,6.0,Delivered,98.09,2.0,Customer Unavailable,2026,5,May,14,Thursday,2026,May,Saturday,2.0
+DEL00551,ORD0551,CUST0551,Ecom Express,Pune,Standard,2026-02-27,2026-03-01,2026-03-05,2026-03-03,2.0,Delivered,475.06,3.0,Package Delayed,2026,2,February,27,Friday,2026,March,Sunday,-2.0
+DEL00552,ORD0552,CUST0552,Fedex,Chennai,Standard,2026-02-13,2026-02-16,2026-02-19,2026-02-21,5.0,Delivered,100.98,4.0,Customer Satisfied,2026,2,February,13,Friday,2026,February,Monday,2.0
+DEL00553,ORD0553,CUST0553,Dtdc,Delhi,Standard,2026-06-22,2026-06-23,2026-06-28,2026-06-25,2.0,Delivered,396.35,4.0,Delivery Attempted,2026,6,June,22,Monday,2026,June,Tuesday,-3.0
+DEL00554,ORD0554,CUST0554,Fedex,Lucknow,Standard,2026-06-09,2026-06-12,2026-06-18,2026-06-17,5.0,Delayed,161.82,,Ontime Delivery,2026,6,June,9,Tuesday,2026,June,Friday,-1.0
+DEL00555,ORD0555,CUST0555,Delhivery,Lucknow,Standard,2026-06-22,2026-06-25,2026-06-28,2026-06-26,1.0,Delivered,469.45,4.0,Waiting For Dispatch,2026,6,June,22,Monday,2026,June,Thursday,-2.0
+DEL00556,ORD0556,CUST0556,Delhivery,Hyderabad,Standard,2026-10-30,2026-10-31,2026-11-04,2026-11-01,1.0,Delivered,371.18,5.0,Package Returned,2026,10,October,30,Friday,2026,October,Saturday,-3.0
+DEL00557,ORD0557,CUST0557,Ecom Express,Delhi,Express,2026-05-29,2026-06-01,2026-06-05,2026-06-09,8.0,Delivered,386.75,1.0,Delivered Successfully,2026,5,May,29,Friday,2026,June,Monday,4.0
+DEL00558,ORD0558,CUST0558,Gati,Ahmedabad,Same Day,2026-03-21,2026-03-22,2026-03-27,2026-03-23,1.0,Delivered,140.77,1.0,Delivered Successfully,2026,3,March,21,Saturday,2026,March,Sunday,-4.0
+DEL00559,ORD0559,CUST0559,Dtdc,Delhi,Standard,2026-08-01,2026-08-04,2026-08-10,2026-08-12,8.0,Delivered,243.8,1.0,Waiting For Dispatch,2026,8,August,1,Saturday,2026,August,Tuesday,2.0
+DEL00560,ORD0560,CUST0560,Ecom Express,Kolkata,Same Day,2026-07-22,2026-07-23,2026-07-26,2026-07-24,1.0,Delivered,324.19,2.0,Customer Satisfied,2026,7,July,22,Wednesday,2026,July,Thursday,-2.0
+DEL00561,ORD0561,CUST0561,Fedex,Kolkata,Standard,2026-09-09,2026-09-11,2026-09-14,2026-09-12,1.0,Delivered,394.19,2.0,Waiting For Dispatch,2026,9,September,9,Wednesday,2026,September,Friday,-2.0
+DEL00562,ORD0562,CUST0562,Ecom Express,Kolkata,Standard,2026-08-17,2026-08-20,2026-08-26,2026-08-21,1.0,Delivered,87.82,5.0,Package Delayed,2026,8,August,17,Monday,2026,August,Thursday,-5.0
+DEL00563,ORD0563,CUST0563,Blue Dart,Kolkata,Standard,2026-06-13,2026-06-16,2026-06-19,2026-06-18,2.0,Delivered,482.69,4.0,Delivered Successfully,2026,6,June,13,Saturday,2026,June,Tuesday,-1.0
+DEL00564,ORD0564,CUST0564,Blue Dart,Mumbai,Standard,2026-08-15,2026-08-18,2026-08-24,2026-08-22,4.0,Delivered,449.5,4.0,Customer Unavailable,2026,8,August,15,Saturday,2026,August,Tuesday,-2.0
+DEL00565,ORD0565,CUST0565,Gati,Lucknow,Express,2026-05-27,2026-05-30,2026-06-03,2026-06-07,8.0,Delayed,164.36,,Package Delayed,2026,5,May,27,Wednesday,2026,May,Saturday,4.0
+DEL00566,ORD0566,CUST0566,Dtdc,Delhi,Express,2026-01-20,2026-01-22,2026-01-28,2026-01-27,5.0,Delivered,418.47,3.0,Delivered Successfully,2026,1,January,20,Tuesday,2026,January,Thursday,-1.0
+DEL00567,ORD0567,CUST0567,Xpressbees,Lucknow,Standard,2026-02-16,2026-02-19,2026-02-22,2026-02-20,1.0,Delivered,278.43,2.0,Delivery Attempted,2026,2,February,16,Monday,2026,February,Thursday,-2.0
+DEL00568,ORD0568,CUST0568,Amazon Logistics,Jaipur,Standard,2026-08-21,2026-08-23,2026-08-29,2026-08-25,2.0,Delivered,252.43,2.0,Ontime Delivery,2026,8,August,21,Friday,2026,August,Sunday,-4.0
+DEL00569,ORD0569,CUST0569,Blue Dart,Delhi,Standard,2026-01-14,2026-01-16,2026-01-21,,,In Transit,184.64,,Delivery Rescheduled,2026,1,January,14,Wednesday,2026,January,Friday,
+DEL00570,ORD0570,CUST0570,Xpressbees,Mumbai,Standard,2026-05-23,2026-05-25,2026-05-29,2026-05-27,2.0,Delivered,307.25,2.0,Package Delayed,2026,5,May,23,Saturday,2026,May,Monday,-2.0
+DEL00571,ORD0571,CUST0571,Delhivery,Jaipur,Standard,2026-01-01,2026-01-03,2026-01-07,,,In Transit,375.75,,Delivery Rescheduled,2026,1,January,1,Thursday,2026,January,Saturday,
+DEL00572,ORD0572,CUST0572,Blue Dart,Lucknow,Standard,2026-02-23,2026-02-24,2026-03-02,2026-02-28,4.0,Delayed,229.03,,Delivery Rescheduled,2026,2,February,23,Monday,2026,February,Tuesday,-2.0
+DEL00573,ORD0573,CUST0573,Blue Dart,Jaipur,Express,2026-09-16,2026-09-17,2026-09-20,,,Cancelled,329.44,,Delivered Successfully,2026,9,September,16,Wednesday,2026,September,Thursday,
+DEL00574,ORD0574,CUST0574,Dtdc,Hyderabad,Same Day,2026-05-24,2026-05-27,2026-06-01,2026-06-01,5.0,Delivered,361.68,3.0,Package Delayed,2026,5,May,24,Sunday,2026,May,Wednesday,0.0
+DEL00575,ORD0575,CUST0575,Gati,Jaipur,Standard,2026-01-12,2026-01-13,2026-01-17,2026-01-17,4.0,Delivered,367.12,4.0,Ontime Delivery,2026,1,January,12,Monday,2026,January,Tuesday,0.0
+DEL00576,ORD0576,CUST0576,Xpressbees,Delhi,Same Day,2026-08-12,2026-08-13,2026-08-17,,,Cancelled,63.9,,Delivery Attempted,2026,8,August,12,Wednesday,2026,August,Thursday,
+DEL00577,ORD0577,CUST0577,Fedex,Kolkata,Standard,2026-09-29,2026-10-02,2026-10-05,,,Pending,435.48,,Address Verified,2026,9,September,29,Tuesday,2026,October,Friday,
+DEL00578,ORD0578,CUST0578,Blue Dart,Kolkata,Standard,2026-06-05,2026-06-08,2026-06-11,,,Returned,250.8,,Customer Unavailable,2026,6,June,5,Friday,2026,June,Monday,
+DEL00579,ORD0579,CUST0579,Blue Dart,Ahmedabad,Standard,2026-01-08,2026-01-11,2026-01-16,2026-01-19,8.0,Delivered,160.71,3.0,Delivery Rescheduled,2026,1,January,8,Thursday,2026,January,Sunday,3.0
+DEL00580,ORD0580,CUST0580,Dtdc,Lucknow,Express,2026-05-02,2026-05-03,2026-05-09,2026-05-06,3.0,Delivered,151.21,2.0,Ontime Delivery,2026,5,May,2,Saturday,2026,May,Sunday,-3.0
+DEL00581,ORD0581,CUST0581,Dtdc,Hyderabad,Same Day,2026-06-13,2026-06-14,2026-06-17,2026-06-20,6.0,Delivered,262.19,4.0,Package Returned,2026,6,June,13,Saturday,2026,June,Sunday,3.0
+DEL00582,ORD0582,CUST0582,Gati,Delhi,Express,2026-03-31,2026-04-03,2026-04-09,,,In Transit,447.94,,Package Returned,2026,3,March,31,Tuesday,2026,April,Friday,
+DEL00583,ORD0583,CUST0583,Xpressbees,Delhi,Standard,2026-05-16,2026-05-18,2026-05-23,2026-05-19,1.0,Delivered,214.04,4.0,Address Verified,2026,5,May,16,Saturday,2026,May,Monday,-4.0
+DEL00584,ORD0584,CUST0584,Delhivery,Chennai,Express,2026-07-05,2026-07-08,2026-07-14,2026-07-15,7.0,Delivered,384.87,2.0,Address Verified,2026,7,July,5,Sunday,2026,July,Wednesday,1.0
+DEL00585,ORD0585,CUST0585,Fedex,Bengaluru,Standard,2026-06-27,2026-06-29,2026-07-03,,,Cancelled,84.54,,Address Verified,2026,6,June,27,Saturday,2026,June,Monday,
+DEL00586,ORD0586,CUST0586,Gati,Lucknow,Same Day,2026-01-28,2026-01-30,2026-02-05,2026-02-03,4.0,Delivered,258.99,1.0,Customer Unavailable,2026,1,January,28,Wednesday,2026,January,Friday,-2.0
+DEL00587,ORD0587,CUST0587,Amazon Logistics,Delhi,Standard,2026-08-08,2026-08-11,2026-08-16,,,Cancelled,496.18,,Customer Unavailable,2026,8,August,8,Saturday,2026,August,Tuesday,
+DEL00588,ORD0588,CUST0588,Delhivery,Pune,Standard,2026-02-10,2026-02-13,2026-02-18,2026-02-21,8.0,Delivered,394.4,2.0,Delivery Attempted,2026,2,February,10,Tuesday,2026,February,Friday,3.0
+DEL00589,ORD0589,CUST0589,Ecom Express,Delhi,Express,2026-08-16,2026-08-19,2026-08-24,2026-08-24,5.0,Delivered,136.84,4.0,Delivery Rescheduled,2026,8,August,16,Sunday,2026,August,Wednesday,0.0
+DEL00590,ORD0590,CUST0590,Blue Dart,Chennai,Express,2026-07-11,2026-07-12,2026-07-18,2026-07-15,3.0,Delivered,270.66,2.0,Customer Satisfied,2026,7,July,11,Saturday,2026,July,Sunday,-3.0
+DEL00591,ORD0591,CUST0591,Xpressbees,Jaipur,Standard,2026-05-25,2026-05-27,2026-05-31,2026-06-01,5.0,Delayed,147.47,,Package Returned,2026,5,May,25,Monday,2026,May,Wednesday,1.0
+DEL00592,ORD0592,CUST0592,Gati,Mumbai,Express,2026-07-20,2026-07-21,2026-07-24,2026-07-29,8.0,Delivered,228.4,4.0,Delivered Successfully,2026,7,July,20,Monday,2026,July,Tuesday,5.0
+DEL00593,ORD0593,CUST0593,Blue Dart,Mumbai,Standard,2026-07-31,2026-08-01,2026-08-05,2026-08-05,4.0,Delivered,398.84,4.0,Delivered Successfully,2026,7,July,31,Friday,2026,August,Saturday,0.0
+DEL00594,ORD0594,CUST0594,Xpressbees,Pune,Express,2026-08-08,2026-08-11,2026-08-17,,,Failed Attempt,394.76,,Address Verified,2026,8,August,8,Saturday,2026,August,Tuesday,
+DEL00595,ORD0595,CUST0595,Xpressbees,Pune,Express,2026-08-28,2026-08-29,2026-09-04,2026-09-05,7.0,Delivered,144.93,2.0,Waiting For Dispatch,2026,8,August,28,Friday,2026,August,Saturday,1.0
+DEL00596,ORD0596,CUST0596,Xpressbees,Ahmedabad,Express,2026-02-15,2026-02-18,2026-02-21,2026-02-23,5.0,Delivered,464.22,1.0,Package Returned,2026,2,February,15,Sunday,2026,February,Wednesday,2.0
+DEL00597,ORD0597,CUST0597,Blue Dart,Mumbai,Express,2026-02-04,2026-02-06,2026-02-12,2026-02-14,8.0,Delivered,312.58,5.0,Customer Satisfied,2026,2,February,4,Wednesday,2026,February,Friday,2.0
+DEL00598,ORD0598,CUST0598,Gati,Jaipur,Standard,2026-09-10,2026-09-13,2026-09-18,2026-09-18,5.0,Delivered,214.77,1.0,Customer Satisfied,2026,9,September,10,Thursday,2026,September,Sunday,0.0
+DEL00599,ORD0599,CUST0599,Fedex,Mumbai,Standard,2026-03-23,2026-03-24,2026-03-29,2026-04-01,8.0,Delivered,270.89,4.0,Delivered Successfully,2026,3,March,23,Monday,2026,March,Tuesday,3.0
+DEL00600,ORD0600,CUST0600,Dtdc,Bengaluru,Express,2026-09-13,2026-09-14,2026-09-19,2026-09-15,1.0,Delivered,318.33,2.0,Waiting For Dispatch,2026,9,September,13,Sunday,2026,September,Monday,-4.0
+DEL00601,ORD0601,CUST0601,Blue Dart,Lucknow,Standard,2026-07-16,2026-07-19,2026-07-24,2026-07-26,7.0,Delivered,297.55,4.0,Customer Satisfied,2026,7,July,16,Thursday,2026,July,Sunday,2.0
+DEL00602,ORD0602,CUST0602,Amazon Logistics,Mumbai,Standard,2026-10-30,2026-11-02,2026-11-07,2026-11-05,3.0,Delivered,263.75,4.0,Package Returned,2026,10,October,30,Friday,2026,November,Monday,-2.0
+DEL00603,ORD0603,CUST0603,Xpressbees,Kolkata,Standard,2026-01-10,2026-01-11,2026-01-17,,,In Transit,272.27,,Delivery Rescheduled,2026,1,January,10,Saturday,2026,January,Sunday,
+DEL00604,ORD0604,CUST0604,Gati,Ahmedabad,Standard,2026-10-13,2026-10-15,2026-10-18,2026-10-20,5.0,Delivered,121.15,3.0,Ontime Delivery,2026,10,October,13,Tuesday,2026,October,Thursday,2.0
+DEL00605,ORD0605,CUST0605,Fedex,Chennai,Express,2026-08-30,2026-09-01,2026-09-04,2026-09-04,3.0,Delivered,413.86,4.0,Waiting For Dispatch,2026,8,August,30,Sunday,2026,September,Tuesday,0.0
+DEL00606,ORD0606,CUST0606,Ecom Express,Pune,Standard,2026-09-08,2026-09-11,2026-09-16,2026-09-19,8.0,Delivered,289.21,2.0,Customer Satisfied,2026,9,September,8,Tuesday,2026,September,Friday,3.0
+DEL00607,ORD0607,CUST0607,Amazon Logistics,Bengaluru,Express,2026-01-05,2026-01-07,2026-01-13,2026-01-10,3.0,Delivered,100.3,4.0,Waiting For Dispatch,2026,1,January,5,Monday,2026,January,Wednesday,-3.0
+DEL00608,ORD0608,CUST0608,Delhivery,Pune,Standard,2026-04-29,2026-04-30,2026-05-04,2026-05-08,8.0,Delivered,392.43,3.0,Waiting For Dispatch,2026,4,April,29,Wednesday,2026,April,Thursday,4.0
+DEL00609,ORD0609,CUST0609,Amazon Logistics,Ahmedabad,Standard,2026-10-16,2026-10-19,2026-10-23,2026-10-20,1.0,Delivered,468.92,2.0,Delivery Rescheduled,2026,10,October,16,Friday,2026,October,Monday,-3.0
+DEL00610,ORD0610,CUST0610,Xpressbees,Delhi,Standard,2026-03-06,2026-03-07,2026-03-13,2026-03-12,5.0,Delayed,475.76,,Package Returned,2026,3,March,6,Friday,2026,March,Saturday,-1.0
+DEL00611,ORD0611,CUST0611,Ecom Express,Bengaluru,Standard,2026-05-26,2026-05-27,2026-06-01,2026-05-31,4.0,Delivered,209.75,5.0,Delivered Successfully,2026,5,May,26,Tuesday,2026,May,Wednesday,-1.0
+DEL00612,ORD0612,CUST0612,Dtdc,Hyderabad,Standard,2026-08-12,2026-08-14,2026-08-17,,,Out For Delivery,102.34,,Delivery Rescheduled,2026,8,August,12,Wednesday,2026,August,Friday,
+DEL00613,ORD0613,CUST0613,Fedex,Bengaluru,Express,2026-08-27,2026-08-30,2026-09-05,,,Rescheduled,278.46,,Customer Satisfied,2026,8,August,27,Thursday,2026,August,Sunday,
+DEL00614,ORD0614,CUST0614,Fedex,Ahmedabad,Standard,2026-06-26,2026-06-29,2026-07-03,2026-07-01,2.0,Delivered,91.8,2.0,Address Verified,2026,6,June,26,Friday,2026,June,Monday,-2.0
+DEL00615,ORD0615,CUST0615,Xpressbees,Chennai,Express,2026-09-24,2026-09-26,2026-09-30,2026-10-03,7.0,Delivered,469.63,4.0,Delivery Rescheduled,2026,9,September,24,Thursday,2026,September,Saturday,3.0
+DEL00616,ORD0616,CUST0616,Amazon Logistics,Bengaluru,Standard,2026-10-09,2026-10-10,2026-10-14,2026-10-16,6.0,Delivered,124.45,4.0,Address Verified,2026,10,October,9,Friday,2026,October,Saturday,2.0
+DEL00617,ORD0617,CUST0617,Amazon Logistics,Ahmedabad,Standard,2026-03-04,2026-03-05,2026-03-10,2026-03-09,4.0,Delayed,156.27,,Package Delayed,2026,3,March,4,Wednesday,2026,March,Thursday,-1.0
+DEL00618,ORD0618,CUST0618,Fedex,Jaipur,Express,2026-08-05,2026-08-06,2026-08-10,2026-08-09,3.0,Delivered,227.05,5.0,Delivered Successfully,2026,8,August,5,Wednesday,2026,August,Thursday,-1.0
+DEL00619,ORD0619,CUST0619,Ecom Express,Lucknow,Standard,2026-10-10,2026-10-11,2026-10-17,2026-10-15,4.0,Delivered,216.26,3.0,Package Returned,2026,10,October,10,Saturday,2026,October,Sunday,-2.0
+DEL00620,ORD0620,CUST0620,Xpressbees,Mumbai,Standard,2026-06-26,2026-06-29,2026-07-05,2026-07-06,7.0,Delivered,405.54,3.0,Ontime Delivery,2026,6,June,26,Friday,2026,June,Monday,1.0
+DEL00621,ORD0621,CUST0621,Blue Dart,Jaipur,Standard,2026-04-08,2026-04-11,2026-04-15,,,Cancelled,249.91,,Waiting For Dispatch,2026,4,April,8,Wednesday,2026,April,Saturday,
+DEL00622,ORD0622,CUST0622,Gati,Ahmedabad,Standard,2026-04-15,2026-04-17,2026-04-23,2026-04-24,7.0,Delayed,118.55,,Address Verified,2026,4,April,15,Wednesday,2026,April,Friday,1.0
+DEL00623,ORD0623,CUST0623,Ecom Express,Kolkata,Express,2026-04-09,2026-04-11,2026-04-15,2026-04-14,3.0,Delivered,162.92,5.0,Ontime Delivery,2026,4,April,9,Thursday,2026,April,Saturday,-1.0
+DEL00624,ORD0624,CUST0624,Gati,Delhi,Standard,2026-01-06,2026-01-09,2026-01-13,,,In Transit,274.19,,Ontime Delivery,2026,1,January,6,Tuesday,2026,January,Friday,
+DEL00625,ORD0625,CUST0625,Blue Dart,Mumbai,Express,2026-07-16,2026-07-19,2026-07-22,2026-07-22,3.0,Delivered,107.83,5.0,Address Verified,2026,7,July,16,Thursday,2026,July,Sunday,0.0
+DEL00626,ORD0626,CUST0626,Blue Dart,Kolkata,Same Day,2026-05-13,2026-05-14,2026-05-19,2026-05-17,3.0,Delivered,321.36,3.0,Ontime Delivery,2026,5,May,13,Wednesday,2026,May,Thursday,-2.0
+DEL00627,ORD0627,CUST0627,Gati,Chennai,Standard,2026-09-16,2026-09-17,2026-09-22,,,Returned,300.24,,Waiting For Dispatch,2026,9,September,16,Wednesday,2026,September,Thursday,
+DEL00628,ORD0628,CUST0628,Ecom Express,Pune,Same Day,2026-01-23,2026-01-25,2026-01-28,2026-01-30,5.0,Delivered,368.76,3.0,Delivery Attempted,2026,1,January,23,Friday,2026,January,Sunday,2.0
+DEL00629,ORD0629,CUST0629,Gati,Hyderabad,Standard,2026-02-22,2026-02-25,2026-02-28,2026-03-02,5.0,Delivered,471.34,3.0,Package Delayed,2026,2,February,22,Sunday,2026,February,Wednesday,2.0
+DEL00630,ORD0630,CUST0630,Gati,Mumbai,Same Day,2026-06-14,2026-06-16,2026-06-21,2026-06-22,6.0,Delivered,459.64,2.0,Address Verified,2026,6,June,14,Sunday,2026,June,Tuesday,1.0
+DEL00631,ORD0631,CUST0631,Delhivery,Jaipur,Standard,2026-07-21,2026-07-24,2026-07-28,,,Returned,475.19,,Waiting For Dispatch,2026,7,July,21,Tuesday,2026,July,Friday,
+DEL00632,ORD0632,CUST0632,Ecom Express,Delhi,Express,2026-03-24,2026-03-25,2026-03-29,2026-04-02,8.0,Delayed,152.57,,Delivered Successfully,2026,3,March,24,Tuesday,2026,March,Wednesday,4.0
+DEL00633,ORD0633,CUST0633,Amazon Logistics,Kolkata,Standard,2026-05-25,2026-05-27,2026-06-01,2026-06-04,8.0,Delivered,100.52,5.0,Address Verified,2026,5,May,25,Monday,2026,May,Wednesday,3.0
+DEL00634,ORD0634,CUST0634,Amazon Logistics,Ahmedabad,Standard,2026-03-26,2026-03-28,2026-04-01,2026-04-05,8.0,Delayed,179.05,,Waiting For Dispatch,2026,3,March,26,Thursday,2026,March,Saturday,4.0
+DEL00635,ORD0635,CUST0635,Delhivery,Mumbai,Express,2026-03-19,2026-03-22,2026-03-25,2026-03-24,2.0,Delivered,451.74,3.0,Waiting For Dispatch,2026,3,March,19,Thursday,2026,March,Sunday,-1.0
+DEL00636,ORD0636,CUST0636,Xpressbees,Pune,Express,2026-01-01,2026-01-02,2026-01-06,2026-01-08,6.0,Delivered,487.14,5.0,Delivery Rescheduled,2026,1,January,1,Thursday,2026,January,Friday,2.0
+DEL00637,ORD0637,CUST0637,Fedex,Ahmedabad,Standard,2026-02-20,2026-02-22,2026-02-26,2026-03-01,7.0,Delivered,435.29,1.0,Delivery Attempted,2026,2,February,20,Friday,2026,February,Sunday,3.0
+DEL00638,ORD0638,CUST0638,Amazon Logistics,Kolkata,Standard,2026-06-22,2026-06-23,2026-06-29,2026-07-01,8.0,Delivered,90.61,2.0,Address Verified,2026,6,June,22,Monday,2026,June,Tuesday,2.0
+DEL00639,ORD0639,CUST0639,Gati,Delhi,Express,2026-07-24,2026-07-26,2026-08-01,2026-08-03,8.0,Delivered,475.82,5.0,Package Returned,2026,7,July,24,Friday,2026,July,Sunday,2.0
+DEL00640,ORD0640,CUST0640,Xpressbees,Bengaluru,Express,2026-09-17,2026-09-18,2026-09-24,,,Out For Delivery,234.74,,Waiting For Dispatch,2026,9,September,17,Thursday,2026,September,Friday,
+DEL00641,ORD0641,CUST0641,Amazon Logistics,Pune,Same Day,2026-10-15,2026-10-18,2026-10-22,2026-10-19,1.0,Delivered,44.28,1.0,Package Delayed,2026,10,October,15,Thursday,2026,October,Sunday,-3.0
+DEL00642,ORD0642,CUST0642,Ecom Express,Ahmedabad,Express,2026-02-03,2026-02-05,2026-02-10,2026-02-12,7.0,Delivered,243.5,3.0,Delivery Rescheduled,2026,2,February,3,Tuesday,2026,February,Thursday,2.0
+DEL00643,ORD0643,CUST0643,Gati,Pune,Same Day,2026-04-05,2026-04-07,2026-04-10,2026-04-15,8.0,Delivered,61.19,2.0,Waiting For Dispatch,2026,4,April,5,Sunday,2026,April,Tuesday,5.0
+DEL00644,ORD0644,CUST0644,Fedex,Chennai,Express,2026-03-13,2026-03-14,2026-03-18,2026-03-22,8.0,Delivered,290.18,5.0,Address Verified,2026,3,March,13,Friday,2026,March,Saturday,4.0
+DEL00645,ORD0645,CUST0645,Xpressbees,Ahmedabad,Standard,2026-02-08,2026-02-09,2026-02-14,,,Out For Delivery,195.73,,Customer Satisfied,2026,2,February,8,Sunday,2026,February,Monday,
+DEL00646,ORD0646,CUST0646,Amazon Logistics,Mumbai,Standard,2026-06-03,2026-06-05,2026-06-09,2026-06-06,1.0,Delivered,257.78,2.0,Waiting For Dispatch,2026,6,June,3,Wednesday,2026,June,Friday,-3.0
+DEL00647,ORD0647,CUST0647,Amazon Logistics,Bengaluru,Express,2026-09-07,2026-09-10,2026-09-13,2026-09-11,1.0,Delivered,322.06,4.0,Customer Unavailable,2026,9,September,7,Monday,2026,September,Thursday,-2.0
+DEL00648,ORD0648,CUST0648,Dtdc,Bengaluru,Express,2026-06-11,2026-06-12,2026-06-16,2026-06-14,2.0,Delayed,439.65,,Customer Satisfied,2026,6,June,11,Thursday,2026,June,Friday,-2.0
+DEL00649,ORD0649,CUST0649,Amazon Logistics,Hyderabad,Standard,2026-04-28,2026-04-29,2026-05-02,2026-05-06,7.0,Delivered,344.47,2.0,Waiting For Dispatch,2026,4,April,28,Tuesday,2026,April,Wednesday,4.0
+DEL00650,ORD0650,CUST0650,Blue Dart,Pune,Standard,2026-09-16,2026-09-17,2026-09-21,2026-09-19,2.0,Delivered,239.66,1.0,Ontime Delivery,2026,9,September,16,Wednesday,2026,September,Thursday,-2.0
+DEL00651,ORD0651,CUST0651,Gati,Jaipur,Same Day,2026-09-25,2026-09-27,2026-09-30,2026-09-30,3.0,Delivered,416.94,2.0,Waiting For Dispatch,2026,9,September,25,Friday,2026,September,Sunday,0.0
+DEL00652,ORD0652,CUST0652,Fedex,Bengaluru,Standard,2026-02-23,2026-02-25,2026-03-01,2026-02-26,1.0,Delivered,456.57,2.0,Delivered Successfully,2026,2,February,23,Monday,2026,February,Wednesday,-3.0
+DEL00653,ORD0653,CUST0653,Blue Dart,Bengaluru,Standard,2026-08-24,2026-08-26,2026-08-29,,,Pending,95.09,,Ontime Delivery,2026,8,August,24,Monday,2026,August,Wednesday,
+DEL00654,ORD0654,CUST0654,Delhivery,Chennai,Standard,2026-08-10,2026-08-12,2026-08-18,2026-08-18,6.0,Delayed,284.69,,Address Verified,2026,8,August,10,Monday,2026,August,Wednesday,0.0
+DEL00655,ORD0655,CUST0655,Xpressbees,Lucknow,Standard,2026-09-08,2026-09-11,2026-09-15,2026-09-15,4.0,Delivered,170.88,3.0,Package Delayed,2026,9,September,8,Tuesday,2026,September,Friday,0.0
+DEL00656,ORD0656,CUST0656,Amazon Logistics,Chennai,Standard,2026-04-22,2026-04-25,2026-04-29,2026-05-01,6.0,Delayed,61.65,,Customer Satisfied,2026,4,April,22,Wednesday,2026,April,Saturday,2.0
+DEL00657,ORD0657,CUST0657,Delhivery,Chennai,Standard,2026-09-12,2026-09-14,2026-09-19,2026-09-15,1.0,Delivered,347.53,1.0,Package Returned,2026,9,September,12,Saturday,2026,September,Monday,-4.0
+DEL00658,ORD0658,CUST0658,Fedex,Lucknow,Standard,2026-10-30,2026-11-02,2026-11-07,2026-11-03,1.0,Delivered,436.87,4.0,Delivery Rescheduled,2026,10,October,30,Friday,2026,November,Monday,-4.0
+DEL00659,ORD0659,CUST0659,Gati,Pune,Express,2026-07-26,2026-07-27,2026-07-30,2026-07-28,1.0,Delivered,114.94,4.0,Package Delayed,2026,7,July,26,Sunday,2026,July,Monday,-2.0
+DEL00660,ORD0660,CUST0660,Blue Dart,Ahmedabad,Standard,2026-08-17,2026-08-18,2026-08-22,2026-08-20,2.0,Delivered,413.71,2.0,Ontime Delivery,2026,8,August,17,Monday,2026,August,Tuesday,-2.0
+DEL00661,ORD0661,CUST0661,Blue Dart,Delhi,Express,2026-03-07,2026-03-08,2026-03-11,2026-03-15,7.0,Delivered,432.56,5.0,Delivery Rescheduled,2026,3,March,7,Saturday,2026,March,Sunday,4.0
+DEL00662,ORD0662,CUST0662,Xpressbees,Jaipur,Same Day,2026-03-16,2026-03-18,2026-03-24,2026-03-24,6.0,Delivered,460.6,2.0,Customer Satisfied,2026,3,March,16,Monday,2026,March,Wednesday,0.0
+DEL00663,ORD0663,CUST0663,Gati,Bengaluru,Standard,2026-04-13,2026-04-14,2026-04-19,,,Out For Delivery,162.03,,Package Returned,2026,4,April,13,Monday,2026,April,Tuesday,
+DEL00664,ORD0664,CUST0664,Amazon Logistics,Hyderabad,Express,2026-07-11,2026-07-14,2026-07-17,2026-07-16,2.0,Delivered,455.82,5.0,Customer Unavailable,2026,7,July,11,Saturday,2026,July,Tuesday,-1.0
+DEL00665,ORD0665,CUST0665,Dtdc,Jaipur,Standard,2026-09-09,2026-09-11,2026-09-14,2026-09-13,2.0,Delivered,187.5,1.0,Customer Unavailable,2026,9,September,9,Wednesday,2026,September,Friday,-1.0
+DEL00666,ORD0666,CUST0666,Dtdc,Ahmedabad,Same Day,2026-08-14,2026-08-17,2026-08-22,2026-08-22,5.0,Delivered,294.08,4.0,Package Returned,2026,8,August,14,Friday,2026,August,Monday,0.0
+DEL00667,ORD0667,CUST0667,Xpressbees,Lucknow,Standard,2026-10-21,2026-10-22,2026-10-26,2026-10-26,4.0,Delivered,63.23,2.0,Delivery Rescheduled,2026,10,October,21,Wednesday,2026,October,Thursday,0.0
+DEL00668,ORD0668,CUST0668,Gati,Jaipur,Express,2026-04-08,2026-04-09,2026-04-12,2026-04-13,4.0,Delivered,60.19,5.0,Address Verified,2026,4,April,8,Wednesday,2026,April,Thursday,1.0
+DEL00669,ORD0669,CUST0669,Xpressbees,Bengaluru,Express,2026-10-13,2026-10-14,2026-10-19,2026-10-17,3.0,Delivered,371.37,3.0,Delivery Rescheduled,2026,10,October,13,Tuesday,2026,October,Wednesday,-2.0
+DEL00670,ORD0670,CUST0670,Gati,Jaipur,Standard,2026-09-06,2026-09-08,2026-09-12,,,Cancelled,244.46,,Waiting For Dispatch,2026,9,September,6,Sunday,2026,September,Tuesday,
+DEL00671,ORD0671,CUST0671,Fedex,Delhi,Standard,2026-06-15,2026-06-18,2026-06-24,2026-06-20,2.0,Delivered,157.89,4.0,Delivery Rescheduled,2026,6,June,15,Monday,2026,June,Thursday,-4.0
+DEL00672,ORD0672,CUST0672,Fedex,Lucknow,Express,2026-01-30,2026-02-01,2026-02-06,2026-02-07,6.0,Delivered,127.59,1.0,Address Verified,2026,1,January,30,Friday,2026,February,Sunday,1.0
+DEL00673,ORD0673,CUST0673,Delhivery,Jaipur,Express,2026-09-04,2026-09-06,2026-09-09,2026-09-11,5.0,Delivered,348.18,2.0,Package Delayed,2026,9,September,4,Friday,2026,September,Sunday,2.0
+DEL00674,ORD0674,CUST0674,Amazon Logistics,Bengaluru,Standard,2026-04-16,2026-04-17,2026-04-23,2026-04-22,5.0,Delivered,40.18,2.0,Customer Satisfied,2026,4,April,16,Thursday,2026,April,Friday,-1.0
+DEL00675,ORD0675,CUST0675,Xpressbees,Bengaluru,Express,2026-02-20,2026-02-22,2026-02-26,2026-03-02,8.0,Delivered,410.71,5.0,Delivery Rescheduled,2026,2,February,20,Friday,2026,February,Sunday,4.0
+DEL00676,ORD0676,CUST0676,Amazon Logistics,Jaipur,Standard,2026-03-22,2026-03-24,2026-03-28,,,In Transit,76.45,,Customer Satisfied,2026,3,March,22,Sunday,2026,March,Tuesday,
+DEL00677,ORD0677,CUST0677,Gati,Pune,Express,2026-05-13,2026-05-14,2026-05-19,2026-05-22,8.0,Delivered,128.09,3.0,Ontime Delivery,2026,5,May,13,Wednesday,2026,May,Thursday,3.0
+DEL00678,ORD0678,CUST0678,Dtdc,Hyderabad,Standard,2026-10-12,2026-10-14,2026-10-19,2026-10-22,8.0,Delivered,217.67,1.0,Customer Unavailable,2026,10,October,12,Monday,2026,October,Wednesday,3.0
+DEL00679,ORD0679,CUST0679,Amazon Logistics,Kolkata,Same Day,2026-05-18,2026-05-19,2026-05-24,2026-05-27,8.0,Delivered,263.04,4.0,Customer Unavailable,2026,5,May,18,Monday,2026,May,Tuesday,3.0
+DEL00680,ORD0680,CUST0680,Gati,Chennai,Standard,2026-07-03,2026-07-04,2026-07-08,2026-07-08,4.0,Delivered,203.3,1.0,Address Verified,2026,7,July,3,Friday,2026,July,Saturday,0.0
+DEL00681,ORD0681,CUST0681,Fedex,Lucknow,Standard,2026-09-30,2026-10-01,2026-10-07,2026-10-03,2.0,Delivered,187.53,2.0,Ontime Delivery,2026,9,September,30,Wednesday,2026,October,Thursday,-4.0
+DEL00682,ORD0682,CUST0682,Gati,Kolkata,Standard,2026-03-10,2026-03-11,2026-03-15,2026-03-14,3.0,Delayed,483.4,,Customer Unavailable,2026,3,March,10,Tuesday,2026,March,Wednesday,-1.0
+DEL00683,ORD0683,CUST0683,Xpressbees,Ahmedabad,Standard,2026-02-03,2026-02-05,2026-02-08,2026-02-07,2.0,Delivered,335.13,3.0,Address Verified,2026,2,February,3,Tuesday,2026,February,Thursday,-1.0
+DEL00684,ORD0684,CUST0684,Delhivery,Ahmedabad,Standard,2026-09-19,2026-09-20,2026-09-24,2026-09-27,7.0,Delayed,50.78,,Delivery Rescheduled,2026,9,September,19,Saturday,2026,September,Sunday,3.0
+DEL00685,ORD0685,CUST0685,Delhivery,Bengaluru,Standard,2026-02-22,2026-02-23,2026-02-26,2026-02-24,1.0,Delivered,237.88,5.0,Ontime Delivery,2026,2,February,22,Sunday,2026,February,Monday,-2.0
+DEL00686,ORD0686,CUST0686,Delhivery,Ahmedabad,Express,2026-07-24,2026-07-26,2026-08-01,2026-08-03,8.0,Delayed,442.5,,Waiting For Dispatch,2026,7,July,24,Friday,2026,July,Sunday,2.0
+DEL00687,ORD0687,CUST0687,Delhivery,Pune,Standard,2026-05-06,2026-05-08,2026-05-13,2026-05-10,2.0,Delivered,178.67,2.0,Waiting For Dispatch,2026,5,May,6,Wednesday,2026,May,Friday,-3.0
+DEL00688,ORD0688,CUST0688,Fedex,Hyderabad,Standard,2026-08-23,2026-08-26,2026-08-31,,,In Transit,83.5,,Waiting For Dispatch,2026,8,August,23,Sunday,2026,August,Wednesday,
+DEL00689,ORD0689,CUST0689,Ecom Express,Ahmedabad,Standard,2026-02-12,2026-02-14,2026-02-18,2026-02-15,1.0,Delivered,388.86,4.0,Package Delayed,2026,2,February,12,Thursday,2026,February,Saturday,-3.0
+DEL00690,ORD0690,CUST0690,Amazon Logistics,Delhi,Standard,2026-08-28,2026-08-30,2026-09-04,,,Out For Delivery,318.77,,Waiting For Dispatch,2026,8,August,28,Friday,2026,August,Sunday,
+DEL00691,ORD0691,CUST0691,Xpressbees,Hyderabad,Standard,2026-04-21,2026-04-24,2026-04-30,2026-05-02,8.0,Delivered,302.34,5.0,Ontime Delivery,2026,4,April,21,Tuesday,2026,April,Friday,2.0
+DEL00692,ORD0692,CUST0692,Blue Dart,Pune,Standard,2026-09-06,2026-09-08,2026-09-13,2026-09-11,3.0,Delivered,64.65,2.0,Delivered Successfully,2026,9,September,6,Sunday,2026,September,Tuesday,-2.0
+DEL00693,ORD0693,CUST0693,Xpressbees,Kolkata,Standard,2026-05-31,2026-06-02,2026-06-06,2026-06-08,6.0,Delivered,104.63,4.0,Customer Unavailable,2026,5,May,31,Sunday,2026,June,Tuesday,2.0
+DEL00694,ORD0694,CUST0694,Ecom Express,Hyderabad,Standard,2026-07-02,2026-07-04,2026-07-10,2026-07-08,4.0,Delayed,326.37,,Waiting For Dispatch,2026,7,July,2,Thursday,2026,July,Saturday,-2.0
+DEL00695,ORD0695,CUST0695,Delhivery,Hyderabad,Standard,2026-04-05,2026-04-07,2026-04-10,2026-04-09,2.0,Delivered,135.6,2.0,Ontime Delivery,2026,4,April,5,Sunday,2026,April,Tuesday,-1.0
+DEL00696,ORD0696,CUST0696,Ecom Express,Kolkata,Express,2026-01-08,2026-01-11,2026-01-15,2026-01-12,1.0,Delayed,271.87,,Delivery Attempted,2026,1,January,8,Thursday,2026,January,Sunday,-3.0
+DEL00697,ORD0697,CUST0697,Dtdc,Pune,Standard,2026-07-03,2026-07-05,2026-07-08,2026-07-07,2.0,Delivered,290.65,5.0,Delivery Rescheduled,2026,7,July,3,Friday,2026,July,Sunday,-1.0
+DEL00698,ORD0698,CUST0698,Dtdc,Ahmedabad,Standard,2026-10-08,2026-10-10,2026-10-16,2026-10-16,6.0,Delivered,170.41,4.0,Package Delayed,2026,10,October,8,Thursday,2026,October,Saturday,0.0
+DEL00699,ORD0699,CUST0699,Amazon Logistics,Bengaluru,Same Day,2026-07-14,2026-07-17,2026-07-21,2026-07-21,4.0,Delivered,476.28,2.0,Customer Satisfied,2026,7,July,14,Tuesday,2026,July,Friday,0.0
+DEL00700,ORD0700,CUST0700,Fedex,Lucknow,Standard,2026-07-14,2026-07-15,2026-07-19,,,Rescheduled,427.53,,Address Verified,2026,7,July,14,Tuesday,2026,July,Wednesday,
+DEL00701,ORD0701,CUST0701,Xpressbees,Kolkata,Express,2026-06-04,2026-06-07,2026-06-13,,,In Transit,372.29,,Delivery Attempted,2026,6,June,4,Thursday,2026,June,Sunday,
+DEL00702,ORD0702,CUST0702,Xpressbees,Kolkata,Standard,2026-04-03,2026-04-04,2026-04-09,,,Out For Delivery,75.88,,Delivery Attempted,2026,4,April,3,Friday,2026,April,Saturday,
+DEL00703,ORD0703,CUST0703,Blue Dart,Kolkata,Express,2026-06-09,2026-06-12,2026-06-16,2026-06-16,4.0,Delivered,88.82,2.0,Package Delayed,2026,6,June,9,Tuesday,2026,June,Friday,0.0
+DEL00704,ORD0704,CUST0704,Fedex,Kolkata,Express,2026-03-02,2026-03-05,2026-03-09,2026-03-13,8.0,Delivered,266.68,5.0,Address Verified,2026,3,March,2,Monday,2026,March,Thursday,4.0
+DEL00705,ORD0705,CUST0705,Blue Dart,Lucknow,Standard,2026-05-02,2026-05-04,2026-05-07,,,In Transit,113.93,,Package Delayed,2026,5,May,2,Saturday,2026,May,Monday,
+DEL00706,ORD0706,CUST0706,Dtdc,Lucknow,Same Day,2026-02-20,2026-02-21,2026-02-26,2026-02-27,6.0,Delivered,490.0,4.0,Waiting For Dispatch,2026,2,February,20,Friday,2026,February,Saturday,1.0
+DEL00707,ORD0707,CUST0707,Delhivery,Ahmedabad,Standard,2026-10-04,2026-10-06,2026-10-09,,,Cancelled,112.92,,Customer Satisfied,2026,10,October,4,Sunday,2026,October,Tuesday,
+DEL00708,ORD0708,CUST0708,Ecom Express,Jaipur,Standard,2026-01-05,2026-01-06,2026-01-09,,,Failed Attempt,264.24,,Address Verified,2026,1,January,5,Monday,2026,January,Tuesday,
+DEL00709,ORD0709,CUST0709,Blue Dart,Jaipur,Express,2026-04-02,2026-04-05,2026-04-10,,,Returned,207.5,,Ontime Delivery,2026,4,April,2,Thursday,2026,April,Sunday,
+DEL00710,ORD0710,CUST0710,Gati,Mumbai,Express,2026-06-19,2026-06-22,2026-06-27,,,In Transit,334.12,,Customer Unavailable,2026,6,June,19,Friday,2026,June,Monday,
+DEL00711,ORD0711,CUST0711,Blue Dart,Kolkata,Standard,2026-01-22,2026-01-23,2026-01-29,2026-01-25,2.0,Delivered,99.36,2.0,Package Delayed,2026,1,January,22,Thursday,2026,January,Friday,-4.0
+DEL00712,ORD0712,CUST0712,Delhivery,Kolkata,Standard,2026-01-01,2026-01-03,2026-01-08,2026-01-11,8.0,Delivered,237.95,3.0,Customer Satisfied,2026,1,January,1,Thursday,2026,January,Saturday,3.0
+DEL00713,ORD0713,CUST0713,Delhivery,Hyderabad,Standard,2026-05-13,2026-05-15,2026-05-19,,,Rescheduled,166.36,,Delivery Rescheduled,2026,5,May,13,Wednesday,2026,May,Friday,
+DEL00714,ORD0714,CUST0714,Xpressbees,Jaipur,Standard,2026-08-21,2026-08-23,2026-08-28,2026-08-30,7.0,Delivered,448.37,5.0,Delivered Successfully,2026,8,August,21,Friday,2026,August,Sunday,2.0
+DEL00715,ORD0715,CUST0715,Ecom Express,Ahmedabad,Express,2026-01-12,2026-01-14,2026-01-20,,,In Transit,58.67,,Delivery Rescheduled,2026,1,January,12,Monday,2026,January,Wednesday,
+DEL00716,ORD0716,CUST0716,Delhivery,Bengaluru,Standard,2026-02-15,2026-02-18,2026-02-24,,,In Transit,460.31,,Delivered Successfully,2026,2,February,15,Sunday,2026,February,Wednesday,
+DEL00717,ORD0717,CUST0717,Fedex,Mumbai,Standard,2026-02-03,2026-02-06,2026-02-12,2026-02-10,4.0,Delivered,423.18,1.0,Package Returned,2026,2,February,3,Tuesday,2026,February,Friday,-2.0
+DEL00718,ORD0718,CUST0718,Blue Dart,Mumbai,Standard,2026-03-19,2026-03-22,2026-03-27,,,Pending,176.88,,Ontime Delivery,2026,3,March,19,Thursday,2026,March,Sunday,
+DEL00719,ORD0719,CUST0719,Blue Dart,Ahmedabad,Standard,2026-08-06,2026-08-09,2026-08-14,2026-08-16,7.0,Delivered,403.07,2.0,Package Returned,2026,8,August,6,Thursday,2026,August,Sunday,2.0
+DEL00720,ORD0720,CUST0720,Dtdc,Bengaluru,Standard,2026-10-28,2026-10-31,2026-11-03,2026-11-02,2.0,Delivered,54.36,4.0,Package Delayed,2026,10,October,28,Wednesday,2026,October,Saturday,-1.0
+DEL00721,ORD0721,CUST0721,Delhivery,Hyderabad,Express,2026-03-14,2026-03-16,2026-03-19,2026-03-21,5.0,Delivered,484.76,1.0,Package Delayed,2026,3,March,14,Saturday,2026,March,Monday,2.0
+DEL00722,ORD0722,CUST0722,Gati,Lucknow,Same Day,2026-10-09,2026-10-11,2026-10-15,2026-10-16,5.0,Delivered,282.23,4.0,Delivered Successfully,2026,10,October,9,Friday,2026,October,Sunday,1.0
+DEL00723,ORD0723,CUST0723,Xpressbees,Chennai,Express,2026-09-06,2026-09-08,2026-09-11,2026-09-14,6.0,Delivered,179.51,4.0,Address Verified,2026,9,September,6,Sunday,2026,September,Tuesday,3.0
+DEL00724,ORD0724,CUST0724,Ecom Express,Jaipur,Standard,2026-02-16,2026-02-18,2026-02-22,2026-02-23,5.0,Delivered,206.79,2.0,Customer Satisfied,2026,2,February,16,Monday,2026,February,Wednesday,1.0
+DEL00725,ORD0725,CUST0725,Gati,Kolkata,Same Day,2026-05-01,2026-05-04,2026-05-10,,,Cancelled,70.55,,Waiting For Dispatch,2026,5,May,1,Friday,2026,May,Monday,
+DEL00726,ORD0726,CUST0726,Xpressbees,Ahmedabad,Express,2026-08-02,2026-08-05,2026-08-08,,,Out For Delivery,495.1,,Delivery Attempted,2026,8,August,2,Sunday,2026,August,Wednesday,
+DEL00727,ORD0727,CUST0727,Blue Dart,Jaipur,Express,2026-08-27,2026-08-30,2026-09-04,2026-09-05,6.0,Delivered,58.07,1.0,Package Delayed,2026,8,August,27,Thursday,2026,August,Sunday,1.0
+DEL00728,ORD0728,CUST0728,Gati,Kolkata,Standard,2026-02-25,2026-02-26,2026-03-01,2026-03-06,8.0,Delivered,341.26,4.0,Package Returned,2026,2,February,25,Wednesday,2026,February,Thursday,5.0
+DEL00729,ORD0729,CUST0729,Xpressbees,Chennai,Standard,2026-04-17,2026-04-19,2026-04-23,,,Out For Delivery,243.66,,Package Returned,2026,4,April,17,Friday,2026,April,Sunday,
+DEL00730,ORD0730,CUST0730,Blue Dart,Chennai,Standard,2026-02-17,2026-02-19,2026-02-22,2026-02-26,7.0,Delivered,476.5,2.0,Delivery Rescheduled,2026,2,February,17,Tuesday,2026,February,Thursday,4.0
+DEL00731,ORD0731,CUST0731,Blue Dart,Lucknow,Standard,2026-03-02,2026-03-05,2026-03-11,2026-03-12,7.0,Delivered,153.16,2.0,Ontime Delivery,2026,3,March,2,Monday,2026,March,Thursday,1.0
+DEL00732,ORD0732,CUST0732,Blue Dart,Pune,Standard,2026-01-26,2026-01-28,2026-02-02,2026-02-01,4.0,Delivered,284.76,1.0,Delivered Successfully,2026,1,January,26,Monday,2026,January,Wednesday,-1.0
+DEL00733,ORD0733,CUST0733,Blue Dart,Chennai,Standard,2026-10-19,2026-10-21,2026-10-25,2026-10-29,8.0,Delivered,261.88,3.0,Delivery Attempted,2026,10,October,19,Monday,2026,October,Wednesday,4.0
+DEL00734,ORD0734,CUST0734,Fedex,Jaipur,Standard,2026-09-14,2026-09-17,2026-09-22,2026-09-20,3.0,Delivered,363.32,2.0,Delivered Successfully,2026,9,September,14,Monday,2026,September,Thursday,-2.0
+DEL00735,ORD0735,CUST0735,Blue Dart,Delhi,Express,2026-01-08,2026-01-09,2026-01-14,,,Rescheduled,71.28,,Package Delayed,2026,1,January,8,Thursday,2026,January,Friday,
+DEL00736,ORD0736,CUST0736,Dtdc,Delhi,Standard,2026-04-23,2026-04-24,2026-04-28,2026-04-30,6.0,Delivered,129.14,4.0,Customer Unavailable,2026,4,April,23,Thursday,2026,April,Friday,2.0
+DEL00737,ORD0737,CUST0737,Gati,Kolkata,Standard,2026-09-10,2026-09-11,2026-09-16,2026-09-17,6.0,Delivered,138.7,5.0,Delivery Attempted,2026,9,September,10,Thursday,2026,September,Friday,1.0
+DEL00738,ORD0738,CUST0738,Xpressbees,Kolkata,Same Day,2026-06-29,2026-07-02,2026-07-07,2026-07-05,3.0,Delivered,379.55,1.0,Delivery Rescheduled,2026,6,June,29,Monday,2026,July,Thursday,-2.0
+DEL00739,ORD0739,CUST0739,Dtdc,Pune,Same Day,2026-07-26,2026-07-28,2026-07-31,2026-07-29,1.0,Delivered,127.0,5.0,Package Returned,2026,7,July,26,Sunday,2026,July,Tuesday,-2.0
+DEL00740,ORD0740,CUST0740,Fedex,Delhi,Express,2026-10-30,2026-11-02,2026-11-07,,,In Transit,303.81,,Delivery Rescheduled,2026,10,October,30,Friday,2026,November,Monday,
+DEL00741,ORD0741,CUST0741,Amazon Logistics,Kolkata,Same Day,2026-05-07,2026-05-10,2026-05-15,2026-05-14,4.0,Delayed,139.01,,Package Delayed,2026,5,May,7,Thursday,2026,May,Sunday,-1.0
+DEL00742,ORD0742,CUST0742,Amazon Logistics,Chennai,Standard,2026-02-25,2026-02-27,2026-03-04,2026-03-04,5.0,Delayed,436.35,,Customer Unavailable,2026,2,February,25,Wednesday,2026,February,Friday,0.0
+DEL00743,ORD0743,CUST0743,Dtdc,Kolkata,Same Day,2026-08-02,2026-08-03,2026-08-08,2026-08-08,5.0,Delivered,473.41,5.0,Waiting For Dispatch,2026,8,August,2,Sunday,2026,August,Monday,0.0
+DEL00744,ORD0744,CUST0744,Delhivery,Mumbai,Standard,2026-01-14,2026-01-15,2026-01-19,,,Out For Delivery,278.51,,Delivery Attempted,2026,1,January,14,Wednesday,2026,January,Thursday,
+DEL00745,ORD0745,CUST0745,Delhivery,Pune,Standard,2026-01-28,2026-01-31,2026-02-06,2026-02-02,2.0,Delayed,202.06,,Delivered Successfully,2026,1,January,28,Wednesday,2026,January,Saturday,-4.0
+DEL00746,ORD0746,CUST0746,Delhivery,Ahmedabad,Standard,2026-03-19,2026-03-20,2026-03-23,2026-03-25,5.0,Delayed,147.67,,Delivery Attempted,2026,3,March,19,Thursday,2026,March,Friday,2.0
+DEL00747,ORD0747,CUST0747,Ecom Express,Bengaluru,Standard,2026-08-04,2026-08-07,2026-08-12,2026-08-12,5.0,Delivered,62.9,3.0,Package Returned,2026,8,August,4,Tuesday,2026,August,Friday,0.0
+DEL00748,ORD0748,CUST0748,Delhivery,Hyderabad,Standard,2026-06-03,2026-06-06,2026-06-11,2026-06-13,7.0,Delivered,163.51,2.0,Delivered Successfully,2026,6,June,3,Wednesday,2026,June,Saturday,2.0
+DEL00749,ORD0749,CUST0749,Xpressbees,Bengaluru,Express,2026-01-14,2026-01-16,2026-01-20,2026-01-20,4.0,Delivered,340.95,5.0,Waiting For Dispatch,2026,1,January,14,Wednesday,2026,January,Friday,0.0
+DEL00750,ORD0750,CUST0750,Dtdc,Bengaluru,Express,2026-07-06,2026-07-08,2026-07-14,,,In Transit,285.46,,Waiting For Dispatch,2026,7,July,6,Monday,2026,July,Wednesday,
+DEL00751,ORD0751,CUST0751,Xpressbees,Lucknow,Express,2026-01-07,2026-01-09,2026-01-14,2026-01-11,2.0,Delivered,474.26,5.0,Ontime Delivery,2026,1,January,7,Wednesday,2026,January,Friday,-3.0
+DEL00752,ORD0752,CUST0752,Gati,Ahmedabad,Standard,2026-01-03,2026-01-06,2026-01-10,2026-01-13,7.0,Delivered,222.29,4.0,Delivered Successfully,2026,1,January,3,Saturday,2026,January,Tuesday,3.0
+DEL00753,ORD0753,CUST0753,Delhivery,Kolkata,Express,2026-04-21,2026-04-23,2026-04-26,,,Returned,359.18,,Customer Satisfied,2026,4,April,21,Tuesday,2026,April,Thursday,
+DEL00754,ORD0754,CUST0754,Fedex,Lucknow,Express,2026-08-26,2026-08-27,2026-08-30,,,Returned,265.09,,Customer Unavailable,2026,8,August,26,Wednesday,2026,August,Thursday,
+DEL00755,ORD0755,CUST0755,Ecom Express,Bengaluru,Standard,2026-08-27,2026-08-28,2026-09-02,,,Out For Delivery,275.79,,Customer Satisfied,2026,8,August,27,Thursday,2026,August,Friday,
+DEL00756,ORD0756,CUST0756,Gati,Mumbai,Express,2026-10-01,2026-10-04,2026-10-09,2026-10-12,8.0,Delivered,163.18,1.0,Waiting For Dispatch,2026,10,October,1,Thursday,2026,October,Sunday,3.0
+DEL00757,ORD0757,CUST0757,Fedex,Hyderabad,Standard,2026-10-21,2026-10-24,2026-10-30,,,In Transit,249.28,,Delivered Successfully,2026,10,October,21,Wednesday,2026,October,Saturday,
+DEL00758,ORD0758,CUST0758,Ecom Express,Bengaluru,Standard,2026-08-15,2026-08-17,2026-08-23,2026-08-22,5.0,Delivered,256.56,2.0,Ontime Delivery,2026,8,August,15,Saturday,2026,August,Monday,-1.0
+DEL00759,ORD0759,CUST0759,Amazon Logistics,Delhi,Same Day,2026-01-15,2026-01-18,2026-01-23,2026-01-24,6.0,Delivered,365.06,2.0,Delivery Attempted,2026,1,January,15,Thursday,2026,January,Sunday,1.0
+DEL00760,ORD0760,CUST0760,Gati,Ahmedabad,Standard,2026-07-11,2026-07-14,2026-07-18,2026-07-17,3.0,Delivered,472.69,2.0,Delivery Attempted,2026,7,July,11,Saturday,2026,July,Tuesday,-1.0
+DEL00761,ORD0761,CUST0761,Amazon Logistics,Ahmedabad,Standard,2026-04-29,2026-04-30,2026-05-06,2026-05-05,5.0,Delivered,191.49,4.0,Delivery Attempted,2026,4,April,29,Wednesday,2026,April,Thursday,-1.0
+DEL00762,ORD0762,CUST0762,Dtdc,Ahmedabad,Same Day,2026-01-28,2026-01-29,2026-02-03,2026-02-03,5.0,Delivered,59.41,1.0,Ontime Delivery,2026,1,January,28,Wednesday,2026,January,Thursday,0.0
+DEL00763,ORD0763,CUST0763,Xpressbees,Pune,Express,2026-07-21,2026-07-23,2026-07-29,,,Cancelled,268.3,,Package Delayed,2026,7,July,21,Tuesday,2026,July,Thursday,
+DEL00764,ORD0764,CUST0764,Blue Dart,Pune,Standard,2026-02-08,2026-02-11,2026-02-16,2026-02-19,8.0,Delivered,290.45,1.0,Delivered Successfully,2026,2,February,8,Sunday,2026,February,Wednesday,3.0
+DEL00765,ORD0765,CUST0765,Xpressbees,Chennai,Standard,2026-09-30,2026-10-03,2026-10-06,,,In Transit,117.48,,Customer Satisfied,2026,9,September,30,Wednesday,2026,October,Saturday,
+DEL00766,ORD0766,CUST0766,Delhivery,Jaipur,Standard,2026-08-19,2026-08-20,2026-08-25,2026-08-27,7.0,Delivered,389.81,2.0,Customer Unavailable,2026,8,August,19,Wednesday,2026,August,Thursday,2.0
+DEL00767,ORD0767,CUST0767,Amazon Logistics,Hyderabad,Express,2026-03-27,2026-03-30,2026-04-02,2026-04-05,6.0,Delivered,493.07,3.0,Waiting For Dispatch,2026,3,March,27,Friday,2026,March,Monday,3.0
+DEL00768,ORD0768,CUST0768,Fedex,Lucknow,Standard,2026-05-06,2026-05-07,2026-05-13,2026-05-10,3.0,Delivered,475.06,2.0,Customer Unavailable,2026,5,May,6,Wednesday,2026,May,Thursday,-3.0
+DEL00769,ORD0769,CUST0769,Blue Dart,Kolkata,Standard,2026-10-27,2026-10-29,2026-11-03,2026-11-05,7.0,Delivered,130.67,5.0,Waiting For Dispatch,2026,10,October,27,Tuesday,2026,October,Thursday,2.0
+DEL00770,ORD0770,CUST0770,Ecom Express,Bengaluru,Same Day,2026-01-25,2026-01-26,2026-02-01,2026-01-31,5.0,Delivered,442.67,3.0,Delivered Successfully,2026,1,January,25,Sunday,2026,January,Monday,-1.0
+DEL00771,ORD0771,CUST0771,Amazon Logistics,Jaipur,Standard,2026-05-25,2026-05-28,2026-05-31,2026-06-03,6.0,Delivered,364.07,2.0,Delivered Successfully,2026,5,May,25,Monday,2026,May,Thursday,3.0
+DEL00772,ORD0772,CUST0772,Dtdc,Kolkata,Standard,2026-01-13,2026-01-15,2026-01-20,2026-01-22,7.0,Delivered,248.77,3.0,Delivery Rescheduled,2026,1,January,13,Tuesday,2026,January,Thursday,2.0
+DEL00773,ORD0773,CUST0773,Dtdc,Lucknow,Standard,2026-07-31,2026-08-01,2026-08-07,2026-08-05,4.0,Delivered,288.68,1.0,Customer Satisfied,2026,7,July,31,Friday,2026,August,Saturday,-2.0
+DEL00774,ORD0774,CUST0774,Amazon Logistics,Jaipur,Express,2026-01-25,2026-01-26,2026-01-29,2026-02-02,7.0,Delivered,430.82,4.0,Package Returned,2026,1,January,25,Sunday,2026,January,Monday,4.0
+DEL00775,ORD0775,CUST0775,Amazon Logistics,Kolkata,Standard,2026-03-09,2026-03-11,2026-03-17,,,Out For Delivery,260.86,,Waiting For Dispatch,2026,3,March,9,Monday,2026,March,Wednesday,
+DEL00776,ORD0776,CUST0776,Amazon Logistics,Mumbai,Standard,2026-03-08,2026-03-10,2026-03-14,2026-03-18,8.0,Delivered,211.68,5.0,Address Verified,2026,3,March,8,Sunday,2026,March,Tuesday,4.0
+DEL00777,ORD0777,CUST0777,Ecom Express,Pune,Express,2026-08-21,2026-08-22,2026-08-25,,,In Transit,266.89,,Package Returned,2026,8,August,21,Friday,2026,August,Saturday,
+DEL00778,ORD0778,CUST0778,Delhivery,Lucknow,Standard,2026-04-19,2026-04-22,2026-04-25,,,In Transit,306.4,,Delivery Attempted,2026,4,April,19,Sunday,2026,April,Wednesday,
+DEL00779,ORD0779,CUST0779,Ecom Express,Hyderabad,Standard,2026-05-26,2026-05-27,2026-05-30,,,Out For Delivery,126.98,,Customer Unavailable,2026,5,May,26,Tuesday,2026,May,Wednesday,
+DEL00780,ORD0780,CUST0780,Gati,Delhi,Standard,2026-04-21,2026-04-23,2026-04-28,2026-04-25,2.0,Delayed,454.42,,Delivered Successfully,2026,4,April,21,Tuesday,2026,April,Thursday,-3.0
+DEL00781,ORD0781,CUST0781,Fedex,Mumbai,Standard,2026-08-16,2026-08-17,2026-08-22,2026-08-19,2.0,Delivered,350.13,2.0,Address Verified,2026,8,August,16,Sunday,2026,August,Monday,-3.0
+DEL00782,ORD0782,CUST0782,Amazon Logistics,Pune,Standard,2026-04-21,2026-04-23,2026-04-28,,,In Transit,331.3,,Waiting For Dispatch,2026,4,April,21,Tuesday,2026,April,Thursday,
+DEL00783,ORD0783,CUST0783,Fedex,Ahmedabad,Standard,2026-02-03,2026-02-05,2026-02-09,,,Returned,85.77,,Package Delayed,2026,2,February,3,Tuesday,2026,February,Thursday,
+DEL00784,ORD0784,CUST0784,Delhivery,Pune,Standard,2026-04-21,2026-04-24,2026-04-28,2026-04-25,1.0,Delivered,317.92,5.0,Waiting For Dispatch,2026,4,April,21,Tuesday,2026,April,Friday,-3.0
+DEL00785,ORD0785,CUST0785,Blue Dart,Jaipur,Standard,2026-09-21,2026-09-23,2026-09-26,2026-09-27,4.0,Delivered,95.64,3.0,Customer Unavailable,2026,9,September,21,Monday,2026,September,Wednesday,1.0
+DEL00786,ORD0786,CUST0786,Ecom Express,Chennai,Express,2026-08-24,2026-08-26,2026-08-30,2026-08-31,5.0,Delivered,76.2,2.0,Waiting For Dispatch,2026,8,August,24,Monday,2026,August,Wednesday,1.0
+DEL00787,ORD0787,CUST0787,Delhivery,Mumbai,Same Day,2026-03-24,2026-03-27,2026-04-02,2026-03-30,3.0,Delayed,282.56,,Waiting For Dispatch,2026,3,March,24,Tuesday,2026,March,Friday,-3.0
+DEL00788,ORD0788,CUST0788,Fedex,Ahmedabad,Express,2026-02-11,2026-02-13,2026-02-16,2026-02-14,1.0,Delayed,225.28,,Ontime Delivery,2026,2,February,11,Wednesday,2026,February,Friday,-2.0
+DEL00789,ORD0789,CUST0789,Blue Dart,Jaipur,Same Day,2026-04-11,2026-04-14,2026-04-17,2026-04-18,4.0,Delivered,310.85,2.0,Customer Satisfied,2026,4,April,11,Saturday,2026,April,Tuesday,1.0
+DEL00790,ORD0790,CUST0790,Ecom Express,Lucknow,Standard,2026-01-06,2026-01-09,2026-01-15,2026-01-17,8.0,Delivered,81.04,4.0,Package Returned,2026,1,January,6,Tuesday,2026,January,Friday,2.0
+DEL00791,ORD0791,CUST0791,Dtdc,Hyderabad,Same Day,2026-06-29,2026-07-01,2026-07-04,2026-07-04,3.0,Delivered,238.25,2.0,Package Delayed,2026,6,June,29,Monday,2026,July,Wednesday,0.0
+DEL00792,ORD0792,CUST0792,Ecom Express,Pune,Standard,2026-10-09,2026-10-11,2026-10-15,2026-10-19,8.0,Delivered,120.4,3.0,Delivered Successfully,2026,10,October,9,Friday,2026,October,Sunday,4.0
+DEL00793,ORD0793,CUST0793,Xpressbees,Lucknow,Same Day,2026-08-14,2026-08-15,2026-08-20,,,Pending,494.07,,Waiting For Dispatch,2026,8,August,14,Friday,2026,August,Saturday,
+DEL00794,ORD0794,CUST0794,Ecom Express,Ahmedabad,Same Day,2026-08-17,2026-08-20,2026-08-26,2026-08-22,2.0,Delivered,298.13,4.0,Package Delayed,2026,8,August,17,Monday,2026,August,Thursday,-4.0
+DEL00795,ORD0795,CUST0795,Xpressbees,Jaipur,Express,2026-10-16,2026-10-17,2026-10-21,2026-10-19,2.0,Delivered,356.22,2.0,Delivery Rescheduled,2026,10,October,16,Friday,2026,October,Saturday,-2.0
+DEL00796,ORD0796,CUST0796,Blue Dart,Chennai,Same Day,2026-05-30,2026-06-01,2026-06-07,2026-06-04,3.0,Delivered,189.69,5.0,Waiting For Dispatch,2026,5,May,30,Saturday,2026,June,Monday,-3.0
+DEL00797,ORD0797,CUST0797,Ecom Express,Pune,Express,2026-10-04,2026-10-05,2026-10-11,,,In Transit,83.58,,Ontime Delivery,2026,10,October,4,Sunday,2026,October,Monday,
+DEL00798,ORD0798,CUST0798,Blue Dart,Hyderabad,Standard,2026-07-17,2026-07-20,2026-07-23,2026-07-22,2.0,Delivered,488.9,4.0,Ontime Delivery,2026,7,July,17,Friday,2026,July,Monday,-1.0
+DEL00799,ORD0799,CUST0799,Blue Dart,Chennai,Standard,2026-03-11,2026-03-12,2026-03-15,,,In Transit,171.68,,Address Verified,2026,3,March,11,Wednesday,2026,March,Thursday,
+DEL00800,ORD0800,CUST0800,Fedex,Kolkata,Express,2026-04-22,2026-04-25,2026-04-29,2026-05-03,8.0,Delivered,234.95,5.0,Delivery Attempted,2026,4,April,22,Wednesday,2026,April,Saturday,4.0
+DEL00801,ORD0801,CUST0801,Delhivery,Jaipur,Standard,2026-01-04,2026-01-06,2026-01-12,2026-01-12,6.0,Delivered,338.94,2.0,Customer Unavailable,2026,1,January,4,Sunday,2026,January,Tuesday,0.0
+DEL00802,ORD0802,CUST0802,Blue Dart,Lucknow,Express,2026-04-05,2026-04-07,2026-04-10,2026-04-14,7.0,Delivered,51.36,2.0,Package Returned,2026,4,April,5,Sunday,2026,April,Tuesday,4.0
+DEL00803,ORD0803,CUST0803,Blue Dart,Pune,Same Day,2026-06-01,2026-06-04,2026-06-07,2026-06-07,3.0,Delivered,412.72,4.0,Delivery Rescheduled,2026,6,June,1,Monday,2026,June,Thursday,0.0
+DEL00804,ORD0804,CUST0804,Fedex,Pune,Standard,2026-05-17,2026-05-19,2026-05-25,2026-05-22,3.0,Delivered,286.83,4.0,Customer Unavailable,2026,5,May,17,Sunday,2026,May,Tuesday,-3.0
+DEL00805,ORD0805,CUST0805,Fedex,Ahmedabad,Express,2026-09-04,2026-09-06,2026-09-10,,,Out For Delivery,167.98,,Customer Unavailable,2026,9,September,4,Friday,2026,September,Sunday,
+DEL00806,ORD0806,CUST0806,Ecom Express,Hyderabad,Same Day,2026-08-31,2026-09-02,2026-09-06,2026-09-03,1.0,Delayed,68.34,,Address Verified,2026,8,August,31,Monday,2026,September,Wednesday,-3.0
+DEL00807,ORD0807,CUST0807,Fedex,Delhi,Same Day,2026-01-31,2026-02-02,2026-02-08,,,Pending,114.75,,Ontime Delivery,2026,1,January,31,Saturday,2026,February,Monday,
+DEL00808,ORD0808,CUST0808,Ecom Express,Kolkata,Same Day,2026-02-09,2026-02-12,2026-02-16,2026-02-17,5.0,Delivered,451.72,5.0,Customer Satisfied,2026,2,February,9,Monday,2026,February,Thursday,1.0
+DEL00809,ORD0809,CUST0809,Dtdc,Chennai,Standard,2026-08-17,2026-08-18,2026-08-21,,,Rescheduled,355.57,,Package Delayed,2026,8,August,17,Monday,2026,August,Tuesday,
+DEL00810,ORD0810,CUST0810,Fedex,Mumbai,Same Day,2026-02-05,2026-02-06,2026-02-12,2026-02-10,4.0,Delivered,154.95,2.0,Delivered Successfully,2026,2,February,5,Thursday,2026,February,Friday,-2.0
+DEL00811,ORD0811,CUST0811,Delhivery,Mumbai,Express,2026-08-11,2026-08-13,2026-08-16,2026-08-17,4.0,Delivered,70.18,4.0,Customer Satisfied,2026,8,August,11,Tuesday,2026,August,Thursday,1.0
+DEL00812,ORD0812,CUST0812,Blue Dart,Pune,Standard,2026-01-06,2026-01-07,2026-01-12,2026-01-13,6.0,Delivered,357.68,5.0,Customer Satisfied,2026,1,January,6,Tuesday,2026,January,Wednesday,1.0
+DEL00813,ORD0813,CUST0813,Delhivery,Ahmedabad,Standard,2026-08-08,2026-08-09,2026-08-14,2026-08-11,2.0,Delivered,303.31,1.0,Delivery Attempted,2026,8,August,8,Saturday,2026,August,Sunday,-3.0
+DEL00814,ORD0814,CUST0814,Xpressbees,Bengaluru,Express,2026-03-16,2026-03-18,2026-03-22,,,In Transit,226.08,,Delivery Attempted,2026,3,March,16,Monday,2026,March,Wednesday,
+DEL00815,ORD0815,CUST0815,Amazon Logistics,Pune,Standard,2026-01-04,2026-01-06,2026-01-11,2026-01-08,2.0,Delivered,207.26,2.0,Customer Satisfied,2026,1,January,4,Sunday,2026,January,Tuesday,-3.0
+DEL00816,ORD0816,CUST0816,Fedex,Mumbai,Express,2026-05-14,2026-05-15,2026-05-18,2026-05-21,6.0,Delivered,139.73,2.0,Ontime Delivery,2026,5,May,14,Thursday,2026,May,Friday,3.0
+DEL00817,ORD0817,CUST0817,Blue Dart,Mumbai,Express,2026-04-28,2026-05-01,2026-05-06,2026-05-05,4.0,Delivered,348.02,4.0,Customer Unavailable,2026,4,April,28,Tuesday,2026,May,Friday,-1.0
+DEL00818,ORD0818,CUST0818,Delhivery,Kolkata,Standard,2026-04-04,2026-04-06,2026-04-09,2026-04-07,1.0,Delivered,486.51,3.0,Package Delayed,2026,4,April,4,Saturday,2026,April,Monday,-2.0
+DEL00819,ORD0819,CUST0819,Fedex,Lucknow,Express,2026-03-03,2026-03-06,2026-03-10,2026-03-12,6.0,Delivered,120.83,4.0,Customer Unavailable,2026,3,March,3,Tuesday,2026,March,Friday,2.0
+DEL00820,ORD0820,CUST0820,Fedex,Bengaluru,Express,2026-07-13,2026-07-14,2026-07-18,2026-07-20,6.0,Delivered,314.67,5.0,Customer Unavailable,2026,7,July,13,Monday,2026,July,Tuesday,2.0
+DEL00821,ORD0821,CUST0821,Amazon Logistics,Pune,Standard,2026-07-22,2026-07-24,2026-07-27,2026-07-25,1.0,Delayed,235.13,,Customer Unavailable,2026,7,July,22,Wednesday,2026,July,Friday,-2.0
+DEL00822,ORD0822,CUST0822,Dtdc,Kolkata,Standard,2026-01-26,2026-01-29,2026-02-03,2026-01-31,2.0,Delayed,245.48,,Package Delayed,2026,1,January,26,Monday,2026,January,Thursday,-3.0
+DEL00823,ORD0823,CUST0823,Dtdc,Ahmedabad,Standard,2026-06-22,2026-06-24,2026-06-28,2026-06-29,5.0,Delivered,156.91,3.0,Package Delayed,2026,6,June,22,Monday,2026,June,Wednesday,1.0
+DEL00824,ORD0824,CUST0824,Blue Dart,Kolkata,Standard,2026-10-27,2026-10-28,2026-11-03,2026-10-29,1.0,Delivered,419.56,4.0,Address Verified,2026,10,October,27,Tuesday,2026,October,Wednesday,-5.0
+DEL00825,ORD0825,CUST0825,Xpressbees,Pune,Same Day,2026-05-13,2026-05-16,2026-05-20,2026-05-20,4.0,Delivered,263.22,2.0,Package Returned,2026,5,May,13,Wednesday,2026,May,Saturday,0.0
+DEL00826,ORD0826,CUST0826,Dtdc,Jaipur,Standard,2026-04-28,2026-04-29,2026-05-04,2026-05-02,3.0,Delayed,289.97,,Customer Satisfied,2026,4,April,28,Tuesday,2026,April,Wednesday,-2.0
+DEL00827,ORD0827,CUST0827,Amazon Logistics,Delhi,Express,2026-10-02,2026-10-03,2026-10-09,2026-10-11,8.0,Delivered,180.19,5.0,Waiting For Dispatch,2026,10,October,2,Friday,2026,October,Saturday,2.0
+DEL00828,ORD0828,CUST0828,Dtdc,Pune,Standard,2026-07-31,2026-08-02,2026-08-07,2026-08-05,3.0,Delivered,123.63,5.0,Address Verified,2026,7,July,31,Friday,2026,August,Sunday,-2.0
+DEL00829,ORD0829,CUST0829,Xpressbees,Hyderabad,Standard,2026-08-13,2026-08-16,2026-08-19,2026-08-23,7.0,Delivered,79.52,5.0,Address Verified,2026,8,August,13,Thursday,2026,August,Sunday,4.0
+DEL00830,ORD0830,CUST0830,Delhivery,Mumbai,Express,2026-01-20,2026-01-21,2026-01-27,2026-01-28,7.0,Delivered,368.49,5.0,Delivered Successfully,2026,1,January,20,Tuesday,2026,January,Wednesday,1.0
+DEL00831,ORD0831,CUST0831,Dtdc,Bengaluru,Express,2026-04-23,2026-04-24,2026-04-29,2026-04-30,6.0,Delivered,130.27,5.0,Waiting For Dispatch,2026,4,April,23,Thursday,2026,April,Friday,1.0
+DEL00832,ORD0832,CUST0832,Amazon Logistics,Bengaluru,Standard,2026-05-20,2026-05-23,2026-05-29,,,Cancelled,357.43,,Delivery Attempted,2026,5,May,20,Wednesday,2026,May,Saturday,
+DEL00833,ORD0833,CUST0833,Ecom Express,Lucknow,Standard,2026-02-16,2026-02-17,2026-02-22,2026-02-20,3.0,Delivered,219.57,3.0,Delivered Successfully,2026,2,February,16,Monday,2026,February,Tuesday,-2.0
+DEL00834,ORD0834,CUST0834,Amazon Logistics,Delhi,Standard,2026-01-01,2026-01-02,2026-01-08,2026-01-07,5.0,Delivered,231.26,5.0,Delivery Attempted,2026,1,January,1,Thursday,2026,January,Friday,-1.0
+DEL00835,ORD0835,CUST0835,Gati,Hyderabad,Standard,2026-03-31,2026-04-03,2026-04-08,2026-04-05,2.0,Delayed,255.82,,Package Returned,2026,3,March,31,Tuesday,2026,April,Friday,-3.0
+DEL00836,ORD0836,CUST0836,Gati,Mumbai,Express,2026-05-22,2026-05-25,2026-05-28,2026-05-29,4.0,Delayed,209.15,,Delivery Rescheduled,2026,5,May,22,Friday,2026,May,Monday,1.0
+DEL00837,ORD0837,CUST0837,Dtdc,Bengaluru,Standard,2026-02-07,2026-02-10,2026-02-16,2026-02-17,7.0,Delivered,86.29,4.0,Delivery Attempted,2026,2,February,7,Saturday,2026,February,Tuesday,1.0
+DEL00838,ORD0838,CUST0838,Delhivery,Hyderabad,Standard,2026-10-20,2026-10-23,2026-10-29,2026-10-28,5.0,Delivered,182.43,5.0,Customer Unavailable,2026,10,October,20,Tuesday,2026,October,Friday,-1.0
+DEL00839,ORD0839,CUST0839,Fedex,Kolkata,Standard,2026-05-19,2026-05-21,2026-05-27,2026-05-25,4.0,Delivered,345.32,2.0,Delivery Attempted,2026,5,May,19,Tuesday,2026,May,Thursday,-2.0
+DEL00840,ORD0840,CUST0840,Delhivery,Lucknow,Same Day,2026-09-16,2026-09-19,2026-09-25,,,Out For Delivery,346.26,,Waiting For Dispatch,2026,9,September,16,Wednesday,2026,September,Saturday,
+DEL00841,ORD0841,CUST0841,Amazon Logistics,Pune,Same Day,2026-06-10,2026-06-12,2026-06-15,2026-06-14,2.0,Delivered,171.66,4.0,Package Delayed,2026,6,June,10,Wednesday,2026,June,Friday,-1.0
+DEL00842,ORD0842,CUST0842,Blue Dart,Pune,Standard,2026-06-27,2026-06-29,2026-07-05,,,Out For Delivery,251.65,,Waiting For Dispatch,2026,6,June,27,Saturday,2026,June,Monday,
+DEL00843,ORD0843,CUST0843,Ecom Express,Jaipur,Express,2026-01-10,2026-01-12,2026-01-16,,,In Transit,128.99,,Package Returned,2026,1,January,10,Saturday,2026,January,Monday,
+DEL00844,ORD0844,CUST0844,Delhivery,Mumbai,Standard,2026-09-18,2026-09-19,2026-09-22,2026-09-22,3.0,Delivered,136.77,5.0,Address Verified,2026,9,September,18,Friday,2026,September,Saturday,0.0
+DEL00845,ORD0845,CUST0845,Xpressbees,Hyderabad,Standard,2026-05-18,2026-05-20,2026-05-24,2026-05-22,2.0,Delivered,50.6,1.0,Customer Unavailable,2026,5,May,18,Monday,2026,May,Wednesday,-2.0
+DEL00846,ORD0846,CUST0846,Amazon Logistics,Chennai,Express,2026-06-21,2026-06-23,2026-06-29,2026-06-28,5.0,Delivered,452.5,4.0,Delivery Rescheduled,2026,6,June,21,Sunday,2026,June,Tuesday,-1.0
+DEL00847,ORD0847,CUST0847,Ecom Express,Bengaluru,Same Day,2026-01-13,2026-01-14,2026-01-19,2026-01-20,6.0,Delivered,136.93,1.0,Package Returned,2026,1,January,13,Tuesday,2026,January,Wednesday,1.0
+DEL00848,ORD0848,CUST0848,Gati,Ahmedabad,Same Day,2026-06-17,2026-06-18,2026-06-22,2026-06-23,5.0,Delivered,144.67,4.0,Address Verified,2026,6,June,17,Wednesday,2026,June,Thursday,1.0
+DEL00849,ORD0849,CUST0849,Amazon Logistics,Ahmedabad,Express,2026-05-10,2026-05-11,2026-05-17,,,In Transit,168.62,,Ontime Delivery,2026,5,May,10,Sunday,2026,May,Monday,
+DEL00850,ORD0850,CUST0850,Ecom Express,Pune,Standard,2026-03-25,2026-03-28,2026-04-01,,,Rescheduled,98.61,,Waiting For Dispatch,2026,3,March,25,Wednesday,2026,March,Saturday,
+DEL00851,ORD0851,CUST0851,Xpressbees,Chennai,Express,2026-04-11,2026-04-12,2026-04-18,2026-04-19,7.0,Delivered,334.06,4.0,Package Returned,2026,4,April,11,Saturday,2026,April,Sunday,1.0
+DEL00852,ORD0852,CUST0852,Dtdc,Ahmedabad,Standard,2026-09-30,2026-10-01,2026-10-07,,,In Transit,74.57,,Waiting For Dispatch,2026,9,September,30,Wednesday,2026,October,Thursday,
+DEL00853,ORD0853,CUST0853,Xpressbees,Delhi,Express,2026-09-22,2026-09-24,2026-09-30,2026-09-26,2.0,Delivered,101.73,5.0,Delivery Rescheduled,2026,9,September,22,Tuesday,2026,September,Thursday,-4.0
+DEL00854,ORD0854,CUST0854,Xpressbees,Delhi,Standard,2026-02-07,2026-02-08,2026-02-13,2026-02-14,6.0,Delivered,336.59,2.0,Address Verified,2026,2,February,7,Saturday,2026,February,Sunday,1.0
+DEL00855,ORD0855,CUST0855,Dtdc,Mumbai,Express,2026-04-04,2026-04-07,2026-04-11,2026-04-13,6.0,Delivered,196.24,2.0,Waiting For Dispatch,2026,4,April,4,Saturday,2026,April,Tuesday,2.0
+DEL00856,ORD0856,CUST0856,Dtdc,Chennai,Standard,2026-04-05,2026-04-06,2026-04-09,2026-04-10,4.0,Delivered,365.66,5.0,Package Delayed,2026,4,April,5,Sunday,2026,April,Monday,1.0
+DEL00857,ORD0857,CUST0857,Dtdc,Delhi,Standard,2026-03-10,2026-03-13,2026-03-16,,,Out For Delivery,296.42,,Delivery Attempted,2026,3,March,10,Tuesday,2026,March,Friday,
+DEL00858,ORD0858,CUST0858,Dtdc,Delhi,Same Day,2026-08-24,2026-08-25,2026-08-28,,,In Transit,157.77,,Delivered Successfully,2026,8,August,24,Monday,2026,August,Tuesday,
+DEL00859,ORD0859,CUST0859,Dtdc,Pune,Standard,2026-05-17,2026-05-18,2026-05-21,2026-05-23,5.0,Delivered,339.38,2.0,Delivery Rescheduled,2026,5,May,17,Sunday,2026,May,Monday,2.0
+DEL00860,ORD0860,CUST0860,Xpressbees,Ahmedabad,Standard,2026-03-17,2026-03-18,2026-03-24,2026-03-22,4.0,Delivered,93.49,3.0,Delivered Successfully,2026,3,March,17,Tuesday,2026,March,Wednesday,-2.0
+DEL00861,ORD0861,CUST0861,Blue Dart,Mumbai,Standard,2026-02-04,2026-02-05,2026-02-09,2026-02-06,1.0,Delivered,286.75,2.0,Customer Satisfied,2026,2,February,4,Wednesday,2026,February,Thursday,-3.0
+DEL00862,ORD0862,CUST0862,Blue Dart,Hyderabad,Standard,2026-01-01,2026-01-04,2026-01-08,2026-01-11,7.0,Delivered,241.09,4.0,Delivery Attempted,2026,1,January,1,Thursday,2026,January,Sunday,3.0
+DEL00863,ORD0863,CUST0863,Amazon Logistics,Kolkata,Standard,2026-10-23,2026-10-26,2026-10-31,,,Cancelled,163.22,,Delivery Rescheduled,2026,10,October,23,Friday,2026,October,Monday,
+DEL00864,ORD0864,CUST0864,Delhivery,Bengaluru,Standard,2026-03-01,2026-03-03,2026-03-07,2026-03-07,4.0,Delayed,317.84,,Package Returned,2026,3,March,1,Sunday,2026,March,Tuesday,0.0
+DEL00865,ORD0865,CUST0865,Blue Dart,Bengaluru,Same Day,2026-09-24,2026-09-27,2026-10-01,2026-10-02,5.0,Delivered,440.81,1.0,Package Delayed,2026,9,September,24,Thursday,2026,September,Sunday,1.0
+DEL00866,ORD0866,CUST0866,Gati,Lucknow,Standard,2026-08-17,2026-08-18,2026-08-22,2026-08-24,6.0,Delivered,499.5,5.0,Package Returned,2026,8,August,17,Monday,2026,August,Tuesday,2.0
+DEL00867,ORD0867,CUST0867,Blue Dart,Kolkata,Same Day,2026-09-27,2026-09-29,2026-10-04,2026-10-02,3.0,Delivered,319.57,3.0,Ontime Delivery,2026,9,September,27,Sunday,2026,September,Tuesday,-2.0
+DEL00868,ORD0868,CUST0868,Xpressbees,Kolkata,Express,2026-10-13,2026-10-15,2026-10-18,2026-10-23,8.0,Delivered,226.16,2.0,Customer Satisfied,2026,10,October,13,Tuesday,2026,October,Thursday,5.0
+DEL00869,ORD0869,CUST0869,Dtdc,Bengaluru,Standard,2026-10-18,2026-10-20,2026-10-24,2026-10-25,5.0,Delivered,143.6,3.0,Package Delayed,2026,10,October,18,Sunday,2026,October,Tuesday,1.0
+DEL00870,ORD0870,CUST0870,Amazon Logistics,Bengaluru,Express,2026-08-01,2026-08-02,2026-08-07,2026-08-10,8.0,Delivered,158.26,1.0,Waiting For Dispatch,2026,8,August,1,Saturday,2026,August,Sunday,3.0
+DEL00871,ORD0871,CUST0871,Dtdc,Hyderabad,Standard,2026-06-14,2026-06-17,2026-06-22,,,In Transit,260.55,,Waiting For Dispatch,2026,6,June,14,Sunday,2026,June,Wednesday,
+DEL00872,ORD0872,CUST0872,Fedex,Chennai,Express,2026-01-05,2026-01-06,2026-01-12,,,In Transit,208.95,,Customer Unavailable,2026,1,January,5,Monday,2026,January,Tuesday,
+DEL00873,ORD0873,CUST0873,Fedex,Chennai,Standard,2026-03-19,2026-03-21,2026-03-26,2026-03-25,4.0,Delivered,460.35,3.0,Waiting For Dispatch,2026,3,March,19,Thursday,2026,March,Saturday,-1.0
+DEL00874,ORD0874,CUST0874,Fedex,Hyderabad,Standard,2026-03-03,2026-03-04,2026-03-07,2026-03-08,4.0,Delivered,209.42,3.0,Address Verified,2026,3,March,3,Tuesday,2026,March,Wednesday,1.0
+DEL00875,ORD0875,CUST0875,Xpressbees,Ahmedabad,Same Day,2026-05-12,2026-05-13,2026-05-17,2026-05-21,8.0,Delivered,211.78,2.0,Customer Satisfied,2026,5,May,12,Tuesday,2026,May,Wednesday,4.0
+DEL00876,ORD0876,CUST0876,Gati,Kolkata,Same Day,2026-03-30,2026-04-02,2026-04-07,2026-04-08,6.0,Delivered,216.43,4.0,Address Verified,2026,3,March,30,Monday,2026,April,Thursday,1.0
+DEL00877,ORD0877,CUST0877,Blue Dart,Jaipur,Same Day,2026-08-25,2026-08-28,2026-08-31,2026-09-05,8.0,Delayed,424.85,,Delivery Attempted,2026,8,August,25,Tuesday,2026,August,Friday,5.0
+DEL00878,ORD0878,CUST0878,Xpressbees,Kolkata,Standard,2026-02-11,2026-02-13,2026-02-18,2026-02-15,2.0,Delivered,339.36,2.0,Customer Unavailable,2026,2,February,11,Wednesday,2026,February,Friday,-3.0
+DEL00879,ORD0879,CUST0879,Delhivery,Lucknow,Express,2026-03-30,2026-03-31,2026-04-05,2026-04-06,6.0,Delivered,322.52,4.0,Customer Unavailable,2026,3,March,30,Monday,2026,March,Tuesday,1.0
+DEL00880,ORD0880,CUST0880,Amazon Logistics,Bengaluru,Standard,2026-10-23,2026-10-24,2026-10-29,2026-10-26,2.0,Delivered,193.71,1.0,Waiting For Dispatch,2026,10,October,23,Friday,2026,October,Saturday,-3.0
+DEL00881,ORD0881,CUST0881,Dtdc,Kolkata,Standard,2026-10-22,2026-10-25,2026-10-30,,,Returned,416.24,,Package Delayed,2026,10,October,22,Thursday,2026,October,Sunday,
+DEL00882,ORD0882,CUST0882,Fedex,Bengaluru,Standard,2026-04-14,2026-04-15,2026-04-20,2026-04-22,7.0,Delivered,57.65,2.0,Delivery Attempted,2026,4,April,14,Tuesday,2026,April,Wednesday,2.0
+DEL00883,ORD0883,CUST0883,Ecom Express,Kolkata,Express,2026-01-14,2026-01-15,2026-01-18,2026-01-19,4.0,Delivered,440.57,4.0,Ontime Delivery,2026,1,January,14,Wednesday,2026,January,Thursday,1.0
+DEL00884,ORD0884,CUST0884,Delhivery,Lucknow,Standard,2026-10-15,2026-10-16,2026-10-20,2026-10-20,4.0,Delivered,275.86,5.0,Customer Satisfied,2026,10,October,15,Thursday,2026,October,Friday,0.0
+DEL00885,ORD0885,CUST0885,Fedex,Ahmedabad,Standard,2026-06-28,2026-07-01,2026-07-05,,,In Transit,223.2,,Customer Satisfied,2026,6,June,28,Sunday,2026,July,Wednesday,
+DEL00886,ORD0886,CUST0886,Gati,Jaipur,Same Day,2026-05-05,2026-05-07,2026-05-11,,,Failed Attempt,268.7,,Delivery Rescheduled,2026,5,May,5,Tuesday,2026,May,Thursday,
+DEL00887,ORD0887,CUST0887,Delhivery,Delhi,Standard,2026-01-23,2026-01-25,2026-01-29,2026-02-01,7.0,Delivered,347.01,5.0,Package Returned,2026,1,January,23,Friday,2026,January,Sunday,3.0
+DEL00888,ORD0888,CUST0888,Xpressbees,Hyderabad,Standard,2026-03-04,2026-03-05,2026-03-08,,,Returned,45.87,,Waiting For Dispatch,2026,3,March,4,Wednesday,2026,March,Thursday,
+DEL00889,ORD0889,CUST0889,Blue Dart,Hyderabad,Standard,2026-05-23,2026-05-25,2026-05-31,,,Out For Delivery,440.91,,Delivery Rescheduled,2026,5,May,23,Saturday,2026,May,Monday,
+DEL00890,ORD0890,CUST0890,Dtdc,Jaipur,Same Day,2026-06-02,2026-06-05,2026-06-11,,,Out For Delivery,245.5,,Ontime Delivery,2026,6,June,2,Tuesday,2026,June,Friday,
+DEL00891,ORD0891,CUST0891,Amazon Logistics,Kolkata,Standard,2026-05-25,2026-05-28,2026-05-31,2026-06-05,8.0,Delivered,197.76,3.0,Customer Unavailable,2026,5,May,25,Monday,2026,May,Thursday,5.0
+DEL00892,ORD0892,CUST0892,Gati,Delhi,Standard,2026-08-13,2026-08-15,2026-08-18,2026-08-20,5.0,Delivered,103.59,1.0,Delivered Successfully,2026,8,August,13,Thursday,2026,August,Saturday,2.0
+DEL00893,ORD0893,CUST0893,Gati,Lucknow,Express,2026-04-14,2026-04-16,2026-04-21,2026-04-20,4.0,Delivered,242.15,2.0,Ontime Delivery,2026,4,April,14,Tuesday,2026,April,Thursday,-1.0
+DEL00894,ORD0894,CUST0894,Ecom Express,Chennai,Express,2026-04-14,2026-04-15,2026-04-20,2026-04-21,6.0,Delayed,268.31,,Ontime Delivery,2026,4,April,14,Tuesday,2026,April,Wednesday,1.0
+DEL00895,ORD0895,CUST0895,Delhivery,Kolkata,Standard,2026-02-08,2026-02-10,2026-02-15,2026-02-12,2.0,Delivered,225.68,4.0,Package Delayed,2026,2,February,8,Sunday,2026,February,Tuesday,-3.0
+DEL00896,ORD0896,CUST0896,Ecom Express,Ahmedabad,Express,2026-07-17,2026-07-18,2026-07-22,,,In Transit,352.18,,Package Delayed,2026,7,July,17,Friday,2026,July,Saturday,
+DEL00897,ORD0897,CUST0897,Blue Dart,Bengaluru,Express,2026-05-14,2026-05-15,2026-05-20,2026-05-20,5.0,Delivered,233.61,1.0,Package Delayed,2026,5,May,14,Thursday,2026,May,Friday,0.0
+DEL00898,ORD0898,CUST0898,Fedex,Mumbai,Express,2026-03-08,2026-03-11,2026-03-17,,,In Transit,482.25,,Package Delayed,2026,3,March,8,Sunday,2026,March,Wednesday,
+DEL00899,ORD0899,CUST0899,Blue Dart,Kolkata,Standard,2026-06-28,2026-07-01,2026-07-05,2026-07-05,4.0,Delayed,315.67,,Package Returned,2026,6,June,28,Sunday,2026,July,Wednesday,0.0
+DEL00900,ORD0900,CUST0900,Fedex,Mumbai,Same Day,2026-02-11,2026-02-14,2026-02-19,2026-02-22,8.0,Delivered,411.44,4.0,Waiting For Dispatch,2026,2,February,11,Wednesday,2026,February,Saturday,3.0
+DEL00901,ORD0901,CUST0901,Ecom Express,Kolkata,Standard,2026-01-15,2026-01-18,2026-01-22,,,Cancelled,90.3,,Customer Satisfied,2026,1,January,15,Thursday,2026,January,Sunday,
+DEL00902,ORD0902,CUST0902,Dtdc,Jaipur,Standard,2026-04-21,2026-04-23,2026-04-29,2026-05-01,8.0,Delivered,222.75,4.0,Waiting For Dispatch,2026,4,April,21,Tuesday,2026,April,Thursday,2.0
+DEL00903,ORD0903,CUST0903,Blue Dart,Mumbai,Standard,2026-06-06,2026-06-09,2026-06-14,,,Cancelled,194.95,,Waiting For Dispatch,2026,6,June,6,Saturday,2026,June,Tuesday,
+DEL00904,ORD0904,CUST0904,Ecom Express,Kolkata,Standard,2026-10-16,2026-10-18,2026-10-24,2026-10-22,4.0,Delivered,301.96,5.0,Customer Satisfied,2026,10,October,16,Friday,2026,October,Sunday,-2.0
+DEL00905,ORD0905,CUST0905,Delhivery,Hyderabad,Standard,2026-08-19,2026-08-22,2026-08-28,2026-08-28,6.0,Delivered,436.11,2.0,Package Delayed,2026,8,August,19,Wednesday,2026,August,Saturday,0.0
+DEL00906,ORD0906,CUST0906,Ecom Express,Mumbai,Express,2026-06-06,2026-06-08,2026-06-14,,,Out For Delivery,76.04,,Waiting For Dispatch,2026,6,June,6,Saturday,2026,June,Monday,
+DEL00907,ORD0907,CUST0907,Ecom Express,Kolkata,Standard,2026-02-07,2026-02-08,2026-02-13,2026-02-09,1.0,Delivered,73.38,1.0,Package Returned,2026,2,February,7,Saturday,2026,February,Sunday,-4.0
+DEL00908,ORD0908,CUST0908,Xpressbees,Chennai,Standard,2026-04-07,2026-04-09,2026-04-12,,,Cancelled,431.15,,Package Delayed,2026,4,April,7,Tuesday,2026,April,Thursday,
+DEL00909,ORD0909,CUST0909,Blue Dart,Bengaluru,Standard,2026-10-16,2026-10-18,2026-10-23,2026-10-19,1.0,Delivered,137.91,1.0,Package Returned,2026,10,October,16,Friday,2026,October,Sunday,-4.0
+DEL00910,ORD0910,CUST0910,Amazon Logistics,Chennai,Standard,2026-09-11,2026-09-14,2026-09-20,2026-09-16,2.0,Delivered,347.63,3.0,Delivery Rescheduled,2026,9,September,11,Friday,2026,September,Monday,-4.0
+DEL00911,ORD0911,CUST0911,Dtdc,Delhi,Same Day,2026-07-15,2026-07-17,2026-07-22,2026-07-24,7.0,Delivered,289.72,3.0,Waiting For Dispatch,2026,7,July,15,Wednesday,2026,July,Friday,2.0
+DEL00912,ORD0912,CUST0912,Dtdc,Kolkata,Standard,2026-03-27,2026-03-28,2026-04-03,2026-04-01,4.0,Delivered,423.13,3.0,Address Verified,2026,3,March,27,Friday,2026,March,Saturday,-2.0
+DEL00913,ORD0913,CUST0913,Xpressbees,Pune,Standard,2026-01-10,2026-01-11,2026-01-14,2026-01-12,1.0,Delivered,97.54,2.0,Package Returned,2026,1,January,10,Saturday,2026,January,Sunday,-2.0
+DEL00914,ORD0914,CUST0914,Fedex,Ahmedabad,Standard,2026-01-05,2026-01-08,2026-01-12,2026-01-11,3.0,Delivered,99.7,2.0,Delivery Rescheduled,2026,1,January,5,Monday,2026,January,Thursday,-1.0
+DEL00915,ORD0915,CUST0915,Gati,Chennai,Standard,2026-05-03,2026-05-04,2026-05-07,2026-05-08,4.0,Delivered,296.14,1.0,Delivery Attempted,2026,5,May,3,Sunday,2026,May,Monday,1.0
+DEL00916,ORD0916,CUST0916,Fedex,Mumbai,Standard,2026-04-28,2026-04-30,2026-05-03,2026-05-03,3.0,Delivered,475.33,4.0,Delivery Attempted,2026,4,April,28,Tuesday,2026,April,Thursday,0.0
+DEL00917,ORD0917,CUST0917,Dtdc,Jaipur,Express,2026-10-21,2026-10-22,2026-10-26,,,Rescheduled,230.9,,Delivery Rescheduled,2026,10,October,21,Wednesday,2026,October,Thursday,
+DEL00918,ORD0918,CUST0918,Ecom Express,Ahmedabad,Same Day,2026-06-08,2026-06-11,2026-06-16,,,Rescheduled,190.39,,Customer Unavailable,2026,6,June,8,Monday,2026,June,Thursday,
+DEL00919,ORD0919,CUST0919,Xpressbees,Pune,Standard,2026-10-30,2026-11-01,2026-11-05,2026-11-02,1.0,Delivered,319.08,1.0,Customer Unavailable,2026,10,October,30,Friday,2026,November,Sunday,-3.0
+DEL00920,ORD0920,CUST0920,Delhivery,Lucknow,Express,2026-08-16,2026-08-19,2026-08-24,,,In Transit,468.01,,Package Delayed,2026,8,August,16,Sunday,2026,August,Wednesday,
+DEL00921,ORD0921,CUST0921,Blue Dart,Kolkata,Express,2026-08-04,2026-08-06,2026-08-11,2026-08-12,6.0,Delivered,424.99,2.0,Customer Unavailable,2026,8,August,4,Tuesday,2026,August,Thursday,1.0
+DEL00922,ORD0922,CUST0922,Blue Dart,Jaipur,Express,2026-07-03,2026-07-04,2026-07-10,,,In Transit,497.92,,Delivery Attempted,2026,7,July,3,Friday,2026,July,Saturday,
+DEL00923,ORD0923,CUST0923,Amazon Logistics,Kolkata,Standard,2026-01-15,2026-01-18,2026-01-24,2026-01-19,1.0,Delayed,50.38,,Customer Unavailable,2026,1,January,15,Thursday,2026,January,Sunday,-5.0
+DEL00924,ORD0924,CUST0924,Blue Dart,Delhi,Standard,2026-06-06,2026-06-09,2026-06-13,,,Failed Attempt,91.91,,Address Verified,2026,6,June,6,Saturday,2026,June,Tuesday,
+DEL00925,ORD0925,CUST0925,Ecom Express,Pune,Standard,2026-05-16,2026-05-18,2026-05-21,2026-05-24,6.0,Delivered,320.36,2.0,Delivery Attempted,2026,5,May,16,Saturday,2026,May,Monday,3.0
+DEL00926,ORD0926,CUST0926,Delhivery,Kolkata,Express,2026-09-18,2026-09-21,2026-09-25,2026-09-25,4.0,Delayed,417.47,,Package Returned,2026,9,September,18,Friday,2026,September,Monday,0.0
+DEL00927,ORD0927,CUST0927,Xpressbees,Mumbai,Express,2026-06-06,2026-06-08,2026-06-13,2026-06-12,4.0,Delivered,171.21,4.0,Ontime Delivery,2026,6,June,6,Saturday,2026,June,Monday,-1.0
+DEL00928,ORD0928,CUST0928,Xpressbees,Delhi,Standard,2026-02-16,2026-02-18,2026-02-24,,,Pending,150.04,,Customer Unavailable,2026,2,February,16,Monday,2026,February,Wednesday,
+DEL00929,ORD0929,CUST0929,Blue Dart,Hyderabad,Standard,2026-06-22,2026-06-24,2026-06-28,2026-07-01,7.0,Delivered,402.01,1.0,Customer Unavailable,2026,6,June,22,Monday,2026,June,Wednesday,3.0
+DEL00930,ORD0930,CUST0930,Delhivery,Lucknow,Same Day,2026-05-10,2026-05-12,2026-05-16,2026-05-15,3.0,Delivered,65.94,5.0,Waiting For Dispatch,2026,5,May,10,Sunday,2026,May,Tuesday,-1.0
+DEL00931,ORD0931,CUST0931,Delhivery,Pune,Express,2026-04-05,2026-04-06,2026-04-12,,,In Transit,209.92,,Customer Satisfied,2026,4,April,5,Sunday,2026,April,Monday,
+DEL00932,ORD0932,CUST0932,Delhivery,Bengaluru,Same Day,2026-04-25,2026-04-27,2026-05-03,,,In Transit,272.67,,Address Verified,2026,4,April,25,Saturday,2026,April,Monday,
+DEL00933,ORD0933,CUST0933,Dtdc,Jaipur,Express,2026-08-31,2026-09-03,2026-09-09,2026-09-10,7.0,Delivered,297.76,4.0,Delivery Attempted,2026,8,August,31,Monday,2026,September,Thursday,1.0
+DEL00934,ORD0934,CUST0934,Dtdc,Chennai,Standard,2026-10-19,2026-10-20,2026-10-25,,,Out For Delivery,375.16,,Delivery Attempted,2026,10,October,19,Monday,2026,October,Tuesday,
+DEL00935,ORD0935,CUST0935,Blue Dart,Kolkata,Express,2026-10-09,2026-10-12,2026-10-18,2026-10-16,4.0,Delivered,203.23,3.0,Delivered Successfully,2026,10,October,9,Friday,2026,October,Monday,-2.0
+DEL00936,ORD0936,CUST0936,Delhivery,Jaipur,Express,2026-10-26,2026-10-27,2026-10-30,2026-10-30,3.0,Delivered,321.83,1.0,Customer Satisfied,2026,10,October,26,Monday,2026,October,Tuesday,0.0
+DEL00937,ORD0937,CUST0937,Gati,Jaipur,Standard,2026-10-10,2026-10-12,2026-10-16,2026-10-19,7.0,Delivered,309.27,2.0,Customer Unavailable,2026,10,October,10,Saturday,2026,October,Monday,3.0
+DEL00938,ORD0938,CUST0938,Delhivery,Bengaluru,Standard,2026-03-10,2026-03-11,2026-03-17,2026-03-12,1.0,Delivered,291.9,1.0,Delivery Rescheduled,2026,3,March,10,Tuesday,2026,March,Wednesday,-5.0
+DEL00939,ORD0939,CUST0939,Xpressbees,Bengaluru,Express,2026-05-28,2026-05-29,2026-06-04,2026-05-31,2.0,Delivered,334.62,2.0,Waiting For Dispatch,2026,5,May,28,Thursday,2026,May,Friday,-4.0
+DEL00940,ORD0940,CUST0940,Xpressbees,Delhi,Standard,2026-01-11,2026-01-14,2026-01-19,2026-01-22,8.0,Delivered,159.35,4.0,Package Returned,2026,1,January,11,Sunday,2026,January,Wednesday,3.0
+DEL00941,ORD0941,CUST0941,Blue Dart,Pune,Express,2026-09-11,2026-09-14,2026-09-19,2026-09-19,5.0,Delivered,78.94,1.0,Waiting For Dispatch,2026,9,September,11,Friday,2026,September,Monday,0.0
+DEL00942,ORD0942,CUST0942,Gati,Mumbai,Express,2026-02-07,2026-02-09,2026-02-13,2026-02-10,1.0,Delivered,94.86,4.0,Customer Unavailable,2026,2,February,7,Saturday,2026,February,Monday,-3.0
+DEL00943,ORD0943,CUST0943,Delhivery,Lucknow,Same Day,2026-05-14,2026-05-15,2026-05-18,2026-05-19,4.0,Delivered,143.31,5.0,Delivered Successfully,2026,5,May,14,Thursday,2026,May,Friday,1.0
+DEL00944,ORD0944,CUST0944,Fedex,Bengaluru,Standard,2026-07-19,2026-07-20,2026-07-24,2026-07-25,5.0,Delayed,270.09,,Ontime Delivery,2026,7,July,19,Sunday,2026,July,Monday,1.0
+DEL00945,ORD0945,CUST0945,Gati,Bengaluru,Standard,2026-01-23,2026-01-24,2026-01-30,,,Returned,426.6,,Delivery Attempted,2026,1,January,23,Friday,2026,January,Saturday,
+DEL00946,ORD0946,CUST0946,Amazon Logistics,Chennai,Express,2026-10-30,2026-11-01,2026-11-04,2026-11-03,2.0,Delivered,362.59,2.0,Package Returned,2026,10,October,30,Friday,2026,November,Sunday,-1.0
+DEL00947,ORD0947,CUST0947,Blue Dart,Hyderabad,Standard,2026-10-29,2026-10-31,2026-11-03,2026-11-03,3.0,Delivered,402.96,5.0,Customer Satisfied,2026,10,October,29,Thursday,2026,October,Saturday,0.0
+DEL00948,ORD0948,CUST0948,Xpressbees,Bengaluru,Express,2026-08-06,2026-08-08,2026-08-11,2026-08-13,5.0,Delivered,201.45,4.0,Customer Unavailable,2026,8,August,6,Thursday,2026,August,Saturday,2.0
+DEL00949,ORD0949,CUST0949,Fedex,Hyderabad,Express,2026-05-21,2026-05-23,2026-05-26,2026-05-26,3.0,Delivered,226.14,4.0,Address Verified,2026,5,May,21,Thursday,2026,May,Saturday,0.0
+DEL00950,ORD0950,CUST0950,Xpressbees,Delhi,Standard,2026-04-14,2026-04-16,2026-04-20,,,In Transit,221.09,,Delivery Rescheduled,2026,4,April,14,Tuesday,2026,April,Thursday,
+DEL00951,ORD0951,CUST0951,Dtdc,Mumbai,Standard,2026-07-29,2026-08-01,2026-08-06,2026-08-07,6.0,Delivered,128.26,5.0,Waiting For Dispatch,2026,7,July,29,Wednesday,2026,August,Saturday,1.0
+DEL00952,ORD0952,CUST0952,Blue Dart,Jaipur,Standard,2026-04-21,2026-04-22,2026-04-27,2026-04-28,6.0,Delivered,68.16,1.0,Delivered Successfully,2026,4,April,21,Tuesday,2026,April,Wednesday,1.0
+DEL00953,ORD0953,CUST0953,Blue Dart,Bengaluru,Standard,2026-04-14,2026-04-15,2026-04-21,2026-04-21,6.0,Delivered,311.82,2.0,Ontime Delivery,2026,4,April,14,Tuesday,2026,April,Wednesday,0.0
+DEL00954,ORD0954,CUST0954,Delhivery,Kolkata,Same Day,2026-06-20,2026-06-21,2026-06-26,2026-06-26,5.0,Delivered,495.04,5.0,Package Delayed,2026,6,June,20,Saturday,2026,June,Sunday,0.0
+DEL00955,ORD0955,CUST0955,Delhivery,Hyderabad,Express,2026-05-13,2026-05-14,2026-05-19,,,Cancelled,116.74,,Delivery Rescheduled,2026,5,May,13,Wednesday,2026,May,Thursday,
+DEL00956,ORD0956,CUST0956,Dtdc,Chennai,Express,2026-10-20,2026-10-21,2026-10-26,,,Rescheduled,61.48,,Customer Unavailable,2026,10,October,20,Tuesday,2026,October,Wednesday,
+DEL00957,ORD0957,CUST0957,Fedex,Lucknow,Express,2026-05-07,2026-05-08,2026-05-13,2026-05-11,3.0,Delivered,398.58,5.0,Ontime Delivery,2026,5,May,7,Thursday,2026,May,Friday,-2.0
+DEL00958,ORD0958,CUST0958,Amazon Logistics,Chennai,Standard,2026-04-16,2026-04-17,2026-04-23,2026-04-22,5.0,Delivered,156.19,2.0,Delivery Rescheduled,2026,4,April,16,Thursday,2026,April,Friday,-1.0
+DEL00959,ORD0959,CUST0959,Ecom Express,Bengaluru,Same Day,2026-04-02,2026-04-03,2026-04-07,,,Cancelled,421.64,,Delivery Rescheduled,2026,4,April,2,Thursday,2026,April,Friday,
+DEL00960,ORD0960,CUST0960,Gati,Pune,Express,2026-10-14,2026-10-17,2026-10-20,,,Out For Delivery,363.81,,Delivery Attempted,2026,10,October,14,Wednesday,2026,October,Saturday,
+DEL00961,ORD0961,CUST0961,Ecom Express,Jaipur,Express,2026-02-20,2026-02-21,2026-02-26,2026-02-24,3.0,Delivered,475.01,4.0,Delivery Rescheduled,2026,2,February,20,Friday,2026,February,Saturday,-2.0
+DEL00962,ORD0962,CUST0962,Ecom Express,Mumbai,Same Day,2026-01-29,2026-02-01,2026-02-05,2026-02-03,2.0,Delivered,228.11,4.0,Address Verified,2026,1,January,29,Thursday,2026,February,Sunday,-2.0
+DEL00963,ORD0963,CUST0963,Blue Dart,Kolkata,Standard,2026-10-23,2026-10-25,2026-10-30,2026-10-28,3.0,Delivered,344.51,3.0,Ontime Delivery,2026,10,October,23,Friday,2026,October,Sunday,-2.0
+DEL00964,ORD0964,CUST0964,Gati,Pune,Express,2026-10-24,2026-10-25,2026-10-30,2026-10-31,6.0,Delivered,253.83,5.0,Customer Unavailable,2026,10,October,24,Saturday,2026,October,Sunday,1.0
+DEL00965,ORD0965,CUST0965,Blue Dart,Chennai,Standard,2026-08-02,2026-08-04,2026-08-07,2026-08-06,2.0,Delivered,330.07,4.0,Customer Unavailable,2026,8,August,2,Sunday,2026,August,Tuesday,-1.0
+DEL00966,ORD0966,CUST0966,Amazon Logistics,Hyderabad,Standard,2026-09-24,2026-09-26,2026-09-29,2026-09-29,3.0,Delivered,246.82,1.0,Address Verified,2026,9,September,24,Thursday,2026,September,Saturday,0.0
+DEL00967,ORD0967,CUST0967,Gati,Hyderabad,Standard,2026-09-14,2026-09-16,2026-09-19,2026-09-21,5.0,Delivered,126.77,4.0,Customer Satisfied,2026,9,September,14,Monday,2026,September,Wednesday,2.0
+DEL00968,ORD0968,CUST0968,Xpressbees,Pune,Same Day,2026-10-29,2026-11-01,2026-11-06,2026-11-06,5.0,Delivered,273.63,5.0,Ontime Delivery,2026,10,October,29,Thursday,2026,November,Sunday,0.0
+DEL00969,ORD0969,CUST0969,Blue Dart,Hyderabad,Same Day,2026-04-11,2026-04-13,2026-04-18,2026-04-21,8.0,Delayed,283.15,,Delivery Rescheduled,2026,4,April,11,Saturday,2026,April,Monday,3.0
+DEL00970,ORD0970,CUST0970,Blue Dart,Chennai,Express,2026-04-20,2026-04-22,2026-04-27,2026-04-27,5.0,Delivered,412.88,3.0,Delivered Successfully,2026,4,April,20,Monday,2026,April,Wednesday,0.0
+DEL00971,ORD0971,CUST0971,Blue Dart,Pune,Express,2026-07-01,2026-07-03,2026-07-06,2026-07-07,4.0,Delivered,378.34,2.0,Package Returned,2026,7,July,1,Wednesday,2026,July,Friday,1.0
+DEL00972,ORD0972,CUST0972,Fedex,Chennai,Express,2026-01-01,2026-01-02,2026-01-08,2026-01-03,1.0,Delivered,345.34,2.0,Ontime Delivery,2026,1,January,1,Thursday,2026,January,Friday,-5.0
+DEL00973,ORD0973,CUST0973,Dtdc,Kolkata,Same Day,2026-02-24,2026-02-25,2026-03-01,2026-03-02,5.0,Delivered,92.16,5.0,Package Delayed,2026,2,February,24,Tuesday,2026,February,Wednesday,1.0
+DEL00974,ORD0974,CUST0974,Blue Dart,Jaipur,Standard,2026-05-29,2026-06-01,2026-06-07,,,Rescheduled,371.48,,Delivered Successfully,2026,5,May,29,Friday,2026,June,Monday,
+DEL00975,ORD0975,CUST0975,Amazon Logistics,Lucknow,Standard,2026-05-17,2026-05-20,2026-05-25,2026-05-28,8.0,Delivered,270.14,2.0,Address Verified,2026,5,May,17,Sunday,2026,May,Wednesday,3.0
+DEL00976,ORD0976,CUST0976,Delhivery,Kolkata,Standard,2026-07-21,2026-07-22,2026-07-27,2026-07-27,5.0,Delivered,451.29,1.0,Delivery Rescheduled,2026,7,July,21,Tuesday,2026,July,Wednesday,0.0
+DEL00977,ORD0977,CUST0977,Delhivery,Kolkata,Express,2026-04-27,2026-04-30,2026-05-06,,,In Transit,463.14,,Customer Satisfied,2026,4,April,27,Monday,2026,April,Thursday,
+DEL00978,ORD0978,CUST0978,Gati,Hyderabad,Express,2026-06-03,2026-06-04,2026-06-09,2026-06-10,6.0,Delivered,65.37,5.0,Package Delayed,2026,6,June,3,Wednesday,2026,June,Thursday,1.0
+DEL00979,ORD0979,CUST0979,Xpressbees,Bengaluru,Standard,2026-10-18,2026-10-20,2026-10-24,,,Out For Delivery,417.5,,Customer Satisfied,2026,10,October,18,Sunday,2026,October,Tuesday,
+DEL00980,ORD0980,CUST0980,Dtdc,Ahmedabad,Standard,2026-03-04,2026-03-06,2026-03-11,2026-03-10,4.0,Delivered,57.34,2.0,Customer Satisfied,2026,3,March,4,Wednesday,2026,March,Friday,-1.0
+DEL00981,ORD0981,CUST0981,Fedex,Hyderabad,Express,2026-09-01,2026-09-04,2026-09-08,2026-09-10,6.0,Delivered,208.9,2.0,Waiting For Dispatch,2026,9,September,1,Tuesday,2026,September,Friday,2.0
+DEL00982,ORD0982,CUST0982,Gati,Bengaluru,Standard,2026-01-25,2026-01-26,2026-02-01,2026-02-02,7.0,Delivered,289.46,3.0,Delivery Attempted,2026,1,January,25,Sunday,2026,January,Monday,1.0
+DEL00983,ORD0983,CUST0983,Delhivery,Chennai,Express,2026-03-31,2026-04-01,2026-04-07,2026-04-08,7.0,Delivered,108.13,4.0,Package Delayed,2026,3,March,31,Tuesday,2026,April,Wednesday,1.0
+DEL00984,ORD0984,CUST0984,Dtdc,Ahmedabad,Same Day,2026-03-16,2026-03-19,2026-03-24,,,Cancelled,383.3,,Package Returned,2026,3,March,16,Monday,2026,March,Thursday,
+DEL00985,ORD0985,CUST0985,Dtdc,Hyderabad,Standard,2026-10-21,2026-10-22,2026-10-26,2026-10-25,3.0,Delayed,43.84,,Delivery Attempted,2026,10,October,21,Wednesday,2026,October,Thursday,-1.0
+DEL00986,ORD0986,CUST0986,Xpressbees,Ahmedabad,Standard,2026-07-29,2026-07-31,2026-08-05,2026-08-01,1.0,Delivered,117.56,1.0,Package Delayed,2026,7,July,29,Wednesday,2026,July,Friday,-4.0
+DEL00987,ORD0987,CUST0987,Amazon Logistics,Ahmedabad,Express,2026-01-17,2026-01-20,2026-01-23,2026-01-28,8.0,Delivered,307.17,4.0,Customer Satisfied,2026,1,January,17,Saturday,2026,January,Tuesday,5.0
+DEL00988,ORD0988,CUST0988,Dtdc,Delhi,Express,2026-05-08,2026-05-11,2026-05-14,2026-05-12,1.0,Delayed,368.62,,Delivery Attempted,2026,5,May,8,Friday,2026,May,Monday,-2.0
+DEL00989,ORD0989,CUST0989,Blue Dart,Jaipur,Standard,2026-09-08,2026-09-09,2026-09-12,,,Out For Delivery,461.66,,Package Delayed,2026,9,September,8,Tuesday,2026,September,Wednesday,
+DEL00990,ORD0990,CUST0990,Dtdc,Delhi,Same Day,2026-06-28,2026-07-01,2026-07-04,2026-07-07,6.0,Delivered,364.53,5.0,Package Returned,2026,6,June,28,Sunday,2026,July,Wednesday,3.0
+DEL00991,ORD0991,CUST0991,Xpressbees,Bengaluru,Standard,2026-07-01,2026-07-02,2026-07-07,2026-07-03,1.0,Delivered,349.02,1.0,Delivered Successfully,2026,7,July,1,Wednesday,2026,July,Thursday,-4.0
+DEL00992,ORD0992,CUST0992,Gati,Mumbai,Standard,2026-06-01,2026-06-02,2026-06-05,2026-06-08,6.0,Delivered,221.4,1.0,Ontime Delivery,2026,6,June,1,Monday,2026,June,Tuesday,3.0
+DEL00993,ORD0993,CUST0993,Xpressbees,Pune,Express,2026-01-25,2026-01-26,2026-01-30,,,Returned,40.59,,Delivery Rescheduled,2026,1,January,25,Sunday,2026,January,Monday,
+DEL00994,ORD0994,CUST0994,Fedex,Lucknow,Same Day,2026-06-29,2026-06-30,2026-07-06,2026-07-04,4.0,Delivered,95.27,5.0,Package Delayed,2026,6,June,29,Monday,2026,June,Tuesday,-2.0
+DEL00995,ORD0995,CUST0995,Xpressbees,Mumbai,Standard,2026-07-17,2026-07-18,2026-07-24,2026-07-22,4.0,Delivered,285.9,2.0,Package Returned,2026,7,July,17,Friday,2026,July,Saturday,-2.0
+DEL00996,ORD0996,CUST0996,Delhivery,Pune,Express,2026-06-10,2026-06-13,2026-06-16,2026-06-17,4.0,Delayed,350.56,,Ontime Delivery,2026,6,June,10,Wednesday,2026,June,Saturday,1.0
+DEL00997,ORD0997,CUST0997,Blue Dart,Bengaluru,Express,2026-06-26,2026-06-28,2026-07-01,2026-06-29,1.0,Delivered,232.03,4.0,Delivery Attempted,2026,6,June,26,Friday,2026,June,Sunday,-2.0
+DEL00998,ORD0998,CUST0998,Amazon Logistics,Bengaluru,Standard,2026-10-12,2026-10-14,2026-10-17,2026-10-21,7.0,Delivered,376.11,5.0,Package Delayed,2026,10,October,12,Monday,2026,October,Wednesday,4.0
+DEL00999,ORD0999,CUST0999,Delhivery,Chennai,Standard,2026-03-04,2026-03-07,2026-03-12,2026-03-11,4.0,Delivered,280.06,3.0,Package Delayed,2026,3,March,4,Wednesday,2026,March,Saturday,-1.0
+DEL01000,ORD1000,CUST1000,Gati,Lucknow,Same Day,2026-05-30,2026-06-02,2026-06-08,2026-06-10,8.0,Delivered,74.12,3.0,Address Verified,2026,5,May,30,Saturday,2026,June,Tuesday,2.0
+DEL01001,ORD1001,CUST1001,Ecom Express,Jaipur,Standard,2026-06-03,2026-06-05,2026-06-08,2026-06-06,1.0,Delivered,128.33,4.0,Package Delayed,2026,6,June,3,Wednesday,2026,June,Friday,-2.0
