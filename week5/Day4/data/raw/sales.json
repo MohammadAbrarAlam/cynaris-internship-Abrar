@@ -1,0 +1,26 @@
+[
+    {
+        "Name": "Abrar",
+        "Age": 22,
+        "City": "Bangalore",
+        "Salary": 25000
+    },
+    {
+        "Name": "Rahul",
+        "Age": 23,
+        "City": "Bhopal",
+        "Salary": 30000
+    },
+    {
+        "Name": "Aman",
+        "Age": 21,
+        "City": "Delhi",
+        "Salary": 22000
+    },
+    {
+        "Name": "Priya",
+        "Age": 24,
+        "City": "Mumbai",
+        "Salary": 35000
+    }
+]
