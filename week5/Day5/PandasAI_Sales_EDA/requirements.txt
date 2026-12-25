@@ -1,0 +1,7 @@
+pandas
+pandasai==2.4.2
+numpy<2
+python-dotenv
+google-generativeai
+matplotlib
+seaborn
