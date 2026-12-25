@@ -1,0 +1,1002 @@
+﻿Product_ID,SKU,Product,Category,Sub_Category,Brand,Product_Description,Unit_Price,Cost_Price,GST_Rate,Stock_Quantity,Reorder_Level,Supplier_ID,Product_Status,Launch_Date
+PRD00001,SKU00001,Mixer Grinder,Beauty & Personal Care,Skincare,Nivea,Quality Beauty & Personal Care product for everyday use,9253.4,7151.88,12,214,84,SUP0011,Active,2021-05-11
+PRD00002,SKU00002,Sneakers,Grocery,Staples,boAt,Quality Grocery product for everyday use,48498.5,38379.53,18,276,42,SUP0012,Active,2023-01-18
+PRD00003,SKU00003,Rice,Electronics,Mobiles,Amul,Quality Electronics product for everyday use,26286.26,16821.93,12,363,64,SUP0003,Active,2022-10-09
+PRD00004,SKU00004,Cricket Bat,Sports & Fitness,Fitness Equipment,boAt,Quality Sports & Fitness product for everyday use,3346.07,2784.3,5,264,99,SUP0002,Active,2024-10-22
+PRD00005,SKU00005,Wireless Earbuds,Beauty & Personal Care,Personal Care,Amul,Quality Beauty & Personal Care product for everyday use,30538.83,24175.09,0,419,59,SUP0040,Active,2023-10-19
+PRD00006,SKU00006,Biscuits,Grocery,Beverages,Nivea,Quality Grocery product for everyday use,27380.84,15461.93,18,161,83,SUP0036,Active,2023-03-27
+PRD00007,SKU00007,Rice,Grocery,Snacks,Tata,Quality Grocery product for everyday use,26089.63,21821.63,5,366,62,SUP0024,Active,2023-02-03
+PRD00008,SKU00008,Smartphone,Beauty & Personal Care,Skincare,Philips,Quality Beauty & Personal Care product for everyday use,7132.12,5568.54,0,343,10,SUP0044,Active,2024-03-08
+PRD00009,SKU00009,Jeans,Home & Kitchen,Kitchen,Nivea,Quality Home & Kitchen product for everyday use,35595.96,27642.45,5,40,37,SUP0007,Active,2023-02-19
+PRD00010,SKU00010,Jeans,Fashion,Men Clothing,HP,Quality Fashion product for everyday use,3271.56,1991.87,18,359,95,SUP0027,Active,2025-01-25
+PRD00011,SKU00011,Cricket Bat,Home & Kitchen,Kitchen,Roadster,Quality Home & Kitchen product for everyday use,36114.3,21040.0,12,392,88,SUP0015,Active,2025-01-24
+PRD00012,SKU00012,T-Shirt,Home & Kitchen,Appliances,Amul,Quality Home & Kitchen product for everyday use,44798.6,29852.87,28,406,24,SUP0043,Active,2024-03-29
+PRD00013,SKU00013,Yoga Mat,Home & Kitchen,Appliances,Amul,Quality Home & Kitchen product for everyday use,8144.94,6722.79,0,500,15,SUP0028,Active,2024-09-25
+PRD00014,SKU00014,Mixer Grinder,Grocery,Beverages,Amul,Quality Grocery product for everyday use,27013.18,21140.62,0,384,36,SUP0013,Active,2022-12-11
+PRD00015,SKU00015,Face Wash,Home & Kitchen,Kitchen,Decathlon,Quality Home & Kitchen product for everyday use,24293.02,18033.99,12,373,41,SUP0032,Active,2024-02-11
+PRD00016,SKU00016,Mixer Grinder,Grocery,Staples,boAt,Quality Grocery product for everyday use,12770.38,7488.64,12,112,65,SUP0017,Active,2021-01-02
+PRD00017,SKU00017,Smartphone,Fashion,Women Clothing,HP,Quality Fashion product for everyday use,1749.23,1085.88,5,52,53,SUP0026,Discontinued,2024-12-10
+PRD00018,SKU00018,Sneakers,Beauty & Personal Care,Personal Care,Prestige,Quality Beauty & Personal Care product for everyday use,38104.82,22221.71,28,371,79,SUP0022,Active,2022-09-01
+PRD00019,SKU00019,T-Shirt,Electronics,Computers,HP,Quality Electronics product for everyday use,9407.27,4837.89,5,450,28,SUP0020,Active,2026-01-18
+PRD00020,SKU00020,Water Bottle,Electronics,Mobiles,Samsung,Quality Electronics product for everyday use,19938.84,13582.6,12,475,66,SUP0025,Active,2024-12-09
+PRD00021,SKU00021,Rice,Grocery,Beverages,Philips,Quality Grocery product for everyday use,12971.29,9481.94,18,59,11,SUP0001,Active,2022-03-29
+PRD00022,SKU00022,Rice,Sports & Fitness,Fitness Accessories,HP,Quality Sports & Fitness product for everyday use,9516.48,5687.1,18,151,63,SUP0033,Active,2022-08-10
+PRD00023,SKU00023,Rice,Electronics,Accessories,Amul,Quality Electronics product for everyday use,33482.51,23546.25,0,98,34,SUP0029,Active,2023-05-28
+PRD00024,SKU00024,Table Lamp,Fashion,Women Clothing,Dell,Quality Fashion product for everyday use,34625.57,25213.87,0,67,42,SUP0014,Active,2025-03-08
+PRD00025,SKU00025,Cricket Bat,Home & Kitchen,Kitchen,Amul,Quality Home & Kitchen product for everyday use,15472.23,10674.12,28,50,63,SUP0008,Active,2021-08-14
+PRD00026,SKU00026,Smartphone,Sports & Fitness,Outdoor,Lenovo,Quality Sports & Fitness product for everyday use,32290.66,23705.33,18,316,57,SUP0019,Active,2024-04-30
+PRD00027,SKU00027,Cricket Bat,Electronics,Mobiles,Lenovo,Quality Electronics product for everyday use,49728.07,33043.34,12,379,46,SUP0024,Active,2021-10-29
+PRD00028,SKU00028,Smartphone,Sports & Fitness,Fitness Accessories,HP,Quality Sports & Fitness product for everyday use,48184.64,38478.0,5,280,63,SUP0003,Active,2022-09-18
+PRD00029,SKU00029,Laptop,Grocery,Snacks,Nivea,Quality Grocery product for everyday use,7090.19,4831.36,0,103,42,SUP0009,Active,2025-02-09
+PRD00030,SKU00030,Yoga Mat,Fashion,Footwear,Decathlon,Quality Fashion product for everyday use,21047.06,12410.87,5,390,66,SUP0036,Active,2022-02-04
+PRD00031,SKU00031,Laptop,Grocery,Snacks,Roadster,Quality Grocery product for everyday use,16965.96,10713.22,12,152,67,SUP0022,Active,2025-09-12
+PRD00032,SKU00032,Jeans,Fashion,Women Clothing,Samsung,Quality Fashion product for everyday use,15232.95,10479.95,28,59,14,SUP0039,Active,2023-05-27
+PRD00033,SKU00033,Rice,Beauty & Personal Care,Haircare,Tata,Quality Beauty & Personal Care product for everyday use,27077.69,19579.89,5,123,39,SUP0019,Active,2023-04-11
+PRD00034,SKU00034,Table Lamp,Home & Kitchen,Home Decor,Decathlon,Quality Home & Kitchen product for everyday use,4014.97,2043.11,28,128,67,SUP0001,Active,2024-01-25
+PRD00035,SKU00035,Smartphone,Grocery,Beverages,Tata,Quality Grocery product for everyday use,35758.34,26141.82,28,277,76,SUP0012,Active,2023-09-24
+PRD00036,SKU00036,Football,Grocery,Staples,Samsung,Quality Grocery product for everyday use,17159.8,9131.24,18,452,85,SUP0016,Active,2022-07-05
+PRD00037,SKU00037,Face Wash,Beauty & Personal Care,Skincare,Puma,Quality Beauty & Personal Care product for everyday use,23287.22,16939.61,28,99,43,SUP0031,Active,2025-06-20
+PRD00038,SKU00038,Rice,Electronics,Mobiles,Roadster,Quality Electronics product for everyday use,34229.79,24493.05,5,496,41,SUP0027,Active,2026-04-16
+PRD00039,SKU00039,Shampoo,Fashion,Footwear,Lenovo,Quality Fashion product for everyday use,32200.08,21264.56,18,322,74,SUP0033,Active,2023-12-03
+PRD00040,SKU00040,Laptop,Beauty & Personal Care,Skincare,Tata,Quality Beauty & Personal Care product for everyday use,3561.13,1906.17,12,241,44,SUP0023,Active,2023-02-15
+PRD00041,SKU00041,Table Lamp,Sports & Fitness,Outdoor,Roadster,Quality Sports & Fitness product for everyday use,34112.52,21123.11,18,313,84,SUP0029,Active,2022-12-30
+PRD00042,SKU00042,Table Lamp,Sports & Fitness,Fitness Equipment,Prestige,Quality Sports & Fitness product for everyday use,14173.53,7967.0,12,176,45,SUP0018,Active,2026-11-14
+PRD00043,SKU00043,Wireless Earbuds,Grocery,Staples,Philips,Quality Grocery product for everyday use,12005.98,8859.76,0,368,71,SUP0020,Active,2024-09-27
+PRD00044,SKU00044,Table Lamp,Sports & Fitness,Fitness Accessories,HP,Quality Sports & Fitness product for everyday use,5089.25,2639.9,18,264,80,SUP0028,Discontinued,2023-05-01
+PRD00045,SKU00045,Trimmer,Fashion,Footwear,Philips,Quality Fashion product for everyday use,4255.89,2264.54,18,378,94,SUP0036,Discontinued,2024-03-13
+PRD00046,SKU00046,Mixer Grinder,Electronics,Computers,Amul,Quality Electronics product for everyday use,4651.18,3130.46,5,132,44,SUP0023,Active,2023-01-21
+PRD00047,SKU00047,Sneakers,Beauty & Personal Care,Skincare,Roadster,Quality Beauty & Personal Care product for everyday use,38099.38,27293.49,28,167,51,SUP0009,Active,2024-05-02
+PRD00048,SKU00048,Rice,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,4333.4,3663.13,0,341,26,SUP0007,Discontinued,2024-03-01
+PRD00049,SKU00049,Trimmer,Beauty & Personal Care,Haircare,Puma,Quality Beauty & Personal Care product for everyday use,35438.24,23693.42,12,201,99,SUP0019,Active,2021-06-22
+PRD00050,SKU00050,Water Bottle,Sports & Fitness,Outdoor,Tata,Quality Sports & Fitness product for everyday use,23486.17,12205.91,0,422,10,SUP0003,Active,2021-07-09
+PRD00051,SKU00051,Smartphone,Electronics,Computers,Puma,Quality Electronics product for everyday use,23937.97,12663.47,28,133,67,SUP0044,Discontinued,2026-01-27
+PRD00052,SKU00052,T-Shirt,Sports & Fitness,Outdoor,HP,Quality Sports & Fitness product for everyday use,46239.7,37994.72,12,19,66,SUP0018,Active,2025-03-30
+PRD00053,SKU00053,Shampoo,Electronics,Mobiles,Decathlon,Quality Electronics product for everyday use,34876.56,22128.15,5,223,25,SUP0008,Active,2022-10-30
+PRD00054,SKU00054,Biscuits,Sports & Fitness,Outdoor,Decathlon,Quality Sports & Fitness product for everyday use,9487.25,6283.35,18,356,50,SUP0036,Discontinued,2024-05-09
+PRD00055,SKU00055,Yoga Mat,Electronics,Mobiles,Amul,Quality Electronics product for everyday use,40708.37,30110.19,12,252,15,SUP0018,Active,2022-12-10
+PRD00056,SKU00056,Yoga Mat,Electronics,Accessories,Lenovo,Quality Electronics product for everyday use,4229.15,3412.21,0,373,74,SUP0018,Discontinued,2025-12-08
+PRD00057,SKU00057,Coffee,Sports & Fitness,Outdoor,Tata,Quality Sports & Fitness product for everyday use,19106.45,16039.29,0,97,10,SUP0021,Active,2022-06-02
+PRD00058,SKU00058,Wireless Earbuds,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,26763.88,20406.62,28,52,46,SUP0010,Active,2024-03-14
+PRD00059,SKU00059,Yoga Mat,Sports & Fitness,Outdoor,Tata,Quality Sports & Fitness product for everyday use,10331.76,6075.13,18,445,74,SUP0049,Active,2026-09-13
+PRD00060,SKU00060,Laptop,Beauty & Personal Care,Personal Care,Puma,Quality Beauty & Personal Care product for everyday use,5766.52,4238.68,12,378,59,SUP0012,Active,2021-08-24
+PRD00061,SKU00061,Rice,Sports & Fitness,Outdoor,Roadster,Quality Sports & Fitness product for everyday use,43845.01,28114.25,28,340,23,SUP0002,Active,2026-11-21
+PRD00062,SKU00062,Football,Grocery,Beverages,Lakme,Quality Grocery product for everyday use,17594.32,12429.88,12,446,61,SUP0038,Active,2024-09-20
+PRD00063,SKU00063,Jeans,Beauty & Personal Care,Haircare,Tata,Quality Beauty & Personal Care product for everyday use,31142.13,24970.61,18,137,65,SUP0017,Active,2026-02-19
+PRD00064,SKU00064,Shampoo,Sports & Fitness,Outdoor,Lakme,Quality Sports & Fitness product for everyday use,31078.2,19318.04,12,370,32,SUP0016,Active,2026-04-20
+PRD00065,SKU00065,Biscuits,Beauty & Personal Care,Skincare,Tata,Quality Beauty & Personal Care product for everyday use,44849.74,29864.84,5,50,28,SUP0021,Active,2022-08-27
+PRD00066,SKU00066,Jeans,Fashion,Men Clothing,Philips,Quality Fashion product for everyday use,1687.05,1167.52,18,345,55,SUP0034,Active,2025-10-20
+PRD00067,SKU00067,Football,Sports & Fitness,Fitness Accessories,Prestige,Quality Sports & Fitness product for everyday use,2061.68,1607.68,12,318,57,SUP0017,Active,2024-07-04
+PRD00068,SKU00068,Cricket Bat,Electronics,Computers,Nivea,Quality Electronics product for everyday use,9307.6,5335.79,18,470,87,SUP0024,Active,2022-06-10
+PRD00069,SKU00069,Cricket Bat,Home & Kitchen,Appliances,Lakme,Quality Home & Kitchen product for everyday use,35696.14,29032.47,18,492,27,SUP0038,Active,2024-04-30
+PRD00070,SKU00070,Coffee,Electronics,Computers,Roadster,Quality Electronics product for everyday use,18926.48,9596.2,5,125,53,SUP0025,Active,2026-09-04
+PRD00071,SKU00071,Football,Beauty & Personal Care,Haircare,Dell,Quality Beauty & Personal Care product for everyday use,39479.64,26627.23,5,110,17,SUP0040,Active,2025-03-22
+PRD00072,SKU00072,Yoga Mat,Beauty & Personal Care,Haircare,Puma,Quality Beauty & Personal Care product for everyday use,30417.01,17809.88,28,376,42,SUP0022,Active,2025-05-25
+PRD00073,SKU00073,Table Lamp,Beauty & Personal Care,Haircare,Roadster,Quality Beauty & Personal Care product for everyday use,9409.69,5643.78,12,242,40,SUP0040,Active,2023-07-09
+PRD00074,SKU00074,Football,Grocery,Beverages,Puma,Quality Grocery product for everyday use,28842.32,23682.1,0,93,60,SUP0002,Active,2024-11-16
+PRD00075,SKU00075,T-Shirt,Fashion,Footwear,HP,Quality Fashion product for everyday use,41945.27,23983.35,18,224,29,SUP0049,Active,2026-08-11
+PRD00076,SKU00076,Shampoo,Fashion,Women Clothing,Dell,Quality Fashion product for everyday use,14502.66,10201.66,28,490,12,SUP0033,Active,2026-08-02
+PRD00077,SKU00077,Yoga Mat,Fashion,Men Clothing,Prestige,Quality Fashion product for everyday use,3262.41,2761.58,5,83,74,SUP0037,Active,2026-06-18
+PRD00078,SKU00078,Jeans,Grocery,Snacks,Amul,Quality Grocery product for everyday use,39735.04,21351.41,18,235,59,SUP0014,Discontinued,2024-03-06
+PRD00079,SKU00079,Water Bottle,Fashion,Footwear,Lakme,Quality Fashion product for everyday use,3418.16,2595.72,0,228,23,SUP0030,Active,2026-08-15
+PRD00080,SKU00080,Yoga Mat,Home & Kitchen,Appliances,Nivea,Quality Home & Kitchen product for everyday use,31724.55,25942.85,0,401,49,SUP0008,Active,2026-03-04
+PRD00081,SKU00081,Laptop,Electronics,Mobiles,Amul,Quality Electronics product for everyday use,17832.59,11359.69,28,103,60,SUP0039,Active,2025-07-28
+PRD00082,SKU00082,Football,Home & Kitchen,Appliances,Tata,Quality Home & Kitchen product for everyday use,36554.4,27152.65,0,499,36,SUP0036,Discontinued,2024-01-26
+PRD00083,SKU00083,T-Shirt,Sports & Fitness,Fitness Equipment,Puma,Quality Sports & Fitness product for everyday use,38950.74,21426.6,5,9,14,SUP0010,Active,2026-04-17
+PRD00084,SKU00084,Water Bottle,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,6461.68,4129.34,28,46,77,SUP0012,Active,2021-04-05
+PRD00085,SKU00085,Jeans,Home & Kitchen,Appliances,Dell,Quality Home & Kitchen product for everyday use,28318.87,21257.92,12,253,83,SUP0040,Active,2022-12-13
+PRD00086,SKU00086,Water Bottle,Fashion,Women Clothing,Amul,Quality Fashion product for everyday use,30786.02,25218.32,5,472,69,SUP0043,Discontinued,2021-12-22
+PRD00087,SKU00087,Face Wash,Beauty & Personal Care,Skincare,Samsung,Quality Beauty & Personal Care product for everyday use,46132.72,34485.75,18,286,18,SUP0029,Active,2024-12-01
+PRD00088,SKU00088,T-Shirt,Electronics,Accessories,Puma,Quality Electronics product for everyday use,11871.71,6623.61,0,0,72,SUP0040,Active,2024-08-25
+PRD00089,SKU00089,Table Lamp,Electronics,Accessories,HP,Quality Electronics product for everyday use,40162.39,20146.31,18,24,99,SUP0011,Discontinued,2022-04-20
+PRD00090,SKU00090,Trimmer,Fashion,Footwear,Lakme,Quality Fashion product for everyday use,22665.68,13114.63,12,181,33,SUP0025,Active,2022-12-11
+PRD00091,SKU00091,Biscuits,Sports & Fitness,Fitness Equipment,Lenovo,Quality Sports & Fitness product for everyday use,18183.46,12786.72,0,454,90,SUP0020,Active,2021-05-28
+PRD00092,SKU00092,Coffee,Grocery,Beverages,Roadster,Quality Grocery product for everyday use,4358.95,3700.34,0,223,22,SUP0030,Active,2023-08-10
+PRD00093,SKU00093,Yoga Mat,Home & Kitchen,Home Decor,Tata,Quality Home & Kitchen product for everyday use,10336.47,5858.1,12,17,10,SUP0014,Active,2021-07-13
+PRD00094,SKU00094,T-Shirt,Grocery,Staples,Samsung,Quality Grocery product for everyday use,20098.08,13985.73,28,54,12,SUP0032,Active,2026-03-17
+PRD00095,SKU00095,Biscuits,Fashion,Men Clothing,Roadster,Quality Fashion product for everyday use,1366.78,758.09,28,7,74,SUP0003,Active,2025-11-26
+PRD00096,SKU00096,Smartphone,Sports & Fitness,Outdoor,Decathlon,Quality Sports & Fitness product for everyday use,17029.64,11908.92,5,290,97,SUP0014,Active,2022-03-28
+PRD00097,SKU00097,Rice,Beauty & Personal Care,Skincare,boAt,Quality Beauty & Personal Care product for everyday use,7139.98,4585.56,5,262,42,SUP0023,Active,2023-07-04
+PRD00098,SKU00098,Football,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,21129.09,17166.01,18,10,11,SUP0003,Active,2022-01-31
+PRD00099,SKU00099,Table Lamp,Beauty & Personal Care,Skincare,boAt,Quality Beauty & Personal Care product for everyday use,17325.09,13354.91,28,427,95,SUP0044,Active,2026-10-08
+PRD00100,SKU00100,Coffee,Grocery,Snacks,Amul,Quality Grocery product for everyday use,40012.78,25961.28,0,39,75,SUP0045,Active,2025-11-17
+PRD00101,SKU00101,Yoga Mat,Grocery,Snacks,boAt,Quality Grocery product for everyday use,21143.03,11550.37,28,74,79,SUP0018,Active,2026-09-21
+PRD00102,SKU00102,Sneakers,Beauty & Personal Care,Skincare,Nivea,Quality Beauty & Personal Care product for everyday use,13775.36,9559.58,18,86,95,SUP0021,Active,2022-10-08
+PRD00103,SKU00103,Mixer Grinder,Home & Kitchen,Home Decor,Nivea,Quality Home & Kitchen product for everyday use,30065.79,22031.09,28,400,35,SUP0021,Active,2025-05-19
+PRD00104,SKU00104,T-Shirt,Fashion,Women Clothing,HP,Quality Fashion product for everyday use,36927.88,19534.09,5,28,30,SUP0011,Active,2024-02-11
+PRD00105,SKU00105,Football,Home & Kitchen,Appliances,Prestige,Quality Home & Kitchen product for everyday use,30559.19,25433.11,28,311,42,SUP0036,Active,2025-10-29
+PRD00106,SKU00106,Shampoo,Beauty & Personal Care,Personal Care,boAt,Quality Beauty & Personal Care product for everyday use,42335.75,35322.1,0,153,75,SUP0009,Active,2023-11-07
+PRD00107,SKU00107,Mixer Grinder,Electronics,Mobiles,HP,Quality Electronics product for everyday use,35275.78,25024.64,12,497,53,SUP0030,Active,2025-06-25
+PRD00108,SKU00108,Face Wash,Beauty & Personal Care,Personal Care,Philips,Quality Beauty & Personal Care product for everyday use,45873.95,25133.72,0,302,21,SUP0016,Active,2025-12-05
+PRD00109,SKU00109,Sneakers,Sports & Fitness,Fitness Equipment,Prestige,Quality Sports & Fitness product for everyday use,32973.29,24475.97,0,465,98,SUP0012,Active,2022-05-04
+PRD00110,SKU00110,Mixer Grinder,Sports & Fitness,Outdoor,Samsung,Quality Sports & Fitness product for everyday use,2067.4,1544.25,5,468,95,SUP0007,Active,2022-09-21
+PRD00111,SKU00111,Biscuits,Electronics,Computers,Amul,Quality Electronics product for everyday use,46227.37,38825.0,18,422,27,SUP0042,Active,2024-03-28
+PRD00112,SKU00112,Water Bottle,Home & Kitchen,Kitchen,Nivea,Quality Home & Kitchen product for everyday use,3939.96,2930.15,18,38,24,SUP0049,Active,2023-07-10
+PRD00113,SKU00113,Trimmer,Sports & Fitness,Outdoor,Amul,Quality Sports & Fitness product for everyday use,26056.39,16920.65,5,310,51,SUP0034,Active,2023-01-29
+PRD00114,SKU00114,Mixer Grinder,Sports & Fitness,Fitness Equipment,Amul,Quality Sports & Fitness product for everyday use,19259.8,15916.42,18,28,71,SUP0049,Active,2021-09-02
+PRD00115,SKU00115,Face Wash,Beauty & Personal Care,Skincare,Amul,Quality Beauty & Personal Care product for everyday use,29079.78,17305.1,0,358,93,SUP0005,Active,2026-08-13
+PRD00116,SKU00116,Biscuits,Sports & Fitness,Outdoor,Amul,Quality Sports & Fitness product for everyday use,14920.44,11913.79,28,152,57,SUP0001,Discontinued,2026-06-22
+PRD00117,SKU00117,Trimmer,Electronics,Computers,Lakme,Quality Electronics product for everyday use,19277.9,14224.71,5,292,70,SUP0037,Active,2022-12-11
+PRD00118,SKU00118,Mixer Grinder,Grocery,Snacks,Dell,Quality Grocery product for everyday use,45195.83,38245.38,18,58,81,SUP0020,Active,2024-08-26
+PRD00119,SKU00119,Laptop,Sports & Fitness,Fitness Accessories,Philips,Quality Sports & Fitness product for everyday use,25683.16,14915.1,5,424,12,SUP0006,Active,2021-02-23
+PRD00120,SKU00120,Face Wash,Electronics,Mobiles,HP,Quality Electronics product for everyday use,46394.84,39352.93,5,337,71,SUP0017,Active,2021-06-09
+PRD00121,SKU00121,Table Lamp,Home & Kitchen,Home Decor,Dell,Quality Home & Kitchen product for everyday use,31184.58,23755.01,28,97,20,SUP0041,Active,2023-09-15
+PRD00122,SKU00122,Face Wash,Sports & Fitness,Fitness Equipment,Philips,Quality Sports & Fitness product for everyday use,2314.4,1847.51,0,260,20,SUP0034,Active,2023-09-02
+PRD00123,SKU00123,Sneakers,Grocery,Snacks,Lenovo,Quality Grocery product for everyday use,36198.66,24381.84,18,175,86,SUP0028,Active,2022-08-16
+PRD00124,SKU00124,Wireless Earbuds,Fashion,Men Clothing,Prestige,Quality Fashion product for everyday use,24081.27,17033.71,5,39,100,SUP0013,Active,2024-07-09
+PRD00125,SKU00125,Yoga Mat,Home & Kitchen,Kitchen,Lakme,Quality Home & Kitchen product for everyday use,7951.3,4422.04,28,344,62,SUP0042,Active,2022-12-01
+PRD00126,SKU00126,Face Wash,Sports & Fitness,Fitness Accessories,Nivea,Quality Sports & Fitness product for everyday use,48069.63,31866.05,12,436,39,SUP0039,Active,2022-08-12
+PRD00127,SKU00127,Coffee,Sports & Fitness,Fitness Accessories,Philips,Quality Sports & Fitness product for everyday use,9737.33,5155.28,0,359,69,SUP0024,Active,2023-10-05
+PRD00128,SKU00128,Laptop,Grocery,Snacks,Decathlon,Quality Grocery product for everyday use,38075.29,26250.75,18,334,46,SUP0029,Active,2026-03-03
+PRD00129,SKU00129,Trimmer,Beauty & Personal Care,Haircare,Puma,Quality Beauty & Personal Care product for everyday use,47370.16,26443.55,0,393,74,SUP0022,Active,2022-12-05
+PRD00130,SKU00130,Mixer Grinder,Sports & Fitness,Fitness Accessories,Tata,Quality Sports & Fitness product for everyday use,6591.3,5044.93,12,32,15,SUP0047,Active,2022-07-24
+PRD00131,SKU00131,Coffee,Fashion,Women Clothing,HP,Quality Fashion product for everyday use,13753.97,11677.03,28,488,48,SUP0015,Active,2024-01-04
+PRD00132,SKU00132,Shampoo,Beauty & Personal Care,Haircare,Lakme,Quality Beauty & Personal Care product for everyday use,38663.86,22445.1,12,336,65,SUP0028,Active,2023-05-19
+PRD00133,SKU00133,Smartphone,Home & Kitchen,Home Decor,Nivea,Quality Home & Kitchen product for everyday use,38028.69,24901.36,18,421,24,SUP0034,Active,2026-01-30
+PRD00134,SKU00134,Trimmer,Electronics,Mobiles,Lakme,Quality Electronics product for everyday use,35774.71,24933.63,18,429,98,SUP0017,Active,2022-06-04
+PRD00135,SKU00135,Trimmer,Home & Kitchen,Home Decor,Lenovo,Quality Home & Kitchen product for everyday use,26564.68,13448.41,18,377,12,SUP0020,Active,2024-06-13
+PRD00136,SKU00136,Laptop,Beauty & Personal Care,Skincare,Prestige,Quality Beauty & Personal Care product for everyday use,10106.18,6791.94,12,63,86,SUP0017,Active,2021-10-01
+PRD00137,SKU00137,Shampoo,Grocery,Beverages,Tata,Quality Grocery product for everyday use,24048.95,17074.93,0,288,50,SUP0008,Active,2024-01-17
+PRD00138,SKU00138,Football,Electronics,Mobiles,Puma,Quality Electronics product for everyday use,5229.34,3659.58,18,147,42,SUP0010,Active,2021-08-30
+PRD00139,SKU00139,Yoga Mat,Beauty & Personal Care,Skincare,Amul,Quality Beauty & Personal Care product for everyday use,25933.81,13764.45,0,76,35,SUP0022,Active,2021-03-31
+PRD00140,SKU00140,Trimmer,Grocery,Beverages,Samsung,Quality Grocery product for everyday use,40049.28,22830.2,12,316,76,SUP0006,Active,2024-12-10
+PRD00141,SKU00141,Football,Electronics,Accessories,Lakme,Quality Electronics product for everyday use,46766.57,38889.8,12,83,89,SUP0004,Active,2021-01-22
+PRD00142,SKU00142,Face Wash,Fashion,Footwear,Amul,Quality Fashion product for everyday use,32214.53,22042.5,12,465,21,SUP0023,Active,2025-04-10
+PRD00143,SKU00143,T-Shirt,Sports & Fitness,Fitness Accessories,Tata,Quality Sports & Fitness product for everyday use,11038.78,9289.72,28,118,62,SUP0032,Active,2026-06-13
+PRD00144,SKU00144,Table Lamp,Fashion,Footwear,Lakme,Quality Fashion product for everyday use,11499.89,9760.15,12,411,83,SUP0035,Active,2026-06-06
+PRD00145,SKU00145,Jeans,Electronics,Computers,Dell,Quality Electronics product for everyday use,23184.89,18638.23,18,363,29,SUP0024,Active,2022-08-31
+PRD00146,SKU00146,Laptop,Electronics,Accessories,boAt,Quality Electronics product for everyday use,36290.36,24326.67,18,261,48,SUP0042,Discontinued,2021-07-05
+PRD00147,SKU00147,Water Bottle,Grocery,Staples,Lenovo,Quality Grocery product for everyday use,10612.04,7619.85,0,354,35,SUP0008,Active,2022-04-23
+PRD00148,SKU00148,Jeans,Fashion,Women Clothing,Puma,Quality Fashion product for everyday use,48572.62,27362.99,28,40,71,SUP0047,Active,2026-07-02
+PRD00149,SKU00149,Laptop,Beauty & Personal Care,Haircare,HP,Quality Beauty & Personal Care product for everyday use,4853.55,3534.56,28,260,74,SUP0040,Active,2021-10-28
+PRD00150,SKU00150,Face Wash,Home & Kitchen,Home Decor,Tata,Quality Home & Kitchen product for everyday use,3767.49,2107.59,5,331,10,SUP0005,Active,2025-09-03
+PRD00151,SKU00151,Shampoo,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,12701.14,7947.58,28,203,46,SUP0049,Active,2025-04-29
+PRD00152,SKU00152,Biscuits,Beauty & Personal Care,Personal Care,Amul,Quality Beauty & Personal Care product for everyday use,43426.74,24842.02,5,456,46,SUP0020,Active,2023-11-25
+PRD00153,SKU00153,Coffee,Grocery,Staples,HP,Quality Grocery product for everyday use,46700.36,28517.79,18,489,29,SUP0050,Discontinued,2021-05-06
+PRD00154,SKU00154,Football,Fashion,Men Clothing,Lakme,Quality Fashion product for everyday use,31992.08,25714.32,5,406,53,SUP0038,Active,2025-07-20
+PRD00155,SKU00155,Biscuits,Sports & Fitness,Outdoor,Lenovo,Quality Sports & Fitness product for everyday use,10172.49,7483.91,0,263,38,SUP0032,Active,2025-02-27
+PRD00156,SKU00156,Shampoo,Grocery,Snacks,Nivea,Quality Grocery product for everyday use,34662.04,27498.79,5,465,26,SUP0026,Active,2022-08-11
+PRD00157,SKU00157,Rice,Home & Kitchen,Kitchen,Amul,Quality Home & Kitchen product for everyday use,34507.38,25424.34,28,303,78,SUP0041,Active,2023-10-07
+PRD00158,SKU00158,Rice,Grocery,Snacks,Tata,Quality Grocery product for everyday use,48860.99,31389.17,0,244,86,SUP0031,Active,2024-09-09
+PRD00159,SKU00159,Sneakers,Fashion,Men Clothing,boAt,Quality Fashion product for everyday use,38283.02,31544.68,5,396,32,SUP0019,Active,2024-09-29
+PRD00160,SKU00160,Smartphone,Grocery,Beverages,Decathlon,Quality Grocery product for everyday use,32488.83,19978.47,5,198,24,SUP0021,Active,2025-02-05
+PRD00161,SKU00161,Sneakers,Electronics,Mobiles,Nivea,Quality Electronics product for everyday use,27329.78,17915.95,12,354,81,SUP0046,Active,2023-08-20
+PRD00162,SKU00162,Rice,Grocery,Staples,boAt,Quality Grocery product for everyday use,19051.31,15282.33,18,116,35,SUP0025,Active,2021-10-31
+PRD00163,SKU00163,Rice,Sports & Fitness,Fitness Accessories,Roadster,Quality Sports & Fitness product for everyday use,26726.77,19049.95,5,363,52,SUP0045,Active,2023-10-12
+PRD00164,SKU00164,Football,Sports & Fitness,Fitness Accessories,Dell,Quality Sports & Fitness product for everyday use,12249.77,10099.47,28,140,95,SUP0019,Active,2026-04-01
+PRD00165,SKU00165,Football,Beauty & Personal Care,Skincare,Decathlon,Quality Beauty & Personal Care product for everyday use,14315.16,8697.2,12,135,25,SUP0042,Active,2025-08-09
+PRD00166,SKU00166,Shampoo,Fashion,Men Clothing,Roadster,Quality Fashion product for everyday use,48838.59,38490.23,18,73,48,SUP0013,Active,2022-03-21
+PRD00167,SKU00167,Yoga Mat,Fashion,Women Clothing,Nivea,Quality Fashion product for everyday use,40319.03,27924.13,12,140,31,SUP0021,Active,2022-06-05
+PRD00168,SKU00168,Rice,Fashion,Women Clothing,Samsung,Quality Fashion product for everyday use,18102.55,14790.9,5,346,46,SUP0004,Active,2021-05-26
+PRD00169,SKU00169,Football,Home & Kitchen,Home Decor,Samsung,Quality Home & Kitchen product for everyday use,22643.21,15970.55,12,107,42,SUP0021,Active,2023-09-15
+PRD00170,SKU00170,Laptop,Home & Kitchen,Home Decor,HP,Quality Home & Kitchen product for everyday use,12918.5,9316.89,28,145,76,SUP0042,Active,2023-09-26
+PRD00171,SKU00171,Face Wash,Beauty & Personal Care,Haircare,Roadster,Quality Beauty & Personal Care product for everyday use,5295.07,3989.93,28,493,45,SUP0040,Active,2026-04-07
+PRD00172,SKU00172,T-Shirt,Electronics,Mobiles,Tata,Quality Electronics product for everyday use,11410.15,7122.77,0,315,11,SUP0005,Active,2021-06-09
+PRD00173,SKU00173,Trimmer,Sports & Fitness,Outdoor,Tata,Quality Sports & Fitness product for everyday use,29681.32,21906.18,5,258,95,SUP0006,Active,2024-04-10
+PRD00174,SKU00174,Water Bottle,Fashion,Women Clothing,Puma,Quality Fashion product for everyday use,27933.39,21110.04,18,441,45,SUP0005,Active,2023-10-14
+PRD00175,SKU00175,Trimmer,Fashion,Women Clothing,Samsung,Quality Fashion product for everyday use,21192.19,16691.65,18,135,93,SUP0003,Discontinued,2021-08-25
+PRD00176,SKU00176,Water Bottle,Beauty & Personal Care,Personal Care,Prestige,Quality Beauty & Personal Care product for everyday use,7705.56,6529.45,18,320,39,SUP0021,Active,2022-04-01
+PRD00177,SKU00177,Laptop,Electronics,Mobiles,Tata,Quality Electronics product for everyday use,41320.77,31970.29,18,480,32,SUP0050,Active,2021-12-07
+PRD00178,SKU00178,Wireless Earbuds,Fashion,Footwear,Dell,Quality Fashion product for everyday use,12028.86,8160.42,5,195,91,SUP0006,Discontinued,2021-12-08
+PRD00179,SKU00179,Coffee,Beauty & Personal Care,Skincare,Nivea,Quality Beauty & Personal Care product for everyday use,19613.03,13246.71,5,428,44,SUP0030,Active,2025-08-21
+PRD00180,SKU00180,Cricket Bat,Grocery,Beverages,Philips,Quality Grocery product for everyday use,7149.77,4105.35,28,162,75,SUP0027,Active,2025-12-17
+PRD00181,SKU00181,Smartphone,Fashion,Women Clothing,Dell,Quality Fashion product for everyday use,41141.78,22479.2,0,109,89,SUP0046,Active,2026-05-15
+PRD00182,SKU00182,Laptop,Grocery,Staples,Dell,Quality Grocery product for everyday use,33348.71,18095.57,0,78,77,SUP0045,Active,2021-05-08
+PRD00183,SKU00183,Sneakers,Beauty & Personal Care,Skincare,Tata,Quality Beauty & Personal Care product for everyday use,46828.81,37773.84,12,253,11,SUP0023,Active,2025-03-21
+PRD00184,SKU00184,Shampoo,Home & Kitchen,Home Decor,boAt,Quality Home & Kitchen product for everyday use,23044.04,11991.14,28,414,65,SUP0015,Discontinued,2026-11-01
+PRD00185,SKU00185,Cricket Bat,Electronics,Computers,HP,Quality Electronics product for everyday use,3824.03,2959.58,18,96,13,SUP0004,Discontinued,2026-11-19
+PRD00186,SKU00186,Mixer Grinder,Beauty & Personal Care,Skincare,boAt,Quality Beauty & Personal Care product for everyday use,31232.4,21377.47,28,115,72,SUP0035,Active,2026-11-10
+PRD00187,SKU00187,Jeans,Grocery,Beverages,Amul,Quality Grocery product for everyday use,8926.67,5672.7,5,61,100,SUP0021,Active,2026-03-27
+PRD00188,SKU00188,Yoga Mat,Sports & Fitness,Fitness Equipment,Lenovo,Quality Sports & Fitness product for everyday use,16242.67,12864.29,28,337,54,SUP0032,Active,2022-05-12
+PRD00189,SKU00189,T-Shirt,Beauty & Personal Care,Personal Care,boAt,Quality Beauty & Personal Care product for everyday use,22773.43,18116.83,18,111,91,SUP0040,Active,2024-12-30
+PRD00190,SKU00190,Coffee,Sports & Fitness,Outdoor,Philips,Quality Sports & Fitness product for everyday use,19680.45,16426.83,0,119,18,SUP0041,Active,2022-07-26
+PRD00191,SKU00191,Water Bottle,Sports & Fitness,Fitness Equipment,Lenovo,Quality Sports & Fitness product for everyday use,42059.49,21595.41,18,202,43,SUP0008,Active,2021-03-20
+PRD00192,SKU00192,Trimmer,Electronics,Computers,Samsung,Quality Electronics product for everyday use,25968.56,14349.17,28,7,86,SUP0008,Active,2026-09-22
+PRD00193,SKU00193,Coffee,Electronics,Mobiles,Lenovo,Quality Electronics product for everyday use,40126.31,21542.96,18,276,67,SUP0031,Active,2025-08-02
+PRD00194,SKU00194,Shampoo,Beauty & Personal Care,Personal Care,Nivea,Quality Beauty & Personal Care product for everyday use,47121.54,36488.33,28,260,17,SUP0010,Active,2023-09-19
+PRD00195,SKU00195,Table Lamp,Beauty & Personal Care,Skincare,boAt,Quality Beauty & Personal Care product for everyday use,14842.69,11417.41,5,450,58,SUP0036,Active,2025-06-02
+PRD00196,SKU00196,Biscuits,Electronics,Mobiles,Nivea,Quality Electronics product for everyday use,47995.34,32031.58,28,163,21,SUP0027,Discontinued,2023-02-20
+PRD00197,SKU00197,Laptop,Sports & Fitness,Fitness Accessories,Lakme,Quality Sports & Fitness product for everyday use,26086.33,18671.94,5,270,26,SUP0040,Active,2025-08-16
+PRD00198,SKU00198,Trimmer,Home & Kitchen,Home Decor,HP,Quality Home & Kitchen product for everyday use,22026.31,15738.43,0,375,30,SUP0035,Active,2024-05-30
+PRD00199,SKU00199,Water Bottle,Electronics,Mobiles,Amul,Quality Electronics product for everyday use,27246.43,19688.95,18,223,84,SUP0022,Active,2024-09-30
+PRD00200,SKU00200,Football,Grocery,Staples,Dell,Quality Grocery product for everyday use,36424.56,19588.41,12,49,88,SUP0023,Active,2022-04-06
+PRD00201,SKU00201,Wireless Earbuds,Grocery,Snacks,Puma,Quality Grocery product for everyday use,37933.43,28836.93,12,22,38,SUP0030,Active,2024-07-28
+PRD00202,SKU00202,Water Bottle,Sports & Fitness,Fitness Accessories,Samsung,Quality Sports & Fitness product for everyday use,8126.32,5650.35,18,260,12,SUP0001,Active,2025-02-15
+PRD00203,SKU00203,Cricket Bat,Fashion,Women Clothing,Roadster,Quality Fashion product for everyday use,10281.38,7138.15,12,410,75,SUP0041,Active,2024-11-17
+PRD00204,SKU00204,Trimmer,Beauty & Personal Care,Haircare,Samsung,Quality Beauty & Personal Care product for everyday use,42417.58,33679.02,0,417,62,SUP0020,Active,2025-11-14
+PRD00205,SKU00205,T-Shirt,Grocery,Snacks,Dell,Quality Grocery product for everyday use,49817.08,31330.38,5,23,35,SUP0037,Active,2023-04-02
+PRD00206,SKU00206,Yoga Mat,Sports & Fitness,Outdoor,Dell,Quality Sports & Fitness product for everyday use,31017.51,19368.03,0,118,80,SUP0004,Active,2021-12-02
+PRD00207,SKU00207,Laptop,Fashion,Footwear,Amul,Quality Fashion product for everyday use,35176.88,18238.56,5,402,40,SUP0019,Active,2026-03-17
+PRD00208,SKU00208,Sneakers,Home & Kitchen,Home Decor,Lenovo,Quality Home & Kitchen product for everyday use,34801.24,26486.31,18,191,28,SUP0048,Active,2024-10-05
+PRD00209,SKU00209,Coffee,Electronics,Computers,Lakme,Quality Electronics product for everyday use,11869.29,7477.63,18,250,56,SUP0011,Active,2024-02-16
+PRD00210,SKU00210,Rice,Sports & Fitness,Fitness Equipment,Lakme,Quality Sports & Fitness product for everyday use,21120.28,15262.83,18,74,18,SUP0026,Active,2025-03-09
+PRD00211,SKU00211,Shampoo,Beauty & Personal Care,Skincare,Samsung,Quality Beauty & Personal Care product for everyday use,48984.37,27326.07,28,197,90,SUP0045,Active,2024-12-20
+PRD00212,SKU00212,Jeans,Home & Kitchen,Home Decor,Dell,Quality Home & Kitchen product for everyday use,11354.51,7175.14,0,404,83,SUP0005,Active,2025-06-14
+PRD00213,SKU00213,Smartphone,Beauty & Personal Care,Haircare,Prestige,Quality Beauty & Personal Care product for everyday use,36424.17,24541.2,0,99,79,SUP0041,Active,2026-01-26
+PRD00214,SKU00214,T-Shirt,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,37593.62,27440.87,18,105,39,SUP0022,Active,2021-06-12
+PRD00215,SKU00215,Face Wash,Beauty & Personal Care,Haircare,Philips,Quality Beauty & Personal Care product for everyday use,12552.36,7470.94,28,69,53,SUP0009,Active,2025-09-16
+PRD00216,SKU00216,T-Shirt,Home & Kitchen,Home Decor,boAt,Quality Home & Kitchen product for everyday use,45331.23,24874.87,0,474,16,SUP0006,Active,2026-06-25
+PRD00217,SKU00217,Trimmer,Home & Kitchen,Appliances,Prestige,Quality Home & Kitchen product for everyday use,44118.57,28134.71,0,164,67,SUP0021,Active,2025-10-20
+PRD00218,SKU00218,Trimmer,Sports & Fitness,Fitness Equipment,Philips,Quality Sports & Fitness product for everyday use,23250.23,19534.89,28,424,42,SUP0050,Active,2023-06-14
+PRD00219,SKU00219,Coffee,Fashion,Men Clothing,Prestige,Quality Fashion product for everyday use,42545.74,29630.04,28,60,37,SUP0043,Active,2021-06-26
+PRD00220,SKU00220,Smartphone,Electronics,Accessories,Nivea,Quality Electronics product for everyday use,4178.09,2759.23,28,4,11,SUP0022,Active,2021-04-08
+PRD00221,SKU00221,Football,Home & Kitchen,Kitchen,Prestige,Quality Home & Kitchen product for everyday use,37489.26,22557.5,18,58,19,SUP0035,Active,2026-01-29
+PRD00222,SKU00222,T-Shirt,Electronics,Computers,Amul,Quality Electronics product for everyday use,43619.57,30127.89,18,213,24,SUP0040,Active,2025-10-16
+PRD00223,SKU00223,Coffee,Beauty & Personal Care,Haircare,boAt,Quality Beauty & Personal Care product for everyday use,12015.93,7905.69,0,247,12,SUP0008,Active,2025-04-27
+PRD00224,SKU00224,Biscuits,Beauty & Personal Care,Personal Care,Lakme,Quality Beauty & Personal Care product for everyday use,5363.14,3914.41,12,196,60,SUP0011,Active,2021-01-08
+PRD00225,SKU00225,Table Lamp,Beauty & Personal Care,Skincare,Amul,Quality Beauty & Personal Care product for everyday use,28921.91,20884.62,5,41,69,SUP0020,Active,2023-04-28
+PRD00226,SKU00226,Water Bottle,Home & Kitchen,Kitchen,Puma,Quality Home & Kitchen product for everyday use,45316.55,27050.2,0,219,10,SUP0008,Active,2026-03-31
+PRD00227,SKU00227,Table Lamp,Home & Kitchen,Kitchen,Decathlon,Quality Home & Kitchen product for everyday use,22072.14,15789.4,12,301,25,SUP0001,Active,2026-03-26
+PRD00228,SKU00228,Sneakers,Sports & Fitness,Fitness Equipment,Nivea,Quality Sports & Fitness product for everyday use,36286.76,22245.74,12,246,36,SUP0005,Active,2026-04-24
+PRD00229,SKU00229,Table Lamp,Fashion,Women Clothing,Dell,Quality Fashion product for everyday use,4062.39,3071.26,5,133,92,SUP0044,Discontinued,2025-01-13
+PRD00230,SKU00230,Wireless Earbuds,Beauty & Personal Care,Skincare,Decathlon,Quality Beauty & Personal Care product for everyday use,17954.13,12082.67,18,285,99,SUP0048,Active,2024-05-26
+PRD00231,SKU00231,Table Lamp,Grocery,Staples,HP,Quality Grocery product for everyday use,12069.72,6634.61,5,313,84,SUP0023,Active,2025-08-02
+PRD00232,SKU00232,Rice,Grocery,Snacks,boAt,Quality Grocery product for everyday use,12773.35,6525.78,5,482,49,SUP0028,Active,2025-08-11
+PRD00233,SKU00233,Wireless Earbuds,Beauty & Personal Care,Skincare,Dell,Quality Beauty & Personal Care product for everyday use,41868.35,25026.67,5,408,56,SUP0038,Active,2022-06-17
+PRD00234,SKU00234,Cricket Bat,Home & Kitchen,Kitchen,Dell,Quality Home & Kitchen product for everyday use,15266.93,11123.59,18,400,48,SUP0009,Active,2023-04-25
+PRD00235,SKU00235,Laptop,Fashion,Footwear,Prestige,Quality Fashion product for everyday use,45369.03,33335.18,18,500,81,SUP0035,Active,2026-08-09
+PRD00236,SKU00236,Cricket Bat,Grocery,Snacks,Nivea,Quality Grocery product for everyday use,21185.17,10904.19,0,82,60,SUP0003,Active,2023-09-07
+PRD00237,SKU00237,Football,Sports & Fitness,Fitness Accessories,Dell,Quality Sports & Fitness product for everyday use,31105.09,21640.27,28,316,45,SUP0040,Active,2021-09-22
+PRD00238,SKU00238,Table Lamp,Electronics,Mobiles,Lakme,Quality Electronics product for everyday use,41244.29,21693.85,0,195,77,SUP0028,Active,2025-06-10
+PRD00239,SKU00239,Coffee,Electronics,Computers,Amul,Quality Electronics product for everyday use,31346.19,21502.26,18,34,20,SUP0046,Active,2025-11-26
+PRD00240,SKU00240,Trimmer,Sports & Fitness,Fitness Equipment,Samsung,Quality Sports & Fitness product for everyday use,12690.13,7323.21,28,200,70,SUP0009,Active,2023-09-04
+PRD00241,SKU00241,Water Bottle,Fashion,Men Clothing,Decathlon,Quality Fashion product for everyday use,1354.58,1006.53,18,173,56,SUP0015,Active,2026-09-05
+PRD00242,SKU00242,Sneakers,Beauty & Personal Care,Skincare,Dell,Quality Beauty & Personal Care product for everyday use,8612.04,7163.82,0,156,60,SUP0004,Active,2023-02-11
+PRD00243,SKU00243,Laptop,Grocery,Staples,Lakme,Quality Grocery product for everyday use,48541.23,28733.32,0,256,81,SUP0023,Active,2026-04-21
+PRD00244,SKU00244,Face Wash,Sports & Fitness,Outdoor,Samsung,Quality Sports & Fitness product for everyday use,2377.87,1305.47,0,92,49,SUP0014,Active,2026-02-19
+PRD00245,SKU00245,Coffee,Electronics,Mobiles,Amul,Quality Electronics product for everyday use,26896.67,21489.03,12,403,99,SUP0039,Active,2026-05-23
+PRD00246,SKU00246,Table Lamp,Grocery,Beverages,Prestige,Quality Grocery product for everyday use,14745.09,12181.12,28,304,50,SUP0017,Active,2021-07-02
+PRD00247,SKU00247,Shampoo,Electronics,Computers,Tata,Quality Electronics product for everyday use,24727.97,18441.89,28,0,49,SUP0044,Active,2022-08-07
+PRD00248,SKU00248,Smartphone,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,12982.85,9556.84,5,102,78,SUP0008,Active,2021-06-23
+PRD00249,SKU00249,Biscuits,Grocery,Staples,boAt,Quality Grocery product for everyday use,41496.42,21337.27,5,323,42,SUP0036,Active,2025-11-10
+PRD00250,SKU00250,Football,Beauty & Personal Care,Skincare,Philips,Quality Beauty & Personal Care product for everyday use,3643.28,1923.88,5,446,38,SUP0041,Active,2026-01-17
+PRD00251,SKU00251,Table Lamp,Home & Kitchen,Kitchen,Philips,Quality Home & Kitchen product for everyday use,605.55,437.59,18,258,93,SUP0006,Active,2025-06-17
+PRD00252,SKU00252,Coffee,Grocery,Snacks,Philips,Quality Grocery product for everyday use,26744.98,14703.0,18,418,74,SUP0045,Active,2024-10-12
+PRD00253,SKU00253,Sneakers,Sports & Fitness,Outdoor,Decathlon,Quality Sports & Fitness product for everyday use,27976.26,17348.32,28,437,27,SUP0036,Active,2022-01-10
+PRD00254,SKU00254,Trimmer,Electronics,Mobiles,boAt,Quality Electronics product for everyday use,43100.95,30455.13,12,194,37,SUP0044,Discontinued,2026-09-02
+PRD00255,SKU00255,Smartphone,Home & Kitchen,Home Decor,Prestige,Quality Home & Kitchen product for everyday use,18565.61,9460.98,5,439,37,SUP0037,Active,2025-05-11
+PRD00256,SKU00256,Face Wash,Electronics,Mobiles,Decathlon,Quality Electronics product for everyday use,47337.56,29298.12,5,475,44,SUP0043,Active,2021-05-06
+PRD00257,SKU00257,Water Bottle,Home & Kitchen,Kitchen,boAt,Quality Home & Kitchen product for everyday use,5152.87,4104.25,18,439,85,SUP0038,Active,2025-07-07
+PRD00258,SKU00258,Wireless Earbuds,Sports & Fitness,Outdoor,Lakme,Quality Sports & Fitness product for everyday use,24330.93,12399.96,28,259,35,SUP0027,Active,2021-12-29
+PRD00259,SKU00259,Football,Home & Kitchen,Home Decor,Lenovo,Quality Home & Kitchen product for everyday use,19832.17,12090.13,5,484,46,SUP0042,Active,2025-09-28
+PRD00260,SKU00260,Football,Fashion,Men Clothing,Amul,Quality Fashion product for everyday use,49202.26,29567.7,18,400,31,SUP0004,Discontinued,2026-04-17
+PRD00261,SKU00261,Wireless Earbuds,Fashion,Men Clothing,Nivea,Quality Fashion product for everyday use,38118.9,30181.69,5,415,60,SUP0049,Active,2022-01-18
+PRD00262,SKU00262,Smartphone,Beauty & Personal Care,Skincare,Decathlon,Quality Beauty & Personal Care product for everyday use,48324.23,33594.91,28,482,22,SUP0047,Active,2023-09-23
+PRD00263,SKU00263,Water Bottle,Home & Kitchen,Kitchen,Puma,Quality Home & Kitchen product for everyday use,49693.03,40157.44,0,151,28,SUP0037,Active,2024-07-31
+PRD00264,SKU00264,Laptop,Sports & Fitness,Fitness Equipment,Lakme,Quality Sports & Fitness product for everyday use,35573.15,29078.56,28,46,21,SUP0021,Active,2025-02-19
+PRD00265,SKU00265,Cricket Bat,Beauty & Personal Care,Skincare,Nivea,Quality Beauty & Personal Care product for everyday use,39731.11,23700.35,18,69,26,SUP0019,Active,2025-11-07
+PRD00266,SKU00266,Sneakers,Beauty & Personal Care,Haircare,Lakme,Quality Beauty & Personal Care product for everyday use,29477.7,18611.2,0,445,97,SUP0023,Active,2022-12-16
+PRD00267,SKU00267,Cricket Bat,Electronics,Computers,Lakme,Quality Electronics product for everyday use,28906.22,23210.31,5,91,60,SUP0047,Active,2023-06-22
+PRD00268,SKU00268,Yoga Mat,Sports & Fitness,Fitness Accessories,Samsung,Quality Sports & Fitness product for everyday use,10103.68,5438.23,0,368,81,SUP0019,Active,2024-09-08
+PRD00269,SKU00269,Rice,Home & Kitchen,Kitchen,boAt,Quality Home & Kitchen product for everyday use,25570.58,18393.11,28,213,52,SUP0003,Active,2026-01-08
+PRD00270,SKU00270,Wireless Earbuds,Grocery,Staples,Prestige,Quality Grocery product for everyday use,17999.9,14067.88,0,221,56,SUP0035,Discontinued,2021-04-23
+PRD00271,SKU00271,Jeans,Grocery,Snacks,Samsung,Quality Grocery product for everyday use,2303.68,1427.42,28,140,17,SUP0005,Active,2021-07-20
+PRD00272,SKU00272,Table Lamp,Electronics,Computers,boAt,Quality Electronics product for everyday use,30718.85,16312.07,18,413,84,SUP0035,Active,2023-06-29
+PRD00273,SKU00273,Sneakers,Beauty & Personal Care,Skincare,boAt,Quality Beauty & Personal Care product for everyday use,47389.63,24894.28,0,374,43,SUP0042,Active,2022-03-26
+PRD00274,SKU00274,Laptop,Fashion,Men Clothing,Roadster,Quality Fashion product for everyday use,33376.04,19154.15,12,391,96,SUP0014,Active,2025-05-10
+PRD00275,SKU00275,Smartphone,Home & Kitchen,Home Decor,Samsung,Quality Home & Kitchen product for everyday use,16142.64,10763.15,0,157,62,SUP0013,Active,2023-12-13
+PRD00276,SKU00276,Face Wash,Home & Kitchen,Kitchen,Nivea,Quality Home & Kitchen product for everyday use,38004.61,21500.92,18,455,63,SUP0020,Active,2023-10-09
+PRD00277,SKU00277,Yoga Mat,Sports & Fitness,Fitness Accessories,Lakme,Quality Sports & Fitness product for everyday use,27669.8,18872.45,5,11,40,SUP0014,Active,2021-12-20
+PRD00278,SKU00278,Coffee,Home & Kitchen,Kitchen,Nivea,Quality Home & Kitchen product for everyday use,37457.4,22892.29,28,153,27,SUP0032,Active,2024-01-17
+PRD00279,SKU00279,Shampoo,Fashion,Men Clothing,Philips,Quality Fashion product for everyday use,17084.5,14165.73,0,106,28,SUP0009,Active,2022-03-04
+PRD00280,SKU00280,Coffee,Beauty & Personal Care,Haircare,Puma,Quality Beauty & Personal Care product for everyday use,44604.42,29074.77,18,178,46,SUP0017,Active,2026-05-03
+PRD00281,SKU00281,Football,Electronics,Computers,Roadster,Quality Electronics product for everyday use,42228.01,31102.9,28,404,22,SUP0037,Discontinued,2022-06-07
+PRD00282,SKU00282,Trimmer,Electronics,Computers,Lenovo,Quality Electronics product for everyday use,47204.72,28046.16,5,400,57,SUP0039,Active,2025-04-26
+PRD00283,SKU00283,Wireless Earbuds,Home & Kitchen,Appliances,Decathlon,Quality Home & Kitchen product for everyday use,5637.78,4070.75,0,379,80,SUP0041,Active,2022-02-01
+PRD00284,SKU00284,Sneakers,Beauty & Personal Care,Personal Care,Lakme,Quality Beauty & Personal Care product for everyday use,36010.73,22683.4,0,99,96,SUP0045,Active,2025-10-18
+PRD00285,SKU00285,Trimmer,Beauty & Personal Care,Haircare,Lenovo,Quality Beauty & Personal Care product for everyday use,36881.12,31020.97,18,487,63,SUP0001,Active,2021-08-23
+PRD00286,SKU00286,Face Wash,Home & Kitchen,Kitchen,Lenovo,Quality Home & Kitchen product for everyday use,2998.79,1616.44,18,302,62,SUP0010,Active,2025-12-21
+PRD00287,SKU00287,Wireless Earbuds,Fashion,Women Clothing,Philips,Quality Fashion product for everyday use,35498.21,29537.92,12,110,26,SUP0012,Active,2022-06-25
+PRD00288,SKU00288,Sneakers,Home & Kitchen,Kitchen,Samsung,Quality Home & Kitchen product for everyday use,48178.61,32841.49,18,118,37,SUP0016,Active,2026-11-22
+PRD00289,SKU00289,Face Wash,Beauty & Personal Care,Haircare,Lakme,Quality Beauty & Personal Care product for everyday use,42870.77,30068.46,0,161,46,SUP0006,Active,2025-10-26
+PRD00290,SKU00290,Trimmer,Sports & Fitness,Fitness Equipment,Lakme,Quality Sports & Fitness product for everyday use,38679.78,26352.0,28,483,86,SUP0007,Active,2021-11-03
+PRD00291,SKU00291,Water Bottle,Electronics,Computers,Tata,Quality Electronics product for everyday use,41505.18,29557.97,12,131,76,SUP0029,Active,2024-06-03
+PRD00292,SKU00292,T-Shirt,Beauty & Personal Care,Skincare,Nivea,Quality Beauty & Personal Care product for everyday use,37397.48,24900.49,0,118,14,SUP0032,Active,2021-10-05
+PRD00293,SKU00293,Face Wash,Electronics,Mobiles,Philips,Quality Electronics product for everyday use,11346.53,6450.97,5,24,19,SUP0045,Active,2022-04-06
+PRD00294,SKU00294,Smartphone,Sports & Fitness,Fitness Accessories,Samsung,Quality Sports & Fitness product for everyday use,8277.66,6001.19,18,101,97,SUP0047,Active,2022-11-17
+PRD00295,SKU00295,Table Lamp,Fashion,Women Clothing,Lakme,Quality Fashion product for everyday use,7450.42,3745.66,0,433,47,SUP0027,Active,2024-02-20
+PRD00296,SKU00296,Biscuits,Sports & Fitness,Outdoor,Amul,Quality Sports & Fitness product for everyday use,3904.34,2327.56,5,301,22,SUP0031,Active,2023-09-17
+PRD00297,SKU00297,Trimmer,Grocery,Staples,Samsung,Quality Grocery product for everyday use,24118.54,19636.98,0,239,84,SUP0013,Active,2023-05-13
+PRD00298,SKU00298,Rice,Beauty & Personal Care,Haircare,Prestige,Quality Beauty & Personal Care product for everyday use,5533.78,3999.75,12,89,71,SUP0012,Active,2025-06-13
+PRD00299,SKU00299,Biscuits,Fashion,Footwear,Nivea,Quality Fashion product for everyday use,8887.16,5109.09,18,107,38,SUP0034,Active,2026-01-09
+PRD00300,SKU00300,Face Wash,Sports & Fitness,Outdoor,Prestige,Quality Sports & Fitness product for everyday use,48355.93,30825.83,18,494,74,SUP0043,Active,2021-07-06
+PRD00301,SKU00301,Table Lamp,Beauty & Personal Care,Haircare,Lenovo,Quality Beauty & Personal Care product for everyday use,38604.18,26042.9,5,35,37,SUP0042,Active,2025-10-18
+PRD00302,SKU00302,Jeans,Fashion,Women Clothing,Lakme,Quality Fashion product for everyday use,25782.71,20185.19,0,348,76,SUP0044,Active,2021-01-10
+PRD00303,SKU00303,Laptop,Beauty & Personal Care,Skincare,HP,Quality Beauty & Personal Care product for everyday use,7774.97,6581.75,0,159,98,SUP0029,Active,2023-09-07
+PRD00304,SKU00304,Mixer Grinder,Beauty & Personal Care,Skincare,Lakme,Quality Beauty & Personal Care product for everyday use,1727.64,898.71,5,205,26,SUP0018,Discontinued,2023-05-11
+PRD00305,SKU00305,Biscuits,Beauty & Personal Care,Skincare,Samsung,Quality Beauty & Personal Care product for everyday use,17993.07,13131.72,5,153,29,SUP0023,Active,2023-12-01
+PRD00306,SKU00306,Laptop,Electronics,Mobiles,Prestige,Quality Electronics product for everyday use,1897.34,1065.03,28,424,77,SUP0005,Active,2023-08-05
+PRD00307,SKU00307,Yoga Mat,Sports & Fitness,Fitness Accessories,Decathlon,Quality Sports & Fitness product for everyday use,16384.29,13007.17,5,39,14,SUP0021,Active,2023-05-24
+PRD00308,SKU00308,Water Bottle,Beauty & Personal Care,Personal Care,Philips,Quality Beauty & Personal Care product for everyday use,27270.84,15586.96,12,111,55,SUP0028,Active,2022-04-20
+PRD00309,SKU00309,Wireless Earbuds,Beauty & Personal Care,Haircare,Prestige,Quality Beauty & Personal Care product for everyday use,47045.15,31869.43,12,39,72,SUP0036,Active,2021-10-17
+PRD00310,SKU00310,Yoga Mat,Electronics,Mobiles,Lenovo,Quality Electronics product for everyday use,27000.82,16169.86,28,317,50,SUP0006,Active,2025-08-01
+PRD00311,SKU00311,Football,Grocery,Staples,Dell,Quality Grocery product for everyday use,15266.73,8864.56,18,331,47,SUP0036,Active,2026-06-12
+PRD00312,SKU00312,Jeans,Sports & Fitness,Fitness Accessories,Philips,Quality Sports & Fitness product for everyday use,30520.59,24831.99,12,434,87,SUP0048,Discontinued,2026-03-25
+PRD00313,SKU00313,Water Bottle,Beauty & Personal Care,Personal Care,Samsung,Quality Beauty & Personal Care product for everyday use,11102.37,8514.06,12,286,51,SUP0010,Active,2021-09-11
+PRD00314,SKU00314,Coffee,Electronics,Mobiles,Dell,Quality Electronics product for everyday use,47615.87,24514.93,18,110,34,SUP0021,Active,2026-01-31
+PRD00315,SKU00315,Laptop,Electronics,Computers,Prestige,Quality Electronics product for everyday use,18527.11,15313.1,12,197,10,SUP0047,Active,2021-06-16
+PRD00316,SKU00316,Table Lamp,Sports & Fitness,Outdoor,Tata,Quality Sports & Fitness product for everyday use,17295.74,8834.67,0,140,79,SUP0006,Active,2025-03-19
+PRD00317,SKU00317,Yoga Mat,Electronics,Computers,Roadster,Quality Electronics product for everyday use,38259.49,28115.73,0,336,76,SUP0026,Active,2025-04-17
+PRD00318,SKU00318,Wireless Earbuds,Beauty & Personal Care,Haircare,Prestige,Quality Beauty & Personal Care product for everyday use,901.49,697.54,5,288,23,SUP0034,Active,2026-04-08
+PRD00319,SKU00319,Coffee,Home & Kitchen,Kitchen,Prestige,Quality Home & Kitchen product for everyday use,40874.69,28254.65,12,500,74,SUP0005,Active,2022-01-25
+PRD00320,SKU00320,Shampoo,Sports & Fitness,Outdoor,Nivea,Quality Sports & Fitness product for everyday use,27680.08,17681.86,0,147,77,SUP0044,Active,2023-06-02
+PRD00321,SKU00321,Wireless Earbuds,Electronics,Mobiles,boAt,Quality Electronics product for everyday use,3637.49,2217.06,12,178,91,SUP0016,Active,2021-04-23
+PRD00322,SKU00322,Trimmer,Beauty & Personal Care,Haircare,Samsung,Quality Beauty & Personal Care product for everyday use,19595.04,11110.38,0,4,66,SUP0028,Active,2026-12-06
+PRD00323,SKU00323,Jeans,Home & Kitchen,Kitchen,Lakme,Quality Home & Kitchen product for everyday use,14359.34,9354.66,5,477,56,SUP0039,Discontinued,2024-03-10
+PRD00324,SKU00324,Biscuits,Beauty & Personal Care,Haircare,Nivea,Quality Beauty & Personal Care product for everyday use,36700.99,19843.01,0,56,17,SUP0026,Active,2021-07-21
+PRD00325,SKU00325,Table Lamp,Electronics,Accessories,Lenovo,Quality Electronics product for everyday use,48536.76,26193.16,5,473,93,SUP0041,Active,2025-09-09
+PRD00326,SKU00326,Wireless Earbuds,Beauty & Personal Care,Personal Care,boAt,Quality Beauty & Personal Care product for everyday use,13287.39,7598.61,18,279,83,SUP0038,Discontinued,2026-05-17
+PRD00327,SKU00327,Table Lamp,Home & Kitchen,Kitchen,Puma,Quality Home & Kitchen product for everyday use,46283.56,24248.74,18,107,28,SUP0020,Active,2024-12-08
+PRD00328,SKU00328,Face Wash,Sports & Fitness,Outdoor,Philips,Quality Sports & Fitness product for everyday use,35219.24,22210.69,0,351,57,SUP0006,Active,2021-04-10
+PRD00329,SKU00329,Face Wash,Home & Kitchen,Home Decor,Lenovo,Quality Home & Kitchen product for everyday use,43318.17,36012.86,12,149,60,SUP0048,Active,2024-06-25
+PRD00330,SKU00330,Smartphone,Grocery,Beverages,Samsung,Quality Grocery product for everyday use,18740.38,9701.35,28,67,16,SUP0049,Active,2021-03-24
+PRD00331,SKU00331,Face Wash,Electronics,Accessories,Puma,Quality Electronics product for everyday use,20011.86,15888.03,0,329,36,SUP0050,Active,2024-09-26
+PRD00332,SKU00332,Table Lamp,Electronics,Computers,Lakme,Quality Electronics product for everyday use,13009.71,8482.87,5,402,26,SUP0043,Active,2025-02-25
+PRD00333,SKU00333,Football,Electronics,Mobiles,Samsung,Quality Electronics product for everyday use,43885.76,33289.68,0,365,78,SUP0043,Active,2021-03-02
+PRD00334,SKU00334,Rice,Fashion,Footwear,boAt,Quality Fashion product for everyday use,10845.68,7689.41,5,337,47,SUP0019,Active,2026-06-17
+PRD00335,SKU00335,Water Bottle,Grocery,Staples,HP,Quality Grocery product for everyday use,12742.52,10776.11,5,208,82,SUP0006,Active,2021-10-22
+PRD00336,SKU00336,Laptop,Electronics,Mobiles,Tata,Quality Electronics product for everyday use,44777.77,32833.84,5,362,69,SUP0038,Active,2025-07-01
+PRD00337,SKU00337,Shampoo,Sports & Fitness,Fitness Accessories,Nivea,Quality Sports & Fitness product for everyday use,3293.92,2597.78,0,204,13,SUP0022,Active,2023-05-25
+PRD00338,SKU00338,Sneakers,Grocery,Snacks,boAt,Quality Grocery product for everyday use,14123.8,10586.3,0,384,47,SUP0021,Active,2022-10-07
+PRD00339,SKU00339,Wireless Earbuds,Electronics,Accessories,Tata,Quality Electronics product for everyday use,47132.31,35885.21,18,82,44,SUP0004,Active,2021-07-15
+PRD00340,SKU00340,Yoga Mat,Beauty & Personal Care,Personal Care,Roadster,Quality Beauty & Personal Care product for everyday use,25798.78,17735.21,28,35,58,SUP0042,Active,2026-11-15
+PRD00341,SKU00341,Yoga Mat,Electronics,Mobiles,HP,Quality Electronics product for everyday use,45187.57,23821.72,0,117,14,SUP0042,Active,2026-10-25
+PRD00342,SKU00342,Football,Home & Kitchen,Home Decor,Lenovo,Quality Home & Kitchen product for everyday use,22016.61,15713.06,28,159,55,SUP0047,Active,2023-12-05
+PRD00343,SKU00343,Sneakers,Electronics,Computers,Decathlon,Quality Electronics product for everyday use,199.41,149.87,5,93,31,SUP0033,Active,2022-09-30
+PRD00344,SKU00344,Football,Home & Kitchen,Home Decor,Decathlon,Quality Home & Kitchen product for everyday use,44094.96,23922.55,12,419,43,SUP0009,Active,2021-05-27
+PRD00345,SKU00345,Shampoo,Grocery,Snacks,Tata,Quality Grocery product for everyday use,37494.58,26252.55,0,174,42,SUP0033,Active,2026-05-14
+PRD00346,SKU00346,Yoga Mat,Fashion,Men Clothing,Puma,Quality Fashion product for everyday use,10262.99,6308.08,0,417,57,SUP0047,Active,2024-12-27
+PRD00347,SKU00347,Coffee,Sports & Fitness,Fitness Equipment,Roadster,Quality Sports & Fitness product for everyday use,16926.61,9309.55,28,324,35,SUP0049,Active,2024-08-30
+PRD00348,SKU00348,Coffee,Electronics,Computers,Lakme,Quality Electronics product for everyday use,21021.66,10644.18,0,250,12,SUP0015,Active,2026-07-20
+PRD00349,SKU00349,Smartphone,Fashion,Men Clothing,Tata,Quality Fashion product for everyday use,36592.69,27226.66,0,85,89,SUP0041,Active,2024-05-07
+PRD00350,SKU00350,Yoga Mat,Grocery,Staples,HP,Quality Grocery product for everyday use,9253.77,7395.99,12,180,55,SUP0030,Active,2022-01-19
+PRD00351,SKU00351,Water Bottle,Fashion,Women Clothing,Dell,Quality Fashion product for everyday use,24015.08,13534.97,18,115,66,SUP0049,Active,2022-06-16
+PRD00352,SKU00352,Wireless Earbuds,Sports & Fitness,Fitness Accessories,Puma,Quality Sports & Fitness product for everyday use,2237.59,1468.39,12,438,71,SUP0004,Active,2026-03-23
+PRD00353,SKU00353,Shampoo,Home & Kitchen,Home Decor,boAt,Quality Home & Kitchen product for everyday use,17562.25,14493.26,0,392,40,SUP0034,Active,2022-12-20
+PRD00354,SKU00354,Yoga Mat,Electronics,Mobiles,Amul,Quality Electronics product for everyday use,29227.31,22612.76,5,499,90,SUP0035,Active,2021-02-13
+PRD00355,SKU00355,Sneakers,Sports & Fitness,Fitness Accessories,Tata,Quality Sports & Fitness product for everyday use,8577.06,4873.84,5,400,25,SUP0023,Active,2025-12-18
+PRD00356,SKU00356,Face Wash,Fashion,Women Clothing,Decathlon,Quality Fashion product for everyday use,28982.46,20906.12,5,444,22,SUP0011,Active,2022-09-08
+PRD00357,SKU00357,Trimmer,Home & Kitchen,Kitchen,Nivea,Quality Home & Kitchen product for everyday use,12150.88,6989.42,18,394,88,SUP0016,Active,2022-01-06
+PRD00358,SKU00358,Sneakers,Fashion,Footwear,Philips,Quality Fashion product for everyday use,33009.59,25704.06,12,165,76,SUP0030,Active,2026-07-09
+PRD00359,SKU00359,T-Shirt,Beauty & Personal Care,Skincare,Roadster,Quality Beauty & Personal Care product for everyday use,34762.58,20042.38,5,486,62,SUP0015,Active,2025-12-20
+PRD00360,SKU00360,Water Bottle,Grocery,Beverages,Samsung,Quality Grocery product for everyday use,34977.55,21998.13,28,62,31,SUP0006,Active,2022-08-31
+PRD00361,SKU00361,Biscuits,Home & Kitchen,Appliances,Puma,Quality Home & Kitchen product for everyday use,27911.12,14336.34,0,55,68,SUP0040,Active,2022-03-31
+PRD00362,SKU00362,Smartphone,Sports & Fitness,Outdoor,Puma,Quality Sports & Fitness product for everyday use,4806.94,3661.93,28,255,47,SUP0048,Active,2025-08-03
+PRD00363,SKU00363,Face Wash,Home & Kitchen,Kitchen,HP,Quality Home & Kitchen product for everyday use,37434.38,29286.14,28,346,44,SUP0031,Active,2026-03-20
+PRD00364,SKU00364,Shampoo,Home & Kitchen,Appliances,Amul,Quality Home & Kitchen product for everyday use,18085.3,14003.6,18,303,44,SUP0022,Active,2023-07-09
+PRD00365,SKU00365,Football,Fashion,Men Clothing,Lakme,Quality Fashion product for everyday use,38138.9,19589.22,5,354,12,SUP0016,Active,2021-12-05
+PRD00366,SKU00366,Laptop,Electronics,Mobiles,Nivea,Quality Electronics product for everyday use,31952.28,24173.54,28,426,34,SUP0020,Active,2026-04-28
+PRD00367,SKU00367,Jeans,Home & Kitchen,Home Decor,HP,Quality Home & Kitchen product for everyday use,18637.15,13353.23,28,267,59,SUP0004,Active,2026-04-29
+PRD00368,SKU00368,Biscuits,Grocery,Snacks,Prestige,Quality Grocery product for everyday use,47465.11,37568.22,12,276,53,SUP0005,Active,2022-07-25
+PRD00369,SKU00369,Smartphone,Electronics,Mobiles,Roadster,Quality Electronics product for everyday use,3583.05,2487.14,18,192,24,SUP0040,Active,2025-10-16
+PRD00370,SKU00370,Biscuits,Fashion,Footwear,Dell,Quality Fashion product for everyday use,22700.26,18887.99,5,111,42,SUP0043,Active,2024-08-12
+PRD00371,SKU00371,Yoga Mat,Grocery,Beverages,Tata,Quality Grocery product for everyday use,45519.63,32940.79,5,292,58,SUP0038,Active,2025-05-30
+PRD00372,SKU00372,Water Bottle,Beauty & Personal Care,Personal Care,Nivea,Quality Beauty & Personal Care product for everyday use,2694.27,1377.07,0,127,93,SUP0016,Active,2025-11-06
+PRD00373,SKU00373,Table Lamp,Sports & Fitness,Fitness Accessories,HP,Quality Sports & Fitness product for everyday use,44316.06,25208.25,12,211,46,SUP0042,Active,2024-05-15
+PRD00374,SKU00374,Trimmer,Sports & Fitness,Outdoor,Samsung,Quality Sports & Fitness product for everyday use,6484.05,4030.66,0,63,51,SUP0030,Active,2022-05-09
+PRD00375,SKU00375,Laptop,Home & Kitchen,Home Decor,Lakme,Quality Home & Kitchen product for everyday use,3644.64,2091.21,18,49,97,SUP0010,Active,2023-02-22
+PRD00376,SKU00376,Water Bottle,Sports & Fitness,Fitness Accessories,Prestige,Quality Sports & Fitness product for everyday use,49266.66,27496.1,18,55,32,SUP0040,Active,2021-07-11
+PRD00377,SKU00377,Coffee,Sports & Fitness,Outdoor,Dell,Quality Sports & Fitness product for everyday use,1123.99,887.18,28,12,45,SUP0037,Active,2024-09-23
+PRD00378,SKU00378,Laptop,Grocery,Snacks,Roadster,Quality Grocery product for everyday use,49337.78,29354.9,12,475,55,SUP0032,Active,2022-05-01
+PRD00379,SKU00379,Coffee,Fashion,Women Clothing,Samsung,Quality Fashion product for everyday use,15653.32,7843.87,5,312,64,SUP0042,Active,2021-08-14
+PRD00380,SKU00380,Trimmer,Electronics,Accessories,Prestige,Quality Electronics product for everyday use,36277.8,25430.76,0,398,24,SUP0015,Active,2022-11-10
+PRD00381,SKU00381,Biscuits,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,38281.5,31740.98,0,446,85,SUP0044,Active,2024-09-12
+PRD00382,SKU00382,Mixer Grinder,Electronics,Computers,Dell,Quality Electronics product for everyday use,40005.92,21728.47,12,344,71,SUP0040,Active,2023-04-29
+PRD00383,SKU00383,Cricket Bat,Electronics,Mobiles,Puma,Quality Electronics product for everyday use,25556.4,19363.67,18,38,81,SUP0025,Active,2024-12-16
+PRD00384,SKU00384,Yoga Mat,Beauty & Personal Care,Skincare,Puma,Quality Beauty & Personal Care product for everyday use,14004.29,8074.15,5,207,31,SUP0032,Discontinued,2021-03-13
+PRD00385,SKU00385,Face Wash,Grocery,Staples,HP,Quality Grocery product for everyday use,39303.59,23129.36,12,75,58,SUP0031,Active,2021-11-04
+PRD00386,SKU00386,Mixer Grinder,Electronics,Computers,Puma,Quality Electronics product for everyday use,11103.16,6399.56,18,12,54,SUP0042,Active,2021-10-03
+PRD00387,SKU00387,Smartphone,Beauty & Personal Care,Skincare,Tata,Quality Beauty & Personal Care product for everyday use,11679.58,6924.58,0,407,67,SUP0008,Discontinued,2021-04-19
+PRD00388,SKU00388,Mixer Grinder,Grocery,Snacks,Lenovo,Quality Grocery product for everyday use,11983.52,9801.95,0,155,98,SUP0016,Active,2022-12-23
+PRD00389,SKU00389,Cricket Bat,Electronics,Accessories,Amul,Quality Electronics product for everyday use,49977.93,38448.38,5,268,52,SUP0021,Active,2025-07-06
+PRD00390,SKU00390,Face Wash,Electronics,Computers,Decathlon,Quality Electronics product for everyday use,30794.94,25212.19,28,470,61,SUP0030,Active,2025-09-14
+PRD00391,SKU00391,Football,Electronics,Computers,Decathlon,Quality Electronics product for everyday use,37711.33,21700.05,0,236,87,SUP0008,Active,2024-07-15
+PRD00392,SKU00392,Shampoo,Electronics,Computers,Roadster,Quality Electronics product for everyday use,40092.14,25548.02,12,350,26,SUP0033,Active,2023-01-03
+PRD00393,SKU00393,Biscuits,Sports & Fitness,Fitness Equipment,Puma,Quality Sports & Fitness product for everyday use,41769.79,34442.3,28,492,73,SUP0008,Active,2021-08-15
+PRD00394,SKU00394,Laptop,Home & Kitchen,Appliances,Prestige,Quality Home & Kitchen product for everyday use,14696.57,9057.08,12,358,37,SUP0017,Active,2023-11-18
+PRD00395,SKU00395,T-Shirt,Fashion,Women Clothing,Puma,Quality Fashion product for everyday use,47363.36,38350.08,5,176,52,SUP0036,Discontinued,2021-11-04
+PRD00396,SKU00396,Cricket Bat,Fashion,Men Clothing,HP,Quality Fashion product for everyday use,35341.68,25373.25,5,251,65,SUP0028,Active,2021-07-29
+PRD00397,SKU00397,Biscuits,Electronics,Computers,Dell,Quality Electronics product for everyday use,49243.8,40805.81,18,410,18,SUP0047,Active,2024-10-30
+PRD00398,SKU00398,Face Wash,Grocery,Staples,Philips,Quality Grocery product for everyday use,22391.05,15125.85,5,403,73,SUP0040,Active,2021-06-01
+PRD00399,SKU00399,Football,Sports & Fitness,Fitness Accessories,HP,Quality Sports & Fitness product for everyday use,37876.7,19675.5,18,104,62,SUP0044,Active,2022-03-10
+PRD00400,SKU00400,Rice,Beauty & Personal Care,Personal Care,Samsung,Quality Beauty & Personal Care product for everyday use,14824.11,8962.66,0,65,39,SUP0003,Active,2023-09-12
+PRD00401,SKU00401,Smartphone,Beauty & Personal Care,Skincare,Dell,Quality Beauty & Personal Care product for everyday use,41142.48,23067.36,28,142,61,SUP0015,Active,2023-09-11
+PRD00402,SKU00402,Rice,Electronics,Accessories,Decathlon,Quality Electronics product for everyday use,27380.11,22337.91,18,90,27,SUP0021,Active,2023-05-22
+PRD00403,SKU00403,Water Bottle,Home & Kitchen,Home Decor,Roadster,Quality Home & Kitchen product for everyday use,28072.93,23298.59,12,60,73,SUP0005,Active,2025-09-13
+PRD00404,SKU00404,Table Lamp,Sports & Fitness,Fitness Accessories,Lakme,Quality Sports & Fitness product for everyday use,49030.35,28199.49,5,448,69,SUP0030,Active,2026-11-26
+PRD00405,SKU00405,Table Lamp,Beauty & Personal Care,Personal Care,Roadster,Quality Beauty & Personal Care product for everyday use,8708.94,6085.73,5,468,65,SUP0047,Active,2025-05-07
+PRD00406,SKU00406,Football,Electronics,Mobiles,Samsung,Quality Electronics product for everyday use,22950.66,13294.92,0,248,72,SUP0042,Active,2022-02-09
+PRD00407,SKU00407,Water Bottle,Electronics,Accessories,Amul,Quality Electronics product for everyday use,23919.78,14896.92,0,16,99,SUP0013,Active,2023-04-29
+PRD00408,SKU00408,Football,Grocery,Staples,Prestige,Quality Grocery product for everyday use,42061.34,24287.63,28,142,63,SUP0027,Active,2024-06-22
+PRD00409,SKU00409,Laptop,Home & Kitchen,Home Decor,Nivea,Quality Home & Kitchen product for everyday use,33992.04,17906.97,28,473,29,SUP0006,Active,2025-01-11
+PRD00410,SKU00410,Cricket Bat,Fashion,Women Clothing,Tata,Quality Fashion product for everyday use,16672.28,13751.89,18,374,24,SUP0019,Active,2023-10-01
+PRD00411,SKU00411,Wireless Earbuds,Home & Kitchen,Kitchen,Nivea,Quality Home & Kitchen product for everyday use,32446.97,18852.27,18,359,33,SUP0017,Active,2023-12-10
+PRD00412,SKU00412,Cricket Bat,Electronics,Computers,Lenovo,Quality Electronics product for everyday use,17809.39,11480.12,18,295,68,SUP0016,Active,2024-04-28
+PRD00413,SKU00413,Laptop,Beauty & Personal Care,Skincare,HP,Quality Beauty & Personal Care product for everyday use,11082.42,7551.52,12,158,82,SUP0039,Active,2023-05-26
+PRD00414,SKU00414,Wireless Earbuds,Home & Kitchen,Appliances,Amul,Quality Home & Kitchen product for everyday use,31807.18,22915.08,5,229,27,SUP0050,Active,2022-02-27
+PRD00415,SKU00415,Jeans,Beauty & Personal Care,Haircare,Amul,Quality Beauty & Personal Care product for everyday use,41241.13,22734.28,5,493,13,SUP0029,Discontinued,2021-10-15
+PRD00416,SKU00416,Table Lamp,Fashion,Women Clothing,Lenovo,Quality Fashion product for everyday use,12550.2,8679.91,5,211,15,SUP0048,Active,2022-03-23
+PRD00417,SKU00417,T-Shirt,Home & Kitchen,Home Decor,Dell,Quality Home & Kitchen product for everyday use,418.31,352.39,0,296,92,SUP0005,Active,2024-05-01
+PRD00418,SKU00418,Face Wash,Beauty & Personal Care,Haircare,HP,Quality Beauty & Personal Care product for everyday use,39186.57,23240.57,0,315,85,SUP0023,Active,2025-04-03
+PRD00419,SKU00419,Football,Electronics,Computers,Lenovo,Quality Electronics product for everyday use,46932.64,26442.51,18,255,96,SUP0030,Active,2026-07-11
+PRD00420,SKU00420,Cricket Bat,Sports & Fitness,Fitness Accessories,Nivea,Quality Sports & Fitness product for everyday use,37888.42,30852.07,0,24,87,SUP0035,Active,2025-12-07
+PRD00421,SKU00421,Yoga Mat,Home & Kitchen,Appliances,Roadster,Quality Home & Kitchen product for everyday use,1283.02,1016.45,0,447,73,SUP0002,Discontinued,2023-03-21
+PRD00422,SKU00422,Biscuits,Fashion,Women Clothing,HP,Quality Fashion product for everyday use,10763.54,6964.03,28,186,99,SUP0016,Active,2024-10-19
+PRD00423,SKU00423,Yoga Mat,Home & Kitchen,Appliances,Dell,Quality Home & Kitchen product for everyday use,12468.88,9279.35,5,473,68,SUP0027,Active,2026-10-21
+PRD00424,SKU00424,Shampoo,Grocery,Snacks,Samsung,Quality Grocery product for everyday use,2623.6,1703.09,28,464,45,SUP0021,Active,2021-03-31
+PRD00425,SKU00425,Rice,Beauty & Personal Care,Haircare,Amul,Quality Beauty & Personal Care product for everyday use,16938.97,13631.48,5,70,61,SUP0037,Active,2021-08-16
+PRD00426,SKU00426,Jeans,Grocery,Snacks,Lakme,Quality Grocery product for everyday use,10890.9,6240.55,18,284,29,SUP0025,Active,2024-04-02
+PRD00427,SKU00427,T-Shirt,Fashion,Women Clothing,Amul,Quality Fashion product for everyday use,6365.72,3564.51,28,274,96,SUP0034,Active,2023-04-10
+PRD00428,SKU00428,Football,Grocery,Staples,Dell,Quality Grocery product for everyday use,17306.4,10696.37,0,230,28,SUP0038,Active,2021-05-28
+PRD00429,SKU00429,Shampoo,Electronics,Accessories,Lenovo,Quality Electronics product for everyday use,19909.91,11044.24,5,323,53,SUP0034,Active,2022-09-10
+PRD00430,SKU00430,Wireless Earbuds,Beauty & Personal Care,Personal Care,Philips,Quality Beauty & Personal Care product for everyday use,8536.18,5319.16,28,188,40,SUP0019,Discontinued,2021-10-15
+PRD00431,SKU00431,Coffee,Fashion,Footwear,Amul,Quality Fashion product for everyday use,20618.4,13394.13,28,414,97,SUP0001,Active,2021-12-07
+PRD00432,SKU00432,Coffee,Beauty & Personal Care,Personal Care,Samsung,Quality Beauty & Personal Care product for everyday use,908.4,714.4,12,347,74,SUP0047,Active,2024-11-10
+PRD00433,SKU00433,Shampoo,Fashion,Footwear,Lakme,Quality Fashion product for everyday use,6385.16,5380.79,28,194,21,SUP0003,Active,2022-10-18
+PRD00434,SKU00434,Face Wash,Fashion,Women Clothing,Decathlon,Quality Fashion product for everyday use,21510.21,12832.41,5,295,86,SUP0041,Active,2022-02-25
+PRD00435,SKU00435,Shampoo,Grocery,Staples,Lakme,Quality Grocery product for everyday use,30339.25,24189.67,0,335,43,SUP0032,Active,2026-08-22
+PRD00436,SKU00436,Laptop,Electronics,Accessories,Dell,Quality Electronics product for everyday use,782.75,413.73,18,65,74,SUP0036,Active,2023-07-12
+PRD00437,SKU00437,Football,Fashion,Footwear,Decathlon,Quality Fashion product for everyday use,40295.74,25759.43,28,155,93,SUP0039,Active,2026-03-08
+PRD00438,SKU00438,Sneakers,Fashion,Women Clothing,Dell,Quality Fashion product for everyday use,40030.3,32106.43,28,419,31,SUP0014,Active,2024-10-11
+PRD00439,SKU00439,Sneakers,Electronics,Mobiles,HP,Quality Electronics product for everyday use,41892.79,29956.28,28,122,25,SUP0005,Active,2025-11-14
+PRD00440,SKU00440,Rice,Grocery,Snacks,Samsung,Quality Grocery product for everyday use,910.55,687.53,28,86,23,SUP0007,Active,2025-04-29
+PRD00441,SKU00441,Jeans,Electronics,Mobiles,Tata,Quality Electronics product for everyday use,23087.42,15575.69,12,371,96,SUP0040,Active,2023-04-27
+PRD00442,SKU00442,Cricket Bat,Home & Kitchen,Kitchen,Puma,Quality Home & Kitchen product for everyday use,780.34,478.31,28,250,93,SUP0035,Active,2021-11-22
+PRD00443,SKU00443,Water Bottle,Electronics,Computers,Roadster,Quality Electronics product for everyday use,19060.96,13580.88,0,211,53,SUP0023,Active,2026-05-13
+PRD00444,SKU00444,Wireless Earbuds,Grocery,Snacks,Dell,Quality Grocery product for everyday use,26640.4,21465.94,12,192,67,SUP0047,Active,2022-12-07
+PRD00445,SKU00445,Smartphone,Sports & Fitness,Outdoor,HP,Quality Sports & Fitness product for everyday use,29655.84,22038.11,18,162,78,SUP0027,Active,2025-07-03
+PRD00446,SKU00446,Sneakers,Beauty & Personal Care,Skincare,Lakme,Quality Beauty & Personal Care product for everyday use,40224.37,26108.76,28,170,22,SUP0013,Active,2024-01-15
+PRD00447,SKU00447,Water Bottle,Beauty & Personal Care,Personal Care,Dell,Quality Beauty & Personal Care product for everyday use,30893.59,24637.2,5,345,35,SUP0023,Active,2023-07-13
+PRD00448,SKU00448,Football,Electronics,Computers,Roadster,Quality Electronics product for everyday use,41637.62,35034.54,12,153,51,SUP0027,Discontinued,2022-03-03
+PRD00449,SKU00449,Face Wash,Home & Kitchen,Home Decor,Decathlon,Quality Home & Kitchen product for everyday use,12690.37,7712.19,0,354,81,SUP0047,Active,2021-09-24
+PRD00450,SKU00450,Trimmer,Sports & Fitness,Fitness Equipment,Lakme,Quality Sports & Fitness product for everyday use,35051.55,26977.65,12,116,46,SUP0046,Active,2022-12-21
+PRD00451,SKU00451,T-Shirt,Electronics,Mobiles,Lakme,Quality Electronics product for everyday use,38349.71,28598.82,0,6,20,SUP0028,Discontinued,2023-03-02
+PRD00452,SKU00452,Smartphone,Fashion,Footwear,Dell,Quality Fashion product for everyday use,48469.16,30644.32,12,285,26,SUP0003,Active,2022-11-16
+PRD00453,SKU00453,Football,Grocery,Staples,Lenovo,Quality Grocery product for everyday use,20799.8,13219.23,18,421,73,SUP0023,Active,2026-02-16
+PRD00454,SKU00454,Mixer Grinder,Fashion,Men Clothing,Tata,Quality Fashion product for everyday use,7656.47,5107.6,5,229,100,SUP0033,Active,2024-04-26
+PRD00455,SKU00455,T-Shirt,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,31036.43,23102.57,5,456,70,SUP0035,Active,2023-07-09
+PRD00456,SKU00456,Cricket Bat,Home & Kitchen,Home Decor,Philips,Quality Home & Kitchen product for everyday use,26545.52,19575.65,5,155,38,SUP0016,Active,2022-02-25
+PRD00457,SKU00457,Mixer Grinder,Electronics,Computers,Philips,Quality Electronics product for everyday use,46984.47,35910.08,18,29,39,SUP0022,Active,2026-11-26
+PRD00458,SKU00458,Mixer Grinder,Beauty & Personal Care,Haircare,Tata,Quality Beauty & Personal Care product for everyday use,18053.73,10966.56,0,382,67,SUP0026,Discontinued,2022-08-05
+PRD00459,SKU00459,Jeans,Beauty & Personal Care,Haircare,Amul,Quality Beauty & Personal Care product for everyday use,23528.98,15245.12,0,425,42,SUP0010,Active,2023-05-12
+PRD00460,SKU00460,Smartphone,Home & Kitchen,Appliances,Lakme,Quality Home & Kitchen product for everyday use,49127.81,26044.92,28,270,11,SUP0039,Active,2021-10-01
+PRD00461,SKU00461,Jeans,Home & Kitchen,Appliances,Nivea,Quality Home & Kitchen product for everyday use,45129.92,28618.03,0,363,68,SUP0031,Active,2022-08-03
+PRD00462,SKU00462,Laptop,Home & Kitchen,Home Decor,Decathlon,Quality Home & Kitchen product for everyday use,13297.14,8992.08,5,24,66,SUP0021,Active,2021-05-24
+PRD00463,SKU00463,Coffee,Grocery,Snacks,Philips,Quality Grocery product for everyday use,30293.97,17484.79,5,428,31,SUP0032,Active,2025-04-27
+PRD00464,SKU00464,Football,Sports & Fitness,Fitness Accessories,Roadster,Quality Sports & Fitness product for everyday use,11415.95,8371.12,28,122,12,SUP0019,Active,2021-01-29
+PRD00465,SKU00465,Wireless Earbuds,Home & Kitchen,Home Decor,Prestige,Quality Home & Kitchen product for everyday use,19316.62,15437.5,5,339,56,SUP0004,Active,2022-03-27
+PRD00466,SKU00466,Table Lamp,Sports & Fitness,Fitness Accessories,Decathlon,Quality Sports & Fitness product for everyday use,26070.43,22110.43,28,500,80,SUP0015,Active,2021-08-14
+PRD00467,SKU00467,Smartphone,Electronics,Accessories,Nivea,Quality Electronics product for everyday use,27109.38,19680.06,12,207,81,SUP0049,Active,2026-08-22
+PRD00468,SKU00468,Cricket Bat,Electronics,Mobiles,Philips,Quality Electronics product for everyday use,39844.57,30475.73,18,376,32,SUP0043,Active,2024-12-21
+PRD00469,SKU00469,Biscuits,Electronics,Accessories,Lakme,Quality Electronics product for everyday use,46409.78,24685.33,18,318,66,SUP0028,Active,2024-03-24
+PRD00470,SKU00470,Rice,Electronics,Mobiles,HP,Quality Electronics product for everyday use,1208.7,1022.55,5,391,15,SUP0016,Discontinued,2021-05-28
+PRD00471,SKU00471,Yoga Mat,Grocery,Beverages,boAt,Quality Grocery product for everyday use,39895.95,29408.94,18,494,86,SUP0050,Active,2024-03-16
+PRD00472,SKU00472,Yoga Mat,Home & Kitchen,Appliances,Decathlon,Quality Home & Kitchen product for everyday use,12109.46,9760.32,0,192,60,SUP0043,Discontinued,2026-02-17
+PRD00473,SKU00473,Smartphone,Beauty & Personal Care,Personal Care,HP,Quality Beauty & Personal Care product for everyday use,13705.27,10361.82,18,378,61,SUP0049,Discontinued,2025-06-23
+PRD00474,SKU00474,Yoga Mat,Fashion,Footwear,Amul,Quality Fashion product for everyday use,20849.35,14427.87,18,309,31,SUP0016,Active,2022-02-23
+PRD00475,SKU00475,Water Bottle,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,6737.19,3742.9,0,488,74,SUP0006,Active,2021-03-05
+PRD00476,SKU00476,Shampoo,Home & Kitchen,Appliances,boAt,Quality Home & Kitchen product for everyday use,20977.64,13115.93,0,404,66,SUP0039,Active,2023-03-24
+PRD00477,SKU00477,Face Wash,Beauty & Personal Care,Haircare,Roadster,Quality Beauty & Personal Care product for everyday use,3550.76,2803.77,5,431,93,SUP0027,Active,2022-10-11
+PRD00478,SKU00478,Water Bottle,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,20678.91,11756.26,28,176,96,SUP0020,Active,2025-06-16
+PRD00479,SKU00479,Table Lamp,Electronics,Mobiles,Puma,Quality Electronics product for everyday use,9219.28,5639.12,12,248,47,SUP0006,Active,2025-08-05
+PRD00480,SKU00480,Biscuits,Fashion,Footwear,Samsung,Quality Fashion product for everyday use,8803.02,5854.69,18,380,97,SUP0045,Active,2026-08-11
+PRD00481,SKU00481,Shampoo,Beauty & Personal Care,Skincare,boAt,Quality Beauty & Personal Care product for everyday use,1225.97,982.72,0,399,28,SUP0023,Active,2022-06-12
+PRD00482,SKU00482,Smartphone,Grocery,Snacks,boAt,Quality Grocery product for everyday use,12861.61,7904.71,18,359,64,SUP0018,Active,2021-02-14
+PRD00483,SKU00483,Rice,Grocery,Staples,Lakme,Quality Grocery product for everyday use,21382.34,15296.87,5,9,39,SUP0018,Active,2025-11-15
+PRD00484,SKU00484,Water Bottle,Sports & Fitness,Fitness Equipment,Philips,Quality Sports & Fitness product for everyday use,30281.49,19247.16,28,136,35,SUP0004,Active,2021-05-23
+PRD00485,SKU00485,Football,Home & Kitchen,Kitchen,boAt,Quality Home & Kitchen product for everyday use,44319.95,29272.51,5,92,22,SUP0004,Discontinued,2024-01-24
+PRD00486,SKU00486,Table Lamp,Electronics,Computers,Amul,Quality Electronics product for everyday use,2556.12,1484.79,28,266,51,SUP0013,Active,2022-10-15
+PRD00487,SKU00487,Mixer Grinder,Beauty & Personal Care,Skincare,boAt,Quality Beauty & Personal Care product for everyday use,12029.41,9206.28,18,278,49,SUP0039,Active,2021-06-28
+PRD00488,SKU00488,Trimmer,Sports & Fitness,Fitness Accessories,Roadster,Quality Sports & Fitness product for everyday use,7653.42,4233.57,0,492,11,SUP0025,Active,2023-01-02
+PRD00489,SKU00489,Biscuits,Fashion,Footwear,Lakme,Quality Fashion product for everyday use,25272.35,15397.59,18,191,78,SUP0019,Active,2025-01-30
+PRD00490,SKU00490,Table Lamp,Grocery,Snacks,Dell,Quality Grocery product for everyday use,46083.52,36139.95,0,491,64,SUP0035,Active,2025-01-30
+PRD00491,SKU00491,Rice,Grocery,Snacks,Puma,Quality Grocery product for everyday use,1375.93,1067.43,12,71,91,SUP0028,Active,2025-04-27
+PRD00492,SKU00492,Face Wash,Electronics,Computers,boAt,Quality Electronics product for everyday use,46317.64,37283.86,18,408,15,SUP0024,Active,2026-04-29
+PRD00493,SKU00493,Laptop,Electronics,Accessories,Decathlon,Quality Electronics product for everyday use,32321.68,21936.71,12,74,47,SUP0014,Active,2022-11-19
+PRD00494,SKU00494,Water Bottle,Sports & Fitness,Outdoor,HP,Quality Sports & Fitness product for everyday use,33149.46,25297.64,18,111,95,SUP0007,Active,2021-07-10
+PRD00495,SKU00495,Water Bottle,Grocery,Snacks,Roadster,Quality Grocery product for everyday use,43664.85,24413.04,12,0,100,SUP0016,Active,2021-06-21
+PRD00496,SKU00496,Biscuits,Electronics,Computers,Dell,Quality Electronics product for everyday use,41838.47,28957.17,28,488,68,SUP0017,Active,2024-11-13
+PRD00497,SKU00497,Rice,Home & Kitchen,Appliances,Tata,Quality Home & Kitchen product for everyday use,5359.53,4253.32,28,414,26,SUP0024,Active,2026-02-17
+PRD00498,SKU00498,Sneakers,Fashion,Women Clothing,Lakme,Quality Fashion product for everyday use,44330.38,22897.48,5,291,17,SUP0015,Active,2023-08-31
+PRD00499,SKU00499,Coffee,Electronics,Accessories,Tata,Quality Electronics product for everyday use,38797.71,24737.13,0,33,71,SUP0015,Active,2023-06-08
+PRD00500,SKU00500,Sneakers,Sports & Fitness,Outdoor,Amul,Quality Sports & Fitness product for everyday use,8456.24,5597.25,12,309,11,SUP0017,Active,2021-12-06
+PRD00501,SKU00501,Rice,Sports & Fitness,Fitness Equipment,boAt,Quality Sports & Fitness product for everyday use,39274.69,22327.64,5,127,52,SUP0017,Active,2021-05-10
+PRD00502,SKU00502,Coffee,Beauty & Personal Care,Skincare,Roadster,Quality Beauty & Personal Care product for everyday use,33073.85,25176.71,0,324,78,SUP0020,Active,2025-06-29
+PRD00503,SKU00503,Table Lamp,Sports & Fitness,Fitness Equipment,Lakme,Quality Sports & Fitness product for everyday use,20992.89,12110.22,18,341,73,SUP0022,Active,2025-01-02
+PRD00504,SKU00504,Mixer Grinder,Sports & Fitness,Outdoor,Samsung,Quality Sports & Fitness product for everyday use,36669.67,29580.23,0,0,97,SUP0004,Active,2025-09-03
+PRD00505,SKU00505,T-Shirt,Home & Kitchen,Kitchen,Decathlon,Quality Home & Kitchen product for everyday use,35964.03,19374.23,5,86,97,SUP0049,Active,2023-11-08
+PRD00506,SKU00506,Face Wash,Grocery,Staples,Samsung,Quality Grocery product for everyday use,36980.66,27376.04,5,406,63,SUP0030,Active,2023-04-06
+PRD00507,SKU00507,Mixer Grinder,Beauty & Personal Care,Personal Care,Prestige,Quality Beauty & Personal Care product for everyday use,40422.58,24748.87,5,192,77,SUP0046,Active,2025-12-26
+PRD00508,SKU00508,Trimmer,Sports & Fitness,Outdoor,Nivea,Quality Sports & Fitness product for everyday use,17344.42,8714.6,12,183,60,SUP0006,Active,2026-07-01
+PRD00509,SKU00509,Coffee,Home & Kitchen,Home Decor,Prestige,Quality Home & Kitchen product for everyday use,49595.27,41312.31,12,469,72,SUP0035,Active,2023-09-16
+PRD00510,SKU00510,Table Lamp,Grocery,Snacks,Nivea,Quality Grocery product for everyday use,45274.42,30448.63,5,448,40,SUP0030,Active,2021-05-02
+PRD00511,SKU00511,Cricket Bat,Electronics,Accessories,Prestige,Quality Electronics product for everyday use,16088.02,8969.08,12,55,28,SUP0044,Active,2026-04-01
+PRD00512,SKU00512,Smartphone,Electronics,Mobiles,Lakme,Quality Electronics product for everyday use,27277.08,14381.83,28,436,25,SUP0044,Active,2023-12-14
+PRD00513,SKU00513,Coffee,Fashion,Men Clothing,Philips,Quality Fashion product for everyday use,41837.4,28276.35,12,22,16,SUP0044,Active,2026-11-26
+PRD00514,SKU00514,Rice,Fashion,Women Clothing,Roadster,Quality Fashion product for everyday use,47630.59,36393.96,12,1,19,SUP0050,Active,2026-02-05
+PRD00515,SKU00515,Sneakers,Grocery,Staples,HP,Quality Grocery product for everyday use,32312.16,17917.76,5,389,54,SUP0033,Active,2024-12-04
+PRD00516,SKU00516,Smartphone,Sports & Fitness,Fitness Accessories,Dell,Quality Sports & Fitness product for everyday use,13119.84,11012.34,28,54,73,SUP0027,Discontinued,2025-05-10
+PRD00517,SKU00517,Rice,Fashion,Men Clothing,Amul,Quality Fashion product for everyday use,25456.27,18254.3,28,153,44,SUP0015,Active,2022-06-30
+PRD00518,SKU00518,Biscuits,Electronics,Mobiles,Lakme,Quality Electronics product for everyday use,26602.36,20244.43,0,0,70,SUP0014,Active,2021-08-14
+PRD00519,SKU00519,Face Wash,Grocery,Staples,HP,Quality Grocery product for everyday use,19167.96,10471.34,5,306,73,SUP0012,Active,2026-09-11
+PRD00520,SKU00520,Biscuits,Grocery,Snacks,Nivea,Quality Grocery product for everyday use,35662.01,20241.97,5,126,45,SUP0050,Active,2023-09-13
+PRD00521,SKU00521,Shampoo,Electronics,Computers,Lenovo,Quality Electronics product for everyday use,2881.47,2055.74,0,428,97,SUP0040,Active,2022-09-01
+PRD00522,SKU00522,Table Lamp,Electronics,Mobiles,Dell,Quality Electronics product for everyday use,42461.3,27134.68,0,272,59,SUP0048,Active,2025-10-05
+PRD00523,SKU00523,Face Wash,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,22244.19,13320.46,0,273,51,SUP0048,Active,2022-07-11
+PRD00524,SKU00524,T-Shirt,Fashion,Men Clothing,boAt,Quality Fashion product for everyday use,18666.9,14297.69,12,403,56,SUP0043,Active,2021-06-04
+PRD00525,SKU00525,Cricket Bat,Beauty & Personal Care,Skincare,Decathlon,Quality Beauty & Personal Care product for everyday use,43644.03,23152.65,0,337,62,SUP0003,Active,2023-02-26
+PRD00526,SKU00526,Wireless Earbuds,Electronics,Mobiles,Lakme,Quality Electronics product for everyday use,21599.83,13160.07,0,54,35,SUP0035,Discontinued,2025-12-04
+PRD00527,SKU00527,Smartphone,Grocery,Beverages,Samsung,Quality Grocery product for everyday use,27275.31,14029.71,0,265,89,SUP0016,Active,2022-05-02
+PRD00528,SKU00528,Table Lamp,Beauty & Personal Care,Haircare,Amul,Quality Beauty & Personal Care product for everyday use,31773.73,17960.0,12,153,99,SUP0014,Active,2022-06-22
+PRD00529,SKU00529,T-Shirt,Electronics,Mobiles,Tata,Quality Electronics product for everyday use,19086.05,10251.96,5,458,11,SUP0014,Active,2025-05-04
+PRD00530,SKU00530,Laptop,Beauty & Personal Care,Haircare,Decathlon,Quality Beauty & Personal Care product for everyday use,26299.96,19660.47,5,148,37,SUP0048,Active,2025-05-21
+PRD00531,SKU00531,Coffee,Fashion,Men Clothing,Amul,Quality Fashion product for everyday use,17962.26,11078.79,18,129,93,SUP0020,Active,2023-06-18
+PRD00532,SKU00532,Laptop,Beauty & Personal Care,Haircare,Decathlon,Quality Beauty & Personal Care product for everyday use,42792.0,27660.83,28,237,15,SUP0013,Active,2021-10-05
+PRD00533,SKU00533,Water Bottle,Fashion,Footwear,Roadster,Quality Fashion product for everyday use,30745.25,18878.77,12,261,93,SUP0027,Active,2023-03-27
+PRD00534,SKU00534,Jeans,Home & Kitchen,Kitchen,Roadster,Quality Home & Kitchen product for everyday use,9172.7,5967.95,28,292,18,SUP0015,Active,2026-06-13
+PRD00535,SKU00535,Shampoo,Electronics,Accessories,Puma,Quality Electronics product for everyday use,2170.72,1330.05,5,471,44,SUP0014,Active,2026-01-04
+PRD00536,SKU00536,Coffee,Beauty & Personal Care,Personal Care,Samsung,Quality Beauty & Personal Care product for everyday use,13019.32,6750.38,12,445,10,SUP0012,Active,2024-11-21
+PRD00537,SKU00537,Biscuits,Fashion,Women Clothing,Lenovo,Quality Fashion product for everyday use,35617.72,29007.94,12,129,21,SUP0017,Active,2023-02-13
+PRD00538,SKU00538,Trimmer,Sports & Fitness,Fitness Accessories,Philips,Quality Sports & Fitness product for everyday use,24411.88,12417.54,5,7,20,SUP0036,Active,2024-02-10
+PRD00539,SKU00539,Rice,Beauty & Personal Care,Skincare,Puma,Quality Beauty & Personal Care product for everyday use,19339.12,13099.16,5,468,95,SUP0021,Active,2022-04-23
+PRD00540,SKU00540,Sneakers,Beauty & Personal Care,Personal Care,Puma,Quality Beauty & Personal Care product for everyday use,25168.35,15472.48,28,43,95,SUP0044,Active,2025-01-09
+PRD00541,SKU00541,Face Wash,Fashion,Women Clothing,Prestige,Quality Fashion product for everyday use,27685.46,21019.69,28,247,79,SUP0021,Active,2026-09-18
+PRD00542,SKU00542,Trimmer,Electronics,Computers,Nivea,Quality Electronics product for everyday use,39171.71,29870.53,12,73,61,SUP0042,Active,2021-01-25
+PRD00543,SKU00543,Mixer Grinder,Home & Kitchen,Appliances,Prestige,Quality Home & Kitchen product for everyday use,1919.41,995.14,0,212,11,SUP0018,Active,2022-08-19
+PRD00544,SKU00544,Cricket Bat,Home & Kitchen,Appliances,Amul,Quality Home & Kitchen product for everyday use,28922.89,20240.74,28,29,53,SUP0010,Active,2021-06-26
+PRD00545,SKU00545,Football,Home & Kitchen,Home Decor,Tata,Quality Home & Kitchen product for everyday use,48506.72,38939.98,0,323,51,SUP0019,Active,2023-05-12
+PRD00546,SKU00546,Smartphone,Home & Kitchen,Home Decor,Decathlon,Quality Home & Kitchen product for everyday use,37913.05,22697.46,5,308,17,SUP0018,Discontinued,2021-01-05
+PRD00547,SKU00547,Wireless Earbuds,Fashion,Women Clothing,Nivea,Quality Fashion product for everyday use,3287.6,2009.01,12,185,85,SUP0002,Active,2022-10-30
+PRD00548,SKU00548,Jeans,Fashion,Men Clothing,Roadster,Quality Fashion product for everyday use,43047.32,31993.69,5,473,97,SUP0012,Active,2023-07-25
+PRD00549,SKU00549,Jeans,Grocery,Staples,Lakme,Quality Grocery product for everyday use,20380.19,16466.04,5,307,86,SUP0041,Active,2024-04-16
+PRD00550,SKU00550,Wireless Earbuds,Fashion,Footwear,Dell,Quality Fashion product for everyday use,33520.75,21481.12,28,197,74,SUP0004,Active,2021-01-26
+PRD00551,SKU00551,Yoga Mat,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,49776.0,32732.54,0,218,49,SUP0013,Active,2023-09-17
+PRD00552,SKU00552,Face Wash,Sports & Fitness,Fitness Accessories,Philips,Quality Sports & Fitness product for everyday use,21332.73,14888.02,18,395,99,SUP0037,Active,2025-10-22
+PRD00553,SKU00553,Wireless Earbuds,Electronics,Mobiles,Lenovo,Quality Electronics product for everyday use,45670.16,29036.65,5,365,86,SUP0039,Discontinued,2022-07-24
+PRD00554,SKU00554,Smartphone,Grocery,Snacks,Roadster,Quality Grocery product for everyday use,46915.24,27982.52,0,199,60,SUP0010,Active,2022-10-17
+PRD00555,SKU00555,Face Wash,Grocery,Snacks,Decathlon,Quality Grocery product for everyday use,3283.35,2086.66,18,350,27,SUP0016,Active,2021-08-03
+PRD00556,SKU00556,Biscuits,Beauty & Personal Care,Haircare,Lakme,Quality Beauty & Personal Care product for everyday use,40111.82,26156.35,12,62,87,SUP0004,Active,2022-03-05
+PRD00557,SKU00557,Jeans,Fashion,Footwear,boAt,Quality Fashion product for everyday use,14655.5,12068.93,5,0,48,SUP0032,Active,2021-09-08
+PRD00558,SKU00558,Coffee,Home & Kitchen,Appliances,Amul,Quality Home & Kitchen product for everyday use,28903.08,21270.16,18,432,68,SUP0009,Active,2023-06-17
+PRD00559,SKU00559,Football,Electronics,Computers,Prestige,Quality Electronics product for everyday use,39889.98,27036.71,12,298,64,SUP0024,Active,2025-01-24
+PRD00560,SKU00560,Coffee,Home & Kitchen,Home Decor,Puma,Quality Home & Kitchen product for everyday use,19363.94,16233.7,5,241,58,SUP0012,Active,2026-01-22
+PRD00561,SKU00561,Football,Beauty & Personal Care,Personal Care,Roadster,Quality Beauty & Personal Care product for everyday use,43713.28,25233.46,18,15,46,SUP0021,Active,2026-09-16
+PRD00562,SKU00562,T-Shirt,Sports & Fitness,Fitness Accessories,Dell,Quality Sports & Fitness product for everyday use,15314.67,8690.11,18,307,28,SUP0045,Active,2024-02-15
+PRD00563,SKU00563,Face Wash,Beauty & Personal Care,Personal Care,Nivea,Quality Beauty & Personal Care product for everyday use,47002.23,29144.17,0,460,78,SUP0010,Active,2025-01-07
+PRD00564,SKU00564,Mixer Grinder,Home & Kitchen,Kitchen,Amul,Quality Home & Kitchen product for everyday use,4925.06,3704.43,28,29,94,SUP0049,Active,2021-03-10
+PRD00565,SKU00565,Water Bottle,Fashion,Men Clothing,Puma,Quality Fashion product for everyday use,9520.82,6141.34,12,62,28,SUP0036,Active,2026-02-13
+PRD00566,SKU00566,Trimmer,Electronics,Accessories,Nivea,Quality Electronics product for everyday use,21698.71,14916.56,0,384,80,SUP0027,Active,2021-05-07
+PRD00567,SKU00567,Jeans,Grocery,Snacks,Prestige,Quality Grocery product for everyday use,2620.32,1812.1,28,17,56,SUP0006,Discontinued,2021-01-19
+PRD00568,SKU00568,Wireless Earbuds,Electronics,Mobiles,Philips,Quality Electronics product for everyday use,29422.59,23161.67,12,152,64,SUP0020,Active,2026-11-27
+PRD00569,SKU00569,Sneakers,Fashion,Men Clothing,HP,Quality Fashion product for everyday use,23664.1,17736.45,28,460,96,SUP0009,Active,2024-09-07
+PRD00570,SKU00570,Face Wash,Home & Kitchen,Appliances,Nivea,Quality Home & Kitchen product for everyday use,34017.27,23797.24,12,275,82,SUP0017,Active,2021-09-15
+PRD00571,SKU00571,Mixer Grinder,Grocery,Snacks,Samsung,Quality Grocery product for everyday use,36684.7,31123.21,18,423,54,SUP0004,Discontinued,2021-07-23
+PRD00572,SKU00572,Cricket Bat,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,11440.33,7897.55,5,425,66,SUP0019,Active,2022-06-13
+PRD00573,SKU00573,Football,Grocery,Snacks,Decathlon,Quality Grocery product for everyday use,8606.08,5461.25,0,270,37,SUP0024,Active,2022-02-23
+PRD00574,SKU00574,Smartphone,Grocery,Snacks,Lenovo,Quality Grocery product for everyday use,17169.26,13451.99,0,108,10,SUP0010,Active,2026-01-25
+PRD00575,SKU00575,Cricket Bat,Grocery,Snacks,Lakme,Quality Grocery product for everyday use,25603.58,16794.19,18,17,48,SUP0049,Active,2025-05-27
+PRD00576,SKU00576,Biscuits,Grocery,Snacks,Decathlon,Quality Grocery product for everyday use,35928.91,22642.95,12,392,82,SUP0046,Active,2024-04-17
+PRD00577,SKU00577,T-Shirt,Home & Kitchen,Home Decor,Roadster,Quality Home & Kitchen product for everyday use,12456.82,7745.88,18,447,34,SUP0028,Active,2024-03-19
+PRD00578,SKU00578,Smartphone,Beauty & Personal Care,Skincare,Roadster,Quality Beauty & Personal Care product for everyday use,2677.7,1385.05,0,350,21,SUP0042,Active,2021-06-27
+PRD00579,SKU00579,Laptop,Fashion,Women Clothing,Nivea,Quality Fashion product for everyday use,38216.44,25984.45,18,121,26,SUP0004,Active,2025-02-11
+PRD00580,SKU00580,Sneakers,Home & Kitchen,Appliances,boAt,Quality Home & Kitchen product for everyday use,4520.06,3330.86,28,313,60,SUP0034,Active,2024-01-07
+PRD00581,SKU00581,Wireless Earbuds,Grocery,Beverages,Puma,Quality Grocery product for everyday use,20927.84,12732.17,5,50,76,SUP0012,Active,2022-10-19
+PRD00582,SKU00582,Coffee,Sports & Fitness,Outdoor,Dell,Quality Sports & Fitness product for everyday use,6369.61,3830.71,12,324,83,SUP0009,Active,2021-10-04
+PRD00583,SKU00583,Jeans,Grocery,Snacks,Prestige,Quality Grocery product for everyday use,20975.46,13750.22,12,478,65,SUP0044,Active,2023-03-25
+PRD00584,SKU00584,Water Bottle,Grocery,Staples,Samsung,Quality Grocery product for everyday use,18047.81,13364.98,12,336,11,SUP0013,Active,2023-03-31
+PRD00585,SKU00585,Shampoo,Beauty & Personal Care,Personal Care,Roadster,Quality Beauty & Personal Care product for everyday use,43325.02,28398.01,12,226,69,SUP0012,Active,2026-11-02
+PRD00586,SKU00586,Yoga Mat,Sports & Fitness,Fitness Equipment,Prestige,Quality Sports & Fitness product for everyday use,5310.33,3712.69,5,352,66,SUP0040,Active,2022-10-02
+PRD00587,SKU00587,Shampoo,Sports & Fitness,Fitness Accessories,Amul,Quality Sports & Fitness product for everyday use,23774.3,14664.51,28,183,19,SUP0042,Active,2023-04-19
+PRD00588,SKU00588,Laptop,Sports & Fitness,Outdoor,boAt,Quality Sports & Fitness product for everyday use,46489.52,25272.39,0,395,80,SUP0039,Discontinued,2024-01-20
+PRD00589,SKU00589,Football,Grocery,Beverages,Decathlon,Quality Grocery product for everyday use,15159.82,12353.89,0,348,81,SUP0037,Active,2024-08-05
+PRD00590,SKU00590,Sneakers,Grocery,Beverages,Puma,Quality Grocery product for everyday use,26482.5,13559.88,28,292,73,SUP0010,Active,2024-08-16
+PRD00591,SKU00591,Wireless Earbuds,Fashion,Footwear,boAt,Quality Fashion product for everyday use,8251.39,4426.95,18,1,22,SUP0041,Active,2026-02-04
+PRD00592,SKU00592,Yoga Mat,Beauty & Personal Care,Skincare,Lakme,Quality Beauty & Personal Care product for everyday use,6541.4,4970.19,5,127,16,SUP0042,Active,2022-04-16
+PRD00593,SKU00593,Rice,Beauty & Personal Care,Haircare,HP,Quality Beauty & Personal Care product for everyday use,48477.6,31940.64,0,63,63,SUP0039,Discontinued,2023-10-13
+PRD00594,SKU00594,Smartphone,Sports & Fitness,Fitness Accessories,Lenovo,Quality Sports & Fitness product for everyday use,1329.76,989.13,5,90,45,SUP0011,Active,2025-09-25
+PRD00595,SKU00595,Shampoo,Home & Kitchen,Appliances,Puma,Quality Home & Kitchen product for everyday use,32544.34,27463.16,18,450,72,SUP0002,Active,2022-05-07
+PRD00596,SKU00596,Sneakers,Sports & Fitness,Outdoor,Tata,Quality Sports & Fitness product for everyday use,2849.57,1850.55,5,113,85,SUP0036,Active,2021-02-18
+PRD00597,SKU00597,Yoga Mat,Grocery,Staples,Nivea,Quality Grocery product for everyday use,49054.14,35889.66,18,25,81,SUP0005,Active,2021-05-03
+PRD00598,SKU00598,Yoga Mat,Electronics,Mobiles,Prestige,Quality Electronics product for everyday use,7070.65,5306.58,12,148,75,SUP0027,Active,2025-09-18
+PRD00599,SKU00599,Water Bottle,Grocery,Snacks,Prestige,Quality Grocery product for everyday use,6947.63,5753.9,0,116,80,SUP0038,Active,2022-01-06
+PRD00600,SKU00600,Water Bottle,Grocery,Snacks,Nivea,Quality Grocery product for everyday use,1346.71,1013.07,5,248,18,SUP0015,Active,2024-11-18
+PRD00601,SKU00601,Jeans,Sports & Fitness,Outdoor,Puma,Quality Sports & Fitness product for everyday use,9410.85,5325.42,0,231,89,SUP0038,Active,2022-11-09
+PRD00602,SKU00602,Yoga Mat,Grocery,Staples,Nivea,Quality Grocery product for everyday use,16404.27,10209.44,28,434,58,SUP0043,Active,2022-12-28
+PRD00603,SKU00603,Table Lamp,Sports & Fitness,Fitness Equipment,Lakme,Quality Sports & Fitness product for everyday use,44666.38,33111.01,5,301,75,SUP0025,Active,2024-02-27
+PRD00604,SKU00604,Wireless Earbuds,Fashion,Women Clothing,Puma,Quality Fashion product for everyday use,9286.66,4986.73,28,313,79,SUP0002,Active,2024-01-11
+PRD00605,SKU00605,Rice,Fashion,Women Clothing,Dell,Quality Fashion product for everyday use,37401.28,29838.68,0,448,90,SUP0001,Active,2023-01-19
+PRD00606,SKU00606,Shampoo,Grocery,Staples,Prestige,Quality Grocery product for everyday use,8408.53,6300.32,18,300,35,SUP0013,Active,2025-01-21
+PRD00607,SKU00607,Rice,Home & Kitchen,Appliances,Philips,Quality Home & Kitchen product for everyday use,32331.8,18801.19,5,266,74,SUP0015,Active,2025-05-23
+PRD00608,SKU00608,Biscuits,Home & Kitchen,Kitchen,boAt,Quality Home & Kitchen product for everyday use,20333.04,17169.86,0,489,59,SUP0023,Active,2023-11-29
+PRD00609,SKU00609,Rice,Home & Kitchen,Appliances,boAt,Quality Home & Kitchen product for everyday use,43949.45,24999.92,0,382,80,SUP0032,Discontinued,2022-11-07
+PRD00610,SKU00610,Rice,Beauty & Personal Care,Skincare,Amul,Quality Beauty & Personal Care product for everyday use,15149.18,8573.01,18,438,98,SUP0016,Active,2025-05-20
+PRD00611,SKU00611,Jeans,Sports & Fitness,Fitness Accessories,Lenovo,Quality Sports & Fitness product for everyday use,6602.99,4788.49,18,163,77,SUP0036,Active,2025-01-27
+PRD00612,SKU00612,Trimmer,Electronics,Accessories,Roadster,Quality Electronics product for everyday use,26910.06,19832.54,28,309,99,SUP0021,Active,2024-04-26
+PRD00613,SKU00613,Laptop,Home & Kitchen,Kitchen,Dell,Quality Home & Kitchen product for everyday use,21296.69,13195.69,12,352,67,SUP0039,Active,2026-06-27
+PRD00614,SKU00614,Biscuits,Fashion,Footwear,Dell,Quality Fashion product for everyday use,11258.27,9006.44,18,28,16,SUP0014,Active,2026-03-06
+PRD00615,SKU00615,Shampoo,Sports & Fitness,Fitness Equipment,Samsung,Quality Sports & Fitness product for everyday use,5007.41,3291.1,28,300,18,SUP0049,Active,2021-04-10
+PRD00616,SKU00616,Biscuits,Fashion,Men Clothing,Amul,Quality Fashion product for everyday use,13644.4,6839.88,0,142,15,SUP0042,Active,2026-10-31
+PRD00617,SKU00617,Shampoo,Fashion,Men Clothing,Amul,Quality Fashion product for everyday use,4868.4,3964.59,12,498,71,SUP0042,Active,2024-12-23
+PRD00618,SKU00618,Rice,Fashion,Women Clothing,Philips,Quality Fashion product for everyday use,45638.99,25652.44,0,485,86,SUP0004,Active,2024-01-21
+PRD00619,SKU00619,Jeans,Beauty & Personal Care,Skincare,Puma,Quality Beauty & Personal Care product for everyday use,4289.73,3300.98,28,414,54,SUP0009,Active,2022-08-02
+PRD00620,SKU00620,Table Lamp,Grocery,Beverages,Nivea,Quality Grocery product for everyday use,13658.71,10730.07,5,61,12,SUP0046,Active,2024-03-10
+PRD00621,SKU00621,Table Lamp,Beauty & Personal Care,Personal Care,Decathlon,Quality Beauty & Personal Care product for everyday use,41060.37,24575.33,18,46,11,SUP0032,Active,2025-07-04
+PRD00622,SKU00622,Shampoo,Sports & Fitness,Outdoor,Philips,Quality Sports & Fitness product for everyday use,3252.84,2322.2,5,484,39,SUP0007,Active,2023-06-05
+PRD00623,SKU00623,Sneakers,Home & Kitchen,Kitchen,Lakme,Quality Home & Kitchen product for everyday use,1816.72,1312.08,18,185,58,SUP0042,Active,2025-02-16
+PRD00624,SKU00624,T-Shirt,Fashion,Footwear,Prestige,Quality Fashion product for everyday use,31537.93,20376.15,18,45,53,SUP0022,Active,2026-07-07
+PRD00625,SKU00625,Water Bottle,Fashion,Footwear,boAt,Quality Fashion product for everyday use,36828.17,22539.05,0,366,82,SUP0020,Active,2024-07-22
+PRD00626,SKU00626,Water Bottle,Sports & Fitness,Fitness Accessories,Nivea,Quality Sports & Fitness product for everyday use,38141.82,20991.6,12,189,92,SUP0050,Active,2021-06-16
+PRD00627,SKU00627,Smartphone,Beauty & Personal Care,Skincare,Roadster,Quality Beauty & Personal Care product for everyday use,7361.31,5942.73,5,351,21,SUP0008,Active,2026-03-24
+PRD00628,SKU00628,Yoga Mat,Sports & Fitness,Fitness Equipment,Decathlon,Quality Sports & Fitness product for everyday use,20839.83,12303.94,0,106,32,SUP0033,Active,2025-11-13
+PRD00629,SKU00629,Smartphone,Sports & Fitness,Outdoor,Nivea,Quality Sports & Fitness product for everyday use,45595.22,34001.67,0,240,47,SUP0002,Discontinued,2026-09-29
+PRD00630,SKU00630,Water Bottle,Grocery,Beverages,Decathlon,Quality Grocery product for everyday use,35963.09,25360.54,5,272,71,SUP0029,Active,2026-06-21
+PRD00631,SKU00631,Wireless Earbuds,Grocery,Beverages,Amul,Quality Grocery product for everyday use,47617.97,32693.04,12,150,57,SUP0007,Active,2022-08-24
+PRD00632,SKU00632,Table Lamp,Sports & Fitness,Fitness Equipment,Dell,Quality Sports & Fitness product for everyday use,22399.02,17298.65,5,408,22,SUP0034,Active,2023-11-24
+PRD00633,SKU00633,Sneakers,Home & Kitchen,Home Decor,Roadster,Quality Home & Kitchen product for everyday use,19164.49,9771.59,0,402,76,SUP0018,Discontinued,2024-10-27
+PRD00634,SKU00634,T-Shirt,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,48227.96,28999.6,0,90,72,SUP0029,Active,2021-11-29
+PRD00635,SKU00635,Wireless Earbuds,Electronics,Accessories,Puma,Quality Electronics product for everyday use,1331.03,855.07,18,138,67,SUP0046,Active,2023-10-11
+PRD00636,SKU00636,Face Wash,Beauty & Personal Care,Personal Care,Samsung,Quality Beauty & Personal Care product for everyday use,11792.82,5977.52,12,257,33,SUP0023,Discontinued,2026-03-22
+PRD00637,SKU00637,Rice,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,8067.35,6264.53,28,322,99,SUP0018,Active,2024-03-18
+PRD00638,SKU00638,Sneakers,Electronics,Mobiles,Roadster,Quality Electronics product for everyday use,20077.8,16694.76,18,355,37,SUP0045,Active,2022-01-14
+PRD00639,SKU00639,Cricket Bat,Fashion,Footwear,Puma,Quality Fashion product for everyday use,41294.19,32083.88,28,392,94,SUP0011,Active,2024-10-02
+PRD00640,SKU00640,Cricket Bat,Electronics,Accessories,Lenovo,Quality Electronics product for everyday use,26925.3,18888.83,12,219,69,SUP0031,Active,2024-11-01
+PRD00641,SKU00641,Jeans,Fashion,Men Clothing,Lenovo,Quality Fashion product for everyday use,817.21,422.77,5,388,61,SUP0045,Discontinued,2023-11-10
+PRD00642,SKU00642,Sneakers,Sports & Fitness,Outdoor,Philips,Quality Sports & Fitness product for everyday use,33399.86,18167.98,0,322,10,SUP0005,Active,2023-07-10
+PRD00643,SKU00643,Laptop,Electronics,Computers,Puma,Quality Electronics product for everyday use,32188.74,24685.12,28,184,56,SUP0003,Active,2024-12-09
+PRD00644,SKU00644,Rice,Sports & Fitness,Outdoor,boAt,Quality Sports & Fitness product for everyday use,43335.91,29568.47,18,331,86,SUP0045,Active,2025-06-13
+PRD00645,SKU00645,Table Lamp,Grocery,Beverages,Prestige,Quality Grocery product for everyday use,13208.5,10648.27,5,470,59,SUP0013,Discontinued,2023-10-07
+PRD00646,SKU00646,Table Lamp,Beauty & Personal Care,Skincare,Nivea,Quality Beauty & Personal Care product for everyday use,31996.17,18637.41,5,304,27,SUP0007,Active,2022-03-29
+PRD00647,SKU00647,Biscuits,Beauty & Personal Care,Personal Care,Tata,Quality Beauty & Personal Care product for everyday use,21434.34,11923.95,28,269,88,SUP0049,Active,2022-02-05
+PRD00648,SKU00648,Mixer Grinder,Electronics,Computers,Prestige,Quality Electronics product for everyday use,47518.93,32668.84,28,465,32,SUP0046,Active,2025-04-03
+PRD00649,SKU00649,Sneakers,Electronics,Mobiles,HP,Quality Electronics product for everyday use,46733.56,35242.78,28,33,93,SUP0025,Active,2024-05-10
+PRD00650,SKU00650,Coffee,Sports & Fitness,Fitness Accessories,Roadster,Quality Sports & Fitness product for everyday use,15324.47,8567.92,12,15,49,SUP0012,Active,2026-08-31
+PRD00651,SKU00651,Table Lamp,Fashion,Footwear,Puma,Quality Fashion product for everyday use,18929.69,11175.7,12,403,34,SUP0002,Active,2022-03-13
+PRD00652,SKU00652,Smartphone,Sports & Fitness,Outdoor,Roadster,Quality Sports & Fitness product for everyday use,21004.76,16206.28,0,100,79,SUP0045,Active,2021-08-25
+PRD00653,SKU00653,Cricket Bat,Fashion,Men Clothing,Nivea,Quality Fashion product for everyday use,9990.0,8052.33,12,478,38,SUP0042,Active,2022-05-11
+PRD00654,SKU00654,Biscuits,Sports & Fitness,Fitness Accessories,Amul,Quality Sports & Fitness product for everyday use,48826.83,30843.46,5,36,35,SUP0009,Active,2021-11-16
+PRD00655,SKU00655,Wireless Earbuds,Beauty & Personal Care,Haircare,Lakme,Quality Beauty & Personal Care product for everyday use,33635.77,17430.34,12,286,58,SUP0048,Active,2023-09-17
+PRD00656,SKU00656,Football,Home & Kitchen,Appliances,Tata,Quality Home & Kitchen product for everyday use,14305.27,9035.06,5,106,35,SUP0044,Active,2021-09-28
+PRD00657,SKU00657,Shampoo,Beauty & Personal Care,Haircare,Decathlon,Quality Beauty & Personal Care product for everyday use,46666.33,33744.0,5,122,17,SUP0029,Active,2022-07-16
+PRD00658,SKU00658,Shampoo,Grocery,Beverages,Decathlon,Quality Grocery product for everyday use,20240.93,17159.3,18,322,62,SUP0039,Active,2024-12-06
+PRD00659,SKU00659,Football,Home & Kitchen,Appliances,HP,Quality Home & Kitchen product for everyday use,10223.37,7779.68,28,187,59,SUP0023,Active,2024-07-07
+PRD00660,SKU00660,Wireless Earbuds,Beauty & Personal Care,Haircare,Lenovo,Quality Beauty & Personal Care product for everyday use,22558.2,12895.44,28,441,27,SUP0033,Active,2022-05-27
+PRD00661,SKU00661,Cricket Bat,Electronics,Computers,HP,Quality Electronics product for everyday use,8061.04,6529.01,18,99,21,SUP0045,Active,2024-11-23
+PRD00662,SKU00662,Cricket Bat,Sports & Fitness,Fitness Equipment,Decathlon,Quality Sports & Fitness product for everyday use,25005.52,13466.72,0,415,79,SUP0024,Active,2021-08-17
+PRD00663,SKU00663,Smartphone,Grocery,Beverages,boAt,Quality Grocery product for everyday use,49992.48,25034.46,18,331,66,SUP0043,Active,2026-04-27
+PRD00664,SKU00664,Face Wash,Sports & Fitness,Outdoor,Decathlon,Quality Sports & Fitness product for everyday use,26133.42,15469.27,12,209,87,SUP0018,Active,2022-09-10
+PRD00665,SKU00665,T-Shirt,Grocery,Staples,Lenovo,Quality Grocery product for everyday use,34656.45,20282.16,0,304,39,SUP0008,Active,2022-11-18
+PRD00666,SKU00666,Water Bottle,Fashion,Men Clothing,Decathlon,Quality Fashion product for everyday use,39050.58,24467.63,18,461,62,SUP0050,Discontinued,2025-02-22
+PRD00667,SKU00667,Wireless Earbuds,Fashion,Men Clothing,Decathlon,Quality Fashion product for everyday use,28970.34,23725.83,5,249,29,SUP0019,Active,2023-05-22
+PRD00668,SKU00668,Cricket Bat,Home & Kitchen,Appliances,boAt,Quality Home & Kitchen product for everyday use,44709.26,36747.77,5,402,67,SUP0009,Active,2021-07-29
+PRD00669,SKU00669,Trimmer,Electronics,Mobiles,Philips,Quality Electronics product for everyday use,39891.29,29999.8,12,38,88,SUP0016,Active,2024-01-03
+PRD00670,SKU00670,Football,Beauty & Personal Care,Personal Care,Amul,Quality Beauty & Personal Care product for everyday use,1957.36,1607.31,0,239,19,SUP0019,Active,2025-11-30
+PRD00671,SKU00671,Trimmer,Sports & Fitness,Fitness Equipment,Puma,Quality Sports & Fitness product for everyday use,23155.76,18896.48,12,250,49,SUP0044,Active,2022-12-14
+PRD00672,SKU00672,Water Bottle,Fashion,Men Clothing,Lenovo,Quality Fashion product for everyday use,27515.65,19448.15,18,352,15,SUP0044,Active,2023-01-19
+PRD00673,SKU00673,Water Bottle,Home & Kitchen,Appliances,Lenovo,Quality Home & Kitchen product for everyday use,3215.97,2040.15,0,381,17,SUP0042,Active,2026-11-05
+PRD00674,SKU00674,Biscuits,Home & Kitchen,Home Decor,Philips,Quality Home & Kitchen product for everyday use,47589.95,29120.4,12,251,71,SUP0046,Active,2024-08-18
+PRD00675,SKU00675,Wireless Earbuds,Grocery,Snacks,Samsung,Quality Grocery product for everyday use,35189.67,17862.1,28,218,49,SUP0034,Active,2026-04-03
+PRD00676,SKU00676,Rice,Electronics,Mobiles,Tata,Quality Electronics product for everyday use,26260.31,19294.88,0,288,69,SUP0049,Active,2022-02-09
+PRD00677,SKU00677,Yoga Mat,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,4310.11,3188.41,18,312,55,SUP0008,Active,2022-01-04
+PRD00678,SKU00678,Coffee,Electronics,Computers,Samsung,Quality Electronics product for everyday use,34161.7,27500.89,0,10,71,SUP0036,Active,2023-04-04
+PRD00679,SKU00679,Wireless Earbuds,Electronics,Accessories,Tata,Quality Electronics product for everyday use,23089.54,13858.29,18,414,96,SUP0004,Active,2021-01-22
+PRD00680,SKU00680,Mixer Grinder,Sports & Fitness,Fitness Accessories,Decathlon,Quality Sports & Fitness product for everyday use,34923.43,20740.59,12,54,71,SUP0048,Active,2022-04-02
+PRD00681,SKU00681,T-Shirt,Electronics,Accessories,Philips,Quality Electronics product for everyday use,47256.35,34769.49,18,144,11,SUP0013,Active,2022-09-18
+PRD00682,SKU00682,Smartphone,Beauty & Personal Care,Personal Care,Dell,Quality Beauty & Personal Care product for everyday use,31642.91,21397.88,5,139,82,SUP0023,Discontinued,2022-10-27
+PRD00683,SKU00683,Rice,Sports & Fitness,Fitness Accessories,Nivea,Quality Sports & Fitness product for everyday use,37091.3,29289.65,12,309,14,SUP0013,Active,2026-02-24
+PRD00684,SKU00684,Wireless Earbuds,Home & Kitchen,Appliances,Amul,Quality Home & Kitchen product for everyday use,44613.74,33750.61,28,166,46,SUP0050,Active,2022-01-27
+PRD00685,SKU00685,Trimmer,Electronics,Computers,Amul,Quality Electronics product for everyday use,31724.33,17422.29,12,239,17,SUP0023,Discontinued,2023-05-31
+PRD00686,SKU00686,Coffee,Home & Kitchen,Home Decor,HP,Quality Home & Kitchen product for everyday use,10255.2,8262.37,28,348,99,SUP0031,Active,2022-05-18
+PRD00687,SKU00687,Trimmer,Electronics,Computers,Philips,Quality Electronics product for everyday use,10037.93,6511.38,5,462,15,SUP0044,Active,2021-08-14
+PRD00688,SKU00688,Rice,Grocery,Beverages,Prestige,Quality Grocery product for everyday use,5234.96,3955.25,0,95,99,SUP0022,Active,2022-01-29
+PRD00689,SKU00689,Jeans,Electronics,Mobiles,Roadster,Quality Electronics product for everyday use,38755.17,27002.69,0,313,68,SUP0029,Active,2025-12-19
+PRD00690,SKU00690,Laptop,Home & Kitchen,Appliances,Lakme,Quality Home & Kitchen product for everyday use,9990.49,5498.78,0,286,63,SUP0044,Active,2023-08-25
+PRD00691,SKU00691,Mixer Grinder,Fashion,Men Clothing,Puma,Quality Fashion product for everyday use,1739.55,1173.69,0,188,12,SUP0038,Active,2023-12-04
+PRD00692,SKU00692,Biscuits,Beauty & Personal Care,Haircare,Tata,Quality Beauty & Personal Care product for everyday use,47444.65,28173.42,18,218,68,SUP0049,Active,2026-06-30
+PRD00693,SKU00693,Football,Fashion,Footwear,boAt,Quality Fashion product for everyday use,32411.24,27197.26,18,356,26,SUP0040,Active,2022-07-06
+PRD00694,SKU00694,Football,Home & Kitchen,Appliances,Puma,Quality Home & Kitchen product for everyday use,24176.4,17356.27,5,179,57,SUP0043,Active,2022-11-20
+PRD00695,SKU00695,Smartphone,Electronics,Mobiles,Samsung,Quality Electronics product for everyday use,15016.41,9667.35,18,276,46,SUP0024,Active,2026-04-11
+PRD00696,SKU00696,Mixer Grinder,Fashion,Men Clothing,Nivea,Quality Fashion product for everyday use,48151.6,34317.16,12,328,21,SUP0035,Active,2025-10-30
+PRD00697,SKU00697,Jeans,Beauty & Personal Care,Skincare,Roadster,Quality Beauty & Personal Care product for everyday use,14039.33,8733.93,0,395,43,SUP0007,Active,2024-02-26
+PRD00698,SKU00698,Shampoo,Grocery,Staples,boAt,Quality Grocery product for everyday use,37387.08,21433.87,18,330,38,SUP0002,Discontinued,2024-12-17
+PRD00699,SKU00699,Mixer Grinder,Sports & Fitness,Fitness Equipment,Puma,Quality Sports & Fitness product for everyday use,49928.18,25397.77,28,228,75,SUP0041,Discontinued,2022-07-27
+PRD00700,SKU00700,Shampoo,Fashion,Footwear,Tata,Quality Fashion product for everyday use,46271.88,37192.8,12,358,75,SUP0019,Active,2024-09-11
+PRD00701,SKU00701,Mixer Grinder,Electronics,Mobiles,Philips,Quality Electronics product for everyday use,48369.67,28732.05,0,224,74,SUP0006,Active,2021-04-02
+PRD00702,SKU00702,Smartphone,Home & Kitchen,Kitchen,Dell,Quality Home & Kitchen product for everyday use,15932.72,10663.77,12,465,87,SUP0031,Active,2025-01-02
+PRD00703,SKU00703,Coffee,Grocery,Staples,Puma,Quality Grocery product for everyday use,14232.63,11506.99,28,152,11,SUP0022,Active,2025-08-27
+PRD00704,SKU00704,Mixer Grinder,Grocery,Staples,Dell,Quality Grocery product for everyday use,28049.79,17818.96,0,269,65,SUP0036,Active,2023-12-06
+PRD00705,SKU00705,Smartphone,Grocery,Staples,boAt,Quality Grocery product for everyday use,18587.52,12994.95,18,201,91,SUP0022,Active,2026-04-09
+PRD00706,SKU00706,Wireless Earbuds,Fashion,Men Clothing,HP,Quality Fashion product for everyday use,39546.63,26056.7,0,93,57,SUP0014,Active,2022-04-22
+PRD00707,SKU00707,Shampoo,Home & Kitchen,Kitchen,Philips,Quality Home & Kitchen product for everyday use,22373.09,15498.77,0,225,83,SUP0010,Active,2021-08-04
+PRD00708,SKU00708,Yoga Mat,Beauty & Personal Care,Personal Care,Lenovo,Quality Beauty & Personal Care product for everyday use,9848.41,5223.22,0,389,59,SUP0022,Active,2026-09-30
+PRD00709,SKU00709,Smartphone,Grocery,Staples,Decathlon,Quality Grocery product for everyday use,32628.22,25215.71,18,441,85,SUP0038,Active,2022-07-05
+PRD00710,SKU00710,Table Lamp,Home & Kitchen,Appliances,Roadster,Quality Home & Kitchen product for everyday use,33321.69,22779.88,28,488,19,SUP0002,Active,2025-11-30
+PRD00711,SKU00711,Shampoo,Home & Kitchen,Appliances,Tata,Quality Home & Kitchen product for everyday use,34902.65,18556.82,18,91,19,SUP0038,Active,2025-05-05
+PRD00712,SKU00712,Table Lamp,Fashion,Footwear,Prestige,Quality Fashion product for everyday use,9980.35,6520.24,5,359,93,SUP0034,Active,2026-05-12
+PRD00713,SKU00713,Smartphone,Grocery,Beverages,HP,Quality Grocery product for everyday use,36497.83,25398.88,5,212,29,SUP0023,Active,2023-03-01
+PRD00714,SKU00714,Cricket Bat,Beauty & Personal Care,Haircare,Dell,Quality Beauty & Personal Care product for everyday use,39655.36,23702.03,28,202,33,SUP0031,Active,2024-05-16
+PRD00715,SKU00715,Cricket Bat,Sports & Fitness,Outdoor,Samsung,Quality Sports & Fitness product for everyday use,27809.26,19039.69,0,74,60,SUP0035,Active,2023-04-29
+PRD00716,SKU00716,Shampoo,Fashion,Women Clothing,HP,Quality Fashion product for everyday use,18695.59,11649.19,18,137,68,SUP0042,Active,2022-03-02
+PRD00717,SKU00717,Face Wash,Fashion,Footwear,boAt,Quality Fashion product for everyday use,18007.55,12848.66,0,157,80,SUP0027,Active,2023-03-13
+PRD00718,SKU00718,T-Shirt,Grocery,Staples,Decathlon,Quality Grocery product for everyday use,39944.36,23707.29,28,451,18,SUP0041,Active,2021-05-26
+PRD00719,SKU00719,Rice,Beauty & Personal Care,Haircare,Amul,Quality Beauty & Personal Care product for everyday use,42865.75,27660.73,28,271,10,SUP0037,Active,2026-07-31
+PRD00720,SKU00720,Water Bottle,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,29843.59,15858.24,28,160,75,SUP0030,Active,2024-01-11
+PRD00721,SKU00721,Jeans,Home & Kitchen,Kitchen,Dell,Quality Home & Kitchen product for everyday use,20890.14,11578.42,28,88,86,SUP0018,Active,2025-01-30
+PRD00722,SKU00722,Smartphone,Electronics,Computers,Nivea,Quality Electronics product for everyday use,43106.01,28751.21,28,392,69,SUP0047,Discontinued,2022-03-17
+PRD00723,SKU00723,Mixer Grinder,Sports & Fitness,Fitness Equipment,Prestige,Quality Sports & Fitness product for everyday use,5797.77,3950.67,18,280,100,SUP0041,Active,2024-03-31
+PRD00724,SKU00724,Sneakers,Electronics,Mobiles,Lenovo,Quality Electronics product for everyday use,14094.71,7835.42,5,168,71,SUP0029,Active,2024-12-14
+PRD00725,SKU00725,T-Shirt,Sports & Fitness,Fitness Accessories,Amul,Quality Sports & Fitness product for everyday use,13288.56,7980.24,18,463,60,SUP0040,Active,2024-01-30
+PRD00726,SKU00726,Biscuits,Sports & Fitness,Fitness Accessories,Samsung,Quality Sports & Fitness product for everyday use,49465.07,25680.32,28,64,24,SUP0004,Active,2026-04-24
+PRD00727,SKU00727,Rice,Fashion,Footwear,Samsung,Quality Fashion product for everyday use,46942.09,36698.51,5,230,70,SUP0010,Active,2023-12-25
+PRD00728,SKU00728,Rice,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,34449.05,20356.91,12,144,22,SUP0014,Active,2026-01-08
+PRD00729,SKU00729,Football,Home & Kitchen,Kitchen,Philips,Quality Home & Kitchen product for everyday use,21719.22,16938.65,5,7,30,SUP0013,Active,2026-04-21
+PRD00730,SKU00730,T-Shirt,Home & Kitchen,Kitchen,Puma,Quality Home & Kitchen product for everyday use,25483.33,13229.67,5,280,12,SUP0009,Active,2023-03-13
+PRD00731,SKU00731,Laptop,Home & Kitchen,Home Decor,Amul,Quality Home & Kitchen product for everyday use,48291.95,27784.49,5,31,25,SUP0012,Discontinued,2022-08-07
+PRD00732,SKU00732,Face Wash,Fashion,Men Clothing,Amul,Quality Fashion product for everyday use,19442.47,11920.53,28,113,28,SUP0047,Active,2024-03-08
+PRD00733,SKU00733,Biscuits,Sports & Fitness,Fitness Accessories,Nivea,Quality Sports & Fitness product for everyday use,48404.31,39699.39,5,153,39,SUP0009,Active,2025-04-27
+PRD00734,SKU00734,Football,Beauty & Personal Care,Skincare,Roadster,Quality Beauty & Personal Care product for everyday use,29990.65,15748.31,0,274,60,SUP0049,Active,2026-02-10
+PRD00735,SKU00735,Face Wash,Grocery,Staples,Philips,Quality Grocery product for everyday use,45488.38,32836.3,18,22,56,SUP0013,Active,2025-09-26
+PRD00736,SKU00736,Laptop,Electronics,Mobiles,Prestige,Quality Electronics product for everyday use,25203.32,13333.06,12,296,75,SUP0038,Active,2026-11-23
+PRD00737,SKU00737,Face Wash,Electronics,Mobiles,Lakme,Quality Electronics product for everyday use,3848.63,2645.86,18,44,26,SUP0016,Active,2024-09-16
+PRD00738,SKU00738,Football,Sports & Fitness,Fitness Equipment,Amul,Quality Sports & Fitness product for everyday use,45047.93,37187.15,5,432,63,SUP0031,Active,2021-07-05
+PRD00739,SKU00739,Water Bottle,Fashion,Women Clothing,Decathlon,Quality Fashion product for everyday use,24131.3,17813.69,12,450,95,SUP0017,Active,2025-08-05
+PRD00740,SKU00740,Jeans,Home & Kitchen,Kitchen,Lakme,Quality Home & Kitchen product for everyday use,24205.01,15627.35,18,290,62,SUP0047,Active,2023-08-06
+PRD00741,SKU00741,Trimmer,Beauty & Personal Care,Personal Care,Lakme,Quality Beauty & Personal Care product for everyday use,26606.93,14224.22,28,435,93,SUP0004,Active,2024-01-05
+PRD00742,SKU00742,Face Wash,Electronics,Mobiles,Tata,Quality Electronics product for everyday use,36126.96,28961.41,18,313,28,SUP0024,Discontinued,2025-01-05
+PRD00743,SKU00743,Yoga Mat,Beauty & Personal Care,Skincare,Nivea,Quality Beauty & Personal Care product for everyday use,19198.19,14686.93,0,224,23,SUP0048,Active,2022-06-29
+PRD00744,SKU00744,Football,Electronics,Accessories,boAt,Quality Electronics product for everyday use,7436.05,5568.21,0,223,52,SUP0008,Active,2025-07-19
+PRD00745,SKU00745,Shampoo,Beauty & Personal Care,Haircare,Samsung,Quality Beauty & Personal Care product for everyday use,27084.21,19962.56,12,245,42,SUP0030,Discontinued,2025-03-31
+PRD00746,SKU00746,Smartphone,Fashion,Footwear,Tata,Quality Fashion product for everyday use,21149.31,15691.85,18,233,55,SUP0038,Active,2024-06-23
+PRD00747,SKU00747,Laptop,Beauty & Personal Care,Personal Care,Puma,Quality Beauty & Personal Care product for everyday use,8456.78,5350.2,18,32,81,SUP0025,Active,2026-03-05
+PRD00748,SKU00748,Water Bottle,Electronics,Computers,Puma,Quality Electronics product for everyday use,43882.63,22559.99,28,115,70,SUP0015,Active,2024-02-29
+PRD00749,SKU00749,Table Lamp,Grocery,Beverages,boAt,Quality Grocery product for everyday use,46432.54,32637.8,12,9,58,SUP0039,Active,2023-01-01
+PRD00750,SKU00750,Football,Electronics,Computers,HP,Quality Electronics product for everyday use,19660.7,12367.49,28,374,85,SUP0030,Active,2025-07-25
+PRD00751,SKU00751,Rice,Electronics,Accessories,Philips,Quality Electronics product for everyday use,8421.54,5998.93,28,411,36,SUP0017,Active,2024-04-29
+PRD00752,SKU00752,Football,Home & Kitchen,Kitchen,Lakme,Quality Home & Kitchen product for everyday use,35052.7,22455.98,18,109,77,SUP0033,Active,2025-11-14
+PRD00753,SKU00753,Yoga Mat,Electronics,Accessories,Decathlon,Quality Electronics product for everyday use,13044.05,9426.24,12,139,71,SUP0018,Discontinued,2026-07-25
+PRD00754,SKU00754,Shampoo,Sports & Fitness,Fitness Accessories,Philips,Quality Sports & Fitness product for everyday use,33214.87,25721.27,5,189,98,SUP0035,Active,2022-11-20
+PRD00755,SKU00755,Jeans,Grocery,Staples,Lenovo,Quality Grocery product for everyday use,6861.18,4505.39,0,482,28,SUP0023,Active,2021-10-16
+PRD00756,SKU00756,Rice,Fashion,Women Clothing,Nivea,Quality Fashion product for everyday use,27840.01,17856.35,18,463,23,SUP0029,Active,2024-04-21
+PRD00757,SKU00757,Coffee,Home & Kitchen,Home Decor,Prestige,Quality Home & Kitchen product for everyday use,12190.44,10039.72,18,22,77,SUP0014,Active,2021-12-28
+PRD00758,SKU00758,Smartphone,Sports & Fitness,Fitness Equipment,Samsung,Quality Sports & Fitness product for everyday use,3007.94,2473.75,5,336,96,SUP0032,Active,2023-02-20
+PRD00759,SKU00759,Shampoo,Beauty & Personal Care,Haircare,Lakme,Quality Beauty & Personal Care product for everyday use,32440.3,16428.59,5,296,36,SUP0009,Discontinued,2024-10-06
+PRD00760,SKU00760,Biscuits,Beauty & Personal Care,Haircare,Puma,Quality Beauty & Personal Care product for everyday use,29664.9,23507.95,0,69,85,SUP0014,Discontinued,2026-02-09
+PRD00761,SKU00761,Face Wash,Grocery,Snacks,Nivea,Quality Grocery product for everyday use,3442.86,1755.4,28,294,37,SUP0030,Active,2025-11-13
+PRD00762,SKU00762,Trimmer,Home & Kitchen,Appliances,Dell,Quality Home & Kitchen product for everyday use,8006.78,6210.75,0,230,32,SUP0045,Active,2026-01-10
+PRD00763,SKU00763,Rice,Grocery,Snacks,Puma,Quality Grocery product for everyday use,20560.19,13748.56,0,56,71,SUP0050,Discontinued,2023-04-19
+PRD00764,SKU00764,Face Wash,Fashion,Women Clothing,Lakme,Quality Fashion product for everyday use,27750.9,18995.53,0,364,18,SUP0031,Active,2022-11-29
+PRD00765,SKU00765,Laptop,Home & Kitchen,Appliances,Philips,Quality Home & Kitchen product for everyday use,6715.45,5178.52,12,270,15,SUP0045,Active,2024-01-12
+PRD00766,SKU00766,Football,Electronics,Computers,Amul,Quality Electronics product for everyday use,14098.34,11097.71,12,106,24,SUP0006,Active,2022-04-13
+PRD00767,SKU00767,Table Lamp,Fashion,Women Clothing,Lakme,Quality Fashion product for everyday use,20605.55,14840.67,28,183,68,SUP0006,Active,2026-02-23
+PRD00768,SKU00768,Yoga Mat,Sports & Fitness,Fitness Equipment,Decathlon,Quality Sports & Fitness product for everyday use,40910.75,25413.48,5,491,38,SUP0017,Discontinued,2025-05-16
+PRD00769,SKU00769,Wireless Earbuds,Home & Kitchen,Kitchen,boAt,Quality Home & Kitchen product for everyday use,24326.33,16232.96,0,88,58,SUP0006,Active,2025-09-14
+PRD00770,SKU00770,T-Shirt,Electronics,Mobiles,Philips,Quality Electronics product for everyday use,40507.54,32823.88,28,306,24,SUP0008,Active,2022-07-22
+PRD00771,SKU00771,Table Lamp,Fashion,Footwear,HP,Quality Fashion product for everyday use,25968.14,14007.56,28,374,80,SUP0019,Active,2025-11-21
+PRD00772,SKU00772,Sneakers,Fashion,Men Clothing,Puma,Quality Fashion product for everyday use,43620.84,22898.34,0,355,36,SUP0011,Active,2021-11-23
+PRD00773,SKU00773,Shampoo,Home & Kitchen,Appliances,Decathlon,Quality Home & Kitchen product for everyday use,47309.17,27706.64,28,89,95,SUP0028,Discontinued,2026-10-22
+PRD00774,SKU00774,Rice,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,47376.66,30708.38,28,102,19,SUP0009,Active,2025-08-19
+PRD00775,SKU00775,Football,Beauty & Personal Care,Skincare,boAt,Quality Beauty & Personal Care product for everyday use,30697.2,24683.02,18,113,33,SUP0027,Active,2021-04-01
+PRD00776,SKU00776,Smartphone,Fashion,Men Clothing,Lakme,Quality Fashion product for everyday use,40639.44,32458.25,5,365,95,SUP0011,Active,2025-05-17
+PRD00777,SKU00777,Table Lamp,Electronics,Computers,Lakme,Quality Electronics product for everyday use,49152.7,40489.14,12,69,10,SUP0006,Active,2022-07-22
+PRD00778,SKU00778,Cricket Bat,Grocery,Staples,Nivea,Quality Grocery product for everyday use,9655.33,6132.9,28,441,45,SUP0032,Active,2023-08-25
+PRD00779,SKU00779,Yoga Mat,Fashion,Women Clothing,Samsung,Quality Fashion product for everyday use,43762.93,26498.88,0,238,42,SUP0038,Active,2022-04-06
+PRD00780,SKU00780,Coffee,Home & Kitchen,Kitchen,Prestige,Quality Home & Kitchen product for everyday use,26422.05,20838.89,0,430,65,SUP0001,Active,2025-10-18
+PRD00781,SKU00781,Face Wash,Grocery,Staples,Nivea,Quality Grocery product for everyday use,3306.21,2396.91,12,48,28,SUP0043,Active,2023-10-23
+PRD00782,SKU00782,Coffee,Electronics,Mobiles,Samsung,Quality Electronics product for everyday use,21572.79,12860.55,18,443,29,SUP0050,Active,2026-10-06
+PRD00783,SKU00783,Football,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,1657.56,1389.7,12,246,29,SUP0038,Active,2023-01-08
+PRD00784,SKU00784,Football,Electronics,Mobiles,Amul,Quality Electronics product for everyday use,12375.39,8492.37,12,26,95,SUP0010,Active,2024-05-27
+PRD00785,SKU00785,Yoga Mat,Beauty & Personal Care,Haircare,HP,Quality Beauty & Personal Care product for everyday use,28850.35,20016.0,28,316,55,SUP0021,Active,2022-10-09
+PRD00786,SKU00786,Shampoo,Beauty & Personal Care,Personal Care,Dell,Quality Beauty & Personal Care product for everyday use,9833.23,8222.54,18,437,63,SUP0017,Active,2026-03-12
+PRD00787,SKU00787,Jeans,Grocery,Beverages,Amul,Quality Grocery product for everyday use,33809.07,26102.85,0,34,13,SUP0016,Active,2021-05-27
+PRD00788,SKU00788,Smartphone,Fashion,Men Clothing,Decathlon,Quality Fashion product for everyday use,47294.16,26909.77,18,426,46,SUP0002,Active,2024-04-04
+PRD00789,SKU00789,Rice,Sports & Fitness,Fitness Equipment,Lakme,Quality Sports & Fitness product for everyday use,42796.62,29107.45,5,105,81,SUP0043,Active,2026-01-23
+PRD00790,SKU00790,Yoga Mat,Electronics,Computers,HP,Quality Electronics product for everyday use,8264.06,5181.31,0,466,63,SUP0040,Active,2023-02-09
+PRD00791,SKU00791,Rice,Fashion,Women Clothing,Lakme,Quality Fashion product for everyday use,16338.37,8710.94,0,253,16,SUP0031,Active,2024-02-24
+PRD00792,SKU00792,Rice,Grocery,Snacks,HP,Quality Grocery product for everyday use,28043.68,21274.63,0,122,99,SUP0006,Active,2023-04-21
+PRD00793,SKU00793,Jeans,Fashion,Men Clothing,Lakme,Quality Fashion product for everyday use,34561.7,24205.03,18,58,45,SUP0003,Discontinued,2022-10-19
+PRD00794,SKU00794,Biscuits,Fashion,Footwear,Lakme,Quality Fashion product for everyday use,17854.08,12152.33,18,66,53,SUP0032,Active,2026-02-04
+PRD00795,SKU00795,T-Shirt,Beauty & Personal Care,Haircare,Samsung,Quality Beauty & Personal Care product for everyday use,32691.52,18044.71,18,450,83,SUP0047,Active,2023-11-13
+PRD00796,SKU00796,Trimmer,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,23059.12,13090.81,12,66,46,SUP0019,Active,2024-12-11
+PRD00797,SKU00797,Coffee,Beauty & Personal Care,Skincare,Amul,Quality Beauty & Personal Care product for everyday use,45599.9,35174.22,5,218,42,SUP0022,Active,2025-02-03
+PRD00798,SKU00798,Shampoo,Sports & Fitness,Fitness Equipment,Lenovo,Quality Sports & Fitness product for everyday use,12875.46,9370.63,5,40,47,SUP0024,Active,2026-07-24
+PRD00799,SKU00799,Cricket Bat,Beauty & Personal Care,Personal Care,Samsung,Quality Beauty & Personal Care product for everyday use,20294.82,11747.1,0,440,23,SUP0044,Active,2021-11-29
+PRD00800,SKU00800,Mixer Grinder,Grocery,Staples,Samsung,Quality Grocery product for everyday use,41738.01,33037.81,0,284,78,SUP0006,Active,2023-09-12
+PRD00801,SKU00801,Face Wash,Grocery,Staples,Philips,Quality Grocery product for everyday use,24908.65,18272.87,28,386,68,SUP0050,Active,2022-04-12
+PRD00802,SKU00802,Jeans,Sports & Fitness,Fitness Equipment,Prestige,Quality Sports & Fitness product for everyday use,33965.14,21986.1,12,60,69,SUP0007,Active,2022-04-15
+PRD00803,SKU00803,Mixer Grinder,Sports & Fitness,Fitness Equipment,Samsung,Quality Sports & Fitness product for everyday use,8595.93,5115.42,28,112,81,SUP0015,Active,2023-07-19
+PRD00804,SKU00804,Smartphone,Sports & Fitness,Fitness Equipment,Dell,Quality Sports & Fitness product for everyday use,13884.32,10792.79,5,160,42,SUP0008,Active,2023-07-06
+PRD00805,SKU00805,Biscuits,Sports & Fitness,Fitness Accessories,Amul,Quality Sports & Fitness product for everyday use,48083.94,36994.57,18,41,21,SUP0001,Active,2024-05-26
+PRD00806,SKU00806,Cricket Bat,Electronics,Accessories,Tata,Quality Electronics product for everyday use,28061.4,21186.79,12,225,33,SUP0009,Active,2022-12-12
+PRD00807,SKU00807,Smartphone,Sports & Fitness,Fitness Accessories,Lenovo,Quality Sports & Fitness product for everyday use,41813.18,23081.78,18,71,51,SUP0037,Active,2023-09-20
+PRD00808,SKU00808,Face Wash,Fashion,Footwear,Tata,Quality Fashion product for everyday use,29586.71,25037.04,0,379,98,SUP0038,Discontinued,2022-01-22
+PRD00809,SKU00809,Water Bottle,Home & Kitchen,Home Decor,Samsung,Quality Home & Kitchen product for everyday use,20505.47,15003.64,28,492,36,SUP0045,Active,2025-07-22
+PRD00810,SKU00810,Smartphone,Fashion,Women Clothing,Roadster,Quality Fashion product for everyday use,33223.2,17930.08,28,267,20,SUP0024,Active,2025-05-12
+PRD00811,SKU00811,Cricket Bat,Grocery,Beverages,Samsung,Quality Grocery product for everyday use,4793.59,3993.01,5,79,73,SUP0004,Active,2021-04-07
+PRD00812,SKU00812,Coffee,Home & Kitchen,Kitchen,Decathlon,Quality Home & Kitchen product for everyday use,36033.07,26541.86,0,300,17,SUP0016,Active,2024-02-21
+PRD00813,SKU00813,Jeans,Electronics,Mobiles,Lakme,Quality Electronics product for everyday use,22273.17,18495.61,5,176,91,SUP0001,Discontinued,2024-03-05
+PRD00814,SKU00814,Water Bottle,Home & Kitchen,Home Decor,HP,Quality Home & Kitchen product for everyday use,49871.4,29841.84,5,177,42,SUP0047,Active,2023-08-11
+PRD00815,SKU00815,Rice,Grocery,Staples,Philips,Quality Grocery product for everyday use,10639.29,6485.86,12,399,61,SUP0029,Active,2022-10-19
+PRD00816,SKU00816,Jeans,Sports & Fitness,Fitness Accessories,Decathlon,Quality Sports & Fitness product for everyday use,21957.88,17596.2,0,258,42,SUP0022,Active,2022-05-04
+PRD00817,SKU00817,Yoga Mat,Fashion,Women Clothing,Samsung,Quality Fashion product for everyday use,5722.41,4016.61,5,45,76,SUP0005,Active,2023-09-26
+PRD00818,SKU00818,Face Wash,Grocery,Beverages,Philips,Quality Grocery product for everyday use,31203.39,16216.92,28,271,50,SUP0034,Active,2021-11-13
+PRD00819,SKU00819,Table Lamp,Grocery,Staples,Dell,Quality Grocery product for everyday use,25777.1,14694.34,5,479,59,SUP0022,Active,2025-07-30
+PRD00820,SKU00820,Yoga Mat,Home & Kitchen,Kitchen,Tata,Quality Home & Kitchen product for everyday use,37690.32,28294.65,0,378,16,SUP0023,Active,2026-10-18
+PRD00821,SKU00821,Rice,Electronics,Accessories,Lenovo,Quality Electronics product for everyday use,17939.92,10711.91,5,265,25,SUP0037,Active,2023-10-02
+PRD00822,SKU00822,Face Wash,Grocery,Snacks,Samsung,Quality Grocery product for everyday use,49317.78,33507.08,28,260,86,SUP0001,Active,2022-08-02
+PRD00823,SKU00823,Mixer Grinder,Beauty & Personal Care,Personal Care,boAt,Quality Beauty & Personal Care product for everyday use,27820.7,21112.23,12,426,69,SUP0038,Active,2024-12-07
+PRD00824,SKU00824,Shampoo,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,7161.91,5793.02,0,234,99,SUP0016,Active,2026-11-02
+PRD00825,SKU00825,Cricket Bat,Sports & Fitness,Fitness Equipment,Prestige,Quality Sports & Fitness product for everyday use,5089.26,2604.38,18,486,92,SUP0047,Active,2025-02-10
+PRD00826,SKU00826,Cricket Bat,Home & Kitchen,Appliances,Roadster,Quality Home & Kitchen product for everyday use,42055.18,21519.61,18,301,63,SUP0010,Active,2023-11-17
+PRD00827,SKU00827,Biscuits,Grocery,Beverages,Decathlon,Quality Grocery product for everyday use,7192.83,5207.04,12,256,49,SUP0032,Active,2023-09-16
+PRD00828,SKU00828,Shampoo,Fashion,Women Clothing,Decathlon,Quality Fashion product for everyday use,4896.68,3175.99,18,330,81,SUP0009,Active,2025-11-16
+PRD00829,SKU00829,Cricket Bat,Sports & Fitness,Outdoor,Prestige,Quality Sports & Fitness product for everyday use,10511.73,7703.47,18,484,65,SUP0026,Active,2021-06-28
+PRD00830,SKU00830,Laptop,Fashion,Men Clothing,Nivea,Quality Fashion product for everyday use,22293.32,11508.97,0,419,85,SUP0009,Active,2024-07-02
+PRD00831,SKU00831,Biscuits,Beauty & Personal Care,Haircare,Puma,Quality Beauty & Personal Care product for everyday use,12435.58,9475.06,5,115,89,SUP0015,Active,2024-07-16
+PRD00832,SKU00832,Yoga Mat,Home & Kitchen,Kitchen,Roadster,Quality Home & Kitchen product for everyday use,33005.22,23719.04,28,21,74,SUP0029,Active,2023-02-01
+PRD00833,SKU00833,Cricket Bat,Home & Kitchen,Appliances,HP,Quality Home & Kitchen product for everyday use,37500.87,27026.72,28,140,19,SUP0002,Active,2021-08-16
+PRD00834,SKU00834,Cricket Bat,Electronics,Computers,Puma,Quality Electronics product for everyday use,47243.03,31710.74,28,252,30,SUP0001,Active,2024-11-05
+PRD00835,SKU00835,Table Lamp,Beauty & Personal Care,Skincare,HP,Quality Beauty & Personal Care product for everyday use,21501.48,15659.36,18,69,79,SUP0044,Active,2022-04-26
+PRD00836,SKU00836,Jeans,Sports & Fitness,Fitness Equipment,Lenovo,Quality Sports & Fitness product for everyday use,33559.97,20519.34,18,347,39,SUP0018,Active,2023-05-17
+PRD00837,SKU00837,Biscuits,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,20819.17,14891.58,0,55,40,SUP0037,Active,2023-06-17
+PRD00838,SKU00838,Biscuits,Electronics,Computers,Samsung,Quality Electronics product for everyday use,45306.6,31641.32,5,166,80,SUP0042,Active,2026-07-12
+PRD00839,SKU00839,T-Shirt,Grocery,Snacks,Philips,Quality Grocery product for everyday use,9292.57,6067.13,18,113,13,SUP0038,Active,2021-01-01
+PRD00840,SKU00840,Cricket Bat,Home & Kitchen,Kitchen,Philips,Quality Home & Kitchen product for everyday use,45301.92,35946.72,12,249,22,SUP0035,Active,2022-12-18
+PRD00841,SKU00841,T-Shirt,Home & Kitchen,Home Decor,Philips,Quality Home & Kitchen product for everyday use,24751.18,13401.81,5,232,16,SUP0015,Active,2022-12-07
+PRD00842,SKU00842,Shampoo,Fashion,Footwear,Roadster,Quality Fashion product for everyday use,11644.3,6377.93,5,222,89,SUP0042,Active,2022-03-04
+PRD00843,SKU00843,Biscuits,Electronics,Accessories,boAt,Quality Electronics product for everyday use,18795.0,10600.89,18,126,82,SUP0007,Active,2026-10-13
+PRD00844,SKU00844,Laptop,Home & Kitchen,Appliances,Amul,Quality Home & Kitchen product for everyday use,47014.97,38186.78,28,369,61,SUP0022,Active,2021-09-01
+PRD00845,SKU00845,Wireless Earbuds,Grocery,Beverages,Tata,Quality Grocery product for everyday use,37358.88,19906.22,12,399,88,SUP0043,Discontinued,2026-11-19
+PRD00846,SKU00846,Yoga Mat,Grocery,Staples,Puma,Quality Grocery product for everyday use,25228.15,19692.46,12,283,18,SUP0012,Active,2021-11-03
+PRD00847,SKU00847,Smartphone,Home & Kitchen,Appliances,HP,Quality Home & Kitchen product for everyday use,37973.89,25348.55,28,87,89,SUP0025,Active,2021-10-30
+PRD00848,SKU00848,Mixer Grinder,Home & Kitchen,Home Decor,Samsung,Quality Home & Kitchen product for everyday use,36648.83,23868.45,0,95,82,SUP0029,Active,2021-08-23
+PRD00849,SKU00849,Coffee,Sports & Fitness,Outdoor,Dell,Quality Sports & Fitness product for everyday use,32427.07,24295.18,12,128,36,SUP0047,Active,2022-04-13
+PRD00850,SKU00850,Football,Grocery,Staples,Puma,Quality Grocery product for everyday use,16274.35,13704.6,0,438,28,SUP0013,Active,2023-08-24
+PRD00851,SKU00851,Coffee,Fashion,Women Clothing,Prestige,Quality Fashion product for everyday use,45072.83,25122.34,18,172,39,SUP0044,Active,2024-08-27
+PRD00852,SKU00852,Football,Home & Kitchen,Kitchen,Prestige,Quality Home & Kitchen product for everyday use,17351.94,9716.9,12,357,89,SUP0002,Active,2022-04-23
+PRD00853,SKU00853,Mixer Grinder,Home & Kitchen,Home Decor,Dell,Quality Home & Kitchen product for everyday use,38189.05,26933.24,28,299,14,SUP0029,Active,2025-08-17
+PRD00854,SKU00854,Wireless Earbuds,Sports & Fitness,Fitness Accessories,Lakme,Quality Sports & Fitness product for everyday use,4310.96,2546.59,5,298,16,SUP0049,Discontinued,2021-10-24
+PRD00855,SKU00855,Wireless Earbuds,Fashion,Men Clothing,Lakme,Quality Fashion product for everyday use,35488.12,20232.45,12,7,41,SUP0020,Active,2025-08-26
+PRD00856,SKU00856,Trimmer,Sports & Fitness,Outdoor,Lakme,Quality Sports & Fitness product for everyday use,33022.21,18094.31,5,177,50,SUP0002,Active,2024-12-29
+PRD00857,SKU00857,Biscuits,Beauty & Personal Care,Personal Care,Nivea,Quality Beauty & Personal Care product for everyday use,45431.03,24376.84,12,220,26,SUP0026,Active,2021-10-06
+PRD00858,SKU00858,Laptop,Beauty & Personal Care,Skincare,Philips,Quality Beauty & Personal Care product for everyday use,4708.06,3464.67,18,240,22,SUP0036,Active,2023-10-11
+PRD00859,SKU00859,Face Wash,Fashion,Women Clothing,Nivea,Quality Fashion product for everyday use,30924.57,20401.37,12,415,29,SUP0010,Active,2021-11-04
+PRD00860,SKU00860,Water Bottle,Home & Kitchen,Home Decor,Roadster,Quality Home & Kitchen product for everyday use,10757.01,5418.69,12,363,91,SUP0042,Active,2022-04-18
+PRD00861,SKU00861,Sneakers,Sports & Fitness,Outdoor,Nivea,Quality Sports & Fitness product for everyday use,38882.49,23102.74,12,11,16,SUP0017,Active,2023-02-01
+PRD00862,SKU00862,Jeans,Fashion,Women Clothing,HP,Quality Fashion product for everyday use,35282.66,23210.53,0,455,85,SUP0019,Active,2023-11-22
+PRD00863,SKU00863,Sneakers,Beauty & Personal Care,Personal Care,Prestige,Quality Beauty & Personal Care product for everyday use,40088.44,25623.42,18,132,98,SUP0022,Active,2024-04-18
+PRD00864,SKU00864,Table Lamp,Beauty & Personal Care,Haircare,boAt,Quality Beauty & Personal Care product for everyday use,19896.71,16480.82,12,262,58,SUP0016,Active,2023-02-01
+PRD00865,SKU00865,Table Lamp,Fashion,Footwear,Puma,Quality Fashion product for everyday use,20800.86,15734.88,5,353,88,SUP0010,Active,2024-01-22
+PRD00866,SKU00866,Biscuits,Electronics,Computers,Dell,Quality Electronics product for everyday use,18137.12,14005.27,0,463,45,SUP0048,Active,2024-01-24
+PRD00867,SKU00867,Yoga Mat,Grocery,Beverages,Dell,Quality Grocery product for everyday use,11562.15,6751.12,28,261,35,SUP0011,Active,2023-02-10
+PRD00868,SKU00868,Smartphone,Beauty & Personal Care,Haircare,Dell,Quality Beauty & Personal Care product for everyday use,9633.49,6302.85,12,473,85,SUP0014,Active,2023-04-16
+PRD00869,SKU00869,T-Shirt,Beauty & Personal Care,Personal Care,boAt,Quality Beauty & Personal Care product for everyday use,48118.81,31266.17,5,244,59,SUP0014,Active,2023-08-08
+PRD00870,SKU00870,Laptop,Home & Kitchen,Home Decor,Roadster,Quality Home & Kitchen product for everyday use,33201.79,21344.87,0,402,25,SUP0025,Active,2022-08-20
+PRD00871,SKU00871,Yoga Mat,Home & Kitchen,Appliances,Lakme,Quality Home & Kitchen product for everyday use,32781.56,19641.2,5,376,70,SUP0036,Active,2022-01-28
+PRD00872,SKU00872,Jeans,Beauty & Personal Care,Haircare,Lakme,Quality Beauty & Personal Care product for everyday use,28101.44,18725.51,18,252,18,SUP0029,Active,2024-05-16
+PRD00873,SKU00873,Sneakers,Fashion,Men Clothing,Amul,Quality Fashion product for everyday use,35206.06,25549.02,0,388,79,SUP0047,Active,2026-05-24
+PRD00874,SKU00874,Wireless Earbuds,Sports & Fitness,Fitness Accessories,Nivea,Quality Sports & Fitness product for everyday use,47156.73,36700.93,5,419,79,SUP0043,Active,2021-06-30
+PRD00875,SKU00875,Coffee,Home & Kitchen,Home Decor,Amul,Quality Home & Kitchen product for everyday use,24621.22,18532.19,12,317,68,SUP0001,Active,2021-10-09
+PRD00876,SKU00876,Smartphone,Home & Kitchen,Appliances,Prestige,Quality Home & Kitchen product for everyday use,33001.58,27008.64,0,50,94,SUP0024,Active,2021-08-23
+PRD00877,SKU00877,Smartphone,Home & Kitchen,Kitchen,Prestige,Quality Home & Kitchen product for everyday use,49790.54,29928.27,0,252,70,SUP0010,Active,2024-07-20
+PRD00878,SKU00878,Rice,Fashion,Men Clothing,Prestige,Quality Fashion product for everyday use,6100.52,3542.92,28,412,41,SUP0024,Active,2023-06-21
+PRD00879,SKU00879,Face Wash,Home & Kitchen,Appliances,Lenovo,Quality Home & Kitchen product for everyday use,46551.82,25083.15,5,365,90,SUP0001,Active,2023-11-24
+PRD00880,SKU00880,Trimmer,Fashion,Footwear,Samsung,Quality Fashion product for everyday use,38061.89,19241.93,18,281,92,SUP0047,Active,2024-09-02
+PRD00881,SKU00881,Wireless Earbuds,Fashion,Men Clothing,Samsung,Quality Fashion product for everyday use,9709.82,5186.66,5,226,34,SUP0042,Discontinued,2026-02-14
+PRD00882,SKU00882,Mixer Grinder,Grocery,Snacks,Philips,Quality Grocery product for everyday use,26304.53,15021.14,28,92,41,SUP0005,Active,2024-01-15
+PRD00883,SKU00883,Laptop,Fashion,Footwear,Tata,Quality Fashion product for everyday use,35537.65,26193.72,28,386,46,SUP0037,Active,2023-03-14
+PRD00884,SKU00884,Biscuits,Beauty & Personal Care,Personal Care,Nivea,Quality Beauty & Personal Care product for everyday use,46080.74,38821.97,18,419,42,SUP0026,Active,2025-07-29
+PRD00885,SKU00885,Trimmer,Electronics,Mobiles,Decathlon,Quality Electronics product for everyday use,4371.42,2466.4,12,446,83,SUP0039,Active,2024-06-10
+PRD00886,SKU00886,Face Wash,Beauty & Personal Care,Haircare,Tata,Quality Beauty & Personal Care product for everyday use,40792.84,27460.27,0,355,57,SUP0010,Active,2026-11-13
+PRD00887,SKU00887,Table Lamp,Electronics,Mobiles,Roadster,Quality Electronics product for everyday use,30479.02,17152.18,12,230,15,SUP0050,Active,2023-02-01
+PRD00888,SKU00888,Biscuits,Fashion,Men Clothing,Dell,Quality Fashion product for everyday use,44886.68,29468.38,18,87,78,SUP0037,Active,2024-04-16
+PRD00889,SKU00889,Football,Electronics,Mobiles,Lenovo,Quality Electronics product for everyday use,39434.93,23292.73,18,256,53,SUP0022,Active,2025-12-16
+PRD00890,SKU00890,Yoga Mat,Home & Kitchen,Appliances,Nivea,Quality Home & Kitchen product for everyday use,30861.4,26080.13,5,322,96,SUP0003,Active,2022-04-20
+PRD00891,SKU00891,Water Bottle,Fashion,Footwear,Philips,Quality Fashion product for everyday use,24799.64,13536.29,28,93,92,SUP0016,Active,2026-03-07
+PRD00892,SKU00892,Yoga Mat,Grocery,Beverages,Nivea,Quality Grocery product for everyday use,31010.31,24221.42,5,188,13,SUP0008,Active,2026-03-21
+PRD00893,SKU00893,Yoga Mat,Sports & Fitness,Fitness Equipment,Lakme,Quality Sports & Fitness product for everyday use,28831.68,16066.98,5,372,42,SUP0031,Active,2021-04-18
+PRD00894,SKU00894,Table Lamp,Fashion,Men Clothing,Nivea,Quality Fashion product for everyday use,41518.63,21475.34,0,267,79,SUP0019,Active,2021-06-30
+PRD00895,SKU00895,Rice,Sports & Fitness,Outdoor,Dell,Quality Sports & Fitness product for everyday use,26437.59,22469.25,28,212,13,SUP0034,Active,2023-07-26
+PRD00896,SKU00896,Smartphone,Beauty & Personal Care,Skincare,Tata,Quality Beauty & Personal Care product for everyday use,30955.48,16703.11,18,478,39,SUP0015,Active,2024-06-19
+PRD00897,SKU00897,Wireless Earbuds,Grocery,Beverages,Roadster,Quality Grocery product for everyday use,8620.94,4994.91,12,17,86,SUP0045,Active,2026-02-22
+PRD00898,SKU00898,Trimmer,Beauty & Personal Care,Skincare,Decathlon,Quality Beauty & Personal Care product for everyday use,12971.18,8717.02,28,280,60,SUP0046,Active,2021-10-07
+PRD00899,SKU00899,T-Shirt,Home & Kitchen,Appliances,Puma,Quality Home & Kitchen product for everyday use,35811.57,27784.62,12,220,33,SUP0048,Discontinued,2024-12-31
+PRD00900,SKU00900,Cricket Bat,Grocery,Beverages,Roadster,Quality Grocery product for everyday use,42514.38,33849.97,28,499,15,SUP0007,Active,2022-06-14
+PRD00901,SKU00901,Trimmer,Beauty & Personal Care,Haircare,HP,Quality Beauty & Personal Care product for everyday use,26212.29,16262.8,12,315,99,SUP0008,Active,2026-06-27
+PRD00902,SKU00902,T-Shirt,Grocery,Beverages,Prestige,Quality Grocery product for everyday use,675.15,368.37,12,378,14,SUP0013,Active,2024-05-13
+PRD00903,SKU00903,Cricket Bat,Grocery,Snacks,Tata,Quality Grocery product for everyday use,2408.28,1428.56,12,227,100,SUP0020,Active,2025-12-24
+PRD00904,SKU00904,Trimmer,Sports & Fitness,Fitness Equipment,Amul,Quality Sports & Fitness product for everyday use,32735.75,21136.69,0,429,23,SUP0008,Active,2022-03-25
+PRD00905,SKU00905,Yoga Mat,Fashion,Footwear,Philips,Quality Fashion product for everyday use,44834.0,32400.48,0,313,44,SUP0024,Discontinued,2021-08-03
+PRD00906,SKU00906,Cricket Bat,Sports & Fitness,Fitness Accessories,Lakme,Quality Sports & Fitness product for everyday use,37968.55,26063.13,28,477,62,SUP0039,Active,2024-04-13
+PRD00907,SKU00907,Rice,Home & Kitchen,Home Decor,Decathlon,Quality Home & Kitchen product for everyday use,4869.16,2473.01,18,300,73,SUP0040,Active,2026-07-07
+PRD00908,SKU00908,Football,Fashion,Women Clothing,Tata,Quality Fashion product for everyday use,32539.61,23714.21,28,76,18,SUP0024,Discontinued,2021-06-21
+PRD00909,SKU00909,Trimmer,Sports & Fitness,Fitness Accessories,Dell,Quality Sports & Fitness product for everyday use,38225.44,19354.05,18,60,90,SUP0040,Discontinued,2021-06-04
+PRD00910,SKU00910,Mixer Grinder,Electronics,Accessories,Samsung,Quality Electronics product for everyday use,49714.97,34525.36,0,258,60,SUP0015,Active,2021-09-03
+PRD00911,SKU00911,Coffee,Sports & Fitness,Fitness Accessories,Lenovo,Quality Sports & Fitness product for everyday use,36693.06,18351.8,12,177,20,SUP0007,Active,2021-03-10
+PRD00912,SKU00912,Football,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,47800.35,39347.09,28,178,85,SUP0021,Active,2025-01-18
+PRD00913,SKU00913,T-Shirt,Fashion,Women Clothing,Lenovo,Quality Fashion product for everyday use,1222.97,801.58,28,487,34,SUP0039,Active,2026-05-09
+PRD00914,SKU00914,Football,Electronics,Computers,Decathlon,Quality Electronics product for everyday use,39388.71,27157.23,28,397,77,SUP0020,Active,2026-04-28
+PRD00915,SKU00915,Water Bottle,Beauty & Personal Care,Skincare,Roadster,Quality Beauty & Personal Care product for everyday use,6466.07,5177.81,18,37,89,SUP0015,Active,2024-05-29
+PRD00916,SKU00916,Coffee,Beauty & Personal Care,Personal Care,Lenovo,Quality Beauty & Personal Care product for everyday use,47985.35,29996.33,5,491,89,SUP0015,Active,2025-09-28
+PRD00917,SKU00917,Table Lamp,Home & Kitchen,Appliances,Lenovo,Quality Home & Kitchen product for everyday use,41427.82,23186.56,0,119,61,SUP0043,Active,2026-05-16
+PRD00918,SKU00918,Rice,Beauty & Personal Care,Skincare,Philips,Quality Beauty & Personal Care product for everyday use,15797.62,9016.16,18,254,11,SUP0046,Active,2025-09-30
+PRD00919,SKU00919,Biscuits,Home & Kitchen,Kitchen,HP,Quality Home & Kitchen product for everyday use,8723.72,5413.74,12,328,58,SUP0017,Active,2022-02-11
+PRD00920,SKU00920,Wireless Earbuds,Fashion,Men Clothing,HP,Quality Fashion product for everyday use,39897.37,27460.24,18,258,13,SUP0024,Discontinued,2026-06-02
+PRD00921,SKU00921,Coffee,Sports & Fitness,Fitness Accessories,Puma,Quality Sports & Fitness product for everyday use,46383.1,24267.71,0,386,35,SUP0031,Active,2025-02-24
+PRD00922,SKU00922,Face Wash,Electronics,Accessories,Dell,Quality Electronics product for everyday use,34404.49,20211.04,0,46,96,SUP0001,Active,2022-04-07
+PRD00923,SKU00923,Smartphone,Grocery,Beverages,Decathlon,Quality Grocery product for everyday use,4975.59,2513.91,12,219,66,SUP0003,Active,2025-05-15
+PRD00924,SKU00924,Water Bottle,Fashion,Men Clothing,HP,Quality Fashion product for everyday use,17338.51,10244.7,5,277,42,SUP0038,Active,2023-03-14
+PRD00925,SKU00925,Shampoo,Home & Kitchen,Appliances,Nivea,Quality Home & Kitchen product for everyday use,47357.31,32046.98,12,279,86,SUP0032,Active,2023-11-03
+PRD00926,SKU00926,Rice,Electronics,Mobiles,Roadster,Quality Electronics product for everyday use,24870.31,15098.77,0,59,21,SUP0021,Active,2026-03-22
+PRD00927,SKU00927,T-Shirt,Fashion,Women Clothing,Dell,Quality Fashion product for everyday use,5693.72,3725.22,5,143,19,SUP0045,Active,2026-04-10
+PRD00928,SKU00928,Cricket Bat,Home & Kitchen,Appliances,Nivea,Quality Home & Kitchen product for everyday use,44950.89,37124.59,12,165,38,SUP0015,Active,2021-07-29
+PRD00929,SKU00929,T-Shirt,Grocery,Snacks,Roadster,Quality Grocery product for everyday use,47363.81,25935.31,5,66,16,SUP0016,Active,2026-02-16
+PRD00930,SKU00930,Yoga Mat,Beauty & Personal Care,Personal Care,Lakme,Quality Beauty & Personal Care product for everyday use,7277.34,3662.21,12,431,24,SUP0017,Active,2026-09-07
+PRD00931,SKU00931,Laptop,Home & Kitchen,Home Decor,Samsung,Quality Home & Kitchen product for everyday use,4438.28,2565.47,18,169,49,SUP0033,Active,2023-10-16
+PRD00932,SKU00932,Mixer Grinder,Beauty & Personal Care,Haircare,Decathlon,Quality Beauty & Personal Care product for everyday use,395.61,249.9,18,331,90,SUP0028,Active,2026-11-20
+PRD00933,SKU00933,Football,Electronics,Mobiles,Puma,Quality Electronics product for everyday use,13205.42,8934.09,12,423,69,SUP0034,Active,2021-04-27
+PRD00934,SKU00934,Trimmer,Home & Kitchen,Home Decor,Tata,Quality Home & Kitchen product for everyday use,42343.4,22118.21,18,164,98,SUP0036,Active,2023-07-06
+PRD00935,SKU00935,Trimmer,Fashion,Footwear,Decathlon,Quality Fashion product for everyday use,36360.86,30176.28,12,120,58,SUP0024,Active,2023-06-26
+PRD00936,SKU00936,Water Bottle,Sports & Fitness,Fitness Accessories,Philips,Quality Sports & Fitness product for everyday use,37192.31,21877.43,18,129,52,SUP0008,Active,2023-09-15
+PRD00937,SKU00937,Trimmer,Home & Kitchen,Appliances,Philips,Quality Home & Kitchen product for everyday use,14179.56,8247.37,18,419,76,SUP0005,Active,2025-03-18
+PRD00938,SKU00938,Face Wash,Beauty & Personal Care,Skincare,HP,Quality Beauty & Personal Care product for everyday use,9926.98,7664.16,18,101,72,SUP0025,Active,2026-05-13
+PRD00939,SKU00939,Shampoo,Grocery,Staples,Puma,Quality Grocery product for everyday use,40319.98,23733.25,28,256,46,SUP0013,Active,2025-05-14
+PRD00940,SKU00940,Rice,Grocery,Beverages,Nivea,Quality Grocery product for everyday use,20629.41,17157.61,28,72,55,SUP0040,Active,2024-05-30
+PRD00941,SKU00941,Football,Beauty & Personal Care,Haircare,Prestige,Quality Beauty & Personal Care product for everyday use,8261.4,5390.95,28,105,44,SUP0031,Active,2023-05-14
+PRD00942,SKU00942,Rice,Fashion,Men Clothing,Prestige,Quality Fashion product for everyday use,48234.68,32714.11,5,467,91,SUP0001,Active,2026-05-18
+PRD00943,SKU00943,Cricket Bat,Grocery,Snacks,Lenovo,Quality Grocery product for everyday use,49601.6,36721.44,0,295,43,SUP0016,Active,2022-08-15
+PRD00944,SKU00944,Trimmer,Home & Kitchen,Home Decor,Dell,Quality Home & Kitchen product for everyday use,17378.68,12671.1,28,366,45,SUP0007,Active,2026-06-10
+PRD00945,SKU00945,Sneakers,Sports & Fitness,Outdoor,Nivea,Quality Sports & Fitness product for everyday use,15144.27,12703.12,12,287,54,SUP0006,Active,2024-08-25
+PRD00946,SKU00946,Yoga Mat,Home & Kitchen,Appliances,Roadster,Quality Home & Kitchen product for everyday use,512.44,396.11,28,372,39,SUP0049,Active,2025-08-04
+PRD00947,SKU00947,T-Shirt,Fashion,Women Clothing,boAt,Quality Fashion product for everyday use,517.45,273.7,28,18,51,SUP0018,Discontinued,2022-10-23
+PRD00948,SKU00948,Coffee,Fashion,Men Clothing,Philips,Quality Fashion product for everyday use,26326.41,17739.41,18,461,55,SUP0008,Active,2025-04-04
+PRD00949,SKU00949,Water Bottle,Beauty & Personal Care,Haircare,Amul,Quality Beauty & Personal Care product for everyday use,31139.27,21081.59,18,45,84,SUP0014,Active,2023-04-20
+PRD00950,SKU00950,Yoga Mat,Home & Kitchen,Kitchen,Decathlon,Quality Home & Kitchen product for everyday use,34623.16,25035.57,5,388,84,SUP0011,Active,2023-09-18
+PRD00951,SKU00951,Smartphone,Sports & Fitness,Outdoor,Samsung,Quality Sports & Fitness product for everyday use,29297.57,19190.49,18,441,15,SUP0044,Active,2023-04-04
+PRD00952,SKU00952,Trimmer,Beauty & Personal Care,Haircare,Roadster,Quality Beauty & Personal Care product for everyday use,41606.09,35080.79,18,8,72,SUP0041,Active,2025-06-11
+PRD00953,SKU00953,T-Shirt,Sports & Fitness,Fitness Accessories,Dell,Quality Sports & Fitness product for everyday use,16320.38,9063.43,5,370,57,SUP0014,Active,2022-10-10
+PRD00954,SKU00954,Water Bottle,Beauty & Personal Care,Skincare,Prestige,Quality Beauty & Personal Care product for everyday use,7472.54,4855.98,5,127,90,SUP0025,Discontinued,2026-08-23
+PRD00955,SKU00955,Rice,Home & Kitchen,Kitchen,Philips,Quality Home & Kitchen product for everyday use,2006.32,1435.17,12,496,96,SUP0014,Active,2026-04-16
+PRD00956,SKU00956,Biscuits,Sports & Fitness,Fitness Accessories,Amul,Quality Sports & Fitness product for everyday use,8649.09,6345.5,18,39,17,SUP0008,Active,2022-04-08
+PRD00957,SKU00957,Water Bottle,Beauty & Personal Care,Skincare,Tata,Quality Beauty & Personal Care product for everyday use,43192.49,35644.23,12,85,14,SUP0031,Discontinued,2026-11-02
+PRD00958,SKU00958,Mixer Grinder,Electronics,Accessories,Puma,Quality Electronics product for everyday use,41222.32,20687.98,28,67,51,SUP0022,Active,2023-02-03
+PRD00959,SKU00959,Coffee,Home & Kitchen,Kitchen,Lenovo,Quality Home & Kitchen product for everyday use,32762.85,27322.02,0,246,47,SUP0022,Active,2022-08-03
+PRD00960,SKU00960,Smartphone,Sports & Fitness,Fitness Accessories,Philips,Quality Sports & Fitness product for everyday use,13821.46,7296.01,18,99,95,SUP0013,Active,2024-12-06
+PRD00961,SKU00961,Face Wash,Sports & Fitness,Fitness Accessories,Lakme,Quality Sports & Fitness product for everyday use,38010.09,29297.29,18,379,87,SUP0044,Active,2024-07-20
+PRD00962,SKU00962,T-Shirt,Home & Kitchen,Kitchen,Roadster,Quality Home & Kitchen product for everyday use,32151.75,23725.86,18,271,72,SUP0012,Discontinued,2023-02-24
+PRD00963,SKU00963,Trimmer,Sports & Fitness,Outdoor,Tata,Quality Sports & Fitness product for everyday use,2461.49,1266.26,0,120,88,SUP0034,Active,2022-05-12
+PRD00964,SKU00964,Sneakers,Electronics,Mobiles,Prestige,Quality Electronics product for everyday use,24956.67,17540.49,0,56,92,SUP0033,Discontinued,2026-05-01
+PRD00965,SKU00965,Wireless Earbuds,Grocery,Snacks,Roadster,Quality Grocery product for everyday use,30879.16,21909.47,5,50,28,SUP0028,Active,2022-08-19
+PRD00966,SKU00966,Sneakers,Home & Kitchen,Home Decor,Amul,Quality Home & Kitchen product for everyday use,43641.44,29574.62,28,198,59,SUP0026,Active,2025-12-06
+PRD00967,SKU00967,Coffee,Sports & Fitness,Outdoor,Puma,Quality Sports & Fitness product for everyday use,36005.96,19357.11,28,395,19,SUP0001,Active,2023-03-01
+PRD00968,SKU00968,T-Shirt,Fashion,Women Clothing,Nivea,Quality Fashion product for everyday use,20910.95,15313.7,5,263,19,SUP0048,Active,2023-01-24
+PRD00969,SKU00969,Biscuits,Grocery,Beverages,Puma,Quality Grocery product for everyday use,49858.8,30035.59,12,294,24,SUP0024,Active,2026-08-26
+PRD00970,SKU00970,Table Lamp,Grocery,Beverages,boAt,Quality Grocery product for everyday use,13878.32,11458.33,0,474,38,SUP0037,Active,2024-07-15
+PRD00971,SKU00971,Yoga Mat,Electronics,Mobiles,boAt,Quality Electronics product for everyday use,35303.93,26868.14,12,192,56,SUP0045,Active,2023-08-31
+PRD00972,SKU00972,Biscuits,Grocery,Staples,Lenovo,Quality Grocery product for everyday use,40142.74,20652.68,5,151,94,SUP0025,Active,2026-04-04
+PRD00973,SKU00973,Wireless Earbuds,Grocery,Beverages,Roadster,Quality Grocery product for everyday use,28862.64,22432.08,5,150,79,SUP0016,Active,2022-02-05
+PRD00974,SKU00974,Biscuits,Sports & Fitness,Fitness Equipment,Tata,Quality Sports & Fitness product for everyday use,21696.8,14592.77,18,102,56,SUP0003,Active,2026-01-14
+PRD00975,SKU00975,Football,Grocery,Snacks,boAt,Quality Grocery product for everyday use,32230.31,22326.41,28,221,48,SUP0045,Discontinued,2021-07-24
+PRD00976,SKU00976,Coffee,Home & Kitchen,Home Decor,Samsung,Quality Home & Kitchen product for everyday use,29291.14,21711.81,18,132,69,SUP0023,Active,2024-04-12
+PRD00977,SKU00977,Rice,Beauty & Personal Care,Skincare,Tata,Quality Beauty & Personal Care product for everyday use,39816.07,26528.56,12,401,69,SUP0010,Active,2022-08-04
+PRD00978,SKU00978,Water Bottle,Fashion,Women Clothing,Amul,Quality Fashion product for everyday use,8596.43,6202.56,0,228,11,SUP0002,Active,2022-07-08
+PRD00979,SKU00979,Face Wash,Beauty & Personal Care,Skincare,Lenovo,Quality Beauty & Personal Care product for everyday use,32078.62,19524.31,0,304,46,SUP0034,Discontinued,2021-10-02
+PRD00980,SKU00980,Coffee,Grocery,Staples,Lakme,Quality Grocery product for everyday use,48004.59,37787.36,12,327,74,SUP0045,Active,2026-07-23
+PRD00981,SKU00981,Wireless Earbuds,Sports & Fitness,Outdoor,Lenovo,Quality Sports & Fitness product for everyday use,3897.39,2322.34,5,398,60,SUP0048,Active,2025-05-28
+PRD00982,SKU00982,Table Lamp,Electronics,Accessories,Amul,Quality Electronics product for everyday use,9141.6,6720.72,12,12,78,SUP0041,Discontinued,2026-09-26
+PRD00983,SKU00983,Sneakers,Beauty & Personal Care,Personal Care,Lakme,Quality Beauty & Personal Care product for everyday use,46699.55,36585.64,18,317,61,SUP0048,Active,2022-08-09
+PRD00984,SKU00984,Coffee,Beauty & Personal Care,Haircare,Lenovo,Quality Beauty & Personal Care product for everyday use,43772.97,29733.83,5,66,95,SUP0019,Active,2023-08-08
+PRD00985,SKU00985,Wireless Earbuds,Sports & Fitness,Outdoor,HP,Quality Sports & Fitness product for everyday use,47105.37,24613.11,12,111,33,SUP0035,Discontinued,2023-08-08
+PRD00986,SKU00986,Yoga Mat,Sports & Fitness,Outdoor,Prestige,Quality Sports & Fitness product for everyday use,26682.31,17006.88,18,181,28,SUP0043,Active,2023-01-01
+PRD00987,SKU00987,Rice,Electronics,Mobiles,HP,Quality Electronics product for everyday use,23849.52,12948.0,5,471,49,SUP0006,Active,2023-05-14
+PRD00988,SKU00988,Yoga Mat,Beauty & Personal Care,Personal Care,Puma,Quality Beauty & Personal Care product for everyday use,34529.22,21309.96,12,46,95,SUP0028,Active,2021-06-08
+PRD00989,SKU00989,Water Bottle,Beauty & Personal Care,Skincare,Decathlon,Quality Beauty & Personal Care product for everyday use,22568.23,12859.0,18,278,38,SUP0047,Active,2021-12-26
+PRD00990,SKU00990,Face Wash,Grocery,Snacks,Prestige,Quality Grocery product for everyday use,38635.73,25195.52,0,127,92,SUP0011,Active,2021-11-21
+PRD00991,SKU00991,Mixer Grinder,Fashion,Women Clothing,Roadster,Quality Fashion product for everyday use,11058.99,8151.73,28,55,13,SUP0036,Active,2025-07-05
+PRD00992,SKU00992,Jeans,Beauty & Personal Care,Haircare,Amul,Quality Beauty & Personal Care product for everyday use,44674.01,30364.18,0,47,19,SUP0041,Active,2023-10-25
+PRD00993,SKU00993,Yoga Mat,Beauty & Personal Care,Haircare,Amul,Quality Beauty & Personal Care product for everyday use,31361.63,24409.57,5,416,30,SUP0016,Discontinued,2022-03-17
+PRD00994,SKU00994,Trimmer,Sports & Fitness,Fitness Equipment,Dell,Quality Sports & Fitness product for everyday use,989.91,682.45,0,35,42,SUP0031,Active,2024-01-30
+PRD00995,SKU00995,Mixer Grinder,Grocery,Beverages,Lakme,Quality Grocery product for everyday use,24727.19,19985.35,18,127,46,SUP0038,Active,2023-03-21
+PRD00996,SKU00996,Water Bottle,Beauty & Personal Care,Skincare,Lakme,Quality Beauty & Personal Care product for everyday use,24701.61,19144.08,28,26,61,SUP0018,Active,2021-09-29
+PRD00997,SKU00997,Coffee,Fashion,Men Clothing,Puma,Quality Fashion product for everyday use,21493.38,12118.34,12,262,59,SUP0014,Discontinued,2021-07-26
+PRD00998,SKU00998,Jeans,Electronics,Computers,Lenovo,Quality Electronics product for everyday use,26552.77,14556.68,28,351,69,SUP0006,Active,2026-07-06
+PRD00999,SKU00999,Rice,Home & Kitchen,Kitchen,Lakme,Quality Home & Kitchen product for everyday use,23658.63,15000.0,12,99,10,SUP0016,Active,2025-01-22
+PRD01000,SKU01000,Table Lamp,Fashion,Footwear,Decathlon,Quality Fashion product for everyday use,41128.34,24819.34,12,363,31,SUP0008,Active,2023-07-12
+PRD01001,SKU01001,Biscuits,Home & Kitchen,Kitchen,boAt,Quality Home & Kitchen product for everyday use,21020.54,11937.52,28,415,57,SUP0039,Active,2026-03-18

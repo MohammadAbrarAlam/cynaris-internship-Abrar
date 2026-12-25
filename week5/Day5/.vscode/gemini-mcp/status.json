@@ -1,0 +1,15 @@
+{
+  "updatedAt": 1798209497854,
+  "running": 0,
+  "queued": 0,
+  "maxWorkers": 3,
+  "queueLimit": 200,
+  "cliStatus": {
+    "state": "ok",
+    "message": "Gemini CLI available (0.56.0)",
+    "version": "0.56.0",
+    "lastChecked": 1798209497571,
+    "mode": "cli"
+  },
+  "tasks": []
+}
