@@ -1,0 +1,76 @@
+
+{% extends "base.html" %}
+
+{% block title %}Home | Meesho AI SQL Analyst{% endblock %}
+
+{% block content %}
+
+<div class="row align-items-center py-5">
+
+    <div class="col-lg-7">
+
+        <span class="badge bg-primary mb-3">
+            AI-Powered Data Analysis
+        </span>
+
+        <h1 class="display-5 fw-bold mb-3">
+            Ask Questions.
+            <span class="text-primary">Get SQL Answers.</span>
+        </h1>
+
+        <p class="lead text-secondary">
+            Analyze Meesho sales data using natural language.
+            Convert your questions into SQL queries with Vanna AI
+            and explore your MySQL database.
+        </p>
+
+        <div class="mt-4">
+            <a href="/dashboard" class="btn btn-primary btn-lg me-2">
+                Explore Dashboard
+            </a>
+
+            <a href="/health" class="btn btn-outline-secondary btn-lg">
+                Check Status
+            </a>
+        </div>
+
+    </div>
+
+    <div class="col-lg-5 mt-5 mt-lg-0">
+
+        <div class="card custom-card p-4">
+            <h4 class="fw-bold mb-3">Project Features</h4>
+
+            <div class="mb-3">
+                <h6>Natural Language to SQL</h6>
+                <p class="text-secondary mb-0">
+                    Ask questions in simple English.
+                </p>
+            </div>
+
+            <div class="mb-3">
+                <h6>MySQL Database Integration</h6>
+                <p class="text-secondary mb-0">
+                    Connect and analyze sales records.
+                </p>
+            </div>
+
+            <div class="mb-3">
+                <h6>AI-Powered Analysis</h6>
+                <p class="text-secondary mb-0">
+                    Use Vanna AI with an Ollama language model.
+                </p>
+            </div>
+
+            <div>
+                <h6>Data Insights</h6>
+                <p class="text-secondary mb-0">
+                    Explore database tables and sample records.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

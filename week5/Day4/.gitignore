@@ -1,0 +1,89 @@
+
+# ==========================================
+# PYTHON CACHE FILES
+# ==========================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# VIRTUAL ENVIRONMENT
+# ==========================================
+
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# JUPYTER NOTEBOOK CHECKPOINTS
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# IDE SETTINGS
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# LOG FILES
+# ==========================================
+
+*.log
+logs/
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+
+# ==========================================
+# GENERATED VISUALIZATIONS
+# ==========================================
+
+# Ignore generated chart images
+outputs/figures/*.png
+outputs/figures/*.jpg
+
+# ==========================================
+# GENERATED DATA FILES
+# ==========================================
+
+# Ignore temporary analysis outputs
+outputs/*.csv
+outputs/*.xlsx
+
+# Ignore large Parquet files
+data/cleaned/*.parquet
+
+# ==========================================
+# PYTHON TESTING / QUALITY TOOLS
+# ==========================================
+
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/

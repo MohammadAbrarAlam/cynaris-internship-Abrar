@@ -1,0 +1,352 @@
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+:root {
+    --primary-color: #2563eb;
+    --primary-dark: #172554;
+    --secondary-color: #64748b;
+    --background-color: #f5f7fb;
+    --card-background: #ffffff;
+    --border-color: #e2e8f0;
+    --success-color: #16a34a;
+    --text-color: #1e293b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   2. NAVBAR
+========================================= */
+
+.navbar {
+    background: var(--primary-dark);
+    padding: 14px 0;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.nav-link {
+    color: #dbeafe !important;
+    font-weight: 500;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+
+/* =========================================
+   3. MAIN CONTENT
+========================================= */
+
+.main-content {
+    min-height: 80vh;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: var(--secondary-color);
+}
+
+
+/* =========================================
+   4. CARDS
+========================================= */
+
+.custom-card {
+    background: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+
+/* =========================================
+   5. HOME PAGE
+========================================= */
+
+.hero-section {
+    padding: 65px 0;
+}
+
+.hero-section h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hero-section p {
+    font-size: 17px;
+    color: var(--secondary-color);
+}
+
+.feature-card {
+    padding: 22px;
+    height: 100%;
+}
+
+.feature-card h5 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   6. DASHBOARD STATISTICS
+========================================= */
+
+.stat-card {
+    padding: 24px;
+    height: 100%;
+}
+
+.stat-card p {
+    color: var(--secondary-color);
+    margin-bottom: 8px;
+}
+
+.stat-card h2 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.stat-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   7. TABLES
+========================================= */
+
+.table-responsive {
+    border-radius: 8px;
+}
+
+.table {
+    vertical-align: middle;
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #eff6ff;
+    color: var(--primary-dark);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.table td {
+    color: #475569;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+
+/* =========================================
+   8. FORMS AND INPUTS
+========================================= */
+
+.form-control {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+
+/* =========================================
+   9. BUTTONS
+========================================= */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 18px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   10. AI RESPONSE
+========================================= */
+
+#answerBox {
+    border-radius: 10px;
+}
+
+#answer {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: #334155;
+}
+
+.ai-answer-summary {
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 8px;
+    background: #f8fafc;
+    white-space: pre-wrap;
+}
+
+.ai-result-metric {
+    display: inline-flex;
+    min-width: 180px;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.ai-result-metric-label {
+    color: var(--secondary-color);
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.ai-result-metric-value {
+    color: var(--primary-dark);
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.ai-result-table {
+    margin-bottom: 16px;
+}
+
+#loadingMessage {
+    font-weight: 600;
+}
+
+
+/* =========================================
+   11. BADGES AND ALERTS
+========================================= */
+
+.badge {
+    padding: 7px 11px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.alert {
+    border-radius: 9px;
+}
+
+
+/* =========================================
+   12. FOOTER
+========================================= */
+
+footer {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   13. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+    .main-content {
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+    .hero-section {
+        padding: 35px 0;
+    }
+    .section-title {
+        font-size: 23px;
+    }
+    .navbar-brand {
+        font-size: 18px;
+    }
+    .stat-card h2 {
+        font-size: 26px;
+    }
+    .nav-link {
+        margin-left: 0;
+        padding: 8px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-section h1 {
+        font-size: 30px;
+    }
+    .btn-lg {
+        font-size: 14px;
+        padding: 9px 13px;
+    }
+    .custom-card {
+        border-radius: 10px;
+    }
+}
