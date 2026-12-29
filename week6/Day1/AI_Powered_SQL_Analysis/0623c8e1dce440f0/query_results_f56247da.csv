@@ -1,0 +1,11 @@
+Order_ID,Order_Date,Customer_ID,Customer_City,Category,Product_Name,Size,Quantity,Unit_Price,Discount_Percent,Discount_Amount,Total_Amount,Payment_Mode,Order_Status,Seller_ID
+MSH20260001,2026-04-25,CUST1014,Chennai,Home & Kitchen,Bedsheet,XS,1,1878.72,5,93.94,1784.78,Net Banking,Delivered,SELL128
+MSH20260002,2026-11-05,CUST1026,Chennai,Women Clothing,Kurti,L,1,623.73,20,124.75,498.98,Cash on Delivery,Delivered,SELL129
+MSH20260003,2026-12-24,CUST1036,Delhi,Accessories,Wallet,S,1,1920.14,5,96.01,1824.13,Credit Card,Delivered,SELL107
+MSH20260004,2026-11-06,CUST1006,Kolkata,Women Clothing,Leggings,XL,1,960.55,10,96.06,864.49,UPI,Delivered,SELL125
+MSH20260005,2026-07-05,CUST1091,Mumbai,Women Clothing,Dress,XS,3,2089.57,20,1253.74,5014.97,Cash on Delivery,Delivered,SELL119
+MSH20260006,2026-11-22,CUST1021,Jaipur,Women Clothing,Saree,M,1,1011.3,15,151.69,859.61,Cash on Delivery,Shipped,SELL118
+MSH20260007,2026-03-25,CUST1035,Chennai,Home & Kitchen,Bedsheet,S,2,1380.94,5,138.09,2623.79,Credit Card,Delivered,SELL104
+MSH20260008,2026-04-19,CUST1073,Jaipur,Men Clothing,Shirt,S,3,1061.8,0,0.0,3185.4,Debit Card,Cancelled,SELL126
+MSH20260009,2026-10-15,CUST1096,Ahmedabad,Home & Kitchen,Kitchen Set,L,2,734.71,5,73.47,1395.95,Net Banking,Delivered,SELL126
+MSH20260010,2026-01-25,CUST1020,Delhi,Kids Wear,Kids T-Shirt,Free Size,2,1321.86,0,0.0,2643.72,Debit Card,Cancelled,SELL105
