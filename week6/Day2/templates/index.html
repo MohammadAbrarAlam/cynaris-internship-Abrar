@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vanna AI | SQL Analyst</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet"
+    >
+
+    <style>
+        body {
+            background: #f4f6fb;
+            font-family: Arial, sans-serif;
+            color: #263238;
+        }
+
+        .navbar {
+            background: #172554;
+        }
+
+        .main-container {
+            max-width: 950px;
+            margin: 45px auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .hero-icon {
+            width: 65px;
+            height: 65px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: #dbeafe;
+            color: #1d4ed8;
+            border-radius: 18px;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .analyst-card {
+            background: white;
+            border: none;
+            border-radius: 16px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+        }
+
+        .question-input {
+            min-height: 110px;
+            resize: vertical;
+            border-radius: 10px;
+        }
+
+        .generate-btn {
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 9px;
+            padding: 11px 22px;
+        }
+
+        .generate-btn:hover {
+            background: #1d4ed8;
+            color: white;
+        }
+
+        .sql-output {
+            background: #111827;
+            color: #86efac;
+            padding: 20px;
+            border-radius: 10px;
+            white-space: pre-wrap;
+            overflow-x: auto;
+            min-height: 100px;
+            font-size: 14px;
+        }
+
+        .example-question {
+            cursor: pointer;
+            border: 1px solid #dbeafe;
+            background: #eff6ff;
+            color: #1d4ed8;
+            border-radius: 20px;
+            padding: 7px 13px;
+            margin: 4px;
+            font-size: 13px;
+        }
+
+        .example-question:hover {
+            background: #dbeafe;
+        }
+
+        .status-text {
+            font-size: 13px;
+        }
+
+        footer {
+            text-align: center;
+            color: #64748b;
+            margin-top: 30px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">
+                <i class="bi bi-database-fill-gear me-2"></i>
+                Vanna AI SQL Analyst
+            </a>
+
+            <span class="text-white-50 small">
+                Natural Language to SQL
+            </span>
+        </div>
+    </nav>
+
+
+    <main class="container main-container">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-icon">
+                <i class="bi bi-robot"></i>
+            </div>
+
+            <h2 class="fw-bold">AI-Powered SQL Analyst</h2>
+
+            <p class="text-secondary">
+                Ask questions about your sales data in simple English.
+                Vanna AI will generate the SQL query for you.
+            </p>
+        </section>
+
+
+        <!-- Question Input Card -->
+        <section class="card analyst-card p-4 mb-4">
+
+            <h5 class="fw-bold mb-3">
+                <i class="bi bi-chat-left-text me-2"></i>
+                Ask Your Database
+            </h5>
+
+            <label for="questionInput" class="form-label">
+                Enter your question
+            </label>
+
+            <textarea
+                id="questionInput"
+                class="form-control question-input"
+                placeholder="Example: Show total sales by city..."
+            ></textarea>
+
+            <div class="mt-3">
+                <p class="small text-secondary mb-2">
+                    Try these example questions:
+                </p>
+
+                <button
+                    class="example-question"
+                    type="button"
+                    onclick="setQuestion('What is the total sales amount?')">
+                    Total Sales
+                </button>
+
+                <button
+                    class="example-question"
+                    type="button"
+                    onclick="setQuestion('Show total sales by city')">
+                    Sales by City
+                </button>
+
+                <button
+                    class="example-question"
+                    type="button"
+                    onclick="setQuestion('Which products have the highest sales?')">
+                    Top Products
+                </button>
+
+                <button
+                    class="example-question"
+                    type="button"
+                    onclick="setQuestion('Show orders by payment mode')">
+                    Payment Modes
+                </button>
+            </div>
+
+            <div class="d-flex align-items-center gap-3 mt-4">
+
+                <button
+                    id="generateBtn"
+                    class="btn generate-btn"
+                    type="button"
+                    onclick="generateSQL()">
+
+                    <i class="bi bi-stars me-2"></i>
+                    Generate SQL
+                </button>
+
+                <span id="statusText" class="status-text text-secondary"></span>
+
+            </div>
+
+        </section>
+
+
+        <!-- SQL Result Card -->
+        <section class="card analyst-card p-4">
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+                <h5 class="fw-bold mb-0">
+                    <i class="bi bi-code-slash me-2"></i>
+                    Generated SQL Query
+                </h5>
+
+                <button
+                    id="copyBtn"
+                    class="btn btn-sm btn-outline-primary"
+                    type="button"
+                    onclick="copySQL()"
+                    disabled>
+
+                    <i class="bi bi-clipboard me-1"></i>
+                    Copy SQL
+                </button>
+
+            </div>
+
+            <div id="sqlOutput" class="sql-output">
+                Your generated SQL query will appear here...
+            </div>
+
+            <div id="resultMessage" class="small mt-3 text-secondary">
+                Waiting for your question.
+            </div>
+
+        </section>
+
+
+        <footer>
+            Built with Python, Flask, MySQL, Bootstrap and Vanna AI
+            <br>
+            Cynaris Solutions | Week 6 - Day 2
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script>
+
+        const questionInput = document.getElementById("questionInput");
+        const generateBtn = document.getElementById("generateBtn");
+        const sqlOutput = document.getElementById("sqlOutput");
+        const statusText = document.getElementById("statusText");
+        const resultMessage = document.getElementById("resultMessage");
+        const copyBtn = document.getElementById("copyBtn");
+
+
+        // Set example question
+        function setQuestion(question) {
+            questionInput.value = question;
+            questionInput.focus();
+        }
+
+
+        // Generate SQL using Flask API
+        async function generateSQL() {
+
+            const question = questionInput.value.trim();
+
+            if (!question) {
+                statusText.textContent = "Please enter a question.";
+                statusText.className = "status-text text-danger";
+                questionInput.focus();
+                return;
+            }
+
+            generateBtn.disabled = true;
+            generateBtn.innerHTML =
+                '<span class="spinner-border spinner-border-sm me-2"></span>Generating...';
+
+            statusText.textContent = "Connecting to Vanna AI...";
+            statusText.className = "status-text text-primary";
+
+            sqlOutput.textContent = "Generating SQL query...";
+            resultMessage.textContent = "";
+            copyBtn.disabled = true;
+
+            try {
+
+                const response = await fetch("/cia/sql-analyst", {
+                    method: "POST",
+
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+
+                    body: JSON.stringify({
+                        question: question
+                    })
+                });
+
+                const data = await response.json();
+
+                if (!response.ok || !data.success) {
+                    throw new Error(
+                        data.error || "SQL generation failed."
+                    );
+                }
+
+                // Display SQL safely
+                sqlOutput.textContent = data.sql;
+
+                statusText.textContent = "SQL generated successfully!";
+                statusText.className = "status-text text-success";
+
+                resultMessage.textContent =
+                    "Question: " + data.question;
+
+                copyBtn.disabled = false;
+
+            } catch (error) {
+
+                sqlOutput.textContent = error.message;
+
+                statusText.textContent = "SQL generation failed.";
+                statusText.className = "status-text text-danger";
+
+                resultMessage.textContent = error.message;
+
+            } finally {
+
+                generateBtn.disabled = false;
+
+                generateBtn.innerHTML =
+                    '<i class="bi bi-stars me-2"></i>Generate SQL';
+
+            }
+
+        }
+
+
+        // Copy generated SQL
+        async function copySQL() {
+
+            const sql = sqlOutput.textContent;
+
+            try {
+                await navigator.clipboard.writeText(sql);
+
+                copyBtn.innerHTML =
+                    '<i class="bi bi-check2 me-1"></i>Copied!';
+
+                setTimeout(() => {
+                    copyBtn.innerHTML =
+                        '<i class="bi bi-clipboard me-1"></i>Copy SQL';
+                }, 2000);
+
+            } catch (error) {
+                resultMessage.textContent =
+                    "Unable to copy SQL. Please copy it manually.";
+            }
+
+        }
+
+
+        // Ctrl + Enter to generate SQL
+        questionInput.addEventListener("keydown", function(event) {
+
+            if (event.ctrlKey && event.key === "Enter") {
+                generateSQL();
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+
+# Web Framework
+Flask
+
+# Vanna AI
+vanna[ollama]>=2.0.2,<3.0
+
+# Database Connectivity
+SQLAlchemy
+PyMySQL
+
+# Environment Variables
+python-dotenv
+
+# Data Processing
+pandas
+numpy
+
+# API Requests
+requests
+
+# Testing
+pytest
