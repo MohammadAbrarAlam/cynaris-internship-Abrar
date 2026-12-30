@@ -1,0 +1,1002 @@
+Order_ID,Order_Date,Product_ID,Customer_Segment,Return_Status,Shipping_Cost,Payment_Status
+ORD0001,2026-11-23,PRD002,Consumer,Not Returned,288.48,Paid
+ORD0002,2025-04-16,PRD020,Corporate,Not Returned,393.92,Failed
+ORD0003,2026-09-20,PRD092,Consumer,Not Returned,350.59,Paid
+ORD0004,2026-03-19,PRD092,Corporate,Not Returned,259.22,Paid
+ORD0005,2025-07-15,PRD051,Corporate,Not Returned,216.08,Paid
+ORD0006,2025-01-04,PRD049,Corporate,Returned,165.6,Pending
+ORD0007,2026-02-06,PRD010,Corporate,Not Returned,142.87,Paid
+ORD0008,2025-03-18,PRD020,Home Office,Not Returned,433.63,Paid
+ORD0009,2025-06-02,PRD080,Corporate,Not Returned,433.16,Paid
+ORD0010,2026-02-01,PRD043,Consumer,Returned,296.96,Paid
+ORD0011,2025-08-16,PRD070,Consumer,Not Returned,233.28,Paid
+ORD0012,2026-07-27,PRD094,Consumer,Not Returned,475.76,Paid
+ORD0013,2025-03-21,PRD082,Home Office,Not Returned,476.09,Paid
+ORD0014,2026-03-17,PRD056,Corporate,Not Returned,396.38,Paid
+ORD0015,2025-05-28,PRD014,Consumer,Returned,330.23,Paid
+ORD0016,2026-01-16,PRD066,Consumer,Not Returned,76.9,Paid
+ORD0017,2026-11-20,PRD055,Home Office,Not Returned,454.02,Paid
+ORD0018,2026-09-11,PRD006,Home Office,Not Returned,182.65,Paid
+ORD0019,2026-08-30,PRD003,Corporate,Returned,200.54,Paid
+ORD0020,2025-02-20,PRD038,Consumer,Not Returned,130.39,Pending
+ORD0021,2026-05-22,PRD013,Corporate,Not Returned,401.47,Pending
+ORD0022,2025-06-27,PRD047,Consumer,Not Returned,357.95,Pending
+ORD0023,2025-01-12,PRD058,Consumer,Returned,370.44,Failed
+ORD0024,2025-01-19,PRD090,Consumer,Returned,131.65,Paid
+ORD0025,2025-10-03,PRD041,Consumer,Not Returned,315.25,Paid
+ORD0026,2025-08-23,PRD058,Corporate,Not Returned,309.15,Failed
+ORD0027,2025-08-02,PRD017,Consumer,Not Returned,261.94,Pending
+ORD0028,2025-05-03,PRD047,Home Office,Not Returned,56.25,Paid
+ORD0029,2026-06-29,PRD008,Corporate,Not Returned,63.5,Paid
+ORD0030,2025-07-06,PRD064,Corporate,Returned,118.87,Paid
+ORD0031,2025-06-20,PRD085,Corporate,Returned,264.05,Failed
+ORD0032,2025-12-01,PRD098,Home Office,Not Returned,293.35,Paid
+ORD0033,2026-06-07,PRD015,Consumer,Not Returned,228.13,Paid
+ORD0034,2026-07-31,PRD013,Home Office,Not Returned,282.75,Paid
+ORD0035,2026-06-15,PRD093,Corporate,Not Returned,418.45,Paid
+ORD0036,2026-10-30,PRD099,Corporate,Not Returned,168.21,Paid
+ORD0037,2025-09-29,PRD052,Corporate,Not Returned,480.75,Paid
+ORD0038,2025-06-11,PRD030,Consumer,Not Returned,127.9,Paid
+ORD0039,2026-08-07,PRD094,Home Office,Not Returned,196.57,Paid
+ORD0040,2025-07-15,PRD054,Home Office,Not Returned,432.94,Paid
+ORD0041,2025-07-21,PRD017,Corporate,Returned,204.77,Paid
+ORD0042,2025-03-10,PRD090,Home Office,Not Returned,199.14,Paid
+ORD0043,2026-03-05,PRD027,Corporate,Not Returned,305.38,Paid
+ORD0044,2025-06-06,PRD006,Home Office,Not Returned,110.29,Paid
+ORD0045,2026-02-23,PRD033,Corporate,Not Returned,345.29,Paid
+ORD0046,2025-08-25,PRD085,Consumer,Not Returned,144.28,Paid
+ORD0047,2025-02-11,PRD059,Consumer,Not Returned,157.4,Paid
+ORD0048,2025-05-04,PRD010,Home Office,Not Returned,117.71,Paid
+ORD0049,2026-10-29,PRD077,Home Office,Returned,335.07,Paid
+ORD0050,2025-01-30,PRD003,Home Office,Not Returned,43.13,Paid
+ORD0051,2025-09-13,PRD079,Corporate,Returned,219.15,Paid
+ORD0052,2026-03-04,PRD043,Home Office,Not Returned,225.53,Paid
+ORD0053,2026-07-18,PRD055,Consumer,Not Returned,477.93,Paid
+ORD0054,2025-11-01,PRD100,Consumer,Not Returned,189.71,Paid
+ORD0055,2026-09-01,PRD079,Consumer,Not Returned,258.49,Pending
+ORD0056,2026-06-12,PRD025,Home Office,Not Returned,396.08,Paid
+ORD0057,2026-02-26,PRD012,Consumer,Returned,191.27,Paid
+ORD0058,2026-01-17,PRD055,Consumer,Not Returned,362.34,Paid
+ORD0059,2025-03-10,PRD030,Home Office,Not Returned,266.13,Paid
+ORD0060,2026-02-12,PRD006,Consumer,Not Returned,86.59,Paid
+ORD0061,2025-11-07,PRD086,Consumer,Not Returned,276.67,Pending
+ORD0062,2025-11-16,PRD097,Home Office,Not Returned,278.26,Paid
+ORD0063,2026-06-19,PRD045,Corporate,Returned,380.09,Paid
+ORD0064,2025-02-27,PRD066,Consumer,Not Returned,120.57,Paid
+ORD0065,2026-08-05,PRD091,Consumer,Not Returned,327.11,Paid
+ORD0066,2025-10-17,PRD098,Corporate,Not Returned,323.42,Paid
+ORD0067,2025-05-06,PRD009,Corporate,Not Returned,143.1,Paid
+ORD0068,2026-08-28,PRD012,Home Office,Not Returned,438.29,Paid
+ORD0069,2026-09-17,PRD056,Corporate,Not Returned,450.4,Paid
+ORD0070,2026-09-24,PRD034,Corporate,Returned,282.56,Failed
+ORD0071,2025-12-28,PRD024,Corporate,Not Returned,130.98,Paid
+ORD0072,2025-06-11,PRD023,Corporate,Not Returned,455.11,Paid
+ORD0073,2025-11-03,PRD079,Home Office,Not Returned,352.91,Pending
+ORD0074,2025-02-12,PRD070,Corporate,Not Returned,157.04,Paid
+ORD0075,2025-08-08,PRD053,Corporate,Not Returned,280.04,Paid
+ORD0076,2025-09-03,PRD061,Consumer,Not Returned,87.17,Pending
+ORD0077,2026-06-19,PRD008,Home Office,Not Returned,290.92,Paid
+ORD0078,2026-01-15,PRD019,Consumer,Not Returned,270.28,Paid
+ORD0079,2026-04-02,PRD076,Home Office,Not Returned,293.48,Paid
+ORD0080,2026-12-16,PRD052,Corporate,Not Returned,245.65,Paid
+ORD0081,2025-06-17,PRD099,Home Office,Not Returned,441.79,Paid
+ORD0082,2026-10-21,PRD063,Corporate,Not Returned,236.55,Paid
+ORD0083,2025-01-15,PRD022,Home Office,Not Returned,37.16,Paid
+ORD0084,2025-05-26,PRD074,Consumer,Not Returned,174.79,Failed
+ORD0085,2025-01-02,PRD033,Home Office,Not Returned,448.93,Paid
+ORD0086,2026-12-08,PRD064,Home Office,Not Returned,148.42,Paid
+ORD0087,2025-04-19,PRD002,Home Office,Not Returned,198.82,Paid
+ORD0088,2025-03-19,PRD022,Home Office,Not Returned,418.66,Paid
+ORD0089,2026-05-07,PRD028,Corporate,Not Returned,274.15,Paid
+ORD0090,2026-12-04,PRD075,Consumer,Returned,123.33,Paid
+ORD0091,2026-05-05,PRD006,Consumer,Returned,400.88,Paid
+ORD0092,2026-10-13,PRD071,Corporate,Not Returned,458.24,Paid
+ORD0093,2026-03-09,PRD019,Consumer,Returned,302.56,Paid
+ORD0094,2025-06-18,PRD076,Consumer,Not Returned,419.35,Paid
+ORD0095,2026-01-09,PRD028,Home Office,Not Returned,224.53,Paid
+ORD0096,2025-07-18,PRD082,Consumer,Not Returned,494.49,Paid
+ORD0097,2026-10-06,PRD085,Home Office,Not Returned,427.36,Paid
+ORD0098,2025-05-18,PRD087,Corporate,Not Returned,362.0,Paid
+ORD0099,2026-09-21,PRD008,Corporate,Not Returned,26.02,Paid
+ORD0100,2025-04-09,PRD044,Home Office,Returned,101.3,Paid
+ORD0101,2026-04-28,PRD023,Consumer,Not Returned,217.68,Paid
+ORD0102,2025-06-30,PRD095,Consumer,Returned,263.29,Paid
+ORD0103,2025-06-24,PRD069,Corporate,Not Returned,168.05,Paid
+ORD0104,2025-07-10,PRD021,Corporate,Not Returned,294.38,Paid
+ORD0105,2026-08-10,PRD020,Home Office,Not Returned,343.32,Paid
+ORD0106,2025-12-12,PRD042,Consumer,Not Returned,76.69,Paid
+ORD0107,2026-01-27,PRD056,Corporate,Not Returned,369.24,Paid
+ORD0108,2025-01-22,PRD096,Consumer,Returned,247.99,Paid
+ORD0109,2026-06-08,PRD044,Corporate,Returned,437.03,Paid
+ORD0110,2025-08-09,PRD075,Consumer,Not Returned,410.04,Paid
+ORD0111,2026-02-15,PRD041,Corporate,Not Returned,308.17,Paid
+ORD0112,2026-01-25,PRD089,Corporate,Not Returned,88.37,Paid
+ORD0113,2025-01-27,PRD082,Consumer,Not Returned,370.26,Paid
+ORD0114,2025-10-14,PRD075,Corporate,Not Returned,438.94,Paid
+ORD0115,2025-11-16,PRD047,Consumer,Not Returned,133.76,Paid
+ORD0116,2026-04-24,PRD087,Home Office,Not Returned,82.1,Paid
+ORD0117,2025-09-09,PRD095,Home Office,Returned,110.73,Paid
+ORD0118,2026-01-06,PRD021,Consumer,Not Returned,121.0,Paid
+ORD0119,2026-02-19,PRD007,Corporate,Returned,431.02,Paid
+ORD0120,2026-04-07,PRD043,Consumer,Not Returned,483.41,Paid
+ORD0121,2025-12-21,PRD021,Corporate,Not Returned,389.75,Paid
+ORD0122,2025-02-28,PRD072,Home Office,Not Returned,333.41,Paid
+ORD0123,2026-05-05,PRD087,Home Office,Not Returned,88.49,Paid
+ORD0124,2025-02-19,PRD018,Home Office,Not Returned,133.46,Paid
+ORD0125,2026-10-30,PRD091,Home Office,Not Returned,87.23,Paid
+ORD0126,2025-03-08,PRD026,Corporate,Not Returned,168.78,Paid
+ORD0127,2026-01-21,PRD003,Home Office,Not Returned,153.66,Paid
+ORD0128,2025-08-12,PRD022,Home Office,Not Returned,171.96,Paid
+ORD0129,2025-01-06,PRD089,Consumer,Not Returned,54.7,Paid
+ORD0130,2025-08-28,PRD060,Consumer,Not Returned,25.46,Paid
+ORD0131,2025-01-18,PRD004,Corporate,Not Returned,74.65,Paid
+ORD0132,2026-11-26,PRD050,Consumer,Not Returned,377.92,Paid
+ORD0133,2026-03-06,PRD085,Home Office,Not Returned,248.34,Paid
+ORD0134,2025-03-19,PRD036,Home Office,Not Returned,493.15,Paid
+ORD0135,2026-08-12,PRD082,Home Office,Not Returned,427.35,Paid
+ORD0136,2025-01-03,PRD018,Consumer,Not Returned,195.13,Pending
+ORD0137,2026-03-27,PRD020,Corporate,Not Returned,162.2,Failed
+ORD0138,2026-01-04,PRD044,Corporate,Not Returned,122.28,Paid
+ORD0139,2025-03-02,PRD013,Consumer,Not Returned,365.28,Failed
+ORD0140,2026-09-05,PRD021,Corporate,Not Returned,394.5,Paid
+ORD0141,2026-01-21,PRD085,Corporate,Not Returned,299.69,Paid
+ORD0142,2026-11-02,PRD035,Consumer,Not Returned,140.48,Paid
+ORD0143,2025-05-23,PRD001,Corporate,Not Returned,221.12,Paid
+ORD0144,2025-12-16,PRD028,Corporate,Returned,210.12,Paid
+ORD0145,2026-06-25,PRD004,Home Office,Not Returned,239.02,Paid
+ORD0146,2025-10-12,PRD062,Home Office,Not Returned,360.93,Paid
+ORD0147,2026-07-22,PRD067,Corporate,Not Returned,154.1,Paid
+ORD0148,2025-02-03,PRD085,Home Office,Not Returned,185.17,Pending
+ORD0149,2025-02-19,PRD057,Consumer,Not Returned,383.64,Paid
+ORD0150,2025-09-11,PRD047,Corporate,Not Returned,439.9,Paid
+ORD0151,2026-11-16,PRD083,Consumer,Not Returned,256.17,Paid
+ORD0152,2026-06-23,PRD051,Corporate,Returned,170.84,Paid
+ORD0153,2026-04-23,PRD019,Consumer,Not Returned,114.53,Paid
+ORD0154,2025-06-20,PRD025,Home Office,Not Returned,128.03,Paid
+ORD0155,2025-01-11,PRD097,Consumer,Not Returned,398.91,Paid
+ORD0156,2025-12-01,PRD050,Corporate,Not Returned,35.38,Paid
+ORD0157,2026-06-06,PRD072,Consumer,Not Returned,75.75,Paid
+ORD0158,2026-02-13,PRD095,Home Office,Not Returned,161.99,Paid
+ORD0159,2025-03-13,PRD022,Home Office,Not Returned,291.97,Paid
+ORD0160,2026-11-16,PRD044,Home Office,Not Returned,346.86,Paid
+ORD0161,2025-04-23,PRD067,Home Office,Not Returned,31.61,Pending
+ORD0162,2026-05-06,PRD013,Consumer,Not Returned,485.4,Paid
+ORD0163,2025-02-06,PRD087,Consumer,Not Returned,169.63,Paid
+ORD0164,2025-04-27,PRD060,Consumer,Not Returned,286.96,Pending
+ORD0165,2026-09-01,PRD089,Consumer,Not Returned,219.44,Paid
+ORD0166,2025-02-11,PRD022,Home Office,Not Returned,101.55,Paid
+ORD0167,2026-12-02,PRD054,Consumer,Not Returned,202.62,Paid
+ORD0168,2025-08-29,PRD037,Home Office,Not Returned,109.67,Paid
+ORD0169,2026-06-26,PRD004,Consumer,Not Returned,455.71,Paid
+ORD0170,2025-04-25,PRD077,Home Office,Not Returned,480.65,Failed
+ORD0171,2026-03-24,PRD070,Home Office,Not Returned,365.46,Pending
+ORD0172,2025-05-15,PRD045,Consumer,Not Returned,450.27,Pending
+ORD0173,2026-03-26,PRD049,Corporate,Not Returned,141.32,Paid
+ORD0174,2025-01-27,PRD098,Corporate,Not Returned,442.32,Paid
+ORD0175,2026-06-24,PRD057,Home Office,Not Returned,284.16,Paid
+ORD0176,2025-05-29,PRD012,Consumer,Not Returned,181.38,Paid
+ORD0177,2025-08-23,PRD067,Home Office,Not Returned,256.46,Paid
+ORD0178,2025-05-09,PRD079,Consumer,Returned,135.99,Paid
+ORD0179,2026-11-08,PRD031,Corporate,Not Returned,123.24,Pending
+ORD0180,2025-08-01,PRD091,Home Office,Not Returned,245.3,Paid
+ORD0181,2026-01-15,PRD098,Consumer,Not Returned,451.14,Paid
+ORD0182,2026-11-06,PRD086,Home Office,Returned,479.84,Paid
+ORD0183,2025-10-08,PRD085,Consumer,Returned,242.22,Paid
+ORD0184,2026-07-12,PRD073,Consumer,Returned,196.2,Paid
+ORD0185,2025-04-17,PRD001,Home Office,Not Returned,32.23,Paid
+ORD0186,2025-02-26,PRD007,Corporate,Not Returned,88.64,Paid
+ORD0187,2026-01-11,PRD042,Home Office,Not Returned,95.72,Paid
+ORD0188,2025-12-09,PRD063,Corporate,Not Returned,343.14,Paid
+ORD0189,2025-09-15,PRD005,Consumer,Not Returned,498.69,Paid
+ORD0190,2026-05-11,PRD006,Corporate,Not Returned,386.36,Paid
+ORD0191,2025-01-13,PRD089,Home Office,Not Returned,177.75,Paid
+ORD0192,2025-05-11,PRD043,Consumer,Not Returned,463.36,Paid
+ORD0193,2026-05-20,PRD100,Consumer,Not Returned,183.13,Paid
+ORD0194,2025-03-09,PRD089,Home Office,Not Returned,395.35,Paid
+ORD0195,2026-09-14,PRD053,Corporate,Not Returned,497.66,Paid
+ORD0196,2025-07-29,PRD092,Home Office,Not Returned,366.36,Paid
+ORD0197,2026-11-29,PRD089,Home Office,Not Returned,490.0,Paid
+ORD0198,2025-12-26,PRD081,Consumer,Not Returned,432.19,Paid
+ORD0199,2025-10-04,PRD040,Home Office,Not Returned,406.74,Pending
+ORD0200,2025-06-18,PRD049,Corporate,Not Returned,441.11,Paid
+ORD0201,2026-09-10,PRD080,Corporate,Returned,460.94,Paid
+ORD0202,2025-04-20,PRD001,Corporate,Not Returned,316.48,Failed
+ORD0203,2025-11-26,PRD019,Consumer,Not Returned,339.88,Paid
+ORD0204,2026-05-09,PRD062,Consumer,Returned,156.86,Pending
+ORD0205,2026-07-01,PRD078,Corporate,Not Returned,424.08,Paid
+ORD0206,2026-03-11,PRD026,Home Office,Not Returned,235.24,Paid
+ORD0207,2026-04-27,PRD029,Consumer,Not Returned,322.88,Paid
+ORD0208,2025-03-30,PRD015,Home Office,Returned,120.59,Paid
+ORD0209,2026-10-02,PRD012,Corporate,Not Returned,66.2,Paid
+ORD0210,2026-03-17,PRD041,Home Office,Not Returned,100.08,Paid
+ORD0211,2026-05-04,PRD094,Home Office,Not Returned,405.06,Failed
+ORD0212,2025-10-27,PRD062,Corporate,Not Returned,21.49,Paid
+ORD0213,2025-02-15,PRD056,Home Office,Not Returned,273.1,Paid
+ORD0214,2025-04-02,PRD001,Corporate,Not Returned,310.77,Paid
+ORD0215,2026-02-27,PRD007,Home Office,Not Returned,233.79,Paid
+ORD0216,2025-02-26,PRD026,Consumer,Returned,361.92,Paid
+ORD0217,2025-11-15,PRD073,Home Office,Not Returned,391.18,Paid
+ORD0218,2025-02-13,PRD096,Consumer,Returned,445.64,Paid
+ORD0219,2026-11-23,PRD057,Corporate,Not Returned,415.6,Paid
+ORD0220,2026-07-10,PRD022,Home Office,Not Returned,35.09,Paid
+ORD0221,2026-06-06,PRD078,Home Office,Not Returned,168.88,Paid
+ORD0222,2026-08-30,PRD060,Corporate,Not Returned,165.52,Paid
+ORD0223,2026-04-06,PRD008,Corporate,Not Returned,105.25,Paid
+ORD0224,2026-11-10,PRD033,Corporate,Not Returned,170.3,Paid
+ORD0225,2025-04-03,PRD096,Corporate,Not Returned,240.05,Paid
+ORD0226,2025-07-11,PRD040,Home Office,Not Returned,54.68,Paid
+ORD0227,2026-11-30,PRD068,Corporate,Not Returned,444.61,Paid
+ORD0228,2026-10-06,PRD080,Corporate,Not Returned,134.05,Pending
+ORD0229,2026-08-23,PRD028,Consumer,Not Returned,27.92,Paid
+ORD0230,2026-03-17,PRD010,Consumer,Not Returned,348.26,Paid
+ORD0231,2025-03-30,PRD076,Home Office,Not Returned,352.52,Paid
+ORD0232,2026-01-03,PRD088,Home Office,Not Returned,319.51,Paid
+ORD0233,2025-07-24,PRD083,Consumer,Not Returned,452.56,Paid
+ORD0234,2025-06-14,PRD021,Corporate,Not Returned,74.1,Paid
+ORD0235,2026-12-01,PRD086,Consumer,Not Returned,27.25,Paid
+ORD0236,2026-03-28,PRD055,Consumer,Not Returned,371.65,Paid
+ORD0237,2025-06-29,PRD080,Corporate,Not Returned,178.24,Paid
+ORD0238,2026-04-12,PRD003,Corporate,Not Returned,202.51,Paid
+ORD0239,2026-03-29,PRD025,Home Office,Not Returned,235.08,Paid
+ORD0240,2026-11-21,PRD075,Home Office,Not Returned,493.13,Paid
+ORD0241,2025-10-11,PRD052,Consumer,Not Returned,56.17,Paid
+ORD0242,2026-12-14,PRD072,Corporate,Not Returned,140.8,Paid
+ORD0243,2026-10-10,PRD048,Consumer,Not Returned,34.64,Paid
+ORD0244,2026-02-27,PRD044,Home Office,Not Returned,168.26,Paid
+ORD0245,2026-11-13,PRD070,Corporate,Not Returned,63.01,Paid
+ORD0246,2025-12-07,PRD100,Consumer,Not Returned,69.47,Paid
+ORD0247,2026-06-16,PRD081,Home Office,Not Returned,429.93,Paid
+ORD0248,2025-06-13,PRD054,Corporate,Returned,241.41,Failed
+ORD0249,2026-07-18,PRD079,Home Office,Not Returned,463.48,Paid
+ORD0250,2025-12-08,PRD020,Consumer,Not Returned,409.54,Pending
+ORD0251,2026-08-25,PRD032,Corporate,Not Returned,342.15,Paid
+ORD0252,2026-03-14,PRD014,Consumer,Not Returned,457.25,Paid
+ORD0253,2026-12-05,PRD045,Home Office,Returned,285.45,Paid
+ORD0254,2026-01-05,PRD044,Home Office,Not Returned,457.95,Paid
+ORD0255,2026-03-11,PRD077,Corporate,Not Returned,210.59,Paid
+ORD0256,2026-01-28,PRD056,Consumer,Not Returned,77.8,Paid
+ORD0257,2026-02-26,PRD081,Home Office,Not Returned,92.68,Paid
+ORD0258,2026-11-06,PRD058,Consumer,Not Returned,71.53,Paid
+ORD0259,2025-01-25,PRD093,Home Office,Returned,172.01,Paid
+ORD0260,2025-07-26,PRD039,Corporate,Not Returned,416.15,Paid
+ORD0261,2025-07-11,PRD073,Home Office,Not Returned,44.87,Paid
+ORD0262,2026-11-22,PRD023,Corporate,Not Returned,408.75,Paid
+ORD0263,2026-05-31,PRD004,Corporate,Not Returned,268.48,Paid
+ORD0264,2025-07-12,PRD015,Corporate,Returned,430.69,Paid
+ORD0265,2026-09-19,PRD095,Corporate,Not Returned,335.43,Paid
+ORD0266,2025-02-28,PRD098,Consumer,Returned,449.23,Paid
+ORD0267,2025-12-30,PRD053,Corporate,Not Returned,102.61,Failed
+ORD0268,2026-04-22,PRD004,Consumer,Not Returned,402.96,Paid
+ORD0269,2025-09-29,PRD091,Corporate,Not Returned,148.85,Paid
+ORD0270,2025-07-01,PRD032,Consumer,Not Returned,232.53,Paid
+ORD0271,2026-05-06,PRD100,Corporate,Not Returned,494.52,Paid
+ORD0272,2026-05-10,PRD034,Home Office,Not Returned,89.26,Paid
+ORD0273,2025-11-06,PRD088,Corporate,Not Returned,281.29,Failed
+ORD0274,2026-08-16,PRD017,Home Office,Not Returned,216.36,Paid
+ORD0275,2026-06-03,PRD004,Corporate,Returned,479.73,Paid
+ORD0276,2026-09-26,PRD096,Corporate,Not Returned,456.31,Paid
+ORD0277,2025-04-01,PRD033,Corporate,Not Returned,51.63,Paid
+ORD0278,2026-01-29,PRD047,Corporate,Not Returned,305.48,Paid
+ORD0279,2025-03-17,PRD100,Consumer,Not Returned,440.19,Paid
+ORD0280,2025-07-02,PRD058,Home Office,Returned,124.14,Paid
+ORD0281,2026-06-17,PRD019,Home Office,Not Returned,127.32,Paid
+ORD0282,2026-05-29,PRD033,Home Office,Not Returned,482.81,Paid
+ORD0283,2026-06-07,PRD086,Corporate,Not Returned,457.8,Paid
+ORD0284,2026-04-15,PRD080,Consumer,Not Returned,229.52,Paid
+ORD0285,2025-09-28,PRD011,Home Office,Not Returned,239.31,Paid
+ORD0286,2026-02-21,PRD030,Home Office,Not Returned,471.13,Paid
+ORD0287,2026-10-22,PRD044,Consumer,Returned,148.29,Paid
+ORD0288,2025-02-25,PRD077,Consumer,Not Returned,393.05,Paid
+ORD0289,2026-01-01,PRD036,Corporate,Not Returned,217.71,Paid
+ORD0290,2025-03-27,PRD035,Home Office,Not Returned,405.71,Paid
+ORD0291,2025-04-17,PRD048,Home Office,Not Returned,462.18,Pending
+ORD0292,2025-11-01,PRD057,Corporate,Not Returned,150.97,Paid
+ORD0293,2026-02-18,PRD004,Corporate,Returned,337.39,Paid
+ORD0294,2025-05-25,PRD028,Home Office,Not Returned,337.24,Paid
+ORD0295,2025-10-15,PRD096,Corporate,Not Returned,443.55,Paid
+ORD0296,2026-10-31,PRD027,Consumer,Returned,157.13,Paid
+ORD0297,2025-02-11,PRD059,Corporate,Not Returned,348.35,Paid
+ORD0298,2026-08-28,PRD054,Home Office,Not Returned,492.96,Paid
+ORD0299,2025-10-20,PRD015,Consumer,Not Returned,203.74,Paid
+ORD0300,2026-07-04,PRD047,Consumer,Not Returned,404.87,Pending
+ORD0301,2025-07-10,PRD057,Corporate,Not Returned,323.79,Paid
+ORD0302,2025-07-16,PRD031,Consumer,Returned,243.91,Paid
+ORD0303,2025-09-03,PRD077,Consumer,Not Returned,204.49,Paid
+ORD0304,2025-05-29,PRD077,Corporate,Not Returned,168.3,Paid
+ORD0305,2025-07-31,PRD015,Corporate,Not Returned,247.72,Paid
+ORD0306,2026-09-10,PRD043,Corporate,Not Returned,464.77,Pending
+ORD0307,2025-04-17,PRD005,Corporate,Not Returned,421.39,Paid
+ORD0308,2025-08-29,PRD007,Consumer,Not Returned,69.93,Pending
+ORD0309,2025-03-30,PRD067,Home Office,Not Returned,139.07,Paid
+ORD0310,2025-01-10,PRD062,Consumer,Not Returned,58.34,Paid
+ORD0311,2026-05-31,PRD067,Corporate,Returned,22.37,Pending
+ORD0312,2026-10-06,PRD091,Consumer,Returned,302.99,Paid
+ORD0313,2025-01-02,PRD029,Home Office,Not Returned,346.38,Paid
+ORD0314,2026-07-21,PRD043,Consumer,Returned,348.65,Paid
+ORD0315,2025-05-04,PRD037,Corporate,Not Returned,98.48,Paid
+ORD0316,2025-06-10,PRD049,Consumer,Returned,357.75,Paid
+ORD0317,2026-07-27,PRD028,Home Office,Not Returned,117.09,Pending
+ORD0318,2025-03-07,PRD004,Home Office,Not Returned,119.92,Paid
+ORD0319,2025-04-07,PRD079,Home Office,Not Returned,275.17,Paid
+ORD0320,2026-10-12,PRD040,Consumer,Not Returned,160.83,Paid
+ORD0321,2025-03-29,PRD004,Consumer,Returned,211.91,Pending
+ORD0322,2026-07-26,PRD029,Corporate,Not Returned,422.27,Pending
+ORD0323,2025-02-01,PRD067,Corporate,Not Returned,44.65,Paid
+ORD0324,2025-05-16,PRD052,Home Office,Not Returned,83.14,Paid
+ORD0325,2025-01-15,PRD014,Consumer,Not Returned,38.76,Paid
+ORD0326,2026-06-18,PRD035,Corporate,Not Returned,392.95,Failed
+ORD0327,2025-12-28,PRD028,Home Office,Not Returned,346.65,Paid
+ORD0328,2026-09-03,PRD084,Home Office,Not Returned,112.57,Paid
+ORD0329,2026-01-20,PRD096,Home Office,Not Returned,448.32,Paid
+ORD0330,2026-07-26,PRD043,Consumer,Returned,93.56,Paid
+ORD0331,2026-09-29,PRD056,Corporate,Not Returned,195.91,Pending
+ORD0332,2026-04-30,PRD093,Corporate,Not Returned,117.11,Paid
+ORD0333,2025-09-26,PRD005,Home Office,Not Returned,24.94,Paid
+ORD0334,2026-03-15,PRD086,Consumer,Not Returned,147.81,Paid
+ORD0335,2026-07-02,PRD086,Corporate,Not Returned,412.13,Paid
+ORD0336,2025-10-31,PRD096,Home Office,Returned,218.63,Paid
+ORD0337,2026-12-25,PRD024,Home Office,Not Returned,110.05,Pending
+ORD0338,2026-02-13,PRD043,Corporate,Not Returned,218.11,Paid
+ORD0339,2025-05-04,PRD006,Corporate,Not Returned,437.53,Paid
+ORD0340,2025-01-11,PRD010,Corporate,Not Returned,96.07,Paid
+ORD0341,2026-04-01,PRD048,Consumer,Not Returned,139.69,Paid
+ORD0342,2025-07-15,PRD036,Consumer,Returned,325.24,Pending
+ORD0343,2025-10-26,PRD045,Consumer,Not Returned,452.81,Paid
+ORD0344,2026-12-10,PRD002,Corporate,Returned,163.24,Paid
+ORD0345,2026-11-29,PRD068,Corporate,Not Returned,397.77,Paid
+ORD0346,2026-05-27,PRD066,Home Office,Not Returned,418.35,Paid
+ORD0347,2025-12-16,PRD019,Corporate,Not Returned,463.23,Paid
+ORD0348,2026-02-23,PRD031,Home Office,Not Returned,235.06,Paid
+ORD0349,2025-04-06,PRD023,Home Office,Not Returned,254.71,Paid
+ORD0350,2026-11-23,PRD005,Corporate,Not Returned,465.85,Paid
+ORD0351,2025-10-12,PRD060,Consumer,Returned,373.72,Paid
+ORD0352,2026-01-18,PRD012,Consumer,Not Returned,320.13,Paid
+ORD0353,2026-12-17,PRD099,Home Office,Not Returned,247.35,Paid
+ORD0354,2026-06-04,PRD054,Corporate,Not Returned,478.51,Paid
+ORD0355,2025-04-28,PRD025,Home Office,Not Returned,318.25,Paid
+ORD0356,2025-06-22,PRD090,Home Office,Not Returned,458.01,Failed
+ORD0357,2025-06-12,PRD072,Corporate,Not Returned,287.93,Paid
+ORD0358,2026-11-24,PRD100,Home Office,Not Returned,238.58,Paid
+ORD0359,2026-06-05,PRD072,Corporate,Returned,482.72,Paid
+ORD0360,2026-10-12,PRD082,Corporate,Not Returned,374.28,Paid
+ORD0361,2026-03-18,PRD031,Home Office,Not Returned,139.97,Paid
+ORD0362,2026-12-31,PRD013,Consumer,Not Returned,459.41,Failed
+ORD0363,2025-04-21,PRD066,Home Office,Not Returned,427.83,Paid
+ORD0364,2025-04-13,PRD062,Home Office,Returned,266.75,Paid
+ORD0365,2026-11-14,PRD062,Consumer,Not Returned,258.02,Paid
+ORD0366,2025-06-13,PRD060,Consumer,Not Returned,126.37,Paid
+ORD0367,2025-07-06,PRD054,Consumer,Not Returned,159.61,Paid
+ORD0368,2026-08-02,PRD098,Corporate,Not Returned,339.84,Paid
+ORD0369,2026-06-17,PRD060,Consumer,Not Returned,468.15,Paid
+ORD0370,2025-08-31,PRD038,Consumer,Not Returned,361.5,Paid
+ORD0371,2026-08-02,PRD041,Corporate,Not Returned,327.03,Paid
+ORD0372,2026-07-15,PRD059,Consumer,Not Returned,161.16,Paid
+ORD0373,2026-08-16,PRD010,Corporate,Not Returned,363.98,Paid
+ORD0374,2026-10-11,PRD075,Consumer,Not Returned,56.18,Paid
+ORD0375,2025-09-06,PRD046,Consumer,Not Returned,301.23,Paid
+ORD0376,2025-03-25,PRD085,Home Office,Not Returned,372.85,Paid
+ORD0377,2026-05-26,PRD055,Home Office,Not Returned,173.47,Paid
+ORD0378,2026-12-21,PRD001,Home Office,Not Returned,183.19,Paid
+ORD0379,2025-01-16,PRD032,Corporate,Not Returned,58.46,Paid
+ORD0380,2025-03-02,PRD040,Home Office,Not Returned,61.27,Failed
+ORD0381,2026-11-20,PRD083,Consumer,Not Returned,30.9,Paid
+ORD0382,2026-12-11,PRD021,Consumer,Not Returned,412.02,Paid
+ORD0383,2026-09-14,PRD089,Home Office,Not Returned,40.2,Paid
+ORD0384,2026-01-13,PRD010,Corporate,Not Returned,155.29,Paid
+ORD0385,2025-07-28,PRD057,Home Office,Not Returned,211.91,Failed
+ORD0386,2025-02-10,PRD059,Corporate,Not Returned,66.39,Paid
+ORD0387,2025-04-26,PRD074,Home Office,Not Returned,351.09,Paid
+ORD0388,2025-01-20,PRD084,Home Office,Returned,177.41,Paid
+ORD0389,2026-03-04,PRD009,Home Office,Not Returned,57.08,Paid
+ORD0390,2025-11-09,PRD056,Corporate,Not Returned,497.2,Paid
+ORD0391,2026-06-28,PRD040,Home Office,Not Returned,439.71,Paid
+ORD0392,2026-11-18,PRD044,Corporate,Not Returned,353.52,Paid
+ORD0393,2025-07-17,PRD081,Home Office,Not Returned,263.9,Paid
+ORD0394,2026-12-29,PRD026,Corporate,Not Returned,237.17,Failed
+ORD0395,2025-03-28,PRD093,Consumer,Not Returned,187.46,Paid
+ORD0396,2025-03-22,PRD069,Consumer,Not Returned,214.88,Paid
+ORD0397,2025-01-31,PRD030,Consumer,Not Returned,484.55,Paid
+ORD0398,2026-08-22,PRD040,Home Office,Not Returned,486.91,Paid
+ORD0399,2025-01-10,PRD057,Corporate,Not Returned,374.49,Pending
+ORD0400,2026-05-18,PRD020,Home Office,Not Returned,251.31,Paid
+ORD0401,2026-09-14,PRD083,Corporate,Not Returned,355.74,Paid
+ORD0402,2025-09-16,PRD098,Corporate,Not Returned,149.82,Paid
+ORD0403,2026-05-03,PRD093,Corporate,Not Returned,462.54,Paid
+ORD0404,2025-08-12,PRD031,Home Office,Not Returned,415.77,Paid
+ORD0405,2026-11-27,PRD050,Corporate,Not Returned,212.16,Paid
+ORD0406,2026-10-29,PRD073,Corporate,Not Returned,442.56,Paid
+ORD0407,2025-08-29,PRD031,Consumer,Not Returned,478.44,Paid
+ORD0408,2026-06-07,PRD048,Consumer,Not Returned,106.0,Paid
+ORD0409,2025-06-19,PRD008,Corporate,Not Returned,148.99,Paid
+ORD0410,2026-05-04,PRD053,Corporate,Not Returned,407.88,Paid
+ORD0411,2026-06-06,PRD026,Consumer,Not Returned,92.16,Paid
+ORD0412,2026-09-11,PRD064,Consumer,Not Returned,456.5,Paid
+ORD0413,2026-07-30,PRD026,Consumer,Not Returned,153.59,Paid
+ORD0414,2025-05-06,PRD028,Consumer,Not Returned,146.35,Paid
+ORD0415,2026-01-03,PRD045,Corporate,Not Returned,113.42,Pending
+ORD0416,2025-05-03,PRD059,Consumer,Not Returned,436.99,Paid
+ORD0417,2025-01-05,PRD052,Corporate,Not Returned,288.23,Pending
+ORD0418,2025-05-23,PRD020,Home Office,Returned,468.75,Paid
+ORD0419,2025-03-02,PRD085,Home Office,Not Returned,259.07,Failed
+ORD0420,2025-08-11,PRD100,Home Office,Not Returned,359.37,Paid
+ORD0421,2025-02-17,PRD004,Consumer,Returned,116.96,Paid
+ORD0422,2025-09-19,PRD048,Consumer,Not Returned,78.7,Paid
+ORD0423,2026-02-12,PRD014,Corporate,Not Returned,92.77,Paid
+ORD0424,2025-03-03,PRD093,Home Office,Not Returned,410.95,Paid
+ORD0425,2026-07-17,PRD024,Consumer,Not Returned,439.62,Paid
+ORD0426,2026-09-18,PRD043,Home Office,Not Returned,25.14,Paid
+ORD0427,2026-08-12,PRD042,Corporate,Not Returned,433.33,Failed
+ORD0428,2026-05-30,PRD024,Corporate,Not Returned,293.22,Paid
+ORD0429,2025-05-09,PRD058,Consumer,Not Returned,291.0,Failed
+ORD0430,2025-10-22,PRD071,Corporate,Not Returned,429.08,Paid
+ORD0431,2025-10-22,PRD030,Home Office,Not Returned,376.42,Pending
+ORD0432,2025-06-27,PRD031,Consumer,Not Returned,112.86,Paid
+ORD0433,2026-07-31,PRD040,Home Office,Not Returned,230.26,Paid
+ORD0434,2026-06-03,PRD068,Home Office,Not Returned,412.12,Paid
+ORD0435,2025-10-05,PRD021,Corporate,Not Returned,161.85,Paid
+ORD0436,2026-04-20,PRD012,Home Office,Not Returned,63.48,Paid
+ORD0437,2026-07-11,PRD099,Home Office,Not Returned,159.49,Paid
+ORD0438,2025-12-12,PRD088,Home Office,Not Returned,493.75,Paid
+ORD0439,2026-10-10,PRD007,Home Office,Not Returned,273.44,Paid
+ORD0440,2026-02-26,PRD098,Consumer,Not Returned,475.46,Paid
+ORD0441,2026-03-11,PRD012,Consumer,Not Returned,463.74,Paid
+ORD0442,2025-09-16,PRD033,Consumer,Not Returned,49.19,Paid
+ORD0443,2026-08-26,PRD017,Consumer,Not Returned,247.58,Paid
+ORD0444,2025-03-03,PRD023,Corporate,Returned,154.06,Paid
+ORD0445,2026-05-06,PRD041,Corporate,Not Returned,366.11,Paid
+ORD0446,2026-08-21,PRD018,Consumer,Not Returned,209.04,Paid
+ORD0447,2026-12-15,PRD028,Corporate,Not Returned,337.22,Paid
+ORD0448,2025-05-21,PRD030,Home Office,Not Returned,305.95,Paid
+ORD0449,2026-03-17,PRD041,Corporate,Not Returned,56.78,Paid
+ORD0450,2025-02-09,PRD015,Home Office,Not Returned,118.42,Paid
+ORD0451,2026-12-08,PRD074,Home Office,Not Returned,470.17,Paid
+ORD0452,2026-02-04,PRD023,Home Office,Not Returned,330.89,Failed
+ORD0453,2026-10-25,PRD058,Home Office,Returned,62.55,Failed
+ORD0454,2026-08-05,PRD001,Corporate,Not Returned,250.14,Paid
+ORD0455,2025-11-20,PRD060,Consumer,Returned,315.43,Paid
+ORD0456,2025-01-13,PRD074,Corporate,Not Returned,437.04,Paid
+ORD0457,2026-03-29,PRD059,Home Office,Not Returned,334.3,Paid
+ORD0458,2025-12-05,PRD053,Home Office,Not Returned,56.71,Paid
+ORD0459,2025-12-02,PRD034,Home Office,Not Returned,361.98,Paid
+ORD0460,2026-11-15,PRD046,Home Office,Not Returned,449.61,Pending
+ORD0461,2025-10-15,PRD076,Corporate,Not Returned,344.43,Paid
+ORD0462,2026-07-27,PRD089,Home Office,Not Returned,115.01,Paid
+ORD0463,2025-08-02,PRD028,Consumer,Not Returned,332.4,Paid
+ORD0464,2026-10-22,PRD013,Consumer,Not Returned,362.98,Paid
+ORD0465,2026-12-31,PRD010,Home Office,Not Returned,202.87,Paid
+ORD0466,2025-02-05,PRD092,Corporate,Returned,130.44,Paid
+ORD0467,2025-02-08,PRD008,Home Office,Not Returned,419.93,Paid
+ORD0468,2025-08-01,PRD062,Consumer,Not Returned,220.78,Pending
+ORD0469,2025-03-06,PRD001,Corporate,Returned,85.1,Paid
+ORD0470,2025-10-27,PRD042,Corporate,Not Returned,457.18,Paid
+ORD0471,2026-08-08,PRD073,Corporate,Not Returned,322.67,Paid
+ORD0472,2025-05-31,PRD075,Consumer,Returned,217.35,Paid
+ORD0473,2025-07-02,PRD047,Consumer,Not Returned,126.65,Paid
+ORD0474,2026-12-31,PRD047,Home Office,Not Returned,328.97,Paid
+ORD0475,2026-07-31,PRD092,Consumer,Not Returned,100.61,Failed
+ORD0476,2026-11-23,PRD037,Corporate,Not Returned,62.69,Pending
+ORD0477,2026-06-14,PRD074,Home Office,Not Returned,283.1,Paid
+ORD0478,2026-07-26,PRD014,Home Office,Not Returned,404.52,Paid
+ORD0479,2026-10-22,PRD063,Home Office,Not Returned,386.73,Pending
+ORD0480,2025-07-31,PRD027,Home Office,Not Returned,399.65,Pending
+ORD0481,2025-07-23,PRD081,Consumer,Not Returned,201.95,Paid
+ORD0482,2025-09-12,PRD059,Home Office,Not Returned,176.33,Paid
+ORD0483,2026-03-15,PRD043,Corporate,Not Returned,308.06,Paid
+ORD0484,2025-04-10,PRD090,Consumer,Not Returned,162.01,Paid
+ORD0485,2025-04-17,PRD086,Home Office,Not Returned,223.91,Paid
+ORD0486,2025-10-26,PRD059,Consumer,Not Returned,282.44,Paid
+ORD0487,2025-12-04,PRD057,Corporate,Not Returned,145.91,Paid
+ORD0488,2026-03-29,PRD076,Consumer,Returned,134.88,Paid
+ORD0489,2025-10-31,PRD019,Consumer,Not Returned,386.34,Paid
+ORD0490,2025-01-04,PRD066,Corporate,Not Returned,22.02,Paid
+ORD0491,2025-11-08,PRD083,Home Office,Not Returned,420.11,Paid
+ORD0492,2025-07-10,PRD013,Corporate,Not Returned,293.44,Paid
+ORD0493,2025-02-28,PRD018,Consumer,Not Returned,110.76,Paid
+ORD0494,2026-06-27,PRD013,Consumer,Not Returned,190.14,Paid
+ORD0495,2025-04-17,PRD042,Corporate,Not Returned,92.87,Paid
+ORD0496,2025-04-17,PRD009,Consumer,Not Returned,185.65,Paid
+ORD0497,2025-01-15,PRD005,Corporate,Not Returned,174.25,Paid
+ORD0498,2026-12-11,PRD069,Corporate,Not Returned,233.28,Paid
+ORD0499,2025-12-08,PRD078,Consumer,Not Returned,93.13,Paid
+ORD0500,2026-05-03,PRD094,Corporate,Not Returned,303.95,Paid
+ORD0501,2026-06-09,PRD028,Consumer,Not Returned,97.26,Paid
+ORD0502,2026-10-25,PRD006,Corporate,Not Returned,272.33,Paid
+ORD0503,2025-02-22,PRD038,Consumer,Not Returned,269.28,Pending
+ORD0504,2026-11-12,PRD026,Home Office,Not Returned,186.47,Paid
+ORD0505,2026-09-21,PRD008,Consumer,Not Returned,441.06,Pending
+ORD0506,2025-03-18,PRD005,Home Office,Not Returned,89.81,Paid
+ORD0507,2026-02-25,PRD047,Consumer,Not Returned,122.14,Paid
+ORD0508,2026-04-21,PRD078,Corporate,Not Returned,238.4,Paid
+ORD0509,2025-01-30,PRD051,Consumer,Not Returned,256.98,Pending
+ORD0510,2025-11-29,PRD028,Consumer,Not Returned,251.48,Paid
+ORD0511,2025-02-08,PRD050,Corporate,Not Returned,48.64,Paid
+ORD0512,2025-06-21,PRD010,Consumer,Not Returned,209.97,Paid
+ORD0513,2025-03-09,PRD055,Home Office,Not Returned,441.34,Paid
+ORD0514,2025-06-27,PRD015,Corporate,Returned,248.08,Paid
+ORD0515,2025-02-24,PRD052,Consumer,Not Returned,162.97,Paid
+ORD0516,2026-05-12,PRD007,Home Office,Returned,198.27,Paid
+ORD0517,2026-02-20,PRD042,Consumer,Not Returned,75.09,Paid
+ORD0518,2026-12-10,PRD013,Corporate,Not Returned,114.08,Paid
+ORD0519,2026-01-28,PRD046,Consumer,Not Returned,350.43,Failed
+ORD0520,2025-10-11,PRD049,Consumer,Not Returned,221.64,Paid
+ORD0521,2025-08-11,PRD061,Consumer,Not Returned,310.86,Paid
+ORD0522,2026-07-12,PRD023,Home Office,Not Returned,451.47,Paid
+ORD0523,2026-05-31,PRD014,Home Office,Not Returned,450.44,Pending
+ORD0524,2025-07-12,PRD097,Consumer,Not Returned,479.92,Paid
+ORD0525,2025-08-09,PRD027,Corporate,Not Returned,323.13,Paid
+ORD0526,2025-01-07,PRD071,Corporate,Not Returned,241.78,Paid
+ORD0527,2026-06-14,PRD019,Corporate,Returned,233.33,Paid
+ORD0528,2026-09-23,PRD099,Consumer,Not Returned,211.98,Paid
+ORD0529,2026-06-20,PRD010,Consumer,Returned,360.0,Paid
+ORD0530,2026-09-20,PRD097,Consumer,Not Returned,123.47,Paid
+ORD0531,2026-11-26,PRD016,Corporate,Returned,333.52,Pending
+ORD0532,2026-10-17,PRD048,Home Office,Not Returned,462.98,Paid
+ORD0533,2025-07-16,PRD035,Corporate,Not Returned,76.15,Pending
+ORD0534,2025-04-24,PRD061,Consumer,Returned,262.72,Pending
+ORD0535,2026-09-28,PRD051,Consumer,Returned,358.8,Paid
+ORD0536,2026-03-04,PRD099,Consumer,Not Returned,97.86,Paid
+ORD0537,2025-06-09,PRD077,Corporate,Not Returned,280.74,Pending
+ORD0538,2025-08-16,PRD025,Corporate,Not Returned,55.75,Paid
+ORD0539,2026-08-08,PRD018,Consumer,Not Returned,483.58,Paid
+ORD0540,2025-07-02,PRD063,Home Office,Returned,42.9,Paid
+ORD0541,2025-11-15,PRD084,Consumer,Not Returned,120.12,Paid
+ORD0542,2025-08-30,PRD021,Home Office,Returned,52.1,Paid
+ORD0543,2025-09-14,PRD080,Home Office,Not Returned,73.35,Paid
+ORD0544,2025-09-03,PRD086,Corporate,Not Returned,27.22,Paid
+ORD0545,2025-08-30,PRD056,Corporate,Returned,226.26,Paid
+ORD0546,2025-02-14,PRD030,Corporate,Not Returned,228.52,Pending
+ORD0547,2025-10-27,PRD044,Consumer,Not Returned,382.1,Paid
+ORD0548,2025-07-19,PRD088,Corporate,Not Returned,372.0,Paid
+ORD0549,2026-08-01,PRD062,Home Office,Not Returned,123.8,Paid
+ORD0550,2026-07-08,PRD075,Consumer,Not Returned,292.32,Paid
+ORD0551,2026-07-22,PRD010,Corporate,Not Returned,117.37,Paid
+ORD0552,2025-08-24,PRD003,Home Office,Not Returned,190.38,Paid
+ORD0553,2026-06-21,PRD064,Home Office,Not Returned,154.95,Paid
+ORD0554,2026-01-14,PRD041,Consumer,Not Returned,134.53,Paid
+ORD0555,2026-10-02,PRD038,Home Office,Returned,198.43,Paid
+ORD0556,2026-11-06,PRD080,Home Office,Not Returned,109.61,Paid
+ORD0557,2025-04-23,PRD072,Consumer,Not Returned,430.66,Paid
+ORD0558,2026-06-29,PRD066,Corporate,Returned,77.19,Paid
+ORD0559,2025-08-28,PRD081,Home Office,Not Returned,477.67,Paid
+ORD0560,2025-12-10,PRD033,Consumer,Not Returned,245.36,Paid
+ORD0561,2025-05-07,PRD036,Home Office,Not Returned,200.13,Paid
+ORD0562,2025-06-29,PRD066,Consumer,Not Returned,245.58,Paid
+ORD0563,2025-03-15,PRD006,Home Office,Not Returned,62.99,Paid
+ORD0564,2025-04-24,PRD034,Corporate,Not Returned,329.26,Paid
+ORD0565,2025-10-01,PRD083,Corporate,Not Returned,441.37,Failed
+ORD0566,2026-04-02,PRD066,Consumer,Not Returned,433.91,Paid
+ORD0567,2026-02-14,PRD037,Corporate,Not Returned,211.03,Paid
+ORD0568,2025-06-10,PRD083,Home Office,Not Returned,314.02,Paid
+ORD0569,2025-11-11,PRD022,Corporate,Returned,128.42,Paid
+ORD0570,2025-05-02,PRD022,Consumer,Not Returned,31.08,Paid
+ORD0571,2026-03-25,PRD062,Home Office,Not Returned,320.12,Paid
+ORD0572,2025-12-15,PRD068,Home Office,Not Returned,445.98,Paid
+ORD0573,2025-12-14,PRD071,Home Office,Not Returned,466.27,Paid
+ORD0574,2025-09-14,PRD043,Consumer,Returned,331.19,Paid
+ORD0575,2026-04-25,PRD017,Corporate,Not Returned,358.11,Paid
+ORD0576,2025-02-24,PRD070,Consumer,Not Returned,367.09,Paid
+ORD0577,2025-03-03,PRD033,Home Office,Not Returned,28.48,Paid
+ORD0578,2025-04-23,PRD028,Home Office,Not Returned,301.63,Paid
+ORD0579,2026-02-24,PRD022,Home Office,Not Returned,335.29,Paid
+ORD0580,2026-10-04,PRD013,Home Office,Not Returned,155.0,Paid
+ORD0581,2025-08-14,PRD038,Consumer,Not Returned,224.66,Failed
+ORD0582,2025-01-12,PRD013,Home Office,Not Returned,489.02,Paid
+ORD0583,2026-01-04,PRD082,Home Office,Not Returned,60.38,Paid
+ORD0584,2026-09-20,PRD069,Home Office,Returned,117.5,Pending
+ORD0585,2026-02-21,PRD047,Home Office,Not Returned,330.47,Paid
+ORD0586,2025-03-17,PRD003,Home Office,Returned,83.44,Paid
+ORD0587,2026-03-10,PRD013,Corporate,Not Returned,401.33,Paid
+ORD0588,2026-11-03,PRD064,Consumer,Not Returned,31.17,Paid
+ORD0589,2026-09-10,PRD081,Home Office,Not Returned,44.91,Paid
+ORD0590,2025-12-29,PRD100,Home Office,Not Returned,104.56,Paid
+ORD0591,2025-01-29,PRD078,Corporate,Not Returned,256.48,Failed
+ORD0592,2025-07-26,PRD040,Corporate,Returned,291.85,Failed
+ORD0593,2025-07-05,PRD061,Home Office,Not Returned,386.69,Paid
+ORD0594,2025-09-25,PRD049,Consumer,Not Returned,66.3,Paid
+ORD0595,2025-11-27,PRD093,Corporate,Returned,463.62,Paid
+ORD0596,2025-10-16,PRD061,Corporate,Not Returned,230.23,Paid
+ORD0597,2025-11-25,PRD026,Corporate,Not Returned,254.45,Failed
+ORD0598,2026-11-14,PRD089,Home Office,Returned,381.0,Paid
+ORD0599,2025-07-05,PRD082,Home Office,Not Returned,305.48,Paid
+ORD0600,2026-09-26,PRD011,Corporate,Not Returned,233.12,Paid
+ORD0601,2025-02-20,PRD065,Home Office,Not Returned,384.73,Paid
+ORD0602,2025-08-21,PRD053,Consumer,Returned,377.33,Paid
+ORD0603,2026-01-26,PRD022,Consumer,Not Returned,158.0,Paid
+ORD0604,2025-08-18,PRD001,Corporate,Not Returned,260.23,Paid
+ORD0605,2026-07-25,PRD092,Home Office,Not Returned,72.01,Paid
+ORD0606,2025-01-17,PRD060,Home Office,Not Returned,270.37,Paid
+ORD0607,2025-07-20,PRD046,Corporate,Not Returned,222.48,Paid
+ORD0608,2026-08-02,PRD004,Home Office,Returned,497.71,Paid
+ORD0609,2025-08-11,PRD032,Corporate,Not Returned,186.55,Paid
+ORD0610,2026-12-29,PRD068,Corporate,Not Returned,472.26,Paid
+ORD0611,2026-05-11,PRD012,Home Office,Returned,411.27,Paid
+ORD0612,2025-04-18,PRD073,Home Office,Not Returned,272.47,Paid
+ORD0613,2026-03-12,PRD005,Home Office,Not Returned,32.02,Paid
+ORD0614,2026-04-29,PRD047,Corporate,Not Returned,38.63,Paid
+ORD0615,2025-04-13,PRD006,Corporate,Not Returned,452.89,Paid
+ORD0616,2026-10-15,PRD039,Home Office,Not Returned,438.79,Paid
+ORD0617,2026-06-04,PRD020,Corporate,Not Returned,459.94,Paid
+ORD0618,2026-04-13,PRD009,Corporate,Returned,265.5,Paid
+ORD0619,2026-11-04,PRD020,Corporate,Not Returned,441.09,Paid
+ORD0620,2026-07-03,PRD091,Home Office,Returned,90.67,Paid
+ORD0621,2025-08-31,PRD086,Home Office,Not Returned,309.46,Pending
+ORD0622,2025-01-02,PRD014,Consumer,Not Returned,98.58,Paid
+ORD0623,2026-11-11,PRD088,Home Office,Returned,323.38,Paid
+ORD0624,2026-03-04,PRD085,Home Office,Not Returned,189.2,Paid
+ORD0625,2026-11-14,PRD039,Consumer,Not Returned,447.15,Paid
+ORD0626,2025-08-18,PRD007,Home Office,Not Returned,110.41,Paid
+ORD0627,2025-01-25,PRD087,Home Office,Not Returned,340.5,Paid
+ORD0628,2026-09-22,PRD035,Corporate,Not Returned,471.75,Paid
+ORD0629,2026-10-31,PRD050,Consumer,Not Returned,80.64,Pending
+ORD0630,2026-03-07,PRD008,Home Office,Not Returned,377.26,Paid
+ORD0631,2025-05-25,PRD086,Corporate,Not Returned,396.41,Paid
+ORD0632,2025-02-03,PRD028,Home Office,Not Returned,287.26,Pending
+ORD0633,2026-08-31,PRD051,Consumer,Not Returned,356.79,Paid
+ORD0634,2026-07-09,PRD057,Home Office,Not Returned,286.7,Paid
+ORD0635,2026-03-25,PRD053,Consumer,Not Returned,127.41,Paid
+ORD0636,2025-03-01,PRD011,Corporate,Not Returned,83.21,Paid
+ORD0637,2025-11-15,PRD040,Corporate,Not Returned,167.8,Paid
+ORD0638,2025-05-17,PRD002,Consumer,Not Returned,180.81,Paid
+ORD0639,2026-02-20,PRD049,Corporate,Not Returned,280.63,Paid
+ORD0640,2026-06-05,PRD038,Consumer,Not Returned,289.77,Paid
+ORD0641,2026-09-06,PRD034,Consumer,Not Returned,375.52,Paid
+ORD0642,2025-07-19,PRD015,Consumer,Not Returned,111.04,Paid
+ORD0643,2026-10-28,PRD054,Consumer,Not Returned,268.53,Paid
+ORD0644,2025-04-26,PRD036,Corporate,Not Returned,215.33,Paid
+ORD0645,2026-01-02,PRD069,Corporate,Returned,479.54,Paid
+ORD0646,2026-07-09,PRD070,Consumer,Not Returned,253.12,Paid
+ORD0647,2026-11-18,PRD014,Consumer,Not Returned,426.52,Paid
+ORD0648,2026-07-28,PRD043,Consumer,Not Returned,386.75,Paid
+ORD0649,2026-11-23,PRD092,Home Office,Not Returned,194.67,Paid
+ORD0650,2025-11-11,PRD009,Consumer,Not Returned,335.31,Paid
+ORD0651,2026-09-23,PRD091,Corporate,Not Returned,153.22,Paid
+ORD0652,2025-10-31,PRD095,Consumer,Not Returned,338.33,Pending
+ORD0653,2025-04-16,PRD055,Corporate,Not Returned,453.15,Failed
+ORD0654,2025-04-28,PRD080,Home Office,Not Returned,351.0,Paid
+ORD0655,2025-01-26,PRD037,Corporate,Not Returned,211.18,Paid
+ORD0656,2025-07-15,PRD032,Home Office,Not Returned,34.65,Paid
+ORD0657,2026-05-15,PRD082,Corporate,Not Returned,303.8,Paid
+ORD0658,2026-07-27,PRD036,Home Office,Not Returned,117.09,Paid
+ORD0659,2025-10-21,PRD051,Consumer,Not Returned,38.74,Pending
+ORD0660,2025-11-26,PRD077,Home Office,Not Returned,39.23,Paid
+ORD0661,2026-08-29,PRD072,Corporate,Not Returned,355.75,Paid
+ORD0662,2026-07-11,PRD079,Corporate,Not Returned,401.57,Paid
+ORD0663,2025-09-30,PRD070,Home Office,Not Returned,99.09,Paid
+ORD0664,2025-04-09,PRD071,Home Office,Not Returned,403.43,Paid
+ORD0665,2025-04-13,PRD009,Corporate,Not Returned,252.57,Paid
+ORD0666,2025-11-26,PRD079,Corporate,Returned,242.48,Paid
+ORD0667,2026-02-27,PRD086,Consumer,Not Returned,406.1,Paid
+ORD0668,2026-09-23,PRD054,Consumer,Not Returned,37.98,Paid
+ORD0669,2025-01-27,PRD067,Consumer,Not Returned,39.82,Paid
+ORD0670,2026-04-17,PRD096,Consumer,Not Returned,184.42,Paid
+ORD0671,2025-06-05,PRD030,Home Office,Not Returned,363.14,Paid
+ORD0672,2025-07-03,PRD081,Consumer,Not Returned,353.04,Paid
+ORD0673,2025-08-20,PRD046,Consumer,Returned,420.75,Paid
+ORD0674,2026-08-06,PRD018,Consumer,Not Returned,277.02,Paid
+ORD0675,2026-01-20,PRD010,Corporate,Not Returned,249.16,Paid
+ORD0676,2026-03-15,PRD041,Consumer,Not Returned,462.71,Paid
+ORD0677,2026-03-05,PRD080,Consumer,Not Returned,424.65,Paid
+ORD0678,2026-06-06,PRD057,Corporate,Not Returned,327.35,Failed
+ORD0679,2025-07-23,PRD007,Corporate,Not Returned,20.54,Paid
+ORD0680,2025-09-18,PRD017,Corporate,Not Returned,180.54,Paid
+ORD0681,2026-10-24,PRD067,Home Office,Not Returned,134.91,Paid
+ORD0682,2025-10-10,PRD069,Consumer,Not Returned,429.55,Pending
+ORD0683,2026-11-03,PRD028,Corporate,Not Returned,158.21,Paid
+ORD0684,2025-04-26,PRD052,Corporate,Not Returned,394.17,Paid
+ORD0685,2026-10-14,PRD086,Corporate,Not Returned,490.2,Paid
+ORD0686,2025-10-02,PRD032,Home Office,Not Returned,471.01,Paid
+ORD0687,2026-08-10,PRD006,Consumer,Not Returned,119.31,Paid
+ORD0688,2026-10-21,PRD094,Home Office,Not Returned,121.05,Paid
+ORD0689,2025-01-28,PRD079,Consumer,Not Returned,145.76,Paid
+ORD0690,2025-04-26,PRD091,Consumer,Not Returned,346.1,Pending
+ORD0691,2026-12-29,PRD058,Corporate,Not Returned,294.45,Paid
+ORD0692,2025-10-03,PRD099,Consumer,Not Returned,98.75,Paid
+ORD0693,2025-04-12,PRD076,Corporate,Not Returned,91.62,Paid
+ORD0694,2025-11-07,PRD021,Home Office,Not Returned,495.16,Paid
+ORD0695,2025-06-28,PRD064,Home Office,Returned,328.34,Paid
+ORD0696,2025-10-08,PRD062,Home Office,Not Returned,28.5,Failed
+ORD0697,2025-08-18,PRD070,Consumer,Not Returned,199.54,Paid
+ORD0698,2025-11-07,PRD018,Corporate,Not Returned,400.09,Paid
+ORD0699,2026-12-21,PRD064,Home Office,Not Returned,361.56,Paid
+ORD0700,2025-11-25,PRD073,Corporate,Not Returned,361.62,Paid
+ORD0701,2026-05-21,PRD014,Consumer,Not Returned,97.74,Pending
+ORD0702,2025-03-13,PRD011,Corporate,Not Returned,188.96,Paid
+ORD0703,2026-03-30,PRD100,Corporate,Not Returned,445.38,Paid
+ORD0704,2025-07-26,PRD063,Consumer,Not Returned,127.18,Paid
+ORD0705,2026-03-05,PRD013,Consumer,Not Returned,259.32,Paid
+ORD0706,2025-08-16,PRD012,Home Office,Not Returned,306.66,Pending
+ORD0707,2025-12-14,PRD080,Corporate,Not Returned,317.12,Paid
+ORD0708,2025-03-24,PRD081,Home Office,Not Returned,227.04,Paid
+ORD0709,2025-04-29,PRD099,Home Office,Not Returned,343.62,Paid
+ORD0710,2025-03-28,PRD019,Consumer,Not Returned,86.69,Paid
+ORD0711,2026-05-18,PRD098,Home Office,Returned,468.1,Paid
+ORD0712,2026-02-23,PRD068,Home Office,Not Returned,235.15,Paid
+ORD0713,2025-08-17,PRD056,Corporate,Returned,296.05,Paid
+ORD0714,2026-10-01,PRD021,Home Office,Returned,254.32,Paid
+ORD0715,2025-02-18,PRD091,Home Office,Not Returned,413.35,Paid
+ORD0716,2025-02-06,PRD082,Consumer,Not Returned,396.84,Paid
+ORD0717,2026-08-02,PRD024,Consumer,Not Returned,400.64,Paid
+ORD0718,2025-07-25,PRD006,Home Office,Not Returned,465.31,Paid
+ORD0719,2025-03-04,PRD054,Consumer,Not Returned,67.7,Paid
+ORD0720,2026-01-18,PRD091,Corporate,Not Returned,256.23,Paid
+ORD0721,2026-09-20,PRD021,Home Office,Not Returned,319.77,Paid
+ORD0722,2026-02-16,PRD027,Consumer,Not Returned,41.86,Paid
+ORD0723,2026-12-03,PRD098,Consumer,Not Returned,181.64,Pending
+ORD0724,2026-01-25,PRD081,Corporate,Not Returned,284.43,Failed
+ORD0725,2025-07-23,PRD042,Corporate,Not Returned,395.96,Paid
+ORD0726,2026-12-25,PRD006,Corporate,Not Returned,304.81,Paid
+ORD0727,2026-11-06,PRD012,Consumer,Not Returned,327.48,Paid
+ORD0728,2025-12-11,PRD049,Corporate,Not Returned,355.84,Paid
+ORD0729,2025-09-04,PRD091,Corporate,Not Returned,180.02,Paid
+ORD0730,2025-06-12,PRD003,Home Office,Not Returned,39.17,Pending
+ORD0731,2026-10-16,PRD054,Home Office,Not Returned,410.06,Paid
+ORD0732,2025-11-23,PRD063,Consumer,Returned,143.18,Paid
+ORD0733,2026-11-11,PRD086,Consumer,Returned,309.3,Paid
+ORD0734,2025-10-15,PRD084,Consumer,Not Returned,28.14,Paid
+ORD0735,2026-01-26,PRD096,Corporate,Not Returned,50.08,Paid
+ORD0736,2025-11-09,PRD009,Consumer,Returned,166.18,Paid
+ORD0737,2026-01-28,PRD065,Home Office,Not Returned,224.79,Paid
+ORD0738,2026-09-28,PRD043,Home Office,Not Returned,209.69,Paid
+ORD0739,2026-10-28,PRD019,Consumer,Not Returned,297.31,Paid
+ORD0740,2026-02-12,PRD085,Home Office,Returned,492.25,Paid
+ORD0741,2025-05-17,PRD024,Consumer,Not Returned,40.07,Paid
+ORD0742,2026-09-08,PRD032,Consumer,Not Returned,42.38,Pending
+ORD0743,2025-06-24,PRD078,Consumer,Not Returned,459.92,Paid
+ORD0744,2026-11-11,PRD078,Home Office,Not Returned,213.51,Paid
+ORD0745,2025-04-10,PRD082,Home Office,Not Returned,274.7,Paid
+ORD0746,2025-03-29,PRD019,Home Office,Not Returned,244.37,Paid
+ORD0747,2025-06-11,PRD038,Home Office,Not Returned,353.84,Paid
+ORD0748,2025-07-03,PRD001,Consumer,Not Returned,408.99,Paid
+ORD0749,2026-02-05,PRD035,Corporate,Not Returned,221.8,Paid
+ORD0750,2025-05-05,PRD093,Home Office,Not Returned,311.15,Paid
+ORD0751,2026-06-22,PRD024,Consumer,Not Returned,443.15,Paid
+ORD0752,2025-09-20,PRD050,Consumer,Returned,108.29,Paid
+ORD0753,2025-10-28,PRD066,Home Office,Not Returned,330.4,Paid
+ORD0754,2026-09-13,PRD044,Corporate,Returned,61.81,Paid
+ORD0755,2025-04-30,PRD067,Home Office,Not Returned,157.68,Paid
+ORD0756,2025-02-13,PRD096,Corporate,Not Returned,208.72,Paid
+ORD0757,2025-10-03,PRD020,Corporate,Not Returned,138.21,Failed
+ORD0758,2026-01-19,PRD027,Consumer,Returned,426.2,Paid
+ORD0759,2025-04-11,PRD007,Home Office,Returned,325.58,Pending
+ORD0760,2026-08-13,PRD044,Consumer,Not Returned,413.8,Failed
+ORD0761,2026-12-07,PRD056,Corporate,Not Returned,211.55,Paid
+ORD0762,2025-06-06,PRD026,Corporate,Not Returned,350.03,Paid
+ORD0763,2025-07-27,PRD029,Consumer,Not Returned,109.11,Paid
+ORD0764,2026-09-26,PRD069,Home Office,Not Returned,462.62,Paid
+ORD0765,2026-03-19,PRD023,Consumer,Not Returned,50.44,Paid
+ORD0766,2025-09-10,PRD018,Home Office,Returned,100.75,Paid
+ORD0767,2026-06-26,PRD096,Consumer,Not Returned,414.68,Paid
+ORD0768,2026-05-09,PRD072,Home Office,Returned,291.76,Paid
+ORD0769,2026-08-26,PRD017,Corporate,Not Returned,475.45,Paid
+ORD0770,2026-09-10,PRD033,Home Office,Returned,285.04,Paid
+ORD0771,2025-04-25,PRD075,Home Office,Not Returned,481.45,Paid
+ORD0772,2025-02-13,PRD032,Consumer,Not Returned,259.15,Paid
+ORD0773,2026-11-18,PRD019,Consumer,Returned,358.27,Pending
+ORD0774,2026-12-25,PRD100,Home Office,Not Returned,483.71,Paid
+ORD0775,2026-08-15,PRD097,Corporate,Not Returned,91.97,Paid
+ORD0776,2025-08-20,PRD081,Consumer,Not Returned,392.73,Paid
+ORD0777,2026-07-02,PRD098,Corporate,Not Returned,390.61,Paid
+ORD0778,2026-09-07,PRD046,Corporate,Not Returned,183.46,Pending
+ORD0779,2025-02-14,PRD097,Corporate,Returned,43.33,Paid
+ORD0780,2025-11-08,PRD053,Corporate,Not Returned,52.79,Paid
+ORD0781,2025-06-02,PRD100,Consumer,Not Returned,100.11,Paid
+ORD0782,2025-03-09,PRD074,Home Office,Not Returned,206.32,Paid
+ORD0783,2025-12-26,PRD021,Consumer,Not Returned,138.12,Paid
+ORD0784,2026-02-04,PRD009,Home Office,Not Returned,136.99,Paid
+ORD0785,2026-12-28,PRD017,Consumer,Not Returned,404.31,Pending
+ORD0786,2025-04-19,PRD011,Consumer,Not Returned,207.01,Paid
+ORD0787,2026-02-03,PRD054,Consumer,Not Returned,494.74,Paid
+ORD0788,2026-09-14,PRD079,Consumer,Not Returned,113.54,Paid
+ORD0789,2025-10-19,PRD037,Home Office,Not Returned,311.7,Paid
+ORD0790,2026-08-17,PRD076,Consumer,Not Returned,23.87,Paid
+ORD0791,2026-08-25,PRD027,Home Office,Not Returned,241.06,Paid
+ORD0792,2025-07-07,PRD076,Home Office,Not Returned,113.61,Paid
+ORD0793,2025-10-29,PRD071,Corporate,Returned,113.2,Pending
+ORD0794,2025-09-15,PRD028,Consumer,Not Returned,319.59,Paid
+ORD0795,2026-04-18,PRD095,Home Office,Not Returned,360.96,Paid
+ORD0796,2026-09-30,PRD028,Home Office,Not Returned,85.49,Failed
+ORD0797,2025-03-26,PRD070,Home Office,Not Returned,324.14,Paid
+ORD0798,2025-09-18,PRD024,Home Office,Not Returned,113.12,Failed
+ORD0799,2025-05-08,PRD091,Home Office,Not Returned,46.86,Paid
+ORD0800,2026-11-28,PRD014,Home Office,Not Returned,105.3,Paid
+ORD0801,2026-01-16,PRD046,Home Office,Not Returned,153.17,Paid
+ORD0802,2025-02-18,PRD099,Consumer,Not Returned,165.44,Failed
+ORD0803,2026-05-19,PRD086,Consumer,Not Returned,136.07,Failed
+ORD0804,2026-10-20,PRD007,Consumer,Not Returned,314.47,Paid
+ORD0805,2025-05-27,PRD070,Corporate,Not Returned,185.19,Paid
+ORD0806,2026-02-24,PRD014,Home Office,Not Returned,22.62,Paid
+ORD0807,2025-02-08,PRD077,Home Office,Not Returned,273.8,Failed
+ORD0808,2025-05-16,PRD052,Consumer,Not Returned,320.63,Paid
+ORD0809,2026-11-08,PRD005,Corporate,Not Returned,289.46,Paid
+ORD0810,2025-07-05,PRD010,Consumer,Not Returned,258.88,Pending
+ORD0811,2026-12-08,PRD065,Corporate,Not Returned,40.41,Paid
+ORD0812,2026-05-14,PRD059,Consumer,Not Returned,175.63,Paid
+ORD0813,2025-05-26,PRD085,Consumer,Not Returned,263.23,Paid
+ORD0814,2025-04-12,PRD075,Home Office,Returned,366.89,Pending
+ORD0815,2025-08-03,PRD003,Consumer,Not Returned,304.79,Paid
+ORD0816,2026-09-12,PRD036,Corporate,Not Returned,409.39,Paid
+ORD0817,2026-04-08,PRD099,Home Office,Not Returned,470.5,Pending
+ORD0818,2025-07-27,PRD052,Home Office,Not Returned,27.65,Paid
+ORD0819,2025-10-29,PRD020,Home Office,Not Returned,301.25,Paid
+ORD0820,2025-06-16,PRD055,Home Office,Not Returned,429.14,Paid
+ORD0821,2026-11-23,PRD067,Home Office,Not Returned,265.87,Paid
+ORD0822,2025-11-01,PRD034,Home Office,Not Returned,297.82,Paid
+ORD0823,2025-01-15,PRD043,Home Office,Returned,273.9,Paid
+ORD0824,2026-11-14,PRD063,Corporate,Returned,304.3,Paid
+ORD0825,2025-07-17,PRD035,Corporate,Not Returned,317.55,Paid
+ORD0826,2025-09-20,PRD019,Corporate,Not Returned,52.92,Paid
+ORD0827,2026-02-01,PRD054,Home Office,Not Returned,30.63,Paid
+ORD0828,2025-05-27,PRD055,Corporate,Not Returned,248.72,Paid
+ORD0829,2025-01-04,PRD029,Consumer,Not Returned,104.68,Paid
+ORD0830,2025-07-20,PRD079,Home Office,Not Returned,254.4,Paid
+ORD0831,2026-09-08,PRD065,Home Office,Returned,493.41,Failed
+ORD0832,2026-07-13,PRD097,Corporate,Not Returned,437.35,Paid
+ORD0833,2026-08-29,PRD098,Corporate,Not Returned,237.66,Paid
+ORD0834,2025-08-19,PRD057,Consumer,Returned,23.11,Paid
+ORD0835,2025-07-29,PRD030,Consumer,Not Returned,158.82,Paid
+ORD0836,2025-01-05,PRD069,Consumer,Not Returned,481.04,Paid
+ORD0837,2026-03-30,PRD074,Home Office,Not Returned,199.6,Paid
+ORD0838,2026-09-01,PRD094,Consumer,Not Returned,410.87,Paid
+ORD0839,2025-02-06,PRD035,Consumer,Not Returned,172.07,Paid
+ORD0840,2025-07-14,PRD027,Corporate,Not Returned,492.68,Paid
+ORD0841,2025-11-12,PRD061,Consumer,Not Returned,206.91,Paid
+ORD0842,2026-09-26,PRD075,Home Office,Returned,244.43,Pending
+ORD0843,2026-10-09,PRD063,Consumer,Not Returned,318.08,Paid
+ORD0844,2025-09-06,PRD060,Consumer,Not Returned,379.64,Paid
+ORD0845,2026-04-28,PRD077,Home Office,Not Returned,184.63,Paid
+ORD0846,2026-06-13,PRD054,Home Office,Returned,327.83,Paid
+ORD0847,2026-05-19,PRD023,Home Office,Not Returned,428.1,Pending
+ORD0848,2026-09-03,PRD089,Consumer,Not Returned,238.53,Paid
+ORD0849,2026-04-25,PRD027,Home Office,Not Returned,240.23,Failed
+ORD0850,2026-07-09,PRD039,Home Office,Not Returned,139.17,Paid
+ORD0851,2025-10-01,PRD045,Consumer,Not Returned,482.09,Paid
+ORD0852,2026-07-28,PRD002,Corporate,Not Returned,421.47,Paid
+ORD0853,2025-08-09,PRD094,Consumer,Not Returned,379.98,Paid
+ORD0854,2026-05-04,PRD009,Home Office,Not Returned,156.86,Paid
+ORD0855,2025-09-28,PRD054,Corporate,Not Returned,68.24,Paid
+ORD0856,2025-10-07,PRD017,Corporate,Not Returned,402.43,Paid
+ORD0857,2025-05-04,PRD036,Corporate,Not Returned,98.39,Paid
+ORD0858,2026-05-15,PRD064,Corporate,Not Returned,395.33,Paid
+ORD0859,2026-10-05,PRD050,Corporate,Not Returned,391.49,Paid
+ORD0860,2025-12-12,PRD100,Home Office,Returned,304.19,Pending
+ORD0861,2026-01-01,PRD085,Corporate,Not Returned,374.65,Paid
+ORD0862,2025-03-12,PRD087,Home Office,Not Returned,465.0,Paid
+ORD0863,2026-11-20,PRD060,Consumer,Not Returned,304.36,Paid
+ORD0864,2025-05-05,PRD070,Corporate,Not Returned,416.83,Paid
+ORD0865,2025-04-27,PRD094,Corporate,Not Returned,278.87,Paid
+ORD0866,2026-01-18,PRD057,Home Office,Not Returned,222.13,Paid
+ORD0867,2026-01-09,PRD077,Home Office,Not Returned,407.69,Pending
+ORD0868,2026-12-12,PRD097,Home Office,Not Returned,361.73,Paid
+ORD0869,2025-04-10,PRD055,Home Office,Not Returned,172.14,Paid
+ORD0870,2026-03-28,PRD033,Corporate,Not Returned,60.78,Paid
+ORD0871,2025-05-07,PRD023,Home Office,Not Returned,71.92,Paid
+ORD0872,2026-02-23,PRD048,Home Office,Not Returned,90.17,Paid
+ORD0873,2026-07-03,PRD071,Home Office,Not Returned,110.76,Pending
+ORD0874,2026-04-09,PRD091,Corporate,Not Returned,497.92,Paid
+ORD0875,2025-05-11,PRD069,Consumer,Not Returned,415.97,Paid
+ORD0876,2026-09-14,PRD049,Home Office,Not Returned,65.75,Paid
+ORD0877,2025-07-10,PRD028,Consumer,Not Returned,381.67,Paid
+ORD0878,2026-05-01,PRD043,Consumer,Returned,163.44,Pending
+ORD0879,2025-04-27,PRD099,Corporate,Not Returned,448.43,Paid
+ORD0880,2026-02-08,PRD066,Consumer,Not Returned,61.46,Paid
+ORD0881,2025-05-11,PRD023,Corporate,Not Returned,498.05,Pending
+ORD0882,2025-09-15,PRD006,Home Office,Not Returned,140.62,Paid
+ORD0883,2025-10-01,PRD013,Corporate,Returned,322.3,Paid
+ORD0884,2025-12-08,PRD048,Corporate,Not Returned,75.78,Paid
+ORD0885,2026-04-25,PRD073,Corporate,Not Returned,301.77,Paid
+ORD0886,2025-01-17,PRD045,Home Office,Not Returned,446.21,Paid
+ORD0887,2025-08-23,PRD036,Consumer,Returned,381.76,Paid
+ORD0888,2025-02-13,PRD005,Home Office,Not Returned,179.15,Paid
+ORD0889,2026-12-22,PRD098,Consumer,Not Returned,367.33,Paid
+ORD0890,2025-07-06,PRD067,Consumer,Not Returned,264.31,Paid
+ORD0891,2026-02-19,PRD084,Corporate,Not Returned,28.68,Paid
+ORD0892,2026-11-04,PRD097,Corporate,Not Returned,482.16,Paid
+ORD0893,2025-11-22,PRD002,Corporate,Not Returned,371.42,Pending
+ORD0894,2025-03-05,PRD013,Consumer,Not Returned,454.33,Paid
+ORD0895,2026-11-06,PRD070,Home Office,Not Returned,74.22,Paid
+ORD0896,2026-09-22,PRD048,Consumer,Not Returned,428.4,Paid
+ORD0897,2025-05-06,PRD047,Home Office,Returned,66.76,Paid
+ORD0898,2025-11-20,PRD067,Home Office,Not Returned,266.09,Failed
+ORD0899,2026-08-30,PRD077,Corporate,Not Returned,491.69,Paid
+ORD0900,2026-02-22,PRD026,Corporate,Not Returned,42.34,Failed
+ORD0901,2025-08-07,PRD063,Home Office,Returned,401.49,Paid
+ORD0902,2025-08-05,PRD030,Consumer,Returned,334.66,Failed
+ORD0903,2026-04-10,PRD003,Corporate,Not Returned,238.17,Pending
+ORD0904,2025-08-11,PRD020,Corporate,Not Returned,94.87,Paid
+ORD0905,2025-05-20,PRD065,Consumer,Not Returned,95.03,Paid
+ORD0906,2025-04-28,PRD038,Corporate,Not Returned,446.97,Paid
+ORD0907,2025-04-01,PRD068,Corporate,Not Returned,269.4,Paid
+ORD0908,2026-09-21,PRD004,Home Office,Not Returned,131.5,Pending
+ORD0909,2025-01-09,PRD038,Home Office,Not Returned,275.42,Failed
+ORD0910,2025-12-28,PRD036,Home Office,Not Returned,333.87,Paid
+ORD0911,2025-05-11,PRD041,Consumer,Not Returned,282.45,Paid
+ORD0912,2025-08-04,PRD041,Corporate,Not Returned,442.84,Paid
+ORD0913,2025-11-10,PRD020,Consumer,Not Returned,151.02,Paid
+ORD0914,2025-02-15,PRD018,Home Office,Returned,476.62,Paid
+ORD0915,2026-04-06,PRD084,Consumer,Not Returned,334.64,Failed
+ORD0916,2025-11-04,PRD007,Corporate,Not Returned,88.47,Paid
+ORD0917,2026-10-09,PRD018,Consumer,Not Returned,95.88,Pending
+ORD0918,2026-09-11,PRD051,Corporate,Not Returned,239.05,Pending
+ORD0919,2026-12-20,PRD029,Corporate,Not Returned,334.92,Paid
+ORD0920,2025-06-06,PRD018,Consumer,Returned,399.14,Pending
+ORD0921,2025-05-27,PRD065,Corporate,Not Returned,310.56,Paid
+ORD0922,2026-05-03,PRD075,Corporate,Not Returned,155.86,Paid
+ORD0923,2026-11-25,PRD096,Home Office,Not Returned,147.76,Paid
+ORD0924,2026-11-17,PRD092,Home Office,Not Returned,141.47,Paid
+ORD0925,2025-07-25,PRD092,Home Office,Not Returned,121.7,Paid
+ORD0926,2026-07-27,PRD014,Corporate,Not Returned,476.24,Paid
+ORD0927,2026-12-11,PRD027,Home Office,Not Returned,459.72,Paid
+ORD0928,2026-09-27,PRD052,Home Office,Not Returned,429.8,Paid
+ORD0929,2026-07-16,PRD064,Home Office,Not Returned,90.22,Paid
+ORD0930,2026-04-24,PRD095,Home Office,Not Returned,45.41,Paid
+ORD0931,2025-07-20,PRD006,Corporate,Not Returned,128.76,Paid
+ORD0932,2025-01-22,PRD088,Consumer,Not Returned,205.87,Paid
+ORD0933,2026-09-19,PRD016,Home Office,Not Returned,380.92,Paid
+ORD0934,2025-05-11,PRD090,Consumer,Not Returned,415.2,Paid
+ORD0935,2026-06-04,PRD012,Consumer,Not Returned,307.38,Paid
+ORD0936,2025-12-26,PRD093,Home Office,Not Returned,83.42,Paid
+ORD0937,2025-12-04,PRD008,Corporate,Not Returned,41.96,Pending
+ORD0938,2026-10-26,PRD055,Corporate,Returned,126.01,Paid
+ORD0939,2025-04-01,PRD100,Corporate,Not Returned,57.55,Paid
+ORD0940,2025-03-29,PRD077,Consumer,Not Returned,165.43,Paid
+ORD0941,2026-11-08,PRD076,Home Office,Not Returned,164.85,Pending
+ORD0942,2025-11-25,PRD078,Home Office,Not Returned,299.14,Paid
+ORD0943,2026-03-30,PRD005,Consumer,Not Returned,160.6,Pending
+ORD0944,2025-06-28,PRD094,Home Office,Not Returned,314.07,Paid
+ORD0945,2026-04-27,PRD095,Consumer,Not Returned,126.45,Paid
+ORD0946,2025-09-25,PRD067,Consumer,Not Returned,496.92,Paid
+ORD0947,2026-04-11,PRD083,Home Office,Not Returned,425.8,Paid
+ORD0948,2026-12-22,PRD050,Consumer,Not Returned,389.08,Paid
+ORD0949,2025-10-24,PRD028,Home Office,Not Returned,453.58,Paid
+ORD0950,2026-08-11,PRD080,Consumer,Not Returned,283.89,Pending
+ORD0951,2025-02-14,PRD056,Corporate,Not Returned,177.13,Pending
+ORD0952,2026-10-18,PRD083,Corporate,Not Returned,49.2,Paid
+ORD0953,2025-04-26,PRD074,Home Office,Not Returned,355.08,Paid
+ORD0954,2025-09-22,PRD078,Corporate,Not Returned,336.91,Paid
+ORD0955,2025-08-21,PRD010,Consumer,Not Returned,275.43,Paid
+ORD0956,2025-03-29,PRD026,Corporate,Not Returned,231.06,Paid
+ORD0957,2026-01-26,PRD099,Home Office,Not Returned,450.58,Paid
+ORD0958,2026-08-08,PRD008,Home Office,Returned,102.19,Pending
+ORD0959,2026-10-04,PRD033,Home Office,Not Returned,229.02,Paid
+ORD0960,2025-04-02,PRD033,Home Office,Not Returned,397.03,Pending
+ORD0961,2025-09-05,PRD038,Corporate,Not Returned,296.87,Paid
+ORD0962,2026-10-17,PRD085,Home Office,Not Returned,232.66,Paid
+ORD0963,2026-12-07,PRD001,Corporate,Not Returned,301.2,Paid
+ORD0964,2026-03-02,PRD003,Corporate,Returned,434.01,Pending
+ORD0965,2025-03-14,PRD018,Consumer,Not Returned,404.19,Paid
+ORD0966,2026-07-14,PRD042,Home Office,Not Returned,382.26,Paid
+ORD0967,2026-08-06,PRD020,Consumer,Not Returned,126.61,Pending
+ORD0968,2026-12-01,PRD093,Consumer,Not Returned,341.32,Pending
+ORD0969,2026-11-27,PRD036,Consumer,Not Returned,483.93,Pending
+ORD0970,2026-09-26,PRD029,Corporate,Not Returned,150.13,Paid
+ORD0971,2026-11-29,PRD036,Home Office,Not Returned,132.21,Paid
+ORD0972,2026-02-22,PRD057,Home Office,Not Returned,145.73,Paid
+ORD0973,2025-03-21,PRD008,Corporate,Not Returned,265.35,Paid
+ORD0974,2025-04-26,PRD031,Corporate,Not Returned,405.61,Paid
+ORD0975,2026-05-20,PRD085,Home Office,Not Returned,407.99,Paid
+ORD0976,2025-03-03,PRD001,Consumer,Not Returned,398.43,Paid
+ORD0977,2026-10-26,PRD094,Consumer,Not Returned,35.15,Paid
+ORD0978,2026-10-23,PRD033,Corporate,Returned,417.07,Paid
+ORD0979,2025-05-15,PRD007,Corporate,Not Returned,27.19,Paid
+ORD0980,2026-11-13,PRD002,Consumer,Not Returned,226.22,Paid
+ORD0981,2025-11-04,PRD017,Corporate,Not Returned,493.95,Paid
+ORD0982,2026-12-15,PRD079,Home Office,Returned,150.33,Paid
+ORD0983,2026-11-18,PRD041,Home Office,Not Returned,137.69,Paid
+ORD0984,2025-10-28,PRD041,Consumer,Returned,136.71,Paid
+ORD0985,2026-02-04,PRD023,Corporate,Returned,71.95,Paid
+ORD0986,2026-07-24,PRD045,Corporate,Not Returned,45.38,Paid
+ORD0987,2025-04-28,PRD038,Consumer,Not Returned,411.01,Pending
+ORD0988,2026-07-23,PRD076,Home Office,Not Returned,297.01,Failed
+ORD0989,2025-12-18,PRD096,Consumer,Not Returned,91.63,Paid
+ORD0990,2026-03-28,PRD047,Consumer,Not Returned,239.84,Paid
+ORD0991,2025-06-20,PRD072,Home Office,Returned,185.86,Paid
+ORD0992,2025-03-04,PRD008,Consumer,Not Returned,425.16,Paid
+ORD0993,2026-12-11,PRD077,Home Office,Returned,282.09,Paid
+ORD0994,2026-06-05,PRD058,Corporate,Not Returned,439.92,Paid
+ORD0995,2025-01-21,PRD089,Consumer,Not Returned,247.82,Paid
+ORD0996,2025-07-25,PRD010,Consumer,Not Returned,371.1,Paid
+ORD0997,2026-09-07,PRD099,Home Office,Not Returned,112.91,Paid
+ORD0998,2025-08-10,PRD014,Consumer,Not Returned,159.52,Paid
+ORD0999,2025-08-20,PRD069,Home Office,Not Returned,119.19,Paid
+ORD1000,2025-09-08,PRD076,Corporate,Not Returned,423.41,Paid
+ORD1001,2026-03-22,PRD068,Consumer,Not Returned,85.51,Paid

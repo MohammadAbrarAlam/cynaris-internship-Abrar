@@ -1,0 +1,1002 @@
+﻿Customer_Id,Customer Age,City,State,Zone,Gender,Customer_Segment
+CUST0001,42,Durgapur,West Bengal,East,Male,New
+CUST0002,37,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0003,19,Jaipur,Rajasthan,North,Male,VIP
+CUST0004,56,Hyderabad,Telangana,South,Male,New
+CUST0005,23,Durgapur,West Bengal,East,Female,Regular
+CUST0006,34,Surat,Gujarat,West,Female,VIP
+CUST0007,42,Delhi,Delhi,North,Other,Regular
+CUST0008,45,Kolkata,West Bengal,East,Male,New
+CUST0009,19,Udaipur,Rajasthan,North,Male,Regular
+CUST0010,52,Secunderabad,Telangana,South,Female,New
+CUST0011,54,Bhopal,Madhya Pradesh,Central,Female,Regular
+CUST0012,22,Jodhpur,Rajasthan,North,Female,New
+CUST0013,18,Udaipur,Rajasthan,North,Female,Regular
+CUST0014,57,Delhi,Delhi,North,Male,Regular
+CUST0015,29,Chennai,Tamil Nadu,South,Female,Loyal
+CUST0016,53,Secunderabad,Telangana,South,Male,Regular
+CUST0017,62,Mumbai,Maharashtra,West,Male,Regular
+CUST0018,40,Jodhpur,Rajasthan,North,Female,Loyal
+CUST0019,64,Madurai,Tamil Nadu,South,Male,New
+CUST0020,48,Nagpur,Maharashtra,West,Male,Regular
+CUST0021,28,Hyderabad,Telangana,South,Female,New
+CUST0022,27,Mysuru,Karnataka,South,Male,VIP
+CUST0023,20,Ahmedabad,Gujarat,West,Female,New
+CUST0024,31,Chennai,Tamil Nadu,South,Male,Regular
+CUST0025,33,Kanpur,Uttar Pradesh,North,Female,Loyal
+CUST0026,27,Mysuru,Karnataka,South,Male,Regular
+CUST0027,46,Surat,Gujarat,West,Male,New
+CUST0028,27,Delhi,Delhi,North,Female,Regular
+CUST0029,29,Durgapur,West Bengal,East,Female,Regular
+CUST0030,47,Bhopal,Madhya Pradesh,Central,Female,Loyal
+CUST0031,58,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0032,18,Delhi,Delhi,North,Female,Regular
+CUST0033,22,Warangal,Telangana,South,Female,Regular
+CUST0034,37,Delhi,Delhi,North,Female,Loyal
+CUST0035,25,Siliguri,West Bengal,East,Female,Regular
+CUST0036,60,Warangal,Telangana,South,Male,Regular
+CUST0037,29,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0038,18,Durgapur,West Bengal,East,Female,New
+CUST0039,37,Mumbai,Maharashtra,West,Male,New
+CUST0040,45,Gwalior,Madhya Pradesh,Central,Male,New
+CUST0041,60,Lucknow,Uttar Pradesh,North,Female,Regular
+CUST0042,54,Mumbai,Maharashtra,West,Female,Regular
+CUST0043,64,Ahmedabad,Gujarat,West,Female,New
+CUST0044,54,Kanpur,Uttar Pradesh,North,Female,VIP
+CUST0045,29,Ahmedabad,Gujarat,West,Female,New
+CUST0046,54,Hyderabad,Telangana,South,Male,Loyal
+CUST0047,61,Pune,Maharashtra,West,Male,Regular
+CUST0048,45,Bhopal,Madhya Pradesh,Central,Male,Regular
+CUST0049,64,Durgapur,West Bengal,East,Male,New
+CUST0050,32,Udaipur,Rajasthan,North,Female,Regular
+CUST0051,23,Delhi,Delhi,North,Male,Regular
+CUST0052,61,Bengaluru,Karnataka,South,Male,VIP
+CUST0053,37,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0054,31,Nagpur,Maharashtra,West,Male,VIP
+CUST0055,190,Jodhpur,Rajasthan,North,Male,Regular
+CUST0056,26,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0057,54,Nagpur,Maharashtra,West,Male,Regular
+CUST0058,37,Coimbatore,Tamil Nadu,South,Male,Loyal
+CUST0059,43,Madurai,Tamil Nadu,South,Male,New
+CUST0060,46,Surat,Gujarat,West,Female,Loyal
+CUST0061,18,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0062,52,Chennai,Tamil Nadu,South,Male,Loyal
+CUST0063,23,Nagpur,Maharashtra,West,Female,Regular
+CUST0064,54,Vadodara,Gujarat,West,Male,Loyal
+CUST0065,22,Nagpur,Maharashtra,West,Female,New
+CUST0066,50,Vadodara,Gujarat,West,Female,Loyal
+CUST0067,31,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0068,29,Jaipur,Rajasthan,North,Female,Loyal
+CUST0069,59,Durgapur,West Bengal,East,Male,Regular
+CUST0070,37,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0071,41,Jaipur,Rajasthan,North,Male,VIP
+CUST0072,60,Hyderabad,Telangana,South,Female,Regular
+CUST0073,51,Mumbai,Maharashtra,West,Male,Regular
+CUST0074,42,Hyderabad,Telangana,South,Female,Loyal
+CUST0075,46,Udaipur,Rajasthan,North,Female,Loyal
+CUST0076,56,Vadodara,Gujarat,West,Male,New
+CUST0077,48,Kanpur,Uttar Pradesh,North,Male,Loyal
+CUST0078,64,Kanpur,Uttar Pradesh,North,Female,Loyal
+CUST0079,60,Mysuru,Karnataka,South,Female,New
+CUST0080,40,Lucknow,Uttar Pradesh,North,Male,Loyal
+CUST0081,61,Kolkata,West Bengal,East,Female,New
+CUST0082,55,Varanasi,Uttar Pradesh,North,Female,Regular
+CUST0083,37,Jaipur,Rajasthan,North,Female,New
+CUST0084,40,Bengaluru,Karnataka,South,Male,New
+CUST0085,62,Jaipur,Rajasthan,North,Female,Loyal
+CUST0086,33,Jodhpur,Rajasthan,North,Male,Regular
+CUST0087,59,Delhi,Delhi,North,Other,Regular
+CUST0088,25,Mysuru,Karnataka,South,Male,New
+CUST0089,38,Udaipur,Rajasthan,North,Male,Regular
+CUST0090,18,Delhi,Delhi,North,Female,Regular
+CUST0091,25,Delhi,Delhi,North,Male,Regular
+CUST0092,46,Bengaluru,Karnataka,South,Other,Regular
+CUST0093,49,Hyderabad,Telangana,South,Female,Loyal
+CUST0094,55,Vadodara,Gujarat,West,Female,Regular
+CUST0095,22,Kolkata,West Bengal,East,Male,Regular
+CUST0096,64,Ahmedabad,Gujarat,West,Female,Regular
+CUST0097,39,Kanpur,Uttar Pradesh,North,Male,Loyal
+CUST0098,64,Durgapur,West Bengal,East,Male,Regular
+CUST0099,51,Varanasi,Uttar Pradesh,North,Female,Regular
+CUST0100,18,Udaipur,Rajasthan,North,Male,Regular
+CUST0101,43,Nagpur,Maharashtra,West,Male,VIP
+CUST0102,60,Mysuru,Karnataka,South,Female,Regular
+CUST0103,27,Siliguri,West Bengal,East,Male,Loyal
+CUST0104,47,Kolkata,West Bengal,East,Male,Regular
+CUST0105,35,Jaipur,Rajasthan,North,Female,New
+CUST0106,34,Hyderabad,Telangana,South,Male,Loyal
+CUST0107,43,Delhi,Delhi,North,Female,Regular
+CUST0108,25,Jaipur,Rajasthan,North,Other,Loyal
+CUST0109,64,Coimbatore,Tamil Nadu,South,Female,Loyal
+CUST0110,57,Delhi,Delhi,North,Female,Loyal
+CUST0111,29,Mangalore,Karnataka,South,Male,New
+CUST0112,44,Delhi,Delhi,North,Male,Loyal
+CUST0113,25,Secunderabad,Telangana,South,Female,Regular
+CUST0114,42,Delhi,Delhi,North,Female,Loyal
+CUST0115,63,Bengaluru,Karnataka,South,Female,Regular
+CUST0116,21,Secunderabad,Telangana,South,Male,Loyal
+CUST0117,50,vadodara,Gujarat,West,Male,Regular
+CUST0118,18,Durgapur,West Bengal,East,Male,Regular
+CUST0119,36,Siliguri,West Bengal,East,Female,New
+CUST0120,48,Kanpur,Uttar Pradesh,North,Male,Loyal
+CUST0121,33,Surat,Gujarat,West,Female,Regular
+CUST0122,31,Ahmedabad,Gujarat,West,Female,Regular
+CUST0123,65,Delhi,Delhi,North,Male,Loyal
+CUST0124,22,Siliguri,West Bengal,East,Female,Regular
+CUST0125,58,Mysuru,Karnataka,South,Male,New
+CUST0126,43,Indore,Madhya Pradesh,Central,Female,Regular
+CUST0127,45,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0128,19,Warangal,Telangana,South,Female,Regular
+CUST0129,23,Kolkata,West Bengal,East,Female,New
+CUST0130,26,Kolkata,West Bengal,East,Male,New
+CUST0131,50,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0132,58,Durgapur,West Bengal,East,Female,Loyal
+CUST0133,42,Delhi,Delhi,North,Male,New
+CUST0134,65,Madurai,Tamil Nadu,South,Male,Regular
+CUST0135,0,PUNE,Maharashtra,West,Male,VIP
+CUST0136,26,Surat,Gujarat,West,Female,New
+CUST0137,30,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0138,48,Secunderabad,Telangana,South,Female,Loyal
+CUST0139,58,Coimbatore,Tamil Nadu,South,Other,VIP
+CUST0140,28,Bhopal,Madhya Pradesh,Central,Male,Loyal
+CUST0141,21,Vadodara,Gujarat,West,Male,Loyal
+CUST0142,51,Durgapur,West Bengal,East,Male,Loyal
+CUST0143,55,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0144,63,Durgapur,West Bengal,East,Male,Loyal
+CUST0145,21,Bengaluru,Karnataka,South,Male,New
+CUST0146,55,Bengaluru,Karnataka,South,Male,VIP
+CUST0147,36,Lucknow,Uttar Pradesh,North,Female,Regular
+CUST0148,23,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0149,51,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0150,35,Varanasi,Uttar Pradesh,North,Female,Loyal
+CUST0151,30,Delhi,Delhi,North,Male,New
+CUST0152,58,Durgapur,West Bengal,East,Female,Loyal
+CUST0153,40,Madurai,Tamil Nadu,South,Male,Loyal
+CUST0154,36,Jaipur,Rajasthan,North,Female,New
+CUST0155,62,Kanpur,Uttar Pradesh,North,Female,Loyal
+CUST0156,28,Hyderabad,Telangana,South,Female,Loyal
+CUST0157,18,Mangalore,Karnataka,South,Male,Regular
+CUST0158,41,Delhi,Delhi,North,Male,Regular
+CUST0159,24,Ahmedabad,Gujarat,West,Male,Regular
+CUST0160,42,Udaipur,Rajasthan,North,Male,Regular
+CUST0161,38,Madurai,Tamil Nadu,South,Male,Regular
+CUST0162,32,Jaipur,Rajasthan,North,Male,Loyal
+CUST0163,18,Varanasi,Uttar Pradesh,North,Male,New
+CUST0164,29,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0165,24,Mangalore,Karnataka,South,Female,Regular
+CUST0166,32,Mysuru,Karnataka,South,Male,Regular
+CUST0167,38,Surat,Gujarat,West,Male,Loyal
+CUST0168,36,Gwalior,Madhya Pradesh,Central,Male,Loyal
+CUST0169,46,Kolkata,West Bengal,East,Male,Regular
+CUST0170,42,Pune,Maharashtra,West,Female,Regular
+CUST0171,50,Delhi,Delhi,North,Male,Regular
+CUST0172,49,Bengaluru,Karnataka,South,Female,New
+CUST0173,52,Secunderabad,Telangana,South,Female,Regular
+CUST0174,61,Mangalore,Karnataka,South,Female,Regular
+CUST0175,55,Udaipur,Rajasthan,North,Female,Regular
+CUST0176,43,Mysuru,Karnataka,South,Female,Loyal
+CUST0177,28,Mangalore,Karnataka,South,Other,Regular
+CUST0178,52,Pune,Maharashtra,West,Female,Regular
+CUST0179,25,Nagpur,Maharashtra,West,Female,Regular
+CUST0180,63,Chennai,Tamil Nadu,South,Female,Loyal
+CUST0181,31,Durgapur,West Bengal,East,Female,Loyal
+CUST0182,27,Hyderabad,Telangana,South,Female,Regular
+CUST0183,19,Mangalore,Karnataka,South,Male,Loyal
+CUST0184,63,Bengaluru,Karnataka,South,Male,Regular
+CUST0185,26,Delhi,Delhi,North,Male,Regular
+CUST0186,20,Nagpur,Maharashtra,West,Male,Regular
+CUST0187,38,Hyderabad,Telangana,South,Male,Regular
+CUST0188,43,Surat,Gujarat,West,Male,Loyal
+CUST0189,25,Coimbatore,Tamil Nadu,South,Female,Loyal
+CUST0190,65,Kolkata,West Bengal,East,Male,New
+CUST0191,19,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0192,23,Kolkata,West Bengal,East,Male,Regular
+CUST0193,45,Udaipur,Rajasthan,North,Male,New
+CUST0194,46,Mysuru,Karnataka,South,Female,New
+CUST0195,43,Madurai,Tamil Nadu,South,Female,Regular
+CUST0196,42,Jodhpur,Rajasthan,North,Male,New
+CUST0197,29,Warangal,Telangana,South,Female,Regular
+CUST0198,22,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0199,51,Nagpur,Maharashtra,West,Male,Regular
+CUST0200,65,Chennai,Tamil Nadu,South,Male,Loyal
+CUST0201,54,Chennai,Tamil Nadu,South,Other,Regular
+CUST0202,32,Mysuru,Karnataka,South,Female,VIP
+CUST0203,61,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0204,53,Chennai,Tamil Nadu,South,Female,Loyal
+CUST0205,32,Delhi,Delhi,North,Male,Loyal
+CUST0206,60,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0207,65,Bhopal,Madhya Pradesh,Central,Male,Regular
+CUST0208,40,Delhi,Delhi,North,Female,Loyal
+CUST0209,23,Vadodara,Gujarat,West,Female,New
+CUST0210,63,Delhi,Delhi,North,Female,Regular
+CUST0211,61,Delhi,Delhi,North,Male,Regular
+CUST0212,60,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0213,62,Siliguri,West Bengal,East,Male,New
+CUST0214,38,Bhopal,Madhya Pradesh,Central,Female,VIP
+CUST0215,40,Kanpur,Uttar Pradesh,North,Female,Loyal
+CUST0216,60,Mysuru,Karnataka,South,Male,Regular
+CUST0217,33,Udaipur,Rajasthan,North,Female,VIP
+CUST0218,64,Siliguri,West Bengal,East,Male,Regular
+CUST0219,32,Nagpur,Maharashtra,West,Female,VIP
+CUST0220,42,Jaipur,Rajasthan,North,Male,Regular
+CUST0221,53,Mysuru,Karnataka,South,Female,New
+CUST0222,28,Varanasi,Uttar Pradesh,North,Male,Loyal
+CUST0223,32,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0224,21,Pune,Maharashtra,West,Male,Loyal
+CUST0225,38,Kolkata,West Bengal,East,Male,VIP
+CUST0226,30,Surat,Gujarat,West,Male,Loyal
+CUST0227,39,Delhi,Delhi,North,Male,Regular
+CUST0228,36,Kolkata,West Bengal,East,Male,Loyal
+CUST0229,51,Ahmedabad,Gujarat,West,Female,Loyal
+CUST0230,31,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0231,21,Bhopal,Madhya Pradesh,Central,Female,Loyal
+CUST0232,65,Mysuru,Karnataka,South,Female,Regular
+CUST0233,63,Pune,Maharashtra,West,Female,Loyal
+CUST0234,44,Mangalore,Karnataka,South,Male,Loyal
+CUST0235,46,Secunderabad,Telangana,South,Male,Loyal
+CUST0236,64,Secunderabad,Telangana,South,Female,Loyal
+CUST0237,45,Siliguri,West Bengal,East,Female,Loyal
+CUST0238,52,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0239,25,Lucknow,Uttar Pradesh,North,Male,Loyal
+CUST0240,33,Delhi,Delhi,North,Male,New
+CUST0241,59,Delhi,Delhi,North,Other,New
+CUST0242,53,Delhi,Delhi,North,Male,Regular
+CUST0243,47,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0244,35,Udaipur,Rajasthan,North,Female,Regular
+CUST0245,19,Chennai,Tamil Nadu,South,Male,Loyal
+CUST0246,30,Udaipur,Rajasthan,North,Male,Regular
+CUST0247,21,Mysuru,Karnataka,South,Female,Regular
+CUST0248,43,Jodhpur,Rajasthan,North,Female,New
+CUST0249,42,Bhopal,Madhya Pradesh,Central,Male,Regular
+CUST0250,47,Mysuru,Karnataka,South,Male,Regular
+CUST0251,28,Jaipur,Rajasthan,North,Male,New
+CUST0252,24,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0253,48,Coimbatore,Tamil Nadu,South,Female,New
+CUST0254,61,Jaipur,Rajasthan,North,Male,New
+CUST0255,27,Bhopal,Madhya Pradesh,Central,Male,Regular
+CUST0256,56,Delhi,Delhi,North,Male,New
+CUST0257,30,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0258,48,Delhi,Delhi,North,Female,Loyal
+CUST0259,24,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0260,59,Pune,Maharashtra,West,Male,VIP
+CUST0261,59,Nagpur,Maharashtra,West,Female,Regular
+CUST0262,53,Mumbai,Maharashtra,West,Female,Regular
+CUST0263,37,Coimbatore,Tamil Nadu,South,Male,VIP
+CUST0264,21,Delhi,Delhi,North,Male,Regular
+CUST0265,24,Kanpur,Uttar Pradesh,North,Male,VIP
+CUST0266,18,Bhopal,Madhya Pradesh,Central,Male,New
+CUST0267,61,Mangalore,Karnataka,South,Male,Regular
+CUST0268,62,Bhopal,Madhya Pradesh,Central,Male,New
+CUST0269,59,Mangalore,Karnataka,South,Male,Loyal
+CUST0270,64,Secunderabad,Telangana,South,Female,Regular
+CUST0271,30,Gwalior,Madhya Pradesh,Central,Male,Loyal
+CUST0272,39,Jodhpur,Rajasthan,North,Female,Regular
+CUST0273,38,Jaipur,Rajasthan,North,Female,Regular
+CUST0274,39,Kolkata,West Bengal,East,Female,New
+CUST0275,45,Delhi,Delhi,North,Female,Regular
+CUST0276,26,Bengaluru,Karnataka,South,Male,VIP
+CUST0277,43,Mangalore,Karnataka,South,Female,Regular
+CUST0278,26,Delhi,Delhi,North,Male,Loyal
+CUST0279,32,Coimbatore,Tamil Nadu,South,Male,Loyal
+CUST0280,27,Kolkata,West Bengal,East,Female,Regular
+CUST0281,41,Chennai,Tamil Nadu,South,Male,Regular
+CUST0282,59,Coimbatore,Tamil Nadu,South,Male,New
+CUST0283,25,Chennai,Tamil Nadu,South,Female,New
+CUST0284,41,Delhi,Delhi,North,Female,New
+CUST0285,33,Coimbatore,Tamil Nadu,South,Female,Regular
+CUST0286,43,Jodhpur,Rajasthan,North,Male,Regular
+CUST0287,44,Pune,Maharashtra,West,Female,Regular
+CUST0288,54,Secunderabad,Telangana,South,Male,Regular
+CUST0289,21,Mysuru,Karnataka,South,Female,Regular
+CUST0290,41,Mangalore,Karnataka,South,Female,Loyal
+CUST0291,36,Hyderabad,Telangana,South,Female,Loyal
+CUST0292,53,Delhi,Delhi,North,Female,New
+CUST0293,56,Gwalior,Madhya Pradesh,Central,Male,New
+CUST0294,27,Delhi,Delhi,North,Female,Loyal
+CUST0295,42,Bengaluru,Karnataka,South,Female,Regular
+CUST0296,35,Mangalore,Karnataka,South,Male,Loyal
+CUST0297,36,Secunderabad,Telangana,South,Female,Regular
+CUST0298,53,Chennai,Tamil Nadu,South,Male,Regular
+CUST0299,27,Delhi,Delhi,North,Female,New
+CUST0300,50,Lucknow,Uttar Pradesh,North,Female,Regular
+CUST0301,22,Warangal,Telangana,South,Female,Regular
+CUST0302,64,Udaipur,Rajasthan,North,Male,Regular
+CUST0303,52,Bengaluru,Karnataka,South,Female,Loyal
+CUST0304,61,Warangal,Telangana,South,Female,Loyal
+CUST0305,51,Delhi,Delhi,North,Female,Regular
+CUST0306,50,Mangalore,Karnataka,South,Male,Loyal
+CUST0307,38,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0308,34,Secunderabad,Telangana,South,Female,Regular
+CUST0309,39,Siliguri,West Bengal,East,Male,Loyal
+CUST0310,65,Mangalore,Karnataka,South,Female,Regular
+CUST0311,54,Delhi,Delhi,North,Female,Regular
+CUST0312,32,Nagpur,Maharashtra,West,Female,New
+CUST0313,52,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0314,45,Surat,Gujarat,West,Female,Loyal
+CUST0315,24,Chennai,Tamil Nadu,South,Male,Loyal
+CUST0316,49,Ahmedabad,Gujarat,West,Male,Loyal
+CUST0317,28,Delhi,Delhi,North,Male,Loyal
+CUST0318,27,Jodhpur,Rajasthan,North,Male,Regular
+CUST0319,26,Udaipur,Rajasthan,North,Female,Regular
+CUST0320,31,Nagpur,Maharashtra,West,Female,New
+CUST0321,30,Madurai,Tamil Nadu,South,Female,Regular
+CUST0322,42,Durgapur,West Bengal,East,Female,Regular
+CUST0323,19,Mumbai,Maharashtra,West,Other,VIP
+CUST0324,52,Surat,Gujarat,West,Female,Regular
+CUST0325,24,Nagpur,Maharashtra,West,Female,Regular
+CUST0326,38,Ahmedabad,Gujarat,West,Female,Regular
+CUST0327,35,Mangalore,Karnataka,South,Male,Regular
+CUST0328,20,Jodhpur,Rajasthan,North,Male,Loyal
+CUST0329,59,Bengaluru,Karnataka,South,Male,Regular
+CUST0330,56,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0331,58,Coimbatore,Tamil Nadu,South,Female,Loyal
+CUST0332,28,Kolkata,West Bengal,East,Male,Regular
+CUST0333,56,Ahmedabad,Gujarat,West,Male,Regular
+CUST0334,41,Kolkata,West Bengal,East,Female,Loyal
+CUST0335,63,Ahmedabad,Gujarat,West,Male,Loyal
+CUST0336,36,Delhi,Delhi,North,Male,New
+CUST0337,21,Mumbai,Maharashtra,West,Female,Loyal
+CUST0338,43,Lucknow,Uttar Pradesh,North,Male,Loyal
+CUST0339,55,Jaipur,Rajasthan,North,Male,Regular
+CUST0340,59,Vadodara,Gujarat,West,Female,VIP
+CUST0341,49,Siliguri,West Bengal,East,Female,Loyal
+CUST0342,56,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0343,62,Gwalior,Madhya Pradesh,Central,Male,Loyal
+CUST0344,63,Gwalior,Madhya Pradesh,Central,Male,New
+CUST0345,53,Mangalore,Karnataka,South,Male,New
+CUST0346,57,Jodhpur,Rajasthan,North,Female,Regular
+CUST0347,54,Delhi,Delhi,North,Female,Regular
+CUST0348,50,Kolkata,West Bengal,East,Male,Regular
+CUST0349,53,Nagpur,Maharashtra,West,Female,Loyal
+CUST0350,20,Pune,Maharashtra,West,Male,Loyal
+CUST0351,26,Siliguri,West Bengal,East,Male,Regular
+CUST0352,25,Coimbatore,Tamil Nadu,South,Male,Loyal
+CUST0353,50,Delhi,Delhi,North,Male,Loyal
+CUST0354,23,Varanasi,Uttar Pradesh,North,Female,Regular
+CUST0355,58,Ahmedabad,Gujarat,West,Female,New
+CUST0356,56,Madurai,Tamil Nadu,South,Male,Regular
+CUST0357,21,Vadodara,Gujarat,West,Female,Loyal
+CUST0358,30,Ahmedabad,Gujarat,West,Male,Regular
+CUST0359,19,Chennai,Tamil Nadu,South,Female,Loyal
+CUST0360,22,Bengaluru,Karnataka,South,Female,New
+CUST0361,61,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0362,44,Ahmedabad,Gujarat,West,Female,Loyal
+CUST0363,49,Madurai,Tamil Nadu,South,Male,Loyal
+CUST0364,38,Chennai,Tamil Nadu,South,Male,VIP
+CUST0365,25,Warangal,Telangana,South,Male,Loyal
+CUST0366,55,Mysuru,Karnataka,South,Female,Loyal
+CUST0367,25,Udaipur,Rajasthan,North,Female,VIP
+CUST0368,20,Warangal,Telangana,South,Male,Loyal
+CUST0369,61,Hyderabad,Telangana,South,Female,Loyal
+CUST0370,20,Kolkata,West Bengal,East,Female,New
+CUST0371,39,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0372,23,Chennai,Tamil Nadu,South,Female,Regular
+CUST0373,19,Indore,Madhya Pradesh,Central,Female,Regular
+CUST0374,40,Delhi,Delhi,North,Male,Regular
+CUST0375,61,Siliguri,West Bengal,East,Male,VIP
+CUST0376,19,Jaipur,Rajasthan,North,Female,Loyal
+CUST0377,55,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0378,34,Mumbai,Maharashtra,West,Female,Regular
+CUST0379,52,Vadodara,Gujarat,West,Female,New
+CUST0380,51,Delhi,Delhi,North,Male,New
+CUST0381,40,Mangalore,Karnataka,South,Male,Regular
+CUST0382,47,Jodhpur,Rajasthan,North,Male,New
+CUST0383,25,Delhi,Delhi,North,Female,New
+CUST0384,39,Ahmedabad,Gujarat,West,Male,Loyal
+CUST0385,61,Kolkata,West Bengal,East,Male,Loyal
+CUST0386,53,Surat,Gujarat,West,Male,Regular
+CUST0387,22,Warangal,Telangana,South,Male,New
+CUST0388,30,Surat,Gujarat,West,Male,Regular
+CUST0389,46,Warangal,Telangana,South,Male,New
+CUST0390,48,Kolkata,West Bengal,East,Female,VIP
+CUST0391,64,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0392,33,Secunderabad,Telangana,South,Male,Regular
+CUST0393,59,Bengaluru,Karnataka,South,Male,Regular
+CUST0394,47,Surat,Gujarat,West,Male,New
+CUST0395,33,Surat,Gujarat,West,Other,Regular
+CUST0396,29,Mangalore,Karnataka,South,Female,Loyal
+CUST0397,34,Pune,Maharashtra,West,Male,Loyal
+CUST0398,33,Madurai,Tamil Nadu,South,Female,New
+CUST0399,29,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0400,25,Udaipur,Rajasthan,North,Male,Regular
+CUST0401,37,Hyderabad,Telangana,South,Female,Loyal
+CUST0402,20,Mangalore,Karnataka,South,Female,Regular
+CUST0403,33,Siliguri,West Bengal,East,Other,Regular
+CUST0404,47,Warangal,Telangana,South,Male,Regular
+CUST0405,62,Madurai,Tamil Nadu,South,Female,Regular
+CUST0406,40,Kolkata,West Bengal,East,Male,Regular
+CUST0407,45,Delhi,Delhi,North,Male,Regular
+CUST0408,57,Surat,Gujarat,West,Female,Regular
+CUST0409,22,Delhi,Delhi,North,Male,Loyal
+CUST0410,37,Warangal,Telangana,South,Female,Regular
+CUST0411,57,Coimbatore,Tamil Nadu,South,Female,VIP
+CUST0412,61,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0413,18,Warangal,Telangana,South,Female,VIP
+CUST0414,47,Mysuru,Karnataka,South,Female,Loyal
+CUST0415,38,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0416,37,Secunderabad,Telangana,South,Female,Loyal
+CUST0417,23,Vadodara,Gujarat,West,Female,New
+CUST0418,39,Ahmedabad,Gujarat,West,Male,VIP
+CUST0419,35,Secunderabad,Telangana,South,Female,Regular
+CUST0420,25,Durgapur,West Bengal,East,Other,New
+CUST0421,56,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0422,49,Bengaluru,Karnataka,South,Female,VIP
+CUST0423,50,Secunderabad,Telangana,South,Male,New
+CUST0424,33,Durgapur,West Bengal,East,Female,Regular
+CUST0425,29,Ahmedabad,Gujarat,West,Female,Loyal
+CUST0426,55,Vadodara,Gujarat,West,Male,Loyal
+CUST0427,51,Coimbatore,Tamil Nadu,South,Male,Regular
+CUST0428,31,Warangal,Telangana,South,Female,New
+CUST0429,53,Gwalior,Madhya Pradesh,Central,Male,New
+CUST0430,50,Nagpur,Maharashtra,West,Female,Regular
+CUST0431,40,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0432,62,Ahmedabad,Gujarat,West,Female,VIP
+CUST0433,19,Ahmedabad,Gujarat,West,Female,New
+CUST0434,58,Delhi,Delhi,North,Female,Loyal
+CUST0435,38,Surat,Gujarat,West,Male,New
+CUST0436,19,Bengaluru,Karnataka,South,Female,New
+CUST0437,44,Jaipur,Rajasthan,North,Female,Regular
+CUST0438,26,Secunderabad,Telangana,South,Male,Regular
+CUST0439,18,     Bhopal,Madhya Pradesh,Central,Male,Loyal
+CUST0440,28,Jaipur,Rajasthan,North,Male,Loyal
+CUST0441,20,Siliguri,West Bengal,East,Female,Regular
+CUST0442,40,Pune,Maharashtra,West,Female,VIP
+CUST0443,43,Mysuru,Karnataka,South,Male,Loyal
+CUST0444,21,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0445,35,Udaipur,Rajasthan,North,Male,Loyal
+CUST0446,23,Pune,Maharashtra,West,Male,Regular
+CUST0447,52,Delhi,Delhi,North,Female,New
+CUST0448,39,Mysuru,Karnataka,South,Female,Loyal
+CUST0449,60,Mysuru,Karnataka,South,Female,New
+CUST0450,32,Delhi,Delhi,North,Male,Regular
+CUST0451,39,Warangal,Telangana,South,Female,Loyal
+CUST0452,54,Delhi,Delhi,North,Female,New
+CUST0453,59,Mangalore,Karnataka,South,Male,Regular
+CUST0454,29,Bengaluru,Karnataka,South,Female,Loyal
+CUST0455,64,Jaipur,Rajasthan,North,Female,Regular
+CUST0456,59,Surat,Gujarat,West,Female,Regular
+CUST0457,55,Nagpur_,Maharashtra,West,Male,Loyal
+CUST0458,35,Delhi,Delhi,North,Female,Regular
+CUST0459,62,Nagpur,Maharashtra,West,Female,Regular
+CUST0460,52,Delhi,Delhi,North,Male,VIP
+CUST0461,47,Durgapur,West Bengal,East,Female,Loyal
+CUST0462,41,Mysuru,Karnataka,South,Female,Regular
+CUST0463,59,Ahmedabad,Gujarat,West,Male,Loyal
+CUST0464,47,Jodhpur,Rajasthan,North,Male,Loyal
+CUST0465,31,Ahmedabad,Gujarat,West,Female,New
+CUST0466,23,Ahmedabad,Gujarat,West,Female,New
+CUST0467,20,Surat,Gujarat,West,Female,New
+CUST0468,33,Mumbai,Maharashtra,West,Male,Loyal
+CUST0469,24,Delhi,Delhi,North,Other,Regular
+CUST0470,31,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0471,26,Durgapur,West Bengal,East,Male,VIP
+CUST0472,32,Bhopal,Madhya Pradesh,Central,Female,Loyal
+CUST0473,38,Surat,Gujarat,West,Male,New
+CUST0474,52,Secunderabad,Telangana,South,Male,Regular
+CUST0475,19,Mumbai,Maharashtra,West,Male,Regular
+CUST0476,44,Udaipur,Rajasthan,North,Male,Regular
+CUST0477,19,Gwalior,Madhya Pradesh,Central,Male,Loyal
+CUST0478,52,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0479,35,Hyderabad,Telangana,South,Male,Regular
+CUST0480,31,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0481,37,Bhopal,Madhya Pradesh,Central,Female,Loyal
+CUST0482,35,Vadodara,Gujarat,West,Female,Regular
+CUST0483,27,Hyderabad,Telangana,South,Male,New
+CUST0484,42,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0485,19,Jodhpur,Rajasthan,North,Female,New
+CUST0486,42,Delhi,Delhi,North,Female,VIP
+CUST0487,50,Mysuru,Karnataka,South,Female,New
+CUST0488,53,Delhi,Delhi,North,Female,Regular
+CUST0489,48,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0490,31,Pune,Maharashtra,West,Female,VIP
+CUST0491,18,Bengaluru,Karnataka,South,Female,New
+CUST0492,63,Kolkata,West Bengal,East,Female,New
+CUST0493,33,Jaipur,Rajasthan,North,Other,New
+CUST0494,63,Kolkata,West Bengal,East,Male,New
+CUST0495,20,Secunderabad,Telangana,South,Other,New
+CUST0496,52,Mangalore,Karnataka,South,Male,Regular
+CUST0497,58,Kolkata,West Bengal,East,Male,New
+CUST0498,23,Durgapur,West Bengal,East,Male,New
+CUST0499,42,Lucknow,Uttar Pradesh,North,Male,Loyal
+CUST0500,30,Delhi,Delhi,North,Female,Regular
+CUST0501,51,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0502,25,Mangalore,Karnataka,South,Male,Regular
+CUST0503,38,Mysuru,Karnataka,South,Female,VIP
+CUST0504,51,Bhopal,Madhya Pradesh,Central,Female,New
+CUST0505,21,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0506,42,Chennai,Tamil Nadu,South,Female,Loyal
+CUST0507,32,Delhi,Delhi,North,Female,New
+CUST0508,21,Mangalore,Karnataka,South,Male,VIP
+CUST0509,62,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0510,29,Varanasi,Uttar Pradesh,North,Female,New
+CUST0511,49,Delhi,Delhi,North,Male,Loyal
+CUST0512,49,Varanasi,Uttar Pradesh,North,Female,Loyal
+CUST0513,45,Siliguri,West Bengal,East,Male,Regular
+CUST0514,30,Gwalior,Madhya Pradesh,Central,Male,New
+CUST0515,48,Delhi,Delhi,North,Female,Regular
+CUST0516,31,Surat,Gujarat,West,Female,Loyal
+CUST0517,37,Hyderabad,Telangana,South,Female,Regular
+CUST0518,35,Secunderabad,Telangana,South,Female,Regular
+CUST0519,46,Delhi,Delhi,North,Male,New
+CUST0520,23,Lucknow,Uttar Pradesh,North,Male,New
+CUST0521,49,Gwalior,Madhya Pradesh,Central,Female,Loyal
+CUST0522,46,Warangal,Telangana,South,Female,Regular
+CUST0523,60,Bhopal,Madhya Pradesh,Central,Male,VIP
+CUST0524,19,Warangal,Telangana,South,Female,Regular
+CUST0525,40,Siliguri,West Bengal,East,Male,Loyal
+CUST0526,36,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0527,48,Durgapur,West Bengal,East,Male,Regular
+CUST0528,22,Hyderabad,Telangana,South,Female,New
+CUST0529,36,Surat,Gujarat,West,Female,Regular
+CUST0530,51,Surat,Gujarat,West,Male,Regular
+CUST0531,27,Durgapur,West Bengal,East,Female,VIP
+CUST0532,42,Surat,Gujarat,West,Male,Loyal
+CUST0533,19,Hyderabad,Telangana,South,Male,New
+CUST0534,28,Delhi,Delhi,North,Male,New
+CUST0535,48,Siliguri,West Bengal,East,Male,New
+CUST0536,32,Mumbai,Maharashtra,West,Male,Regular
+CUST0537,26,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0538,40,Surat,Gujarat,West,Female,VIP
+CUST0539,36,Vadodara,Gujarat,West,Female,New
+CUST0540,26,Mysuru,Karnataka,South,Male,Regular
+CUST0541,52,Chennai,Tamil Nadu,South,Male,Regular
+CUST0542,38,Kolkata,West Bengal,East,Male,Loyal
+CUST0543,26,Jodhpur,Rajasthan,North,Male,Regular
+CUST0544,45,Vadodara,Gujarat,West,Female,Loyal
+CUST0545,63,Varanasi,Uttar Pradesh,North,Male,Loyal
+CUST0546,24,Mumbai,Maharashtra,West,Female,New
+CUST0547,33,Ahmedabad,Gujarat,West,Female,Loyal
+CUST0548,33,Nagpur,Maharashtra,West,Male,New
+CUST0549,50,Secunderabad,Telangana,South,Female,Loyal
+CUST0550,21,Hyderabad,Telangana,South,Female,Regular
+CUST0551,21,Chennai,Tamil Nadu,South,Female,Regular
+CUST0552,56,Delhi,Delhi,North,Female,Loyal
+CUST0553,57,Udaipur,Rajasthan,North,Male,Loyal
+CUST0554,34,Mysuru,Karnataka,South,Male,Loyal
+CUST0555,54,Madurai,Tamil Nadu,South,Male,Regular
+CUST0556,56,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0557,46,Mysuru,Karnataka,South,Female,Regular
+CUST0558,53,Siliguri,West Bengal,East,Male,Loyal
+CUST0559,55,Lucknow,Uttar Pradesh,North,Female,Regular
+CUST0560,56,Gwalior,Madhya Pradesh,Central,Female,VIP
+CUST0561,54,Gwalior,Madhya Pradesh,Central,Male,VIP
+CUST0562,52,Coimbatore,Tamil Nadu,South,Male,Loyal
+CUST0563,24,Delhi,Delhi,North,Female,Regular
+CUST0564,44,Chennai,Tamil Nadu,South,Female,New
+CUST0565,45,Kolkata,West Bengal,East,Female,Loyal
+CUST0566,39,Vadodara,Gujarat,West,Male,New
+CUST0567,31,Ahmedabad,Gujarat,West,Male,Loyal
+CUST0568,24,Delhi,Delhi,North,Male,Regular
+CUST0569,54,Kolkata,West Bengal,East,Male,Regular
+CUST0570,39,Delhi,Delhi,North,Female,Loyal
+CUST0571,22,Pune,Maharashtra,West,Female,Regular
+CUST0572,19,Ahmedabad,Gujarat,West,Female,Regular
+CUST0573,44,Indore,Madhya Pradesh,Central,Female,Regular
+CUST0574,38,Udaipur,Rajasthan,North,Female,Regular
+CUST0575,55,Lucknow,Uttar Pradesh,North,Male,Loyal
+CUST0576,32,Durgapur,West Bengal,East,Male,Regular
+CUST0577,38,Mangalore,Karnataka,South,Female,VIP
+CUST0578,27,Delhi,Delhi,North,Male,Loyal
+CUST0579,40,Lucknow,Uttar Pradesh,North,Female,Regular
+CUST0580,56,Bengaluru,Karnataka,South,Female,Loyal
+CUST0581,22,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0582,18,Jaipur,Rajasthan,North,Female,Regular
+CUST0583,30,Mysuru,Karnataka,South,Female,VIP
+CUST0584,38,Coimbatore,Tamil Nadu,South,Female,New
+CUST0585,43,Hyderabad,Telangana,South,Female,Regular
+CUST0586,62,Madurai,Tamil Nadu,South,Female,Regular
+CUST0587,38,Ahmedabad,Gujarat,West,Male,Regular
+CUST0588,35,Hyderabad,Telangana,South,Male,Regular
+CUST0589,54,Madurai,Tamil Nadu,South,Female,Loyal
+CUST0590,62,Warangal,Telangana,South,Female,Regular
+CUST0591,49,Secunderabad,Telangana,South,Male,Regular
+CUST0592,53,Gwalior,Madhya Pradesh,Central,Male,New
+CUST0593,34,Delhi,Delhi,North,Female,Regular
+CUST0594,52,Delhi,Delhi,North,Female,Regular
+CUST0595,28,Indore,Madhya Pradesh,Central,Female,Regular
+CUST0596,38,Varanasi,Uttar Pradesh,North,Female,Regular
+CUST0597,43,Mumbai,Maharashtra,West,Male,New
+CUST0598,21,Kanpur,Uttar Pradesh,North,Male,Regular
+CUST0599,51,Mysuru,Karnataka,South,Female,Regular
+CUST0600,65,Mysuru,Karnataka,South,Male,VIP
+CUST0601,35,Hyderabad,Telangana,South,Male,VIP
+CUST0602,57,Chennai,Tamil Nadu,South,Male,Regular
+CUST0603,52,Chennai,Tamil Nadu,South,Female,VIP
+CUST0604,58,Delhi,Delhi,North,Female,Loyal
+CUST0605,46,Kolkata,West Bengal,East,Male,Regular
+CUST0606,46,Lucknow,Uttar Pradesh,North,Male,New
+CUST0607,55,Surat,Gujarat,West,Female,Loyal
+CUST0608,59,Jaipur,Rajasthan,North,Other,Loyal
+CUST0609,38,Coimbatore,Tamil Nadu,South,Male,Regular
+CUST0610,59,Jaipur,Rajasthan,North,Female,Loyal
+CUST0611,30,Warangal,Telangana,South,Male,Regular
+CUST0612,58,Jodhpur,Rajasthan,North,Female,Loyal
+CUST0613,34,Vadodara,Gujarat,West,Male,VIP
+CUST0614,26,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0615,58,Vadodara,Gujarat,West,Female,Loyal
+CUST0616,18,Jaipur,Rajasthan,North,Female,Regular
+CUST0617,19,Ahmedabad,Gujarat,West,Male,Loyal
+CUST0618,65,Mumbai,Maharashtra,West,Female,Loyal
+CUST0619,46,Secunderabad,Telangana,South,Male,New
+CUST0620,50,Varanasi,Uttar Pradesh,North,Female,Regular
+CUST0621,27,Bhopal,Madhya Pradesh,Central,Male,Regular
+CUST0622,57,Madurai,Tamil Nadu,South,Female,Loyal
+CUST0623,38,Mangalore,Karnataka,South,Male,Regular
+CUST0624,45,Lucknow,Uttar Pradesh,North,F,Loyal
+CUST0625,28,Bengaluru,Karnataka,South,Female,New
+CUST0626,51,Warangal,Telangana,South,Female,R
+CUST0627,25,Bhopal,Madhya Pradesh,Central,Female,Regular
+CUST0628,39,Delhi,Delhi,North,Female,Loyal
+CUST0629,25,Chennai,Tamil Nadu,South,Male,VIP
+CUST0630,32,Mumbai,Maharashtra,West,Male,VIP
+CUST0631,34,Delhi,Delhi,North,Female,Loyal
+CUST0632,40,Secunderabad,Telangana,South,Male,loyal
+CUST0633,41,Varanasi,Uttar Pradesh,North,Female,New
+CUST0634,62,Nagpur,Maharashtra,West,Female,Regular
+CUST0635,36,Surat,Gujarat,West,Male,Regular
+CUST0636,22,Udaipur,Rajasthan,North,Female,Loyal
+CUST0637,49,Mumbai,Maharashtra,West,Male,Loyal
+CUST0638,61,Warangal,Telangana,South,Female,New
+CUST0639,18,Kolkata,West Bengal,East,Male,VIP
+CUST0640,40,Jodhpur,Rajasthan,North,Male,Loyal
+CUST0641,54,Bengaluru,Karnataka,South,Female,Regular
+CUST0642,25,Madurai,Tamil Nadu,South,Female,New
+CUST0643,30,Mangalore,Karnataka,South,Female,New
+CUST0644,25,Nagpur,Maharashtra,West,Female,Regular
+CUST0645,40,Mysuru,Karnataka,South,Male,Loyal
+CUST0646,60,Secunderabad,Telangana,South,Female,New
+CUST0647,18,Vadodara,Gujarat,West,Male,Regular
+CUST0648,62,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0649,41,Coimbatore,Tamil Nadu,South,Female,Loyal
+CUST0650,52,Mangalore,Karnataka,South,Female,VIP
+CUST0651,41,Mangalore,Karnataka,South,Female,Regular
+CUST0652,34,Pune,Maharashtra,West,Male,Regular
+CUST0653,22,Kanpur,Uttar Pradesh,North,Female,Loyal
+CUST0654,37,Delhi,Delhi,North,Male,Regular
+CUST0655,38,Mysuru,Karnataka,South,Female,New
+CUST0656,57,Hyderabad,Telangana,South,Male,Regular
+CUST0657,48,Kolkata,West Bengal,East,Female,Regular
+CUST0658,63,Madurai,Tamil Nadu,South,Female,Regular
+CUST0659,53,Mysuru,Karnataka,South,Male,Regular
+CUST0660,28,Hyderabad,Telangana,South,Male,Regular
+CUST0661,32,Secunderabad,Telangana,South,Female,New
+CUST0662,36,Madurai,Tamil Nadu,South,Male,Regular
+CUST0663,24,Delhi,Delhi,North,Male,Regular
+CUST0664,45,Hyderabad,Telangana,South,M,Loyal
+CUST0665,60,Kolkata,West Bengal,East,Male,New
+CUST0666,22,Hyderabad,Telangana,South,Female,Regular
+CUST0667,22,Warangal,Telangana,South,Female,Regular
+CUST0668,47,Secunderabad,Telangana,South,Male,Regular
+CUST0669,49,Ahmedabad,Gujarat,West,Male,Regular
+CUST0670,25,Vadodara,Gujarat,West,Male,Regular
+CUST0671,27,Delhi,Delhi,North,Male,Loyal
+CUST0672,55,Mysuru,Karnataka,South,Male,Regular
+CUST0673,64,Warangal,Telangana,South,Male,Regular
+CUST0674,49,Kanpur,Uttar Pradesh,North,Male,Loyal
+CUST0675,65,Mangalore,Karnataka,South,Female,Regular
+CUST0676,45,Delhi,Delhi,North,Male,Regular
+CUST0677,34,Indore,Madhya Pradesh,Central,Female,Regular
+CUST0678,48,Bengaluru,Karnataka,South,Female,Loyal
+CUST0679,25,Mysuru,Karnataka,South,Female,Regular
+CUST0680,57,Udaipur,Rajasthan,North,Female,New
+CUST0681,42,Nagpur,Maharashtra,West,Female,Regular
+CUST0682,26,Jodhpur,Rajasthan,North,Female,Loyal
+CUST0683,19,Kolkata,West Bengal,East,Female,New
+CUST0684,32,Ahmedabad,Gujarat,West,Female,VIP
+CUST0685,20,Surat,Gujarat,West,Female,Regular
+CUST0686,53,Pune,Maharashtra,West,Female,VIP
+CUST0687,21,Madurai,Tamil Nadu,South,Male,VIP
+CUST0688,31,Chennai,Tamil Nadu,South,Male,Regular
+CUST0689,58,Delhi,Delhi,North,Male,New
+CUST0690,58,Pune,Maharashtra,West,Female,New
+CUST0691,42,Bengaluru,Karnataka,South,Female,Regular
+CUST0692,27,Coimbatore,Tamil Nadu,South,Female,Loyal
+CUST0693,38,Secunderabad,Telangana,South,Female,Regular
+CUST0694,53,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0695,29,Mysuru,Karnataka,South,Male,Regular
+CUST0696,44,Siliguri,West Bengal,East,Female,Loyal
+CUST0697,57,Warangal,Telangana,South,Female,New
+CUST0698,19,Secunderabad,Telangana,South,Other,New
+CUST0699,30,Pune,Maharashtra,West,Male,New
+CUST0700,49,Delhi,Delhi,North,Female,Loyal
+CUST0701,48,Siliguri,West Bengal,East,Female,Regular
+CUST0702,33,Madurai,Tamil Nadu,South,Female,Regular
+CUST0703,49,Mumbai,Maharashtra,West,Female,New
+CUST0704,49,Madurai,Tamil Nadu,South,Female,Regular
+CUST0705,51,Nagpur,Maharashtra,West,Male,New
+CUST0706,28,Mumbai,Maharashtra,West,Female,VIP
+CUST0707,27,Nagpur,Maharashtra,West,Female,Loyal
+CUST0708,32,Delhi,Delhi,North,Female,Regular
+CUST0709,34,Mumbai,Maharashtra,West,Female,Loyal
+CUST0710,57,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0711,35,Lucknow,Uttar Pradesh,North,Male,Loyal
+CUST0712,26,Coimbatore,Tamil Nadu,South,Other,Loyal
+CUST0713,42,Mangalore,Karnataka,South,Female,Regular
+CUST0714,57,Udaipur,Rajasthan,North,Female,Loyal
+CUST0715,31,Durgapur,West Bengal,East,Male,Regular
+CUST0716,42,Vadodara,Gujarat,West,Female,Regular
+CUST0717,39,Delhi,Delhi,North,Female,New
+CUST0718,47,Mysuru,Karnataka,South,Female,Regular
+CUST0719,37,Warangal,Telangana,South,Male,Loyal
+CUST0720,38,Indore,Madhya Pradesh,Central,Female,VIP
+CUST0721,61,Surat,Gujarat,West,Female,Regular
+CUST0722,49,Jodhpur,Rajasthan,North,Male,Loyal
+CUST0723,63,Mysuru,Karnataka,South,Female,Loyal
+CUST0724,38,Ahmedabad,Gujarat,West,Female,New
+CUST0725,52,Bengaluru,Karnataka,South,Female,Regular
+CUST0726,49,Gwalior,Madhya Pradesh,Central,Female,New
+CUST0727,47,Jaipur,Rajasthan,North,Male,Loyal
+CUST0728,56,Hyderabad,Telangana,South,Male,VIP
+CUST0729,29,Nagpur,Maharashtra,West,Male,New
+CUST0730,58,Madurai,Tamil Nadu,South,Male,Loyal
+CUST0731,64,Warangal,Telangana,South,Female,Regular
+CUST0732,35,Mumbai,Maharashtra,West,Male,Regular
+CUST0733,38,Delhi,Delhi,North,Female,Regular
+CUST0734,30,Lucknow,Uttar Pradesh,North,Female,Regular
+CUST0735,38,Durgapur,West Bengal,East,Female,New
+CUST0736,25,Siliguri,West Bengal,East,Female,New
+CUST0737,63,Madurai,Tamil Nadu,South,Female,New
+CUST0738,57,Jodhpur,Rajasthan,North,Female,Regular
+CUST0739,63,Indore,Madhya Pradesh,Central,Male,New
+CUST0740,24,Udaipur,Rajasthan,North,Male,Loyal
+CUST0741,40,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0742,61,Udaipur,Rajasthan,North,Female,Loyal
+CUST0743,49,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0744,28,Delhi,Delhi,North,Female,Regular
+CUST0745,39,Delhi,Delhi,North,Female,VIP
+CUST0746,39,Pune,Maharashtra,West,Male,New
+CUST0747,60,Ahmedabad,Gujarat,West,Other,Regular
+CUST0748,42,Delhi,Delhi,North,Female,Loyal
+CUST0749,39,Delhi,Delhi,North,Male,New
+CUST0750,45,Hyderabad,Telangana,South,Female,New
+CUST0751,46,Warangal,Telangana,South,Male,Regular
+CUST0752,30,Mumbai,Maharashtra,West,Female,New
+CUST0753,35,Vadodara,Gujarat,West,Female,Regular
+CUST0754,19,Coimbatore,Tamil Nadu,South,Male,Regular
+CUST0755,46,Warangal,Telangana,South,Female,Loyal
+CUST0756,38,Chennai,Tamil Nadu,South,Female,Loyal
+CUST0757,32,Bengaluru,Karnataka,South,Male,Loyal
+CUST0758,44,Warangal,Telangana,South,Male,Regular
+CUST0759,48,Varanasi,Uttar Pradesh,North,Female,Loyal
+CUST0760,32,Ahmedabad,Gujarat,West,Male,Regular
+CUST0761,40,Pune,Maharashtra,West,Male,Loyal
+CUST0762,41,Mysuru,Karnataka,South,Male,Loyal
+CUST0763,61,Vadodara,Gujarat,West,Male,Loyal
+CUST0764,30,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0765,39,Ahmedabad,Gujarat,West,Female,Regular
+CUST0766,60,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0767,54,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0768,50,Chennai,Tamil Nadu,South,Male,New
+CUST0769,20,Jodhpur,Rajasthan,North,Female,Loyal
+CUST0770,36,Mangalore,Karnataka,South,Female,Regular
+CUST0771,40,Vadodara,Gujarat,West,Male,New
+CUST0772,46,Indore,Madhya Pradesh,Central,Female,New
+CUST0773,47,Bengaluru,Karnataka,South,Female,New
+CUST0774,56,Jaipur,Rajasthan,North,Male,Regular
+CUST0775,61,Bengaluru,Karnataka,South,Male,New
+CUST0776,64,Delhi,Delhi,North,Male,VIP
+CUST0777,42,Bhopal,Madhya Pradesh,Central,Female,Regular
+CUST0778,54,Udaipur,Rajasthan,North,Female,New
+CUST0779,64,Madurai,Tamil Nadu,South,Female,Loyal
+CUST0780,25,Surat,Gujarat,West,Female,Loyal
+CUST0781,59,Siliguri,West Bengal,East,Female,Loyal
+CUST0782,33,Udaipur,Rajasthan,North,Female,New
+CUST0783,25,Nagpur,Maharashtra,West,Female,Loyal
+CUST0784,18,Ahmedabad,Gujarat,West,Male,Loyal
+CUST0785,61,Jaipur,Rajasthan,North,Female,New
+CUST0786,22,Delhi,Delhi,North,Female,New
+CUST0787,20,Siliguri,West Bengal,East,Male,Regular
+CUST0788,18,Delhi,Delhi,North,Female,New
+CUST0789,21,Durgapur,West Bengal,East,Male,Loyal
+CUST0790,57,Pune,Maharashtra,West,Female,Regular
+CUST0791,52,Vadodara,Gujarat,West,Female,Loyal
+CUST0792,49,Chennai,Tamil Nadu,South,Male,Regular
+CUST0793,59,Delhi,Delhi,North,Male,New
+CUST0794,51,Delhi,Delhi,North,Male,New
+CUST0795,60,Kanpur,Uttar Pradesh,North,Female,Regular
+CUST0796,42,Siliguri,West Bengal,East,Male,Loyal
+CUST0797,27,Warangal,Telangana,South,Female,Loyal
+CUST0798,38,Ahmedabad,Gujarat,West,Male,Regular
+CUST0799,63,Siliguri,West Bengal,East,Other,New
+CUST0800,56,Lucknow,Uttar Pradesh,North,Female,New
+CUST0801,44,Mysuru,Karnataka,South,Female,Loyal
+CUST0802,44,Kolkata,West Bengal,East,Female,New
+CUST0803,19,Madurai,Tamil Nadu,South,Male,Regular
+CUST0804,58,Surat,Gujarat,West,Female,Regular
+CUST0805,65,Kanpur,Uttar Pradesh,North,Male,VIP
+CUST0806,30,Bengaluru,Karnataka,South,Male,Regular
+CUST0807,26,Bhopal,Madhya Pradesh,Central,Male,Regular
+CUST0808,53,Kanpur,Uttar Pradesh,North,Male,Loyal
+CUST0809,39,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0810,59,Ahmedabad,Gujarat,West,Female,Regular
+CUST0811,43,Delhi,Delhi,North,Other,VIP
+CUST0812,29,Lucknow,Uttar Pradesh,North,Male,Loyal
+CUST0813,34,Mumbai,Maharashtra,West,Female,Regular
+CUST0814,31,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0815,31,Coimbatore,Tamil Nadu,South,Female,Regular
+CUST0816,51,Pune,Maharashtra,West,Female,Loyal
+CUST0817,37,Jodhpur,Rajasthan,North,Female,New
+CUST0818,28,Udaipur,Rajasthan,North,Female,Loyal
+CUST0819,33,Mangalore,Karnataka,South,Male,Regular
+CUST0820,48,Delhi,Delhi,North,Female,Regular
+CUST0821,23,Surat,Gujarat,West,Female,Loyal
+CUST0822,36,Varanasi,Uttar Pradesh,North,Male,VIP
+CUST0823,54,Hyderabad,Telangana,South,Female,New
+CUST0824,21,Chennai,Tamil Nadu,South,Male,Regular
+CUST0825,64,Bhopal,Madhya Pradesh,Central,Female,Regular
+CUST0826,21,Surat,Gujarat,West,Male,Loyal
+CUST0827,37,Mumbai,Maharashtra,West,Male,VIP
+CUST0828,27,Udaipur,Rajasthan,North,Female,Regular
+CUST0829,41,Coimbatore,Tamil Nadu,South,Female,Loyal
+CUST0830,52,Warangal,Telangana,South,Male,Regular
+CUST0831,43,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0832,54,Bengaluru,Karnataka,South,Female,Regular
+CUST0833,55,Hyderabad,Telangana,South,Male,New
+CUST0834,38,Coimbatore,Tamil Nadu,South,Male,Regular
+CUST0835,57,Warangal,Telangana,South,Female,Regular
+CUST0836,56,Coimbatore,Tamil Nadu,South,Female,New
+CUST0837,38,Coimbatore,Tamil Nadu,South,Male,Loyal
+CUST0838,27,Kolkata,West Bengal,East,Female,New
+CUST0839,55,Indore,Madhya Pradesh,Central,Female,Regular
+CUST0840,63,Jodhpur,Rajasthan,North,Female,Regular
+CUST0841,21,Kolkata,West Bengal,East,Female,Loyal
+CUST0842,62,Kanpur,Uttar Pradesh,North,Male,New
+CUST0843,37,Kolkata,West Bengal,East,Male,Regular
+CUST0844,34,Delhi,Delhi,North,Male,VIP
+CUST0845,24,Delhi,Delhi,North,Female,Regular
+CUST0846,21,Jaipur,Rajasthan,North,Male,Regular
+CUST0847,46,Hyderabad,Telangana,South,Female,Loyal
+CUST0848,31,Bhopal,Madhya Pradesh,Central,Male,New
+CUST0849,20,Jodhpur,Rajasthan,North,Male,Regular
+CUST0850,41,Chennai,Tamil Nadu,South,Female,Regular
+CUST0851,54,Mumbai,Maharashtra,West,Male,Regular
+CUST0852,33,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0853,21,Indore,Madhya Pradesh,Central,Female,New
+CUST0854,41,Madurai,Tamil Nadu,South,Male,Regular
+CUST0855,51,Coimbatore,Tamil Nadu,South,Female,New
+CUST0856,47,Mysuru,Karnataka,South,Female,Loyal
+CUST0857,35,Udaipur,Rajasthan,North,Male,Regular
+CUST0858,36,Coimbatore,Tamil Nadu,South,Female,Regular
+CUST0859,48,Delhi,Delhi,North,Female,Loyal
+CUST0860,36,Kanpur,Uttar Pradesh,North,Male,Loyal
+CUST0861,63,Pune,Maharashtra,West,Male,New
+CUST0862,36,Jodhpur,Rajasthan,North,Male,VIP
+CUST0863,39,Vadodara,Gujarat,West,Female,Regular
+CUST0864,41,Delhi,Delhi,North,Male,New
+CUST0865,62,Secunderabad,Telangana,South,Female,Loyal
+CUST0866,29,Coimbatore,Tamil Nadu,South,Female,Regular
+CUST0867,47,Vadodara,Gujarat,West,Female,Regular
+CUST0868,55,Chennai,Tamil Nadu,South,Male,Regular
+CUST0869,48,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0870,53,Delhi,Delhi,North,Female,Regular
+CUST0871,36,Bhopal,Madhya Pradesh,Central,Male,Loyal
+CUST0872,65,Mangalore,Karnataka,South,Male,New
+CUST0873,62,Gwalior,Madhya Pradesh,Central,Male,Loyal
+CUST0874,53,Mysuru,Karnataka,South,Male,Regular
+CUST0875,47,Bengaluru,Karnataka,South,Female,Loyal
+CUST0876,50,Surat,Gujarat,West,Male,Loyal
+CUST0877,35,Chennai,Tamil Nadu,South,Male,Loyal
+CUST0878,45,Warangal,Telangana,South,Male,Regular
+CUST0879,64,Gwalior,Madhya Pradesh,Central,Female,Regular
+CUST0880,28,Delhi,Delhi,North,Female,New
+CUST0881,62,Bengaluru,Karnataka,South,Male,Loyal
+CUST0882,50,Coimbatore,Tamil Nadu,South,Female,Loyal
+CUST0883,34,Pune,Maharashtra,West,Female,Regular
+CUST0884,23,Jodhpur,Rajasthan,North,Female,New
+CUST0885,21,Surat,Gujarat,West,Female,Regular
+CUST0886,37,Warangal,Telangana,South,Male,Regular
+CUST0887,65,Durgapur,West Bengal,East,Male,Regular
+CUST0888,64,Vadodara,Gujarat,West,Male,Loyal
+CUST0889,44,Nagpur,Maharashtra,West,Male,VIP
+CUST0890,32,Udaipur,Rajasthan,North,Other,New
+CUST0891,23,Pune,Maharashtra,West,Male,Regular
+CUST0892,64,Indore,Madhya Pradesh,Central,Male,Regular
+CUST0893,31,Mysuru,Karnataka,South,Female,Regular
+CUST0894,28,Secunderabad,Telangana,South,Female,New
+CUST0895,56,Varanasi,Uttar Pradesh,North,Male,New
+CUST0896,26,Mangalore,Karnataka,South,Male,Loyal
+CUST0897,43,Varanasi,Uttar Pradesh,North,Male,Regular
+CUST0898,33,Jaipur,Rajasthan,North,Female,Regular
+CUST0899,22,Coimbatore,Tamil Nadu,South,Male,Loyal
+CUST0900,27,Siliguri,West Bengal,East,Male,Loyal
+CUST0901,20,Delhi,Delhi,North,Female,New
+CUST0902,30,Mangalore,Karnataka,South,Male,Regular
+CUST0903,60,Secunderabad,Telangana,South,Female,Regular
+CUST0904,47,Pune,Maharashtra,West,Male,Loyal
+CUST0905,62,Warangal,Telangana,South,Male,Loyal
+CUST0906,23,Jaipur,Rajasthan,North,Female,Loyal
+CUST0907,34,Lucknow,Uttar Pradesh,North,Female,Regular
+CUST0908,62,Mumbai,Maharashtra,West,Male,Loyal
+CUST0909,36,Delhi,Delhi,North,Female,New
+CUST0910,59,Delhi,Delhi,North,Female,New
+CUST0911,52,Mangalore,Karnataka,South,Female,Regular
+CUST0912,63,Jodhpur,Rajasthan,North,Male,New
+CUST0913,43,Madurai,Tamil Nadu,South,Female,Regular
+CUST0914,22,Udaipur,Rajasthan,North,Male,Loyal
+CUST0915,46,Kanpur,Uttar Pradesh,North,Male,VIP
+CUST0916,54,Hyderabad,Telangana,South,Male,Regular
+CUST0917,37,Delhi,Delhi,North,Male,Regular
+CUST0918,38,Hyderabad,Telangana,South,Female,Regular
+CUST0919,27,Warangal,Telangana,South,Male,Regular
+CUST0920,22,Hyderabad,Telangana,South,Male,New
+CUST0921,53,Delhi,Delhi,North,Female,VIP
+CUST0922,23,Vadodara,Gujarat,West,Male,New
+CUST0923,43,Gwalior,Madhya Pradesh,Central,Male,Regular
+CUST0924,21,Kanpur,Uttar Pradesh,North,Male,New
+CUST0925,56,Surat,Gujarat,West,Male,Loyal
+CUST0926,56,Kanpur,Uttar Pradesh,North,Male,Loyal
+CUST0927,52,Nagpur,Maharashtra,West,Female,VIP
+CUST0928,18,Jodhpur,Rajasthan,North,Male,Loyal
+CUST0929,41,Jaipur,Rajasthan,North,Male,Regular
+CUST0930,53,Kolkata,West Bengal,East,Female,Regular
+CUST0931,23,Udaipur,Rajasthan,North,Female,Loyal
+CUST0932,58,Delhi,Delhi,North,Male,Regular
+CUST0933,63,Madurai,Tamil Nadu,South,Female,Regular
+CUST0934,61,Mysuru,Karnataka,South,Male,New
+CUST0935,48,Durgapur,West Bengal,East,Male,New
+CUST0936,37,Mangalore,Karnataka,South,Female,Regular
+CUST0937,41,Lucknow,Uttar Pradesh,North,Male,Regular
+CUST0938,42,Bengaluru,Karnataka,South,Female,Loyal
+CUST0939,53,Mysuru,Karnataka,South,Male,New
+CUST0940,38,Durgapur,West Bengal,East,Female,Regular
+CUST0941,47,Nagpur,Maharashtra,West,Male,New
+CUST0942,41,Hyderabad,Telangana,South,Female,New
+CUST0943,61,Udaipur,Rajasthan,North,Female,Regular
+CUST0944,59,Jaipur,Rajasthan,North,Female,New
+CUST0945,47,Delhi,Delhi,North,Male,Regular
+CUST0946,39,Siliguri,West Bengal,East,Female,Regular
+CUST0947,45,Delhi,Delhi,North,Female,Regular
+CUST0948,24,Chennai,Tamil Nadu,South,Female,New
+CUST0949,52,Madurai,Tamil Nadu,South,Female,N
+CUST0950,45,Delhi,Delhi,North,Female,New
+CUST0951,31,Siliguri,West Bengal,East,Male,New
+CUST0952,27,Delhi,Delhi,North,Male,Regular
+CUST0953,33,Jaipur,Rajasthan,North,Male,Regular
+CUST0954,33,Ahmedabad,Gujarat,West,Male,Regular
+CUST0955,48,Indore,Madhya Pradesh,Central,Female,Regular
+CUST0956,59,Mysuru,Karnataka,South,Female,Loyal
+CUST0957,42,Bhopal,Madhya Pradesh,Central,Female,Loyal
+CUST0958,30,Durgapur,West Bengal,East,Male,Loyal
+CUST0959,23,Bhopal,Madhya Pradesh,Central,Female,Loyal
+CUST0960,61,Coimbatore,Tamil Nadu,South,Female,Regular
+CUST0961,26,Lucknow,Uttar Pradesh,North,Female,Loyal
+CUST0962,62,Mysuru,Karnataka,South,Female,Regular
+CUST0963,53,Secunderabad,Telangana,South,Male,New
+CUST0964,60,Durgapur,West Bengal,East,Female,New
+CUST0965,37,Mysuru,KarnatakA,South,Female,Regular
+CUST0966,35,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0967,60,Madurai,Tamil Nadu,South,Male,Regular
+CUST0968,38,Pune,Maharashtra,West,Female,Loyal
+CUST0969,21,Vadodara,Gujarat,West,Female,Regular
+CUST0970,50,Warangal,Telangana,South,Other,Regular
+CUST0971,44,Surat,Gujarat,West,Female,New
+CUST0972,24,Mysuru,Karnataka,South,Male,New
+CUST0973,23,Chennai,Tamil Nadu,South,Male,Loyal
+CUST0974,32,Madurai,Tamil Nadu,South,Male,Regular
+CUST0975,35,Bhopal,Madhya Pradesh,Central,Male,Regular
+CUST0976,49,Jodhpur,Rajasthan,North,Male,Loyal
+CUST0977,28,Bhopal,Madhya Pradesh,Central,Male,Regular
+CUST0978,37,Udaipur,Rajasthan,North,Male,VIP
+CUST0979,41,Jaipur,Rajasthan,North,Female,Regular
+CUST0980,32,Warangal,Telangana,South,Male,Regular
+CUST0981,65,Indore,Madhya Pradesh,Central,Female,Regular
+CUST0982,24,Pune,Maharashtra,West,Female,New
+CUST0983,38,Delhi,Delhi,North,Male,New
+CUST0984,59,Delhi,Delhi,North,Male,Regular
+CUST0985,43,Gwalior,Madhya Pradesh,Central,Male,Loyal
+CUST0986,61,Indore,Madhya Pradesh,Central,Male,Loyal
+CUST0987,31,Surat,Gujarat,West,Female,New
+CUST0988,54,Secunderabad,Telangana,South,Male,Regular
+CUST0989,38,Indore,Madhya Pradesh,Central,Male,New
+CUST0990,35,Vadodara,Gujarat,West,Male,New
+CUST0991,22,Jaipur,Rajasthan,North,Other,Loyal
+CUST0992,20,Chennai,Tamil-Nadu,South,Female,Regular
+CUST0993,40,Coimbatore,Tamil Nadu,South,Female,New
+CUST0994,43,Jaipur,Rajasthan,North,Male,New
+CUST0995,54,Kolkata,West bengal,East,Female,VIP
+CUST0996,41,Surat,Gujarat,West,Female,New
+CUST0997,36,Surat,Gujarat,West,Female,Regular
+CUST0998,42,Jaipur,Rajasthan,North,Other,Regular
+CUST0999,38,Nagpur,Maharashtra,West,Male,New
+CUST1000,29,Kanpur,Uttar Pradesh,North,Female,New
+CUST1001,58,Mangalore,Karnataka,South,Female,Regular

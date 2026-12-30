@@ -1,0 +1,1002 @@
+Employee_ID,Employee_Name,Gender,Age,Email,Phone_Number,Department,Job_Title,Sales_Region,State,City,Employment_Status,Monthly_Sales_Target,Commission_Rate
+EMP0001,Sneha Reddy,Male,59,sneha.reddy1@company.in,9926743772,Channel Sales,Senior Sales Executive,West,Gujarat,Ahmedabad,Active,395463.71,2.28
+EMP0002,Arjun Das,Female,45,arjun.das2@company.in,9092638242,Channel Sales,Sales Executive,South,Madhya Pradesh,Bhopal,Inactive,561228.59,1.68
+EMP0003,Rohan Mehta,Female,55,rohan.mehta3@company.in,9031731559,Inside Sales,Regional Sales Manager,Central,Uttar Pradesh,Lucknow,Active,683452.82,7.49
+EMP0004,Shreya Yadav,Male,41,shreya.yadav4@company.in,9147988086,Sales,Sales Executive,West,Gujarat,Surat,Active,1250872.93,5.95
+EMP0005,Amit Patel,Male,59,amit.patel5@company.in,9986871066,Channel Sales,Sales Manager,West,Karnataka,Mangaluru,Active,907678.62,3.68
+EMP0006,Shreya Mishra,Male,46,shreya.mishra6@company.in,9668992603,Channel Sales,Area Sales Manager,Central,Tamil Nadu,Chennai,Active,424132.65,7.6
+EMP0007,Sneha Joshi,Female,22,sneha.joshi7@company.in,9984539686,Sales,Sales Executive,North,Tamil Nadu,Coimbatore,Active,1254319.93,7.03
+EMP0008,Sneha Singh,Male,57,sneha.singh8@company.in,9029757830,Sales,Senior Sales Executive,West,Gujarat,Vadodara,Active,1111565.3,2.04
+EMP0009,Neha Sharma,Female,48,neha.sharma9@company.in,9564002149,Inside Sales,Key Account Manager,East,Karnataka,Mysuru,Active,1003612.87,5.43
+EMP0010,Vikram Yadav,Female,26,vikram.yadav10@company.in,9233292236,Inside Sales,Sales Executive,North,Karnataka,Bengaluru,Active,1414585.48,1.96
+EMP0011,Arjun Iyer,Male,51,arjun.iyer11@company.in,9926983010,Inside Sales,Business Development Executive,Central,Bihar,Gaya,Active,607690.22,3.44
+EMP0012,Amit Reddy,Female,53,amit.reddy12@company.in,9730735732,Sales,Sales Manager,North,Gujarat,Surat,Active,562241.21,4.4
+EMP0013,Amit Rao,Male,24,amit.rao13@company.in,9043776200,Inside Sales,Sales Manager,East,Bihar,Gaya,Active,479386.02,7.81
+EMP0014,Meera Patel,Male,54,meera.patel14@company.in,9400423200,Inside Sales,Area Sales Manager,Central,Madhya Pradesh,Gwalior,Resigned,649714.25,1.11
+EMP0015,Neha Rao,Male,51,neha.rao15@company.in,92034/60218,Enterprise Sales,Key Account Manager,South,Karnataka,Mysuru,Active,281188.27,5.31
+EMP0016,Priya Gupta,Male,22,priya.gupta16@company.in,9907085696,Enterprise Sales,Sales Manager,South,Maharashtra,Nagpur,Active,156999.56,5.4
+EMP0017,Rohan Sharma,Female,34,rohan.sharma17@company.in,9261165289,Channel Sales,Regional Sales Manager,South,Gujarat,Surat,Active,202426.89,3.12
+EMP0018,Vikram Mehta,Male,28,vikram.mehta18@company.in,9446353267,Inside Sales,Business Development Executive,South,Delhi,New Delhi,Inactive,205441.15,3.79
+EMP0019,Amit Mehta,Female,57,amit.mehta19@company.in,9946840990,Enterprise Sales,Regional Sales Manager,North,Kerala,Kochi,Resigned,1011665.3,4.62
+EMP0020,Shreya Kumar,Male,23,shreya.kumar20@company.in,9924584034,Inside Sales,Senior Sales Executive,South,Madhya Pradesh,Bhopal,Active,383822.52,4.04
+EMP0021,Sneha Das,Male,56,sneha.das21@company.in,9139929074,Channel Sales,Area Sales Manager,South,Kerala,Kozhikode,Resigned,1009144.86,6.61
+EMP0022,Arjun Verma,Male,57,arjun.verma22@company.in,9200791212,Sales,Senior Sales Executive,Central,Tamil Nadu,Chennai,Active,1249532.45,2.97
+EMP0023,Rohan Das,Female,31,rohan.das23@company.in,9738483948,Retail Sales,Sales Executive,East,Delhi,New Delhi,Active,487522.21,5.06
+EMP0024,Sneha Mishra,Female,33,sneha.mishra24@company.in,9682800385,Channel Sales,Sales Manager,East,Delhi,New Delhi,Active,1444031.02,6.93
+EMP0025,Ananya Gupta,Female,36,ananya.gupta25@company.in,9442834346,Sales,Key Account Manager,Central,Telangana,Hyderabad,Active,227704.33,4.85
+EMP0026,Karan Patel,Male,131,karan.patel26@company.in,9189905679,Sales,Senior Sales Executive,East,Uttar Pradesh,Lucknow,Active,264530.91,7.91
+EMP0027,Meera Sharma,Male,27,meera.sharma27@company.in,9833525699,Retail Sales,Key Account Manager,East,Madhya Pradesh,Bhopal,Active,782691.87,1.39
+EMP0028,Arjun Nair,Male,23,arjun.nair28@company.in,9808705459,Inside Sales,Business Development Executive,Central,Bihar,Patna,Active,208591.06,7.47
+EMP0029,Arjun Kumar,Male,40,arjun.kumar29@company.in,9818004552,Sales,Sales Manager,West,Telangana,Hyderabad,Resigned,765136.62,5.34
+EMP0030,Neha Das,Female,48,neha.das30@company.in,9483508043,Channel Sales,Area Sales Manager,Central,Telangana,Warangal,Resigned,1260425.28,7.65
+EMP0031,Karan Yadav,Female,50,karan.yadav31@company.in,9146705010,Retail Sales,Business Development Executive,South,Bihar,Gaya,Active,1269371.7,4.98
+EMP0032,Aarav Verma,Male,21,aarav.verma32@company.in,9465044524,Channel Sales,Business Development Executive,Central,Bihar,Patna,Inactive,483919.94,4.15
+EMP0033,Kavya Sharma,Male,24,kavya.sharma33@company.in,9007176991,Retail Sales,Sales Manager,South,Tamil Nadu,Chennai,Resigned,269351.1,6.54
+EMP0034,Aarav Yadav,Male,41,aarav.yadav34@company.in,9126515111,Retail Sales,Sales Manager,South,Uttar Pradesh,Kanpur,Active,1207931.57,3.78
+EMP0035,Sneha Das,Male,49,sneha.das35@company.in,9397090374,Enterprise Sales,Regional Sales Manager,Central,Tamil Nadu,Chennai,Active,611110.33,4.76
+EMP0036,Sneha Gupta,Male,52,sneha.gupta36@company.in,9219224419,Channel Sales,Regional Sales Manager,Central,Madhya Pradesh,Bhopal,Active,772051.34,2.44
+EMP0037,Rahul Sharma,Male,29,rahul.sharma37@company.in,9988570930,Sales,Sales Manager,Central,Kerala,Kochi,Active,804106.03,5.33
+EMP0038,Sneha Mishra,Male,46,sneha.mishra38@company.in,9726261952,Retail Sales,Key Account Manager,North,Gujarat,Surat,Active,911352.87,6.88
+EMP0039,Priya Das,Male,40,priya.das39@company.in,9839281351,Sales,Area Sales Manager,East,Bihar,Patna,Active,640161.1,5.52
+EMP0040,Rahul Joshi,Male,26,rahul.joshi40@company.in,9480454556,Inside Sales,Regional Sales Manager,East,Gujarat,Vadodara,Inactive,225132.21,6.9
+EMP0041,Amit Patel,Female,44,amit.patel41@company.in,9513355075,Retail Sales,Regional Sales Manager,North,Gujarat,Ahmedabad,Active,793436.3,6.87
+EMP0042,Karan Singh,Female,39,karan.singh42@company.in,9303009543,Channel Sales,Sales Manager,East,Kerala,Kozhikode,Active,763261.76,4.84
+EMP0043,Pooja Mehta,Female,22,pooja.mehta43@company.in,9304808756,Retail Sales,Regional Sales Manager,North,Maharashtra,Mumbai,Active,1136671.09,7.57
+EMP0044,Arjun Patel,Female,42,arjun.patel44@company.in,9784244429,Inside Sales,Sales Executive,Central,Tamil Nadu,Chennai,Active,760130.61,6.0
+EMP0045,Amit Rao,Male,35,amit.rao45@company.in,9080061477,Retail Sales,Key Account Manager,East,Madhya Pradesh,Bhopal,Resigned,997405.87,3.34
+EMP0046,Rohan Yadav,Female,0,rohan.yadav46@company.in,9358046035,Enterprise Sales,Senior Sales Executive,Central,Karnataka,Hubballi,Inactive,288936.64,4.76
+EMP0047,Shreya Reddy,M,28,shreya.reddy47@company.in,9431223394,Inside Sales,Sales Manager,South,Gujarat,Vadodara,Active,538704.98,5.3
+EMP0048,Pooja Rao,Female,45,pooja.rao48@company.in,9073347479,Sales,Area Sales Manager,South,Gujarat,Surat,Active,290733.4,6.88
+EMP0049,Vikram Gupta,Male,41,vikram.gupta49@company.in,9935680562,Channel Sales,Key Account Manager,North,Karnataka,Mysuru,Inactive,965024.07,1.8
+EMP0050,Rohan Iyer,Female,22,rohan.iyer50@company.in,9611025786,Inside Sales,Regional Sales Manager,Central,Kerala,Kochi,Active,1203669.21,2.94
+EMP0051,Pooja Mehta,Male,27,pooja.mehta51@company.in,9038035570,Sales,Business Development Executive,East,Maharashtra,Mumbai,Resigned,426938.51,2.33
+EMP0052,Meera Rao,Female,21,meera.rao52@company.in,9211501523,Sales,Business Development Executive,East,Gujarat,Vadodara,Active,1019399.38,3.86
+EMP0053,Sneha Gupta,Male,28,sneha.gupta53@company.in,9086276758,Channel Sales,Sales Manager,East,Maharashtra,Nagpur,Active,1123097.68,6.64
+EMP0054,Neha Mishra,Male,36,neha.mishra54@company.in,9334546169,Sales,Key Account Manager,Central,Gujarat,Surat,Active,1333199.5,5.5
+EMP0055,Rahul Verma,Male,40,rahul.verma55@company.in,9912663445,Sales,Senior Sales Executive,Central,Karnataka,Mangaluru,Active,1465638.81,6.46
+EMP0056,Aarav Das,Female,43,aarav.das56@company.in,9012087186,Sales,Regional Sales Manager,East,Gujarat,Vadodara,Resigned,859681.75,2.2
+EMP0057,Sneha Kumar,Female,41,sneha.kumar57@company.in,9938510485,Enterprise Sales,Area Sales Manager,Central,Madhya Pradesh,Indore,Active,505973.13,2.87
+EMP0058,Vikram Nair,Male,27,vikram.nair58@company.in,9909491502,Channel Sales,Area Sales Manager,East,Maharashtra,Mumbai,Inactive,740211.09,7.41
+EMP0059,Vikram Gupta,Female,54,vikram.gupta59@company.in,9675547093,Inside Sales,Sales Manager,East,Gujarat,Vadodara,Inactive,1439569.02,2.08
+EMP0060,Ananya Das,Male,29,ananya.das60@company.in,9700879862,Retail Sales,Senior Sales Executive,Central,Maharashtra,Mumbai,Active,517395.94,5.13
+EMP0061,Amit Kumar,Male,30,amit.kumar61@company.in,9860727406,Channel Sales,Regional Sales Manager,North,Karnataka,Bengaluru,Active,448632.75,7.91
+EMP0062,Meera Das,Male,37,meera.das62@company.in,9694596468,Retail Sales,Senior Sales Executive,East,Kerala,Kozhikode,Active,1313757.58,6.91
+EMP0063,Rahul Joshi,Male,34,rahul.joshi63@company.in,9721247966,Inside Sales,Key Account Manager,North,Kerala,Kochi,Inactive,580315.88,5.38
+EMP0064,Meera Das,Male,54,meera.das64@company.in,9612630487,Inside Sales,Key Account Manager,North,Maharashtra,Nagpur,Active,604100.13,4.66
+EMP0065,Aarav Mishra,Male,34,aarav.mishra65@company.in,9713148048,Sales,Sales Executive,West,Karnataka,Mangaluru,Inactive,270704.85,3.92
+EMP0066,Neha Yadav,Female,33,neha.yadav66@company.in,9186337354,Retail Sales,Business Development Executive,South,Gujarat,Vadodara,Active,447656.38,2.31
+EMP0067,Amit Nair,Male,43,amit.nair67@company.in,9082390921,Enterprise Sales,Regional Sales Manager,North,Madhya Pradesh,Bhopal,Resigned,775564.01,5.36
+EMP0068,Meera Yadav,Female,34,meera.yadav68@company.in,9418728281,Inside Sales,Senior Sales Executive,North,Bihar,Patna,Resigned,1142537.08,2.97
+EMP0069,Arjun Yadav,Male,46,arjun.yadav69@company.in,9154401729,Retail Sales,Senior Sales Executive,East,Madhya Pradesh,Gwalior,Inactive,853701.42,7.08
+EMP0070,Arjun Sharma,Male,45,arjun.sharma70@company.in,9493564982,Enterprise Sales,Senior Sales Executive,East,Bihar,Patna,Active,1254255.48,6.82
+EMP0071,Meera Mehta,Female,33,meera.mehta71@company.in,9080717252,Enterprise Sales,Sales Executive,South,Uttar Pradesh,Noida,Active,1408237.94,1.72
+EMP0072,Rohan Reddy,Female,47,rohan.reddy72@company.in,9050950597,Retail Sales,Senior Sales Executive,South,Telangana,Warangal,Resigned,1162029.97,1.91
+EMP0073,Meera Mehta,Male,53,meera.mehta73@company.in,9529691130,Retail Sales,Business Development Executive,North,Uttar Pradesh,Lucknow,Active,1264993.03,3.09
+EMP0074,Rahul Yadav,Male,47,rahul.yadav74@company.in,9207443528,Channel Sales,Sales Manager,East,Telangana,Warangal,Active,1127970.61,6.22
+EMP0075,Amit Sharma,Female,38,amit.sharma75@company.in,9780471362,Channel Sales,Area Sales Manager,Central,Bihar,Gaya,Resigned,982477.92,6.58
+EMP0076,Ananya Mishra,Female,40,ananya.mishra76@company.in,9385855441,Retail Sales,Business Development Executive,North,Uttar Pradesh,Lucknow,Active,1068616.45,3.77
+EMP0077,Shreya Yadav,Male,45,shreya.yadav77@company.in,9058752780,Inside Sales,Sales Executive,West,Madhya Pradesh,Gwalior,Inactive,1420670.63,1.51
+EMP0078,Aarav Sharma,Female,53,aarav.sharma78@company.in,9395615699,Enterprise Sales,Key Account Manager,South,Bihar,Patna,Active,291166.58,5.46
+EMP0079,Amit Joshi,Female,29,amit.joshi79@company.in,9681771363,Inside Sales,Regional Sales Manager,South,Madhya Pradesh,Bhopal,Active,1018829.89,4.68
+EMP0080,Pooja Mishra,Female,43,pooja.mishra80@company.in,9829263764,Retail Sales,Area Sales Manager,South,Maharashtra,Pune,Inactive,458413.9,7.97
+EMP0081,Ananya Joshi,Male,55,ananya.joshi81@company.in,9506049734,Inside Sales,Area Sales Manager,West,Tamil Nadu,Coimbatore,Resigned,204147.41,7.07
+EMP0082,Ananya Reddy,Female,56,ananya.reddy82@company.in,9113569229,Channel Sales,Area Sales Manager,East,Kerala,Kochi,Inactive,468319.33,6.43
+EMP0083,Rohan Mishra,Female,34,rohan.mishra83@company.in,9164458576,Sales,Area Sales Manager,South,Uttar Pradesh,Noida,Active,571399.88,3.79
+EMP0084,Amit Kumar,Male,21,amit.kumar84@company.in,9773692599,Inside Sales,Regional Sales Manager,North,Delhi,New Delhi,Active,943643.9,7.64
+EMP0085,Ananya Singh,Male,57,ananya.singh85@company.in,9440077531,Enterprise Sales,Sales Executive,Central,Telangana,Warangal,Active,1014004.01,2.57
+EMP0086,Karan Kumar,Male,34,karan.kumar86@company.in,9934171818,Retail Sales,Senior Sales Executive,West,Delhi,New Delhi,Active,190464.35,3.16
+EMP0087,Rahul Das,Male,21,rahul.das87@company.in,9675451066,Enterprise Sales,Sales Manager,South,Uttar Pradesh,Noida,Active,984093.77,7.08
+EMP0088,Neha Sharma,Female,24,neha.sharma88@company.in,9002448911,Sales,Sales Executive,North,Gujarat,Ahmedabad,Inactive,915471.95,6.17
+EMP0089,Rohan Verma,Female,58,rohan.verma89@company.in,9251186207,Sales,Business Development Executive,North,Madhya Pradesh,Indore,Active,663566.6,4.84
+EMP0090,Aarav Sharma,Female,58,aarav.sharma90@company.in,9927918249,Enterprise Sales,Regional Sales Manager,West,Karnataka,Mangaluru,Inactive,297039.76,2.04
+EMP0091,Karan Yadav,Male,43,karan.yadav91@company.in,9514664832,Inside Sales,Business Development Executive,Central,Telangana,Hyderabad,Active,496648.37,2.99
+EMP0092,Vikram Rao,Female,50,vikram.rao92@company.in,9110398696,Channel Sales,Key Account Manager,North,Tamil Nadu,Coimbatore,Active,1449951.28,4.38
+EMP0093,Sneha Singh,Female,33,sneha.singh93@company.in,9655458989,Enterprise Sales,Sales Executive,Central,Karnataka,Hubballi,Resigned,627118.86,2.66
+EMP0094,Karan Reddy,Female,59,karan.reddy94@company.in,9981239061,Channel Sales,Key Account Manager,North,Maharashtra,Nagpur,Active,181912.09,5.49
+EMP0095,Arjun Gupta,Female,33,arjun.gupta95@company.in,9881264129,Channel Sales,Key Account Manager,North,Kerala,Kochi,Resigned,323332.29,1.73
+EMP0096,Pooja Singh,Male,56,pooja.singh96@company.in,9740328705,Sales,Key Account Manager,West,Kerala,Kozhikode,Inactive,1053963.53,1.49
+EMP0097,Karan Nair,Male,23,karan.nair97@company.in,9551615021,Inside Sales,Regional Sales Manager,West,Madhya Pradesh,Indore,Active,1169031.06,2.19
+EMP0098,Pooja Mishra,Female,32,pooja.mishra98@company.in,9073262754,Inside Sales,Area Sales Manager,North,Bihar,Patna,Active,991840.68,1.62
+EMP0099,Sneha Sharma,Female,32,sneha.sharma99@company.in,9531306118,Channel Sales,Senior Sales Executive,East,Delhi,New Delhi,Active,1264136.25,2.96
+EMP0100,Pooja Reddy,Female,55,pooja.reddy100@company.in,9554390951,Channel Sales,Sales Manager,South,Maharashtra,Nagpur,Active,436176.36,6.73
+EMP0101,Shreya Kumar,Male,22,shreya.kumar101@company.in,9213198185,Sales,Area Sales Manager,North,Tamil Nadu,Coimbatore,Inactive,386032.15,4.52
+EMP0102,Ananya Singh,Male,54,ananya.singh102@company.in,9741383315,Channel Sales,Sales Manager,South,Bihar,Patna,Active,671722.14,4.95
+EMP0103,Rahul Das,Female,31,rahul.das103@company.in,9178628248,Inside Sales,Regional Sales Manager,East,Bihar,Gaya,Active,234093.93,4.57
+EMP0104,Sneha Nair,Male,49,sneha.nair104@company.in,9335614326,Retail Sales,Area Sales Manager,Central,Karnataka,Bengaluru,Inactive,164892.21,3.91
+EMP0105,Vikram Kumar,Male,41,vikram.kumar105@company.in,9969764049,Enterprise Sales,Business Development Executive,Central,Madhya Pradesh,Indore,Active,207554.83,3.6
+EMP0106,Aarav Mehta,Female,46,aarav.mehta106@company.in,9313172835,Enterprise Sales,Business Development Executive,South,Delhi,New Delhi,Active,287901.87,5.61
+EMP0107,Ananya Sharma,Male,30,ananya.sharma107@company.in,9197461757,Sales,Key Account Manager,North,Maharashtra,Mumbai,Resigned,292686.2,7.92
+EMP0108,Sneha Kumar,Female,43,sneha.kumar108@company.in,9027270434,Enterprise Sales,Key Account Manager,West,Gujarat,Ahmedabad,Resigned,1208187.61,3.48
+EMP0109,Pooja Kumar,Female,52,pooja.kumar109@company.in,9795077881,Enterprise Sales,Sales Manager,North,Delhi,New Delhi,Active,1195755.6,5.51
+EMP0110,Pooja Gupta,Male,56,pooja.gupta110@company.in,9715419071,Sales,Sales Executive,East,Maharashtra,Pune,Active,977468.44,7.6
+EMP0111,Kavya Reddy,Female,52,kavya.reddy111@company.in,9207429660,Inside Sales,Sales Executive,South,Delhi,New Delhi,Inactive,771728.32,6.89
+EMP0112,Neha Mishra,Female,52,neha.mishra112@company.in,9558511431,Retail Sales,Key Account Manager,West,Uttar Pradesh,Kanpur,Active,946969.38,4.56
+EMP0113,Shreya Singh,Male,50,shreya.singh113@company.in,9684799704,Retail Sales,Sales Executive,West,Tamil Nadu,Madurai,Resigned,1037706.42,3.18
+EMP0114,Karan Mishra,Male,22,karan.mishra114@company.in,9883359995,Inside Sales,Sales Executive,North,Uttar Pradesh,Kanpur,Active,591357.68,2.04
+EMP0115,Sneha Singh,Male,24,sneha.singh115@company.in,9339752945,Channel Sales,Regional Sales Manager,Central,Gujarat,Vadodara,Active,629915.56,6.56
+EMP0116,Rohan Sharma,Female,49,rohan.sharma116@company.in,9274963377,Enterprise Sales,Regional Sales Manager,South,Uttar Pradesh,Kanpur,Active,584845.81,5.46
+EMP0117,Amit Singh,Female,50,amit.singh117@company.in,9954323606,Sales,Senior Sales Executive,West,Gujarat,Ahmedabad,Active,1143145.2,7.99
+EMP0118,Arjun Singh,Female,24,arjun.singh118@company.in,9356894839,Enterprise Sales,Sales Manager,Central,Karnataka,Bengaluru,Active,941746.77,5.88
+EMP0119,Vikram Rao,Male,55,vikram.rao119@company.in,9924430494,Inside Sales,Regional Sales Manager,South,Tamil Nadu,Chennai,Inactive,820222.56,4.06
+EMP0120,Ananya Reddy,Female,51,ananya.reddy120@company.in,9378347956,Retail Sales,Key Account Manager,West,Madhya Pradesh,Bhopal,Active,517132.13,6.32
+EMP0121,Pooja Iyer,Male,56,pooja.iyer121@company.in,9731984310,Retail Sales,Key Account Manager,South,Madhya Pradesh,Bhopal,Active,322784.08,7.17
+EMP0122,Karan Das,Female,34,karan.das122@company.in,9849414269,Channel Sales,Sales Executive,East,Kerala,Kozhikode,Resigned,971511.82,3.45
+EMP0123,Ananya Sharma,Female,27,ananya.sharma123@company.in,9560071986,Sales,Sales Executive,South,Maharashtra,Mumbai,Active,1426692.5,6.95
+EMP0124,Rahul Das,Male,59,rahul.das124@company.in,9577592206,Channel Sales,Area Sales Manager,South,Maharashtra,Nagpur,Inactive,851170.91,2.43
+EMP0125,Karan Yadav,Male,48,karan.yadav125@company.in,9901872709,Inside Sales,Sales Manager,West,Madhya Pradesh,Indore,Active,1197076.0,7.75
+EMP0126,Neha Mehta,Female,48,neha.mehta126@company.in,9834476871,Enterprise Sales,Area Sales Manager,West,Kerala,Kozhikode,Inactive,577628.26,7.0
+EMP0127,Amit Joshi,Female,58,amit.joshi127@company.in,9006744355,Retail Sales,Sales Executive,West,Maharashtra,Nagpur,Active,1484361.59,4.4
+EMP0128,Karan Kumar,Female,51,karan.kumar128@company.in,9648203831,Enterprise Sales,Regional Sales Manager,Central,Maharashtra,Pune,Active,550261.2,7.43
+EMP0129,Priya Patel,Female,29,priya.patel129@company.in,9471529479,Sales,Business Development Executive,East,Bihar,Patna,Resigned,1148556.26,2.34
+EMP0130,Vikram Iyer,Male,25,vikram.iyer130@company.in,9203112776,Sales,Area Sales Manager,West,Uttar Pradesh,Noida,Active,609513.13,7.06
+EMP0131,Shreya Singh,Male,34,shreya.singh131@company.in,9306821205,Retail Sales,Sales Manager,East,Delhi,New Delhi,Active,771483.67,7.05
+EMP0132,Neha Mishra,Female,34,neha.mishra132@company.in,9308779565,Sales,Sales Manager,East,Tamil Nadu,Madurai,Active,1283272.23,7.87
+EMP0133,Kavya Yadav,Female,39,kavya.yadav133@company.in,9375437080,Inside Sales,Sales Executive,East,Bihar,Patna,Active,1135832.3,5.19
+EMP0134,Vikram Reddy,Male,42,vikram.reddy134@company.in,9876021444,Inside Sales,Business Development Executive,East,Gujarat,Surat,Resigned,1053420.35,6.81
+EMP0135,Neha Sharma,Male,32,neha.sharma135@company.in,9582935742,Inside Sales,Sales Executive,Central,Gujarat,Ahmedabad,Active,841691.1,1.73
+EMP0136,Priya Mehta,Female,22,priya.mehta136@company.in,9716807655,Sales,Senior Sales Executive,North,Tamil Nadu,Coimbatore,Active,211625.81,1.98
+EMP0137,Arjun Das,Male,55,arjun.das137@company.in,9723705007,Retail Sales,Area Sales Manager,West,Karnataka,Bengaluru,Active,1233490.67,5.0
+EMP0138,Kavya Das,Male,29,kavya.das138@company.in,9740807426,Sales,Key Account Manager,Central,Madhya Pradesh,Indore,Inactive,1490302.73,1.92
+EMP0139,Kavya Rao,Female,39,kavya.rao139@company.in,9774096947,Sales,Sales Manager,Central,Karnataka,Hubballi,Active,1326656.93,2.8
+EMP0140,Rohan Mishra,Female,38,rohan.mishra140@company.in,9427300928,Enterprise Sales,Key Account Manager,Central,Karnataka,Mangaluru,Active,1348852.74,5.19
+EMP0141,Kavya Verma,Male,59,kavya.verma141@company.in,9235415271,Sales,Sales Executive,W,Tamil Nadu,Coimbatore,Active,263929.71,3.8
+EMP0142,Karan Kumar,Male,45,karan.kumar142@company.in,9678545132,Channel Sales,Key Account Manager,North,Karnataka,Mangaluru,Resigned,946885.48,2.58
+EMP0143,Amit Patel,Male,31,amit.patel143@company.in,9985307617,Inside Sales,Business Development Executive,West,Bihar,Patna,Resigned,616934.57,2.08
+EMP0144,Meera Das,Male,51,meera.das144@company.in,9005471375,Sales,Key Account Manager,West,Maharashtra,Nagpur,Active,805546.09,1.19
+EMP0145,Vikram Patel,Male,47,vikram.patel145@company.in,9921549494,Enterprise Sales,Area Sales Manager,Central,Telangana,Warangal,Active,1493058.26,4.82
+EMP0146,Meera Rao,Male,52,meera.rao146@company.in,9534480154,Retail Sales,Key Account Manager,East,Telangana,Hyderabad,Inactive,1107168.53,2.24
+EMP0147,Karan Mishra,Female,31,karan.mishra147@company.in,9632072132,Channel Sales,Sales Executive,East,Delhi,New Delhi,Active,589861.21,6.55
+EMP0148,Amit Kumar,Female,48,amit.kumar148@company.in,9404352415,Channel Sales,Key Account Manager,West,Uttar Pradesh,Lucknow,Active,1217188.22,1.87
+EMP0149,Aarav Nair,Female,32,aarav.nair149@company.in,9502293569,Inside Sales,Regional Sales Manager,East,Telangana,Hyderabad,Inactive,671829.68,4.58
+EMP0150,Ananya Patel,Male,34,ananya.patel150@company.in,9123628730,Sales,Sales Executive,North,Maharashtra,Mumbai,Active,571063.76,2.79
+EMP0151,Karan Rao,Female,42,karan.rao151@company.in,9525994187,Retail Sales,Regional Sales Manager,North,Uttar Pradesh,Noida,Active,1497058.16,5.74
+EMP0152,Aarav Nair,Male,23,aarav.nair152@company.in,9038404774,Inside Sales,Sales Executive,North,Uttar Pradesh,Noida,Active,254826.6,3.85
+EMP0153,Kavya Yadav,Male,28,kavya.yadav153@company.in,9212517061,Enterprise Sales,Area Sales Manager,West,Madhya Pradesh,Gwalior,Active,693878.93,3.07
+EMP0154,Arjun Verma,Female,43,arjun.verma154@company.in,9765646008,Channel Sales,Business Development Executive,Central,Uttar Pradesh,Kanpur,Active,315942.92,7.22
+EMP0155,Sneha Mishra,Female,28,sneha.mishra155@company.in,9533113475,Inside Sales,Business Development Executive,East,Kerala,Kozhikode,Inactive,691951.6,2.11
+EMP0156,Rahul Verma,Male,31,rahul.verma156@company.in,9808099155,Sales,Key Account Manager,South,Gujarat,Surat,Active,1419605.48,1.58
+EMP0157,Arjun Joshi,Male,39,arjun.joshi157@company.in,9813312205,Inside Sales,Sales Manager,Central,Bihar,Patna,Active,912249.22,7.51
+EMP0158,Ananya Nair,Male,43,ananya.nair158@company.in,9444070388,Channel Sales,Area Sales Manager,East,Uttar Pradesh,Noida,Active,215051.12,3.52
+EMP0159,Sneha Mehta,Male,38,sneha.mehta159@company.in,9286814318,Sales,Regional Sales Manager,East,Bihar,Patna,Active,1224924.8,6.28
+EMP0160,Meera Verma,Female,27,meera.verma160@company.in,9312547550,Inside Sales,Business Development Executive,West,Bihar,Gaya,Active,228424.14,1.78
+EMP0161,Pooja Kumar,Female,33,pooja.kumar161@company.in,9457150392,Sales,Sales Manager,North,Delhi,New Delhi,Active,163397.16,4.25
+EMP0162,Rohan Das,Male,40,rohan.das162@company.in,9607954981,Channel Sales,Regional Sales Manager,Central,Kerala,Kozhikode,Inactive,451405.57,5.49
+EMP0163,Arjun Joshi,Female,33,arjun.joshi163@company.in,9632870687,Channel Sales,Regional Sales Manager,East,Delhi,New Delhi,Resigned,1108682.83,7.56
+EMP0164,Rahul Mehta,Female,46,rahul.mehta164@company.in,9786473158,Sales,Sales Manager,South,Uttar Pradesh,Noida,Resigned,1293712.49,3.21
+EMP0165,Amit Joshi,Female,24,amit.joshi165@company.in,9003575881,Enterprise Sales,Sales Executive,South,Delhi,New Delhi,Active,460838.74,1.31
+EMP0166,Aarav Verma,Female,35,aarav.verma166@company.in,9944555192,Channel Sales,Area Sales Manager,Central,Madhya Pradesh,Gwalior,Active,334948.74,7.96
+EMP0167,Rahul Joshi,Female,24,rahul.joshi167@company.in,9279848126,Enterprise Sales,Senior Sales Executive,West,Madhya Pradesh,Bhopal,Inactive,629305.43,5.89
+EMP0168,Vikram Kumar,Male,28,vikram.kumar168@company.in,9973060371,Channel Sales,Regional Sales Manager,West,Maharashtra,Pune,Inactive,1208968.16,3.64
+EMP0169,Arjun Das,Female,22,arjun.das169@company.in,9675482938,Retail Sales,Senior Sales Executive,East,Delhi,New Delhi,Active,800091.61,5.45
+EMP0170,Rohan Kumar,Male,59,rohan.kumar170@company.in,9901334130,Enterprise Sales,Sales Executive,South,Tamil Nadu,Madurai,Resigned,287434.97,4.54
+EMP0171,Vikram Iyer,Female,21,vikram.iyer171@company.in,9051783472,Channel Sales,Sales Manager,West,Bihar,Patna,Inactive,344149.37,4.01
+EMP0172,Sneha Gupta,Male,41,sneha.gupta172@company.in,9369313782,Inside Sales,Regional Sales Manager,North,Kerala,Kozhikode,Resigned,834342.59,3.87
+EMP0173,Neha Joshi,Male,56,neha.joshi173@company.in,9177932180,Channel Sales,Area Sales Manager,Central,Gujarat,Vadodara,Active,888045.7,4.72
+EMP0174,Meera Iyer,Male,30,meera.iyer174@company.in,9766543225,Inside Sales,Area Sales Manager,West,Madhya Pradesh,Indore,Active,711524.27,6.31
+EMP0175,Pooja Verma,Male,47,pooja.verma175@company.in,9285367545,Channel Sales,Sales Executive,East,Delhi,New Delhi,Active,1107583.12,2.17
+EMP0176,Shreya Mishra,Male,52,shreya.mishra176@company.in,9958033844,Sales,Sales Executive,North,Bihar,Patna,Active,1409448.56,6.79
+EMP0177,Neha Yadav,Female,21,neha.yadav177@company.in,96968/01885,Inside Sales,Area Sales Manager,Central,Uttar Pradesh,Kanpur,Inactive,908798.27,7.63
+EMP0178,Aarav Sharma,Male,56,aarav.sharma178@company.in,9310232790,Enterprise Sales,Business Development Executive,West,Tamil Nadu,Coimbatore,Inactive,1253122.99,4.83
+EMP0179,Aarav Nair,Male,25,aarav.nair179@company.in,9572298336,Enterprise Sales,Regional Sales Manager,East,Tamil Nadu,Chennai,Inactive,488131.66,5.37
+EMP0180,Amit Verma,Male,38,amit.verma180@company.in,9370044050,Channel Sales,Sales Executive,West,Uttar Pradesh,Kanpur,Active,483627.6,3.49
+EMP0181,Rahul Iyer,Male,22,rahul.iyer181@company.in,9630356662,Channel Sales,Area Sales Manager,Central,Tamil Nadu,Coimbatore,Resigned,1384887.01,1.08
+EMP0182,Kavya Rao,Female,26,kavya.rao182@company.in,9948419380,Retail Sales,Sales Executive,West,Kerala,Kochi,Active,847666.42,6.18
+EMP0183,Rahul Mehta,Female,42,rahul.mehta183@company.in,9966538532,Inside Sales,Sales Manager,South,Gujarat,Surat,Active,1100119.62,3.61
+EMP0184,Vikram Das,Female,26,vikram.das184@company.in,9831302989,Channel Sales,Key Account Manager,East,Bihar,Patna,Resigned,423554.06,5.11
+EMP0185,Rahul Mishra,Female,21,rahul.mishra185@company.in,9036083209,Inside Sales,Sales Executive,Central,Bihar,Patna,Inactive,439801.62,5.65
+EMP0186,Pooja Verma,Male,41,pooja.verma186@company.in,98389/27088,Enterprise Sales,Senior Sales Executive,West,Madhya Pradesh,Indore,Active,1334584.56,6.17
+EMP0187,Shreya Yadav,Female,25,shreya.yadav187@company.in,9171290169,Enterprise Sales,Regional Sales Manager,East,Karnataka,Bengaluru,Active,1212138.83,3.78
+EMP0188,Priya Sharma,Female,28,priya.sharma188@company.in,9290858600,Channel Sales,Sales Executive,South,Uttar Pradesh,Kanpur,Inactive,705308.28,7.12
+EMP0189,Vikram Mehta,Female,56,vikram.mehta189@company.in,9141159835,Channel Sales,Sales Manager,West,Madhya Pradesh,Indore,Inactive,703055.92,5.59
+EMP0190,Aarav Singh,Female,49,aarav.singh190@company.in,9409416232,Retail Sales,Area Sales Manager,Central,Madhya Pradesh,Bhopal,Active,487441.88,4.61
+EMP0191,Sneha Iyer,Male,44,sneha.iyer191@company.in,9866439099,Sales,Sales Executive,Central,Delhi,New Delhi,Active,897051.11,4.52
+EMP0192,Priya Iyer,Female,43,priya.iyer192@company.in,9062858463,Channel Sales,Sales Executive,Central,Madhya Pradesh,Bhopal,Inactive,845160.02,2.13
+EMP0193,Aarav Mishra,Male,52,aarav.mishra193@company.in,9929923189,Inside Sales,Sales Manager,East,Karnataka,Mysuru,Active,1167717.85,7.1
+EMP0194,Amit Das,Female,21,amit.das194@company.in,91125-01046,Enterprise Sales,Sales Executive,Central,Gujarat,Vadodara,Inactive,1066511.93,6.41
+EMP0195,Sneha Kumar,Female,37,sneha.kumar195@company.in,9824985877,Sales,Business Development Executive,North,Karnataka,Bengaluru,Active,1218603.57,4.16
+EMP0196,Amit Patel,Male,35,amit.patel196@company.in,9248712175,Inside Sales,Key Account Manager,North,Maharashtra,Mumbai,Active,250042.32,3.63
+EMP0197,Meera Singh,Male,49,meera.singh197@company.in,9222576339,Retail Sales,Sales Manager,East,Telangana,Warangal,Inactive,653875.56,5.42
+EMP0198,Rahul Rao,Female,45,rahul.rao198@company.in,9378994693,Sales,Sales Manager,Central,Gujarat,Vadodara,Active,413216.52,7.23
+EMP0199,Meera Das,Male,51,meera.das199@company.in,9249394459,Inside Sales,Senior Sales Executive,Central,Karnataka,Hubballi,Active,944481.66,2.3
+EMP0200,Meera Joshi,Female,32,meera.joshi200@company.in,9909112961,Sales,Regional Sales Manager,North,Maharashtra,Pune,Active,1160114.32,2.58
+EMP0201,Kavya Rao,Female,33,kavya.rao201@company.in,9365964366,Inside Sales,Senior Sales Executive,Central,Delhi,New Delhi,Active,192051.28,2.82
+EMP0202,Priya Rao,Female,55,priya.rao202@company.in,9471587776,Channel Sales,Regional Sales Manager,South,Delhi,New Delhi,Active,240795.48,1.66
+EMP0203,Rohan Mehta,Male,47,rohan.mehta203@company.in,9202342542,Enterprise Sales,Sales Executive,West,Kerala,Kochi,Active,840708.22,1.04
+EMP0204,Amit Kumar,Male,30,amit.kumar204@company.in,9283219832,Retail Sales,Regional Sales Manager,South,Delhi,New Delhi,Active,783535.06,4.1
+EMP0205,Rahul Reddy,Female,40,rahul.reddy205@company.in,9581651764,Inside Sales,Business Development Executive,North,Madhya Pradesh,Bhopal,Active,1025662.59,2.93
+EMP0206,Amit Sharma,Male,32,amit.sharma206@company.in,9551013106,Retail Sales,Sales Manager,West,Uttar Pradesh,Lucknow,Active,1378787.6,5.47
+EMP0207,Pooja Mishra,Male,58,pooja.mishra207@company.in,9135977537,Channel Sales,Senior Sales Executive,North,Maharashtra,Mumbai,Active,1082417.69,5.18
+EMP0208,Meera Joshi,Male,43,meera.joshi208@company.in,9782234906,Sales,Key Account Manager,Central,Gujarat,Vadodara,Active,619134.56,4.05
+EMP0209,Arjun Sharma,Female,50,arjun.sharma209@company.in,9211691315,Enterprise Sales,Area Sales Manager,Central,Karnataka,Hubballi,Resigned,1175044.88,7.77
+EMP0210,Neha Mehta,Female,31,neha.mehta210@company.in,9779603349,Inside Sales,Key Account Manager,South,Gujarat,Vadodara,Active,283086.95,6.81
+EMP0211,Vikram Mehta,Female,58,vikram.mehta211@company.in,9977260069,Sales,Key Account Manager,South,Delhi,New Delhi,Active,768882.42,6.08
+EMP0212,Rahul Patel,Male,35,rahul.patel212@company.in,9660873941,Channel Sales,Sales Executive,West,Gujarat,Ahmedabad,Inactive,637895.1,7.02
+EMP0213,Rahul Gupta,Male,52,rahul.gupta213@company.in,9700452895,Inside Sales,Area Sales Manager,North,Uttar Pradesh,Kanpur,Active,327732.34,6.98
+EMP0214,Karan Mishra,Male,54,karan.mishra214@company.in,9557678529,Retail Sales,Sales Manager,West,Tamil Nadu,Madurai,Inactive,923851.31,3.36
+EMP0215,Rohan Iyer,Female,41,rohan.iyer215@company.in,9936539103,Inside Sales,Business Development Executive,North,Bihar,Patna,Active,898355.59,2.4
+EMP0216,Neha Das,Male,43,neha.das216@company.in,9779640861,Enterprise Sales,Key Account Manager,North,Gujarat,Surat,Inactive,687118.7,6.79
+EMP0217,Meera Joshi,Female,41,meera.joshi217@company.in,9607238394,Inside Sales,Regional Sales Manager,North,Delhi,New Delhi,Resigned,1495137.7,6.57
+EMP0218,Vikram Verma,Male,32,vikram.verma218@company.in,9088770792,Retail Sales,Key Account Manager,East,Bihar,Gaya,Inactive,469859.99,5.74
+EMP0219,Karan Nair,Female,58,karan.nair219@company.in,9425780227,Sales,Business Development Executive,East,Uttar Pradesh,Noida,Active,1409826.87,2.86
+EMP0220,Aarav Singh,Female,22,aarav.singh220@company.in,9564233590,Retail Sales,Area Sales Manager,South,Tamil Nadu,Coimbatore,Active,883078.93,3.43
+EMP0221,Arjun Mishra,Female,55,arjun.mishra221@company.in,9770917077,Enterprise Sales,Area Sales Manager,West,Tamil Nadu,Coimbatore,Active,369767.84,5.17
+EMP0222,Neha Gupta,Female,23,neha.gupta222@company.in,9975989379,Retail Sales,Sales Manager,Central,Bihar,Patna,Resigned,1208678.34,4.24
+EMP0223,Ananya Kumar,Female,43,ananya.kumar223@company.in,9136366058,Enterprise Sales,Regional Sales Manager,East,Kerala,Kochi,Resigned,1260367.78,2.21
+EMP0224,Meera Sharma,Male,35,meera.sharma224@company.in,9993847894,Sales,Sales Manager,West,Telangana,Warangal,Active,1407599.13,6.75
+EMP0225,Priya Nair,Female,30,priya.nair225@company.in,9830764946,Channel Sales,Sales Manager,Central,Uttar Pradesh,Kanpur,Active,1147470.01,1.23
+EMP0226,Kavya Joshi,Male,28,kavya.joshi226@company.in,9598694716,Inside Sales,Sales Executive,West,Uttar Pradesh,Noida,Active,455804.2,5.3
+EMP0227,Aarav Iyer,Female,41,aarav.iyer227@company.in,9055270059,Channel Sales,Sales Executive,North,Kerala,Kozhikode,Inactive,448672.24,3.67
+EMP0228,Meera Yadav,Male,33,meera.yadav228@company.in,9047254590,Sales,Senior Sales Executive,South,Madhya Pradesh,Bhopal,Active,700459.94,2.13
+EMP0229,Rahul Verma,Male,34,rahul.verma229@company.in,9662202233,Retail Sales,Senior Sales Executive,West,Telangana,Hyderabad,Active,741538.57,7.29
+EMP0230,Rahul Sharma,Female,34,rahul.sharma230@company.in,9437391257,Retail Sales,Key Account Manager,North,Tamil Nadu,Chennai,Active,1346345.39,7.54
+EMP0231,Amit Gupta,Male,36,amit.gupta231@company.in,9295114461,Retail Sales,Regional Sales Manager,Central,Kerala,Kochi,Inactive,879400.32,6.91
+EMP0232,Kavya Mehta,Male,26,kavya.mehta232@company.in,9917984935,Retail Sales,Key Account Manager,East,Telangana,Hyderabad,Inactive,1090538.4,3.27
+EMP0233,Aarav Iyer,Female,42,aarav.iyer233@company.in,9752503569,Retail Sales,Sales Executive,West,Tamil Nadu,Chennai,Active,731828.27,3.13
+EMP0234,Ananya Gupta,Male,25,ananya.gupta234@company.in,9368178998,Enterprise Sales,Regional Sales Manager,North,Kerala,Kochi,Active,963306.75,2.14
+EMP0235,Amit Joshi,Male,42,amit.joshi235@company.in,9660189150,Retail Sales,Senior Sales Executive,East,Delhi,New Delhi,Inactive,1428120.65,6.47
+EMP0236,Vikram Yadav,Female,33,vikram.yadav236@company.in,9365197667,Inside Sales,Area Sales Manager,Central,Kerala,Kozhikode,Inactive,452830.05,2.58
+EMP0237,Karan Nair,Female,36,karan.nair237@company.in,9354696342,Inside Sales,Key Account Manager,West,Delhi,New Delhi,Active,431594.3,3.07
+EMP0238,Sneha Reddy,Female,56,sneha.reddy238@company.in,9151453261,Channel Sales,Sales Manager,Central,Telangana,Hyderabad,Active,571081.07,1.85
+EMP0239,Amit Patel,Female,35,amit.patel239@company.in,9838311436,Retail Sales,Business Development Executive,South,Madhya Pradesh,Indore,Active,259660.01,7.95
+EMP0240,Pooja Yadav,Female,50,pooja.yadav240@company.in,9284241391,Enterprise Sales,Area Sales Manager,North,Uttar Pradesh,Kanpur,Resigned,422063.31,7.54
+EMP0241,Vikram Nair,Male,41,vikram.nair241@company.in,9369100049,Enterprise Sales,Senior Sales Executive,West,Karnataka,Mangaluru,Active,1471854.6,5.72
+EMP0242,Meera Patel,Male,22,meera.patel242@company.in,9015358997,Sales,Business Development Executive,North,Tamil Nadu,Coimbatore,Active,230923.46,1.92
+EMP0243,Priya Iyer,Male,47,priya.iyer243@company.in,9819817898,Enterprise Sales,Sales Executive,South,Telangana,Warangal,Active,1199564.88,5.71
+EMP0244,Rohan Nair,Female,51,rohan.nair244@company.in,9814367494,Enterprise Sales,Regional Sales Manager,South,Madhya Pradesh,Gwalior,Resigned,353428.11,6.96
+EMP0245,Meera Reddy,Male,36,meera.reddy245@company.in,9378033152,Channel Sales,Sales Manager,East,Madhya Pradesh,Indore,Active,1005510.66,5.15
+EMP0246,Shreya Mishra,Male,43,shreya.mishra246@company.in,9608514367,Retail Sales,Regional Sales Manager,East,Madhya Pradesh,Bhopal,Active,585680.87,4.88
+EMP0247,Kavya Singh,Male,40,kavya.singh247@company.in,9248585148,Sales,Area Sales Manager,West,Uttar Pradesh,Lucknow,Inactive,1468672.4,3.83
+EMP0248,Priya Das,Male,21,priya.das248@company.in,9940013572,Sales,Sales Manager,West,Tamil Nadu,Coimbatore,Active,311408.7,5.01
+EMP0249,Rohan Iyer,Female,39,rohan.iyer249@company.in,9585345273,Enterprise Sales,Senior Sales Executive,East,Uttar Pradesh,Kanpur,Active,880855.47,1.6
+EMP0250,Amit Gupta,Male,34,amit.gupta250@company.in,9995125350,Enterprise Sales,Area Sales Manager,North,Tamil Nadu,Madurai,Active,333179.23,7.26
+EMP0251,Sneha Joshi,Female,45,sneha.joshi251@company.in,9952444788,Channel Sales,Regional Sales Manager,North,Uttar Pradesh,Lucknow,Active,1406367.34,5.73
+EMP0252,Pooja Joshi,Male,43,pooja.joshi252@company.in,9189852032,Inside Sales,Sales Executive,East,Madhya Pradesh,Bhopal,Resigned,760316.91,7.9
+EMP0253,Priya Das,Female,58,priya.das253@company.in,9689650108,Enterprise Sales,Senior Sales Executive,North,Delhi,New Delhi,Active,691973.4,3.37
+EMP0254,Aarav Mehta,Female,54,aarav.mehta254@company.in,9303593061,Sales,Business Development Executive,East,Delhi,New Delhi,Inactive,879376.51,1.55
+EMP0255,Vikram Mishra,Female,49,vikram.mishra255@company.in,9234069683,Retail Sales,Senior Sales Executive,West,Bihar,Gaya,Inactive,1207683.91,2.94
+EMP0256,Sneha Rao,Female,46,sneha.rao256@company.in,9695577524,Enterprise Sales,Key Account Manager,Central,Karnataka,Mangaluru,Active,799725.23,6.67
+EMP0257,Priya Mishra,Female,41,priya.mishra257@company.in,9604136451,Retail Sales,Key Account Manager,East,Uttar Pradesh,Lucknow,Inactive,1372477.43,6.85
+EMP0258,Shreya Das,Female,24,shreya.das258@company.in,9017515986,Sales,Business Development Executive,East,Telangana,Hyderabad,Active,710418.67,1.1
+EMP0259,Aarav Iyer,Female,52,aarav.iyer259@company.in,9464949696,Channel Sales,Sales Manager,East,Kerala,Kochi,Inactive,479618.17,5.19
+EMP0260,Arjun Yadav,Male,39,arjun.yadav260@company.in,9277693324,Retail Sales,Business Development Executive,Central,Madhya Pradesh,Bhopal,Active,498440.3,1.79
+EMP0261,Sneha Yadav,Female,42,sneha.yadav261@company.in,9704097708,Enterprise Sales,Area Sales Manager,North,Uttar Pradesh,Noida,Inactive,1171623.42,5.76
+EMP0262,Rohan Iyer,Female,25,rohan.iyer262@company.in,9811827873,Inside Sales,Sales Executive,West,Uttar Pradesh,Kanpur,Resigned,205927.92,7.77
+EMP0263,Priya Nair,Male,33,priya.nair263@company.in,9483511196,Channel Sales,Senior Sales Executive,West,Uttar Pradesh,Noida,Active,622416.1,6.48
+EMP0264,Amit Gupta,Female,34,amit.gupta264@company.in,9578026567,Retail Sales,Senior Sales Executive,West,Delhi,New Delhi,Active,930785.68,6.83
+EMP0265,Vikram Reddy,Female,55,vikram.reddy265@company.in,9127565527,Inside Sales,Key Account Manager,Central,Karnataka,Bengaluru,Resigned,1488569.25,2.46
+EMP0266,Sneha Patel,Male,43,sneha.patel266@company.in,9160486617,Retail Sales,Key Account Manager,East,Uttar Pradesh,Kanpur,Active,1094108.28,3.31
+EMP0267,Karan Rao,Male,46,karan.rao267@company.in,9706345408,Enterprise Sales,Sales Executive,South,Bihar,Patna,Active,1375820.37,2.7
+EMP0268,Priya Rao,Male,55,priya.rao268@company.in,9072103720,Inside Sales,Sales Executive,Central,Maharashtra,Nagpur,Active,996407.39,6.66
+EMP0269,Ananya Singh,Male,39,ananya.singh269@company.in,9017611854,Enterprise Sales,Regional Sales Manager,North,Tamil Nadu,Chennai,Active,381969.77,4.63
+EMP0270,Rohan Verma,Male,51,rohan.verma270@company.in,9378893028,Inside Sales,Business Development Executive,Central,Gujarat,Ahmedabad,Inactive,1345983.89,6.71
+EMP0271,Rohan Das,Male,28,rohan.das271@company.in,9284249374,Enterprise Sales,Area Sales Manager,North,Kerala,Kochi,Active,1068647.27,7.52
+EMP0272,Sneha Nair,Male,49,sneha.nair272@company.in,9924681360,Channel Sales,Senior Sales Executive,North,Uttar Pradesh,Lucknow,Active,429204.16,4.53
+EMP0273,Pooja Patel,Female,40,pooja.patel273@company.in,9425278386,Retail Sales,Key Account Manager,North,Maharashtra,Nagpur,Resigned,658513.19,3.37
+EMP0274,Ananya Yadav,Female,38,ananya.yadav274@company.in,9329069138,Enterprise Sales,Key Account Manager,Central,Madhya Pradesh,Gwalior,Active,1021728.81,4.57
+EMP0275,Amit Mishra,Male,58,amit.mishra275@company.in,9294576723,Retail Sales,Key Account Manager,North,Maharashtra,Nagpur,Active,993722.66,5.47
+EMP0276,Meera Nair,Male,47,meera.nair276@company.in,9566894013,Channel Sales,Sales Executive,East,Uttar Pradesh,Kanpur,Inactive,1269909.67,5.97
+EMP0277,Kavya Patel,Male,51,kavya.patel277@company.in,9073611515,Retail Sales,Key Account Manager,South,Telangana,Warangal,Active,1088503.08,5.41
+EMP0278,Meera Iyer,Female,50,meera.iyer278@company.in,9300181156,Channel Sales,Key Account Manager,Central,Maharashtra,Mumbai,Active,1476698.38,2.75
+EMP0279,Aarav Kumar,Female,49,aarav.kumar279@company.in,9344524190,Retail Sales,Sales Executive,South,Bihar,Gaya,Inactive,842380.9,3.25
+EMP0280,Priya Sharma,Male,25,priya.sharma280@company.in,9328478498,Enterprise Sales,Sales Executive,East,Uttar Pradesh,Lucknow,Active,529880.53,6.76
+EMP0281,Meera Singh,Male,21,meera.singh281@company.in,9007331098,Inside Sales,Area Sales Manager,South,Karnataka,Mysuru,Inactive,520584.01,5.37
+EMP0282,Neha Verma,Male,57,neha.verma282@company.in,9690165291,Enterprise Sales,Area Sales Manager,East,Madhya Pradesh,Bhopal,Active,1482309.53,6.28
+EMP0283,Priya Das,Female,49,priya.das283@company.in,9498927253,Retail Sales,Regional Sales Manager,North,Karnataka,Hubballi,Active,242051.94,2.31
+EMP0284,Shreya Iyer,Female,50,shreya.iyer284@company.in,9532891016,Enterprise Sales,Sales Executive,North,Uttar Pradesh,Kanpur,Resigned,1119209.13,2.99
+EMP0285,Ananya Mehta,Female,21,ananya.mehta285@company.in,9345402044,Inside Sales,Sales Manager,Central,Maharashtra,Nagpur,Active,306003.81,6.85
+EMP0286,Vikram Sharma,Male,27,vikram.sharma286@company.in,9461362191,Channel Sales,Sales Executive,Central,Bihar,Patna,Active,705125.49,5.64
+EMP0287,Shreya Kumar,Male,38,shreya.kumar287@company.in,9506696903,Channel Sales,Key Account Manager,East,Kerala,Kozhikode,Active,1269353.36,4.56
+EMP0288,Priya Gupta,Male,23,priya.gupta288@company.in,9610886629,Enterprise Sales,Sales Manager,North,Kerala,Kochi,Active,1008121.18,3.49
+EMP0289,Sneha Das,Female,41,sneha.das289@company.in,9009292780,Retail Sales,Senior Sales Executive,South,Maharashtra,Pune,Active,848346.2,3.89
+EMP0290,Ananya Gupta,Female,53,ananya.gupta290@company.in,9984458777,Sales,Sales Executive,Central,Madhya Pradesh,Gwalior,Active,481493.35,6.69
+EMP0291,Rohan Sharma,Female,50,rohan.sharma291@company.in,9794416790,Enterprise Sales,Senior Sales Executive,West,Karnataka,Bengaluru,Active,421706.11,7.23
+EMP0292,Meera Yadav,Male,40,meera.yadav292@company.in,9778462939,Sales,Senior Sales Executive,South,Telangana,Warangal,Resigned,750550.78,4.42
+EMP0293,Rahul Sharma,Male,53,rahul.sharma293@company.in,9072069273,Inside Sales,Business Development Executive,West,Kerala,Kochi,Active,1155513.85,4.12
+EMP0294,Ananya Das,Female,49,ananya.das294@company.in,9653689960,Enterprise Sales,Sales Executive,Central,Madhya Pradesh,Indore,Active,1455816.11,6.01
+EMP0295,Vikram Verma,Female,53,vikram.verma295@company.in,9719437198,Channel Sales,Key Account Manager,North,Karnataka,Hubballi,Active,356745.08,6.1
+EMP0296,Amit Gupta,Female,56,amit.gupta296@company.in,9215351354,Retail Sales,Key Account Manager,East,Gujarat,Surat,Active,1068518.96,2.92
+EMP0297,Amit Das,Male,57,amit.das297@company.in,9825094748,Retail Sales,Regional Sales Manager,South,Delhi,New Delhi,Inactive,563461.65,2.86
+EMP0298,Pooja Mehta,Female,54,pooja.mehta298@company.in,9899002206,Inside Sales,Senior Sales Executive,Central,Madhya Pradesh,Gwalior,Inactive,1362779.62,5.08
+EMP0299,Amit Verma,Female,26,amit.verma299@company.in,9728817943,Enterprise Sales,Business Development Executive,West,Karnataka,Mysuru,Active,264704.49,4.05
+EMP0300,Kavya Singh,Female,41,kavya.singh300@company.in,9163766809,Channel Sales,Area Sales Manager,West,Maharashtra,Mumbai,Active,217043.01,5.36
+EMP0301,Priya Nair,Female,28,priya.nair301@company.in,9475486701,Inside Sales,Sales Executive,West,Tamil Nadu,Coimbatore,Active,1187808.63,1.43
+EMP0302,Pooja Iyer,Male,43,pooja.iyer302@company.in,9670411041,Inside Sales,Sales Manager,East,Uttar Pradesh,Noida,Active,575969.79,1.75
+EMP0303,Arjun Kumar,Female,31,arjun.kumar303@company.in,9199307839,Retail Sales,Senior Sales Executive,Central,Kerala,Kochi,Active,1172998.36,2.97
+EMP0304,Aarav Mehta,Male,28,aarav.mehta304@company.in,9184952297,Retail Sales,Senior Sales Executive,South,Gujarat,Surat,Active,171638.01,7.75
+EMP0305,Meera Kumar,Male,57,meera.kumar305@company.in,9699767844,Retail Sales,Senior Sales Executive,West,Madhya Pradesh,Indore,Active,568083.81,2.41
+EMP0306,Shreya Gupta,Male,35,shreya.gupta306@company.in,9345039464,Channel Sales,Business Development Executive,North,Gujarat,Vadodara,Resigned,611518.79,7.9
+EMP0307,Neha Yadav,Female,45,neha.yadav307@company.in,9940845357,Retail Sales,Business Development Executive,South,Delhi,New Delhi,Active,751119.93,4.42
+EMP0308,Pooja Mishra,Female,53,pooja.mishra308@company.in,9678742985,Channel Sales,Business Development Executive,East,Kerala,Kozhikode,Active,1438647.69,7.43
+EMP0309,Neha Reddy,Female,54,neha.reddy309@company.in,9342841286,Enterprise Sales,Sales Executive,West,Bihar,Patna,Active,1152199.42,2.6
+EMP0310,Arjun Reddy,Female,21,arjun.reddy310@company.in,9690729569,Sales,Regional Sales Manager,West,Delhi,New Delhi,Active,831260.34,1.05
+EMP0311,Neha Nair,Male,51,neha.nair311@company.in,9721670983,Inside Sales,Regional Sales Manager,West,Uttar Pradesh,Noida,Active,262351.14,7.04
+EMP0312,Sneha Mehta,Male,41,sneha.mehta312@company.in,9739654364,Channel Sales,Key Account Manager,North,Karnataka,Hubballi,Active,410113.14,1.9
+EMP0313,Rohan Reddy,Male,27,rohan.reddy313@company.in,9843114699,Sales,Business Development Executive,Central,Telangana,Hyderabad,Inactive,1478010.64,1.35
+EMP0314,Neha Sharma,Female,41,neha.sharma314@company.in,9408049837,Retail Sales,Key Account Manager,East,Karnataka,Mangaluru,Active,301111.68,5.27
+EMP0315,Kavya Rao,Female,30,kavya.rao315@company.in,9580694763,Inside Sales,Regional Sales Manager,North,Karnataka,Hubballi,Active,932769.93,2.98
+EMP0316,Meera Patel,Male,23,meera.patel316@company.in,9942872856,Inside Sales,Area Sales Manager,West,Karnataka,Bengaluru,Active,1112391.2,3.75
+EMP0317,Karan Rao,Male,37,karan.rao317@company.in,9122765993,Sales,Sales Executive,East,Karnataka,Mangaluru,Active,1079256.86,6.24
+EMP0318,Karan Gupta,Female,27,karan.gupta318@company.in,9063735843,Channel Sales,Sales Executive,West,Maharashtra,Mumbai,Active,548819.75,1.63
+EMP0319,Amit Mehta,Female,44,amit.mehta319@company.in,9260087252,Channel Sales,Area Sales Manager,West,Maharashtra,Mumbai,Active,831078.95,2.83
+EMP0320,Vikram Mishra,Female,52,vikram.mishra320@company.in,9160175163,Enterprise Sales,Area Sales Manager,East,Uttar Pradesh,Noida,Active,1119526.73,1.87
+EMP0321,Amit Patel,Female,48,amit.patel321@company.in,9363815635,Inside Sales,Key Account Manager,North,Maharashtra,Mumbai,Active,582990.34,2.35
+EMP0322,Priya Mehta,Female,30,priya.mehta322@company.in,9903682666,Enterprise Sales,Regional Sales Manager,South,Uttar Pradesh,Noida,Active,1286189.71,1.21
+EMP0323,Rahul Kumar,Male,42,rahul.kumar323@company.in,9592206713,Enterprise Sales,Key Account Manager,North,Maharashtra,Nagpur,Active,705044.85,5.93
+EMP0324,Vikram Rao,Female,58,vikram.rao324@company.in,9372238475,Retail Sales,Key Account Manager,West,Tamil Nadu,Chennai,Inactive,1308735.97,6.91
+EMP0325,Vikram Singh,Female,55,vikram.singh325@company.in,9081831395,Retail Sales,Key Account Manager,East,Karnataka,Hubballi,Inactive,1478273.59,7.37
+EMP0326,Sneha Gupta,Male,32,sneha.gupta326@company.in,9790875227,Channel Sales,Senior Sales Executive,East,Bihar,Patna,Active,888289.58,6.0
+EMP0327,Amit Nair,Female,26,amit.nair327@company.in,9838118660,Channel Sales,Sales Manager,Central,Uttar Pradesh,Lucknow,Active,1197434.29,6.66
+EMP0328,Priya Reddy,Female,49,priya.reddy328@company.in,9740305146,Enterprise Sales,Regional Sales Manager,Central,Bihar,Patna,Active,550325.75,2.86
+EMP0329,Vikram Mehta,Male,36,vikram.mehta329@company.in,9552118464,Channel Sales,Area Sales Manager,Central,Maharashtra,Nagpur,Active,750533.14,7.3
+EMP0330,Vikram Singh,Male,48,vikram.singh330@company.in,9149285926,Inside Sales,Regional Sales Manager,East,Delhi,New Delhi,Active,1406407.55,1.17
+EMP0331,Pooja Joshi,Male,51,pooja.joshi331@company.in,9513102260,Sales,Sales Manager,West,Karnataka,Bengaluru,Active,280974.59,1.45
+EMP0332,Meera Das,Male,22,meera.das332@company.in,9159135405,Sales,Sales Manager,South,Delhi,New Delhi,Active,1071390.84,5.64
+EMP0333,Priya Yadav,Male,35,priya.yadav333@company.in,9042376415,Retail Sales,Regional Sales Manager,South,Kerala,Kozhikode,Active,1415842.97,3.46
+EMP0334,Aarav Kumar,Male,28,aarav.kumar334@company.in,9254737918,Channel Sales,Sales Executive,South,Uttar Pradesh,Noida,Active,401896.63,2.32
+EMP0335,Priya Kumar,Male,49,priya.kumar335@company.in,9554088879,Channel Sales,Sales Manager,North,Madhya Pradesh,Gwalior,Inactive,1116087.97,5.81
+EMP0336,Pooja Gupta,Male,47,pooja.gupta336@company.in,9918840699,Inside Sales,Sales Executive,Central,Kerala,Kozhikode,Active,585138.51,6.44
+EMP0337,Pooja Das,Female,32,pooja.das337@company.in,9543673000,Retail Sales,Sales Executive,Central,Maharashtra,Nagpur,Resigned,433389.36,6.52
+EMP0338,Sneha Joshi,Female,46,sneha.joshi338@company.in,9079273702,Sales,Senior Sales Executive,East,Gujarat,Surat,Active,1380704.43,7.5
+EMP0339,Meera Das,Male,43,meera.das339@company.in,9662609041,Sales,Key Account Manager,West,Maharashtra,Pune,Active,1426715.4,5.74
+EMP0340,Aarav Mehta,Female,50,aarav.mehta340@company.in,9538689204,Retail Sales,Regional Sales Manager,East,Gujarat,Vadodara,Active,1397037.38,6.75
+EMP0341,Rahul Iyer,Female,41,rahul.iyer341@company.in,9366594028,Sales,Business Development Executive,South,Maharashtra,Pune,Active,1472939.85,7.9
+EMP0342,Sneha Das,Male,39,sneha.das342@company.in,9413662409,Enterprise Sales,Senior Sales Executive,East,Tamil Nadu,Coimbatore,Resigned,473098.59,5.37
+EMP0343,Rohan Reddy,Female,49,rohan.reddy343@company.in,9185793118,Sales,Area Sales Manager,East,Maharashtra,Mumbai,Resigned,1322546.32,2.22
+EMP0344,Priya Rao,Female,40,priya.rao344@company.in,9988536034,Inside Sales,Senior Sales Executive,West,Kerala,Kozhikode,Active,1469541.55,7.75
+EMP0345,Aarav Mishra,Female,32,aarav.mishra345@company.in,9298891238,Retail Sales,Business Development Executive,West,Tamil Nadu,Coimbatore,Inactive,529994.36,1.49
+EMP0346,Ananya Mehta,Male,25,ananya.mehta346@company.in,9999781465,Retail Sales,Business Development Executive,East,Maharashtra,Pune,Inactive,733290.83,6.57
+EMP0347,Pooja Sharma,Male,56,pooja.sharma347@company.in,9161914373,Inside Sales,Regional Sales Manager,Central,Kerala,Kozhikode,Active,833160.33,2.14
+EMP0348,Ananya Patel,Male,39,ananya.patel348@company.in,9472679219,Channel Sales,Key Account Manager,West,Telangana,Warangal,Active,1138495.93,2.63
+EMP0349,Sneha Gupta,Female,28,sneha.gupta349@company.in,9494409450,Retail Sales,Key Account Manager,North,Kerala,Kozhikode,Active,634302.39,7.97
+EMP0350,Pooja Sharma,Female,26,pooja.sharma350@company.in,9159718790,Channel Sales,Senior Sales Executive,South,Karnataka,Mysuru,Resigned,1010065.95,7.29
+EMP0351,Sneha Nair,Male,41,sneha.nair351@company.in,9894683181,Retail Sales,Senior Sales Executive,South,Maharashtra,Mumbai,Active,263687.57,7.89
+EMP0352,Priya Gupta,Male,38,priya.gupta352@company.in,9683428340,Retail Sales,Area Sales Manager,Central,Karnataka,Mangaluru,Active,837363.25,1.17
+EMP0353,Neha Patel,Male,49,neha.patel353@company.in,9259890217,Enterprise Sales,Regional Sales Manager,East,Madhya Pradesh,Gwalior,Active,365549.57,6.53
+EMP0354,Ananya Sharma,Male,46,ananya.sharma354@company.in,9185648049,Retail Sales,Regional Sales Manager,West,Delhi,New Delhi,Active,1080394.9,3.39
+EMP0355,Amit Mehta,Female,42,amit.mehta355@company.in,9648442017,Sales,Key Account Manager,Central,Uttar Pradesh,Noida,Active,343133.64,1.1
+EMP0356,Ananya Joshi,Male,57,ananya.joshi356@company.in,9494343531,Sales,Senior Sales Executive,North,Tamil Nadu,Coimbatore,Active,586647.85,6.73
+EMP0357,Aarav Patel,Male,39,aarav.patel357@company.in,9882241568,Retail Sales,Area Sales Manager,Central,Delhi,New Delhi,Active,764191.79,6.27
+EMP0358,Neha Nair,Female,32,neha.nair358@company.in,9968787161,Channel Sales,Area Sales Manager,East,Maharashtra,Pune,Inactive,465482.11,5.47
+EMP0359,Priya Iyer,Female,38,priya.iyer359@company.in,9639462916,Channel Sales,Regional Sales Manager,North,Kerala,Kozhikode,Active,790634.87,3.53
+EMP0360,Pooja Mishra,Male,59,pooja.mishra360@company.in,9716067180,Channel Sales,Regional Sales Manager,North,Telangana,Warangal,Active,1221839.36,4.41
+EMP0361,Rohan Iyer,Female,44,rohan.iyer361@company.in,9490629720,Channel Sales,Senior Sales Executive,East,Telangana,Warangal,Active,398987.51,4.48
+EMP0362,Vikram Reddy,Male,48,vikram.reddy362@company.in,9452356060,Channel Sales,Regional Sales Manager,Central,Bihar,Gaya,Active,1254705.69,5.78
+EMP0363,Sneha Mishra,Female,51,sneha.mishra363@company.in,9907397583,Enterprise Sales,Regional Sales Manager,South,Kerala,Kochi,Inactive,1039517.44,7.92
+EMP0364,Rohan Singh,Male,50,rohan.singh364@company.in,9420636244,Channel Sales,Senior Sales Executive,East,Kerala,Kozhikode,Active,288148.44,3.87
+EMP0365,Rahul Singh,Female,31,rahul.singh365@company.in,9717416159,Retail Sales,Sales Executive,East,Uttar Pradesh,Kanpur,Active,879293.31,1.35
+EMP0366,Kavya Nair,Male,30,kavya.nair366@company.in,9254316437,Sales,Sales Executive,East,Uttar Pradesh,Lucknow,Active,558541.3,4.22
+EMP0367,Aarav Sharma,Female,34,aarav.sharma367@company.in,9231160605,Retail Sales,Regional Sales Manager,East,Maharashtra,Pune,Active,286271.19,2.39
+EMP0368,Neha Yadav,Female,21,neha.yadav368@company.in,9187664159,Retail Sales,Area Sales Manager,Central,Madhya Pradesh,Indore,Active,605236.86,3.82
+EMP0369,Neha Nair,Male,28,neha.nair369@company.in,9334001769,Sales,Business Development Executive,South,Kerala,Kozhikode,Active,645074.58,1.74
+EMP0370,Kavya Kumar,Female,38,kavya.kumar370@company.in,9865429932,Inside Sales,Sales Manager,East,Maharashtra,Pune,Resigned,1391719.97,1.66
+EMP0371,Pooja Patel,Female,38,pooja.patel371@company.in,9898382667,Enterprise Sales,Key Account Manager,West,Kerala,Kochi,Active,1388760.94,5.71
+EMP0372,Kavya Sharma,Female,42,kavya.sharma372@company.in,9248115571,Sales,Key Account Manager,South,Kerala,Kochi,Inactive,1448177.22,6.43
+EMP0373,Priya Mehta,Female,39,priya.mehta373@company.in,9030740789,Enterprise Sales,Sales Executive,East,Karnataka,Mangaluru,Active,1057270.93,5.92
+EMP0374,Rahul Mishra,Female,28,rahul.mishra374@company.in,9620575471,Inside Sales,Key Account Manager,North,Madhya Pradesh,Gwalior,Active,1055481.89,2.89
+EMP0375,Ananya Sharma,Male,41,ananya.sharma375@company.in,9944957280,Inside Sales,Sales Executive,South,Karnataka,Bengaluru,Resigned,701744.41,4.27
+EMP0376,Ananya Sharma,Male,56,ananya.sharma376@company.in,9649677075,Inside Sales,Business Development Executive,West,Karnataka,Bengaluru,Active,1007827.69,6.64
+EMP0377,Rohan Gupta,Male,53,rohan.gupta377@company.in,9966-669978,Sales,Senior Sales Executive,Central,Madhya Pradesh,Bhopal,Active,237614.03,4.26
+EMP0378,Aarav Verma,Male,51,aarav.verma378@company.in,9703948678,Channel Sales,Key Account Manager,Central,Maharashtra,Nagpur,Resigned,960721.94,4.71
+EMP0379,Ananya Patel,Male,27,ananya.patel379@company.in,9526461570,Inside Sales,Sales Manager,North,Tamil Nadu,Madurai,Resigned,525153.02,4.49
+EMP0380,Neha Gupta,Male,49,neha.gupta380@company.in,9130277755,Channel Sales,Business Development Executive,North,Kerala,Kochi,Active,427047.12,2.33
+EMP0381,Shreya Iyer,Female,32,shreya.iyer381@company.in,98615-93215,Sales,Regional Sales Manager,Central,Uttar Pradesh,Noida,Inactive,512187.72,5.14
+EMP0382,Priya Yadav,Male,32,priya.yadav382@company.in,9453468955,Retail Sales,Area Sales Manager,East,Kerala,Kozhikode,Active,1457899.83,4.39
+EMP0383,Shreya Joshi,Female,27,shreya.joshi383@company.in,9905676582,Retail Sales,Regional Sales Manager,West,Madhya Pradesh,Indore,Active,1342310.62,7.64
+EMP0384,Amit Reddy,Female,47,amit.reddy384@company.in,9036955813,Channel Sales,Sales Executive,West,Maharashtra,Mumbai,Inactive,1000327.74,3.52
+EMP0385,Amit Yadav,Female,59,amit.yadav385@company.in,9009660034,Channel Sales,Area Sales Manager,North,Madhya Pradesh,Indore,Active,1203636.04,2.41
+EMP0386,Aarav Gupta,Male,29,aarav.gupta386@company.in,9233862946,Sales,Area Sales Manager,South,Kerala,Kozhikode,Active,1303811.31,5.41
+EMP0387,Shreya Verma,Male,31,shreya.verma387@company.in,9163164042,Channel Sales,Business Development Executive,South,Uttar Pradesh,Kanpur,Active,590243.18,2.54
+EMP0388,Ananya Gupta,Male,49,ananya.gupta388@company.in,9612395084,Channel Sales,Area Sales Manager,North,Tamil Nadu,Coimbatore,Active,474920.15,6.21
+EMP0389,Vikram Sharma,Male,40,vikram.sharma389@company.in,9032180634,Enterprise Sales,Business Development Executive,North,Karnataka,Bengaluru,Active,1063237.39,2.33
+EMP0390,Priya Reddy,Male,57,priya.reddy390@company.in,9689663073,Sales,Business Development Executive,West,Delhi,New Delhi,Active,918043.9,7.17
+EMP0391,Aarav Verma,Female,42,aarav.verma391@company.in,9004987220,Retail Sales,Key Account Manager,West,Madhya Pradesh,Indore,Inactive,1367577.92,4.12
+EMP0392,Karan Iyer,Male,54,karan.iyer392@company.in,9995376698,Channel Sales,Business Development Executive,North,Uttar Pradesh,Kanpur,Inactive,419554.15,3.6
+EMP0393,Pooja Nair,Male,26,pooja.nair393@company.in,9529039591,Retail Sales,Area Sales Manager,West,Tamil Nadu,Coimbatore,Active,858307.61,5.48
+EMP0394,Neha Iyer,Male,30,neha.iyer394@company.in,9152527395,Sales,Senior Sales Executive,South,Uttar Pradesh,Lucknow,Active,390747.54,2.68
+EMP0395,Rahul Joshi,Female,50,rahul.joshi395@company.in,9940170214,Inside Sales,Business Development Executive,Central,Kerala,Kochi,Active,1409063.59,3.76
+EMP0396,Aarav Mishra,Female,56,aarav.mishra396@company.in,9476775915,Sales,Sales Executive,East,Karnataka,Hubballi,Active,1087077.73,1.11
+EMP0397,Sneha Das,Male,34,sneha.das397@company.in,9999207991,Sales,Regional Sales Manager,West,Tamil Nadu,Coimbatore,Active,1299202.58,6.59
+EMP0398,Rohan Kumar,Female,29,rohan.kumar398@company.in,9851968526,Channel Sales,Sales Executive,East,Tamil Nadu,Chennai,Inactive,727353.27,5.17
+EMP0399,Pooja Singh,Male,53,pooja.singh399@company.in,9131897734,Inside Sales,Business Development Executive,North,Gujarat,Ahmedabad,Active,471468.54,7.57
+EMP0400,Aarav Das,Female,55,aarav.das400@company.in,9869094828,Channel Sales,Sales Executive,South,Tamil Nadu,Chennai,Active,942919.52,2.22
+EMP0401,Arjun Iyer,Male,54,arjun.iyer401@company.in,9800254189,Inside Sales,Area Sales Manager,Central,Bihar,Gaya,Active,537775.82,4.58
+EMP0402,Rohan Mishra,Female,58,rohan.mishra402@company.in,9941996106,Channel Sales,Sales Executive,West,Madhya Pradesh,Gwalior,Inactive,1330908.55,7.57
+EMP0403,Arjun Mishra,Male,30,arjun.mishra403@company.in,9530040600,Enterprise Sales,Business Development Executive,East,Karnataka,Mysuru,Active,776872.84,4.03
+EMP0404,Shreya Sharma,Female,41,shreya.sharma404@company.in,9145038140,Inside Sales,Area Sales Manager,South,Bihar,Gaya,Active,852436.9,7.83
+EMP0405,Kavya Singh,Female,50,kavya.singh405@company.in,9190471479,Channel Sales,Senior Sales Executive,East,Madhya Pradesh,Indore,Active,1456829.93,7.4
+EMP0406,Ananya Verma,Female,50,ananya.verma406@company.in,9829635396,Sales,Sales Manager,Central,Kerala,Kozhikode,Active,836027.89,6.15
+EMP0407,Ananya Nair,Female,42,ananya.nair407@company.in,9829983681,Enterprise Sales,Sales Executive,West,Uttar Pradesh,Noida,Active,261934.68,5.34
+EMP0408,Priya Verma,Male,22,priya.verma408@company.in,9557948089,Inside Sales,Sales Manager,South,Gujarat,Vadodara,Resigned,429277.03,3.51
+EMP0409,Amit Verma,Male,38,amit.verma409@company.in,9310597991,Sales,Key Account Manager,Central,Bihar,Patna,Active,1179844.67,6.36
+EMP0410,Priya Sharma,Female,29,priya.sharma410@company.in,9443243737,Inside Sales,Sales Manager,Central,Telangana,Hyderabad,Active,203402.63,3.82
+EMP0411,Arjun Iyer,Female,33,arjun.iyer411@company.in,9692720941,Enterprise Sales,Regional Sales Manager,Central,Kerala,Kozhikode,Active,875872.75,1.03
+EMP0412,Shreya Sharma,Female,33,shreya.sharma412@company.in,9107323400,Retail Sales,Regional Sales Manager,North,Karnataka,Hubballi,Active,552502.98,1.89
+EMP0413,Kavya Mishra,Female,35,kavya.mishra413@company.in,9639578583,Sales,Sales Manager,South,Karnataka,Bengaluru,Active,1412009.75,6.84
+EMP0414,Rahul Iyer,Male,45,rahul.iyer414@company.in,9753052553,Enterprise Sales,Key Account Manager,North,Uttar Pradesh,Lucknow,Inactive,1258134.32,2.65
+EMP0415,Ananya Joshi,Male,39,ananya.joshi415@company.in,9872463428,Enterprise Sales,Sales Executive,South,Karnataka,Bengaluru,Active,199174.35,7.32
+EMP0416,Vikram Patel,Female,56,vikram.patel416@company.in,9012876307,Inside Sales,Sales Manager,North,Telangana,Hyderabad,Active,1008780.45,4.18
+EMP0417,Vikram Mehta,Female,57,vikram.mehta417@company.in,9384881823,Sales,Regional Sales Manager,North,Maharashtra,Pune,Active,1335640.83,4.69
+EMP0418,Amit Patel,Female,50,amit.patel418@company.in,9101099897,Retail Sales,Senior Sales Executive,South,Uttar Pradesh,Lucknow,Resigned,854353.35,1.09
+EMP0419,Sneha Reddy,Female,49,sneha.reddy419@company.in,9030090663,Channel Sales,Area Sales Manager,South,Delhi,New Delhi,Active,946672.0,4.67
+EMP0420,Priya Yadav,Male,29,priya.yadav420@company.in,9300941560,Inside Sales,Business Development Executive,West,Kerala,Kochi,Active,806159.67,5.65
+EMP0421,Pooja Rao,Male,23,pooja.rao421@company.in,9143473869,Channel Sales,Area Sales Manager,Central,Uttar Pradesh,Noida,Inactive,938300.83,1.58
+EMP0422,Aarav Singh,Female,38,aarav.singh422@company.in,9619756659,Retail Sales,Sales Executive,Central,Karnataka,Bengaluru,Resigned,1143942.83,6.42
+EMP0423,Amit Sharma,Female,51,amit.sharma423@company.in,9318275403,Retail Sales,Sales Executive,West,Delhi,New Delhi,Resigned,514970.6,6.76
+EMP0424,Vikram Mishra,Male,40,vikram.mishra424@company.in,9159162847,Retail Sales,Regional Sales Manager,West,Madhya Pradesh,Bhopal,Active,802069.05,7.21
+EMP0425,Amit Kumar,Female,46,amit.kumar425@company.in,9713903398,Retail Sales,Key Account Manager,South,Kerala,Kochi,Active,493936.24,7.4
+EMP0426,Vikram Iyer,Male,59,vikram.iyer426@company.in,9263842751,Retail Sales,Key Account Manager,South,Maharashtra,Pune,Active,1385362.5,3.05
+EMP0427,Karan Gupta,Male,59,karan.gupta427@company.in,9718675583,Retail Sales,Sales Manager,Central,Uttar Pradesh,Kanpur,Active,890656.31,7.81
+EMP0428,Meera Joshi,Female,44,meera.joshi428@company.in,9893071069,Sales,Sales Manager,West,Kerala,Kozhikode,Active,1322881.48,5.63
+EMP0429,Shreya Verma,Female,27,shreya.verma429@company.in,9317456907,Inside Sales,Business Development Executive,North,Gujarat,Surat,Inactive,1404700.21,5.4
+EMP0430,Vikram Mishra,Female,46,vikram.mishra430@company.in,9485055575,Channel Sales,Key Account Manager,East,Karnataka,Hubballi,Active,751612.38,7.27
+EMP0431,Pooja Reddy,Female,30,pooja.reddy431@company.in,9104000589,Channel Sales,Sales Manager,West,Maharashtra,Nagpur,Active,830494.61,4.81
+EMP0432,Neha Sharma,Female,25,neha.sharma432@company.in,9758080992,Sales,Sales Manager,West,Gujarat,Ahmedabad,Inactive,1001063.78,3.05
+EMP0433,Meera Sharma,Female,40,meera.sharma433@company.in,9128130149,Sales,Sales Manager,West,Karnataka,Hubballi,Resigned,203044.13,5.58
+EMP0434,Aarav Nair,Female,32,aarav.nair434@company.in,9082599824,Channel Sales,Regional Sales Manager,Central,Gujarat,Ahmedabad,Active,512475.1,5.58
+EMP0435,Shreya Joshi,Female,37,shreya.joshi435@company.in,9285542402,Inside Sales,Business Development Executive,South,Telangana,Warangal,Active,387711.55,6.02
+EMP0436,Sneha Das,Female,56,sneha.das436@company.in,9410754819,Inside Sales,Sales Manager,South,Gujarat,Ahmedabad,Active,256241.86,4.69
+EMP0437,Rohan Rao,Male,39,rohan.rao437@company.in,9575161110,Retail Sales,Sales Executive,Central,Tamil Nadu,Madurai,Inactive,874380.56,2.95
+EMP0438,Vikram Patel,Female,26,vikram.patel438@company.in,9081065543,Retail Sales,Area Sales Manager,East,Karnataka,Mangaluru,Active,270852.27,4.04
+EMP0439,Meera Mehta,Male,41,meera.mehta439@company.in,9313209743,Enterprise Sales,Area Sales Manager,Central,Karnataka,Bengaluru,Active,646406.49,1.7
+EMP0440,Amit Das,Male,38,amit.das440@company.in,9024902242,Channel Sales,Sales Executive,North,Kerala,Kozhikode,Active,1013004.89,1.53
+EMP0441,Kavya Verma,Female,23,kavya.verma441@company.in,9648634449,Sales,Senior Sales Executive,East,Karnataka,Mysuru,Active,1326300.35,7.99
+EMP0442,Arjun Patel,Male,39,arjun.patel442@company.in,9050805062,Sales,Sales Executive,Central,Karnataka,Hubballi,Active,177062.1,5.08
+EMP0443,Aarav Rao,Female,30,aarav.rao443@company.in,9821310260,Enterprise Sales,Sales Executive,Central,Telangana,Warangal,Inactive,297630.47,3.78
+EMP0444,Meera Gupta,Male,53,meera.gupta444@company.in,9407331408,Channel Sales,Regional Sales Manager,South,Maharashtra,Mumbai,Active,591371.84,5.25
+EMP0445,Aarav Nair,Male,46,aarav.nair445@company.in,9613909822,Enterprise Sales,Sales Executive,South,Telangana,Warangal,Resigned,1406971.89,6.53
+EMP0446,Rahul Sharma,Male,22,rahul.sharma446@company.in,9642850463,Enterprise Sales,Business Development Executive,North,Maharashtra,Mumbai,Active,232642.49,5.14
+EMP0447,Pooja Iyer,Female,37,pooja.iyer447@company.in,9853326219,Inside Sales,Sales Executive,Central,Kerala,Kochi,Active,835661.51,4.7
+EMP0448,Pooja Nair,Female,27,pooja.nair448@company.in,9067785512,Inside Sales,Area Sales Manager,North,Tamil Nadu,Chennai,Active,377608.72,5.07
+EMP0449,Meera Joshi,Female,39,meera.joshi449@company.in,9458880871,Channel Sales,Sales Manager,North,Telangana,Hyderabad,Inactive,1357928.68,1.82
+EMP0450,Amit Singh,Female,45,amit.singh450@company.in,9946721140,Enterprise Sales,Business Development Executive,North,Gujarat,Vadodara,Inactive,1339189.92,6.64
+EMP0451,Kavya Joshi,Male,45,kavya.joshi451@company.in,9553048774,Inside Sales,Sales Executive,East,Delhi,New Delhi,Active,653383.29,2.02
+EMP0452,Rahul Verma,Female,37,rahul.verma452@company.in,9712426616,Retail Sales,Regional Sales Manager,South,Uttar Pradesh,Kanpur,Active,504635.97,2.15
+EMP0453,Aarav Gupta,Male,22,aarav.gupta453@company.in,9714570034,Channel Sales,Key Account Manager,Central,Madhya Pradesh,Bhopal,Active,201788.1,5.35
+EMP0454,Karan Kumar,Male,26,karan.kumar454@company.in,9824194717,Inside Sales,Senior Sales Executive,South,Karnataka,Mysuru,Resigned,249310.53,1.37
+EMP0455,Amit Patel,Male,23,amit.patel455@company.in,9610570982,Retail Sales,Area Sales Manager,East,Uttar Pradesh,Kanpur,Active,773599.03,6.91
+EMP0456,Rohan Sharma,Male,25,rohan.sharma456@company.in,9467363253,Retail Sales,Key Account Manager,North,Telangana,Hyderabad,Active,740182.27,2.96
+EMP0457,Pooja Yadav,Male,47,pooja.yadav457@company.in,9591212075,Channel Sales,Senior Sales Executive,East,Delhi,New Delhi,Active,1238769.53,2.26
+EMP0458,Vikram Nair,Female,36,vikram.nair458@company.in,9544927747,Enterprise Sales,Key Account Manager,East,Bihar,Gaya,Active,381219.1,6.19
+EMP0459,Rahul Das,Male,32,rahul.das459@company.in,9838509581,Enterprise Sales,Area Sales Manager,Central,Karnataka,Hubballi,Resigned,1320033.32,7.88
+EMP0460,Rahul Singh,Male,33,rahul.singh460@company.in,9655049269,Retail Sales,Business Development Executive,East,Uttar Pradesh,Kanpur,Active,764927.29,1.22
+EMP0461,Ananya Mehta,Female,43,ananya.mehta461@company.in,9254020392,Retail Sales,Area Sales Manager,North,Gujarat,Vadodara,Active,1305360.92,5.77
+EMP0462,Sneha Mishra,Male,44,sneha.mishra462@company.in,9489441298,Sales,Sales Manager,West,Karnataka,Hubballi,Active,639388.14,5.11
+EMP0463,Rahul Sharma,Male,52,rahul.sharma463@company.in,9101669542,Inside Sales,Sales Manager,East,Uttar Pradesh,Lucknow,Active,278326.32,2.4
+EMP0464,Rahul Yadav,Female,21,rahul.yadav464@company.in,9245082921,Channel Sales,Sales Manager,South,Telangana,Warangal,Active,559346.39,5.89
+EMP0465,Shreya Mehta,Male,57,shreya.mehta465@company.in,9196786997,Inside Sales,Sales Executive,West,Gujarat,Vadodara,Active,616868.57,3.5
+EMP0466,Sneha Verma,Male,23,sneha.verma466@company.in,9011353835,Enterprise Sales,Sales Manager,South,Gujarat,Vadodara,Active,911662.97,4.46
+EMP0467,Amit Yadav,Male,47,amit.yadav467@company.in,9623526584,Inside Sales,Sales Manager,South,Maharashtra,Nagpur,Active,1234229.67,1.31
+EMP0468,Amit Rao,Male,43,amit.rao468@company.in,9752060089,Channel Sales,Sales Manager,Central,Gujarat,Ahmedabad,Active,738930.01,7.8
+EMP0469,Priya Reddy,Male,56,priya.reddy469@company.in,9201470334,Channel Sales,Area Sales Manager,North,Uttar Pradesh,Kanpur,Active,1497600.31,7.22
+EMP0470,Neha Gupta,Male,37,neha.gupta470@company.in,9079621326,Enterprise Sales,Key Account Manager,East,Kerala,Kozhikode,Resigned,1337904.91,8.0
+EMP0471,Vikram Das,Female,59,vikram.das471@company.in,9346929424,Retail Sales,Sales Manager,South,Uttar Pradesh,Lucknow,Resigned,625222.39,3.88
+EMP0472,Ananya Das,Male,49,ananya.das472@company.in,9273925785,Channel Sales,Area Sales Manager,East,Madhya Pradesh,Gwalior,Active,1447509.66,5.39
+EMP0473,Amit Reddy,Female,40,amit.reddy473@company.in,9819097867,Inside Sales,Area Sales Manager,Central,Uttar Pradesh,Lucknow,Active,1283200.85,4.14
+EMP0474,Meera Reddy,Female,28,meera.reddy474@company.in,9155949962,Inside Sales,Senior Sales Executive,Central,Tamil Nadu,Coimbatore,Active,164407.59,6.44
+EMP0475,Sneha Singh,Female,49,sneha.singh475@company.in,9842175960,Sales,Senior Sales Executive,South,Maharashtra,Nagpur,Inactive,758831.78,1.71
+EMP0476,Shreya Yadav,Female,32,shreya.yadav476@company.in,9582880257,Inside Sales,Business Development Executive,North,Tamil Nadu,Chennai,Resigned,315547.87,4.03
+EMP0477,Shreya Joshi,Male,22,shreya.joshi477@company.in,9600396110,Enterprise Sales,Senior Sales Executive,Central,Delhi,New Delhi,Active,972863.49,5.1
+EMP0478,Shreya Das,Male,37,shreya.das478@company.in,9813832065,Enterprise Sales,Area Sales Manager,Central,Bihar,Patna,Resigned,868610.89,7.34
+EMP0479,Rohan Das,Male,46,rohan.das479@company.in,9987369289,Inside Sales,Senior Sales Executive,South,Karnataka,Hubballi,Active,319346.41,6.51
+EMP0480,Pooja Sharma,Female,59,pooja.sharma480@company.in,9825816446,Sales,Area Sales Manager,North,Madhya Pradesh,Gwalior,Active,504111.66,6.87
+EMP0481,Rohan Patel,Female,22,rohan.patel481@company.in,9544354385,Retail Sales,Senior Sales Executive,South,Maharashtra,Mumbai,Inactive,1020555.66,3.62
+EMP0482,Aarav Kumar,Male,45,aarav.kumar482@company.in,9213772329,Enterprise Sales,Area Sales Manager,East,Kerala,Kozhikode,Inactive,1449759.49,1.89
+EMP0483,Shreya Sharma,Male,50,shreya.sharma483@company.in,9656220319,Retail Sales,Key Account Manager,West,Bihar,Patna,Active,468610.71,6.11
+EMP0484,Karan Nair,Male,39,karan.nair484@company.in,9497076099,Inside Sales,Regional Sales Manager,North,Bihar,Patna,Active,1172942.18,5.08
+EMP0485,Neha Joshi,Male,53,neha.joshi485@company.in,9149490081,Enterprise Sales,Area Sales Manager,Central,Madhya Pradesh,Gwalior,Active,662272.86,4.55
+EMP0486,Amit Das,Female,54,amit.das486@company.in,9620928955,Inside Sales,Key Account Manager,Central,Delhi,New Delhi,Inactive,947075.24,1.68
+EMP0487,Karan Joshi,Female,24,karan.joshi487@company.in,9512011771,Channel Sales,Regional Sales Manager,Central,Delhi,New Delhi,Active,1382828.05,6.58
+EMP0488,Arjun Mehta,Female,56,arjun.mehta488@company.in,9097076874,Retail Sales,Senior Sales Executive,West,Maharashtra,Pune,Active,581837.43,5.18
+EMP0489,Arjun Reddy,Female,27,arjun.reddy489@company.in,9359698392,Sales,Sales Executive,Central,Delhi,New Delhi,Active,454780.15,1.18
+EMP0490,Amit Gupta,Male,31,amit.gupta490@company.in,9994931374,Channel Sales,Business Development Executive,West,Madhya Pradesh,Indore,Active,430490.35,1.14
+EMP0491,Pooja Iyer,Male,32,pooja.iyer491@company.in,9055222269,Retail Sales,Senior Sales Executive,South,Madhya Pradesh,Gwalior,Resigned,1426809.27,7.51
+EMP0492,Amit Gupta,Female,47,amit.gupta492@company.in,9368778442,Channel Sales,Area Sales Manager,Central,Bihar,Patna,Active,1154897.08,5.34
+EMP0493,Kavya Kumar,Male,24,kavya.kumar493@company.in,9770148969,Channel Sales,Sales Executive,West,Kerala,Kozhikode,Active,1449109.03,6.84
+EMP0494,Pooja Sharma,Male,49,pooja.sharma494@company.in,9588783544,Inside Sales,Senior Sales Executive,West,Madhya Pradesh,Gwalior,Resigned,755922.79,1.44
+EMP0495,Meera Reddy,Female,55,meera.reddy495@company.in,9119726721,Channel Sales,Business Development Executive,East,Bihar,Patna,Active,1055616.02,5.92
+EMP0496,Meera Iyer,Male,26,meera.iyer496@company.in,9722328357,Retail Sales,Business Development Executive,Central,Tamil Nadu,Coimbatore,Inactive,1292487.9,3.49
+EMP0497,Meera Reddy,Male,38,meera.reddy497@company.in,9650322693,Inside Sales,Sales Manager,North,Madhya Pradesh,Gwalior,Active,788783.08,5.41
+EMP0498,Pooja Yadav,Female,56,pooja.yadav498@company.in,9724054787,Inside Sales,Regional Sales Manager,Central,Madhya Pradesh,Gwalior,Inactive,1053497.07,1.5
+EMP0499,Vikram Kumar,Male,53,vikram.kumar499@company.in,9701670268,Sales,Senior Sales Executive,East,Bihar,Gaya,Resigned,515017.37,6.62
+EMP0500,Vikram Kumar,Male,47,vikram.kumar500@company.in,9256013795,Sales,Senior Sales Executive,Central,Delhi,New Delhi,Resigned,154078.18,2.74
+EMP0501,Ananya Nair,Male,57,ananya.nair501@company.in,9674893370,Channel Sales,Business Development Executive,East,Telangana,Hyderabad,Resigned,1492288.78,4.89
+EMP0502,Sneha Sharma,Female,35,sneha.sharma502@company.in,9595504570,Channel Sales,Sales Manager,South,Bihar,Patna,Active,350498.52,3.9
+EMP0503,Karan Verma,Male,33,karan.verma503@company.in,9264456997,Sales,Sales Manager,West,Tamil Nadu,Madurai,Active,1007461.93,7.37
+EMP0504,Karan Patel,Male,57,karan.patel504@company.in,9893431073,Channel Sales,Regional Sales Manager,East,Karnataka,Mangaluru,Active,1251404.6,6.62
+EMP0505,Sneha Mehta,Male,34,sneha.mehta505@company.in,9993684384,Sales,Area Sales Manager,East,Karnataka,Bengaluru,Active,1390701.67,7.3
+EMP0506,Vikram Yadav,Female,50,vikram.yadav506@company.in,9312145414,Sales,Area Sales Manager,West,Bihar,Gaya,Active,572121.6,1.74
+EMP0507,Shreya Sharma,Male,43,shreya.sharma507@company.in,9188422253,Channel Sales,Sales Manager,Central,Karnataka,Mangaluru,Resigned,239491.75,3.57
+EMP0508,Aarav Patel,Male,46,aarav.patel508@company.in,9697858789,Inside Sales,Sales Executive,Central,Kerala,Kochi,Resigned,293224.27,2.63
+EMP0509,Neha Singh,Male,35,neha.singh509@company.in,9408221318,Inside Sales,Senior Sales Executive,East,Kerala,Kochi,Active,1357707.13,4.8
+EMP0510,Meera Mishra,Female,23,meera.mishra510@company.in,9299743880,Enterprise Sales,Business Development Executive,North,Tamil Nadu,Madurai,Active,415887.4,3.89
+EMP0511,Arjun Mehta,Male,24,arjun.mehta511@company.in,9369912252,Retail Sales,Business Development Executive,West,Maharashtra,Pune,Active,904435.18,5.95
+EMP0512,Shreya Gupta,Female,39,shreya.gupta512@company.in,9993612669,Retail Sales,Area Sales Manager,North,Uttar Pradesh,Noida,Active,1370941.94,7.99
+EMP0513,Vikram Joshi,Female,48,vikram.joshi513@company.in,9235564610,Inside Sales,Senior Sales Executive,North,Karnataka,Mysuru,Active,545760.52,1.04
+EMP0514,Pooja Patel,Male,48,pooja.patel514@company.in,9895580545,Retail Sales,Business Development Executive,South,Uttar Pradesh,Kanpur,Active,1046569.75,3.99
+EMP0515,Pooja Patel,Male,48,pooja.patel515@company.in,9483074102,Sales,Sales Executive,West,Gujarat,Vadodara,Active,387720.54,6.2
+EMP0516,Neha Reddy,Male,34,neha.reddy516@company.in,9187426128,Inside Sales,Area Sales Manager,East,Gujarat,Ahmedabad,Active,973106.06,2.38
+EMP0517,Priya Sharma,Male,56,priya.sharma517@company.in,9578564839,Retail Sales,Regional Sales Manager,Central,Madhya Pradesh,Indore,Active,502388.7,4.77
+EMP0518,Shreya Kumar,Female,42,shreya.kumar518@company.in,9654948793,Inside Sales,Senior Sales Executive,Central,Uttar Pradesh,Kanpur,Active,760570.59,1.11
+EMP0519,Pooja Patel,Male,52,pooja.patel519@company.in,9940593371,Inside Sales,Key Account Manager,South,Delhi,New Delhi,Active,1181837.4,4.45
+EMP0520,Priya Mehta,Female,28,priya.mehta520@company.in,9735487166,Retail Sales,Regional Sales Manager,West,Uttar Pradesh,Noida,Active,266701.77,6.32
+EMP0521,Sneha Patel,Female,42,sneha.patel521@company.in,9577655957,Sales,Business Development Executive,East,Uttar Pradesh,Lucknow,Active,161158.15,6.46
+EMP0522,Meera Gupta,Male,50,meera.gupta522@company.in,9408313813,Enterprise Sales,Business Development Executive,East,Uttar Pradesh,Lucknow,Active,742689.48,1.31
+EMP0523,Karan Sharma,Male,37,karan.sharma523@company.in,9877642869,Enterprise Sales,Regional Sales Manager,West,Madhya Pradesh,Bhopal,Inactive,1274122.35,2.41
+EMP0524,Arjun Rao,Male,33,arjun.rao524@company.in,9146990980,Sales,Regional Sales Manager,West,Uttar Pradesh,Noida,Active,232231.51,4.0
+EMP0525,Rohan Nair,Female,47,rohan.nair525@company.in,9763887064,Inside Sales,Sales Executive,South,Telangana,Warangal,Active,177690.66,3.54
+EMP0526,Vikram Mishra,Female,46,vikram.mishra526@company.in,9116775970,Sales,Business Development Executive,West,Gujarat,Ahmedabad,Resigned,1282909.66,5.57
+EMP0527,Ananya Singh,Male,34,ananya.singh527@company.in,9586361551,Inside Sales,Business Development Executive,North,Karnataka,Mysuru,Inactive,1451917.62,1.8
+EMP0528,Kavya Singh,Male,42,kavya.singh528@company.in,9493067165,Channel Sales,Business Development Executive,West,Uttar Pradesh,Lucknow,Active,1299504.01,5.26
+EMP0529,Sneha Singh,Female,45,sneha.singh529@company.in,9804865560,Inside Sales,Business Development Executive,North,Bihar,Patna,Active,729963.7,4.88
+EMP0530,Rohan Mehta,Male,28,rohan.mehta530@company.in,9887921402,Sales,Business Development Executive,East,Madhya Pradesh,Bhopal,Active,793366.72,3.07
+EMP0531,Arjun Kumar,Male,37,arjun.kumar531@company.in,9739410815,Sales,Sales Executive,North,Delhi,New Delhi,Active,932374.1,3.01
+EMP0532,Kavya Sharma,Male,21,kavya.sharma532@company.in,9550269222,Inside Sales,Key Account Manager,West,Bihar,Patna,Active,1327974.93,4.55
+EMP0533,Neha Singh,Male,46,neha.singh533@company.in,9952839150,Channel Sales,Area Sales Manager,South,Uttar Pradesh,Lucknow,Active,730144.96,3.97
+EMP0534,Arjun Iyer,Female,41,arjun.iyer534@company.in,9391796157,Sales,Business Development Executive,South,Tamil Nadu,Coimbatore,Active,1395373.51,6.97
+EMP0535,Shreya Mehta,Female,22,shreya.mehta535@company.in,9581045276,Enterprise Sales,Area Sales Manager,North,Gujarat,Vadodara,Active,1169169.27,3.31
+EMP0536,Karan Iyer,Female,52,karan.iyer536@company.in,9247145977,Channel Sales,Sales Executive,West,Madhya Pradesh,Bhopal,Resigned,1249306.33,4.64
+EMP0537,Rahul Nair,Male,59,rahul.nair537@company.in,9965170054,Sales,Business Development Executive,West,Madhya Pradesh,Gwalior,Inactive,472521.34,1.29
+EMP0538,Vikram Nair,Female,22,vikram.nair538@company.in,9060599763,Sales,Sales Executive,West,Tamil Nadu,Madurai,Active,512552.14,6.44
+EMP0539,Aarav Joshi,Female,49,aarav.joshi539@company.in,9179994914,Retail Sales,Key Account Manager,North,Kerala,Kochi,Active,884643.16,4.8
+EMP0540,Arjun Verma,Male,24,arjun.verma540@company.in,9948041851,Retail Sales,Regional Sales Manager,North,Kerala,Kozhikode,Resigned,382462.26,2.9
+EMP0541,Karan Reddy,Male,44,karan.reddy541@company.in,9043249272,Sales,Sales Executive,North,Uttar Pradesh,Noida,Active,1097831.2,6.05
+EMP0542,Amit Rao,Male,33,amit.rao542@company.in,9083339857,Inside Sales,Regional Sales Manager,West,Delhi,New Delhi,Active,920257.9,7.62
+EMP0543,Sneha Reddy,Male,23,sneha.reddy543@company.in,9522549802,Retail Sales,Sales Manager,East,Gujarat,Surat,Active,1216345.75,5.44
+EMP0544,Pooja Patel,Male,56,pooja.patel544@company.in,9525889223,Inside Sales,Key Account Manager,East,Telangana,Hyderabad,Active,175489.19,1.7
+EMP0545,Arjun Joshi,Female,33,arjun.joshi545@company.in,9525414487,Inside Sales,Area Sales Manager,West,Delhi,New Delhi,Inactive,1172492.97,3.5
+EMP0546,Vikram Iyer,Female,43,vikram.iyer546@company.in,9297024491,Enterprise Sales,Business Development Executive,Central,Gujarat,Surat,Active,541882.96,4.79
+EMP0547,Shreya Reddy,Female,58,shreya.reddy547@company.in,9489833793,Enterprise Sales,Business Development Executive,Central,Madhya Pradesh,Bhopal,Active,924431.82,4.11
+EMP0548,Priya Iyer,Male,26,priya.iyer548@company.in,9523030477,Channel Sales,Regional Sales Manager,South,Delhi,New Delhi,Active,624330.51,2.85
+EMP0549,Priya Joshi,Female,44,priya.joshi549@company.in,9470731514,Enterprise Sales,Sales Manager,East,Karnataka,Bengaluru,Inactive,390637.69,7.33
+EMP0550,Shreya Yadav,Male,49,shreya.yadav550@company.in,9844451537,Channel Sales,Sales Manager,North,Karnataka,Mangaluru,Active,489063.84,5.23
+EMP0551,Aarav Iyer,Female,36,aarav.iyer551@company.in,9297609498,Inside Sales,Sales Manager,West,Delhi,New Delhi,Resigned,1077136.52,4.64
+EMP0552,Amit Iyer,Female,44,amit.iyer552@company.in,9211496797,Channel Sales,Area Sales Manager,South,Madhya Pradesh,Bhopal,Active,702754.72,7.13
+EMP0553,Rohan Yadav,Male,29,rohan.yadav553@company.in,9660696367,Retail Sales,Business Development Executive,South,Karnataka,Mangaluru,Active,933051.96,6.04
+EMP0554,Ananya Joshi,Male,47,ananya.joshi554@company.in,9503762922,Inside Sales,Key Account Manager,North,Gujarat,Surat,Active,699684.55,2.63
+EMP0555,Karan Reddy,Male,58,karan.reddy555@company.in,9858300962,Enterprise Sales,Regional Sales Manager,Central,Delhi,New Delhi,Resigned,891262.35,5.08
+EMP0556,Aarav Rao,Female,41,aarav.rao556@company.in,9931416885,Sales,Business Development Executive,Central,Bihar,Patna,Active,1115569.75,2.2
+EMP0557,Rahul Yadav,Female,33,rahul.yadav557@company.in,9891438377,Retail Sales,Area Sales Manager,Central,Uttar Pradesh,Noida,Active,1264010.46,3.13
+EMP0558,Aarav Yadav,Female,41,aarav.yadav558@company.in,9303393082,Channel Sales,Area Sales Manager,Central,Maharashtra,Pune,Inactive,577740.67,6.08
+EMP0559,Kavya Sharma,Male,36,kavya.sharma559@company.in,9462081927,Inside Sales,Senior Sales Executive,North,Uttar Pradesh,Noida,Inactive,293597.02,1.58
+EMP0560,Kavya Gupta,Male,56,kavya.gupta560@company.in,9374540651,Retail Sales,Key Account Manager,Central,Telangana,Warangal,Active,1433221.54,7.86
+EMP0561,Aarav Kumar,Male,34,aarav.kumar561@company.in,9105241003,Enterprise Sales,Business Development Executive,South,Madhya Pradesh,Gwalior,Active,493139.91,4.43
+EMP0562,Shreya Gupta,Female,48,shreya.gupta562@company.in,9148816932,Retail Sales,Sales Executive,East,Madhya Pradesh,Bhopal,Active,963409.95,1.5
+EMP0563,Meera Patel,Male,48,meera.patel563@company.in,9146659972,Sales,Sales Manager,East,Telangana,Warangal,Active,1021124.97,6.79
+EMP0564,Pooja Reddy,Female,41,pooja.reddy564@company.in,9937049099,Inside Sales,Sales Executive,East,Kerala,Kochi,Active,288232.52,1.43
+EMP0565,Shreya Mehta,Female,38,shreya.mehta565@company.in,9092945284,Channel Sales,Senior Sales Executive,South,Madhya Pradesh,Indore,Active,839498.09,4.19
+EMP0566,Neha Nair,Female,26,neha.nair566@company.in,9105694978,Inside Sales,Key Account Manager,Central,Kerala,Kozhikode,Active,633690.78,6.79
+EMP0567,Rohan Patel,Male,28,rohan.patel567@company.in,9074601045,Enterprise Sales,Sales Executive,West,Telangana,Warangal,Active,676037.52,6.19
+EMP0568,Amit Patel,Female,42,amit.patel568@company.in,9037241169,Retail Sales,Business Development Executive,East,Tamil Nadu,Coimbatore,Active,740999.32,1.15
+EMP0569,Neha Nair,Female,22,neha.nair569@company.in,9651467206,Channel Sales,Business Development Executive,Central,Karnataka,Hubballi,Active,1438442.04,4.35
+EMP0570,Shreya Kumar,Male,59,shreya.kumar570@company.in,9921548932,Sales,Regional Sales Manager,North,Gujarat,Surat,Active,446048.63,5.94
+EMP0571,Meera Patel,Male,39,meera.patel571@company.in,9954371631,Channel Sales,Sales Executive,West,Tamil Nadu,Coimbatore,Resigned,177868.64,7.74
+EMP0572,Pooja Verma,Female,44,pooja.verma572@company.in,9022149227,Inside Sales,Area Sales Manager,East,Tamil Nadu,Chennai,Active,429126.71,2.4
+EMP0573,Rohan Reddy,Male,34,rohan.reddy573@company.in,9509715805,Enterprise Sales,Business Development Executive,South,Gujarat,Vadodara,Active,517011.98,2.19
+EMP0574,Vikram Mehta,Female,25,vikram.mehta574@company.in,9749778953,Inside Sales,Sales Manager,East,Kerala,Kozhikode,Inactive,1157444.11,5.23
+EMP0575,Sneha Joshi,Male,23,sneha.joshi575@company.in,9753849586,Inside Sales,Business Development Executive,South,Delhi,New Delhi,Inactive,449223.87,2.89
+EMP0576,Pooja Mishra,Female,29,pooja.mishra576@company.in,9848686817,Channel Sales,Area Sales Manager,East,Karnataka,Bengaluru,Inactive,516334.7,2.3
+EMP0577,Neha Patel,Female,34,neha.patel577@company.in,9643048938,Inside Sales,Senior Sales Executive,West,Uttar Pradesh,Kanpur,Active,435063.35,4.51
+EMP0578,Aarav Iyer,Male,52,aarav.iyer578@company.in,9183508423,Sales,Regional Sales Manager,North,Bihar,Gaya,Active,562226.84,4.0
+EMP0579,Amit Gupta,Male,24,amit.gupta579@company.in,9183717946,Inside Sales,Sales Executive,East,Uttar Pradesh,Noida,Active,626556.41,5.45
+EMP0580,Pooja Kumar,Male,49,pooja.kumar580@company.in,9321980176,Inside Sales,Sales Executive,Central,Madhya Pradesh,Gwalior,Active,170182.46,7.23
+EMP0581,Sneha Iyer,Male,32,sneha.iyer581@company.in,9040862816,Sales,Regional Sales Manager,South,Madhya Pradesh,Gwalior,Inactive,1281976.34,7.65
+EMP0582,Karan Mishra,Male,26,karan.mishra582@company.in,9448085396,Sales,Business Development Executive,Central,Maharashtra,Nagpur,Resigned,385688.38,3.0
+EMP0583,Rahul Iyer,Female,42,rahul.iyer583@company.in,9168907107,Enterprise Sales,Regional Sales Manager,Central,Tamil Nadu,Coimbatore,Inactive,649424.58,2.95
+EMP0584,Sneha Yadav,Female,34,sneha.yadav584@company.in,9711398983,Sales,Key Account Manager,East,Uttar Pradesh,Lucknow,Active,1388421.02,3.74
+EMP0585,Pooja Iyer,Female,52,pooja.iyer585@company.in,9760572891,Inside Sales,Sales Executive,West,Madhya Pradesh,Indore,Resigned,561258.37,4.8
+EMP0586,Aarav Nair,Male,47,aarav.nair586@company.in,9210830061,Inside Sales,Key Account Manager,South,Karnataka,Bengaluru,Active,1262373.53,5.74
+EMP0587,Arjun Rao,Female,40,arjun.rao587@company.in,9743511189,Retail Sales,Key Account Manager,South,Gujarat,Ahmedabad,Inactive,747847.77,3.23
+EMP0588,Pooja Rao,Male,39,pooja.rao588@company.in,9105917541,Enterprise Sales,Business Development Executive,Central,Uttar Pradesh,Lucknow,Active,748392.15,2.3
+EMP0589,Amit Verma,Female,51,amit.verma589@company.in,9623736560,Retail Sales,Regional Sales Manager,East,Delhi,New Delhi,Active,586899.32,1.56
+EMP0590,Amit Mishra,Male,49,amit.mishra590@company.in,9500781847,Inside Sales,Senior Sales Executive,Central,Karnataka,Mysuru,Active,793442.62,7.06
+EMP0591,Ananya Singh,Female,24,ananya.singh591@company.in,9853071757,Channel Sales,Business Development Executive,South,Karnataka,Mangaluru,Inactive,1414068.38,5.14
+EMP0592,Sneha Verma,Male,32,sneha.verma592@company.in,9580109240,Inside Sales,Regional Sales Manager,Central,Bihar,Patna,Resigned,340040.12,2.57
+EMP0593,Pooja Yadav,Male,28,pooja.yadav593@company.in,9262383246,Channel Sales,Area Sales Manager,West,Gujarat,Vadodara,Inactive,861138.02,3.22
+EMP0594,Ananya Verma,Female,28,ananya.verma594@company.in,9533126249,Inside Sales,Regional Sales Manager,East,Uttar Pradesh,Lucknow,Active,1004589.02,5.05
+EMP0595,Shreya Sharma,Female,45,shreya.sharma595@company.in,9755013207,Inside Sales,Area Sales Manager,West,Maharashtra,Pune,Active,508423.94,3.12
+EMP0596,Rohan Sharma,Female,28,rohan.sharma596@company.in,9685353682,Retail Sales,Senior Sales Executive,North,Maharashtra,Nagpur,Active,534555.78,1.17
+EMP0597,Ananya Mishra,Male,38,ananya.mishra597@company.in,9547106577,Enterprise Sales,Regional Sales Manager,North,Maharashtra,Nagpur,Active,421035.08,1.75
+EMP0598,Sneha Reddy,Female,24,sneha.reddy598@company.in,9873776957,Channel Sales,Area Sales Manager,Central,Bihar,Gaya,Resigned,1349056.44,6.98
+EMP0599,Rohan Reddy,Female,59,rohan.reddy599@company.in,9453774520,Sales,Sales Executive,East,Delhi,New Delhi,Inactive,1267880.38,3.88
+EMP0600,Priya Joshi,Male,35,priya.joshi600@company.in,9017581288,Channel Sales,Regional Sales Manager,East,Gujarat,Vadodara,Active,1081008.25,4.29
+EMP0601,Priya Nair,Female,59,priya.nair601@company.in,9906576322,Inside Sales,Key Account Manager,North,Maharashtra,Nagpur,Active,179224.67,4.64
+EMP0602,Rahul Nair,Male,41,rahul.nair602@company.in,9262122732,Enterprise Sales,Business Development Executive,West,Telangana,Warangal,Active,1133276.33,4.35
+EMP0603,Rohan Gupta,Male,28,rohan.gupta603@company.in,9616543016,Enterprise Sales,Sales Manager,Central,Karnataka,Mysuru,Active,174916.17,4.82
+EMP0604,Ananya Sharma,Male,40,ananya.sharma604@company.in,9344725217,Sales,Sales Executive,East,Maharashtra,Mumbai,Active,833148.96,3.35
+EMP0605,Amit Singh,Male,40,amit.singh605@company.in,9948114074,Inside Sales,Senior Sales Executive,South,Bihar,Patna,Active,468119.45,7.26
+EMP0606,Kavya Joshi,Male,56,kavya.joshi606@company.in,9600532489,Enterprise Sales,Area Sales Manager,West,Uttar Pradesh,Kanpur,Inactive,1120695.01,4.48
+EMP0607,Arjun Das,Female,41,arjun.das607@company.in,9059960938,Channel Sales,Sales Executive,North,Telangana,Hyderabad,Active,1439948.9,5.67
+EMP0608,Sneha Joshi,Male,32,sneha.joshi608@company.in,9514263055,Retail Sales,Key Account Manager,East,Madhya Pradesh,Gwalior,Inactive,154829.69,1.33
+EMP0609,Shreya Yadav,Female,38,shreya.yadav609@company.in,9804047771,Inside Sales,Business Development Executive,North,Kerala,Kozhikode,Active,491881.24,7.69
+EMP0610,Aarav Singh,Male,46,aarav.singh610@company.in,9908341971,Retail Sales,Key Account Manager,West,Kerala,Kozhikode,Resigned,1497674.53,6.46
+EMP0611,Sneha Mishra,Female,50,sneha.mishra611@company.in,9893017971,Inside Sales,Sales Executive,West,Madhya Pradesh,Indore,Inactive,737931.79,1.51
+EMP0612,Priya Singh,Female,58,priya.singh612@company.in,9367262700,Enterprise Sales,Sales Executive,West,Kerala,Kozhikode,Active,642784.16,7.33
+EMP0613,Ananya Yadav,Male,55,ananya.yadav613@company.in,9139210295,Sales,Sales Manager,Central,Tamil Nadu,Madurai,Active,326115.11,7.83
+EMP0614,Arjun Mehta,Male,29,arjun.mehta614@company.in,9414731928,Sales,Sales Executive,West,Uttar Pradesh,Lucknow,Active,1020763.25,3.77
+EMP0615,Rahul Gupta,Female,59,rahul.gupta615@company.in,9303373319,Inside Sales,Sales Manager,East,Madhya Pradesh,Gwalior,Active,961384.93,3.29
+EMP0616,Ananya Mishra,Female,59,ananya.mishra616@company.in,9134338157,Retail Sales,Key Account Manager,South,Madhya Pradesh,Bhopal,Active,1086550.75,6.32
+EMP0617,Priya Verma,Male,27,priya.verma617@company.in,9878851626,Sales,Senior Sales Executive,South,Gujarat,Surat,Active,649932.24,1.14
+EMP0618,Ananya Yadav,Female,57,ananya.yadav618@company.in,9876752677,Sales,Key Account Manager,East,Delhi,New Delhi,Active,991248.95,6.88
+EMP0619,Ananya Patel,Male,46,ananya.patel619@company.in,9052382026,Channel Sales,Key Account Manager,East,Tamil Nadu,Coimbatore,Active,290035.72,6.85
+EMP0620,Arjun Das,Female,40,arjun.das620@company.in,9429157603,Retail Sales,Regional Sales Manager,North,Kerala,Kozhikode,Active,1225005.25,4.02
+EMP0621,Ananya Mishra,Female,45,ananya.mishra621@company.in,9908600478,Inside Sales,Regional Sales Manager,West,Uttar Pradesh,Lucknow,Active,1489370.74,1.63
+EMP0622,Karan Mishra,Male,32,karan.mishra622@company.in,9445457135,Inside Sales,Business Development Executive,North,Maharashtra,Nagpur,Active,909583.06,4.35
+EMP0623,Priya Mehta,Female,29,priya.mehta623@company.in,9092468526,Inside Sales,Sales Manager,East,Telangana,Hyderabad,Inactive,838351.43,1.73
+EMP0624,Rahul Sharma,Male,51,rahul.sharma624@company.in,9558838519,Retail Sales,Regional Sales Manager,South,Maharashtra,Nagpur,Active,756500.85,5.57
+EMP0625,Arjun Singh,Male,27,arjun.singh625@company.in,9781034904,Retail Sales,Area Sales Manager,West,Telangana,Hyderabad,Active,1013483.12,4.47
+EMP0626,Meera Joshi,Female,56,meera.joshi626@company.in,9193791801,Enterprise Sales,Sales Manager,Central,Madhya Pradesh,Indore,Inactive,1322822.26,4.76
+EMP0627,Shreya Patel,Male,48,shreya.patel627@company.in,9387331823,Enterprise Sales,Area Sales Manager,South,Bihar,Patna,Inactive,859022.97,2.46
+EMP0628,Rahul Nair,Female,25,rahul.nair628@company.in,9138858301,Channel Sales,Sales Executive,North,Delhi,New Delhi,Active,250114.79,7.24
+EMP0629,Amit Iyer,Male,54,amit.iyer629@company.in,9698643397,Enterprise Sales,Business Development Executive,South,Maharashtra,Nagpur,Inactive,841840.85,5.98
+EMP0630,Vikram Iyer,Female,29,vikram.iyer630@company.in,9566870367,Inside Sales,Sales Manager,West,Uttar Pradesh,Noida,Resigned,957024.37,1.1
+EMP0631,Meera Gupta,Male,37,meera.gupta631@company.in,9517017591,Enterprise Sales,Sales Manager,Central,Gujarat,Surat,Active,193821.19,6.21
+EMP0632,Kavya Iyer,Female,23,kavya.iyer632@company.in,9006426120,Enterprise Sales,Key Account Manager,East,Telangana,Warangal,Active,1362142.56,2.7
+EMP0633,Kavya Mishra,Female,35,kavya.mishra633@company.in,9190939971,Channel Sales,Area Sales Manager,East,Bihar,Gaya,Active,1005901.04,3.55
+EMP0634,Karan Verma,Female,45,karan.verma634@company.in,9827320430,Enterprise Sales,Business Development Executive,East,Uttar Pradesh,Kanpur,Resigned,1321458.98,4.16
+EMP0635,Ananya Singh,Female,30,ananya.singh635@company.in,9300942440,Channel Sales,Business Development Executive,North,Kerala,Kozhikode,Inactive,1001552.64,5.11
+EMP0636,Ananya Singh,Male,52,ananya.singh636@company.in,9854425391,Channel Sales,Sales Manager,North,Kerala,Kozhikode,Active,446988.02,1.06
+EMP0637,Karan Das,Male,29,karan.das637@company.in,9470490956,Inside Sales,Regional Sales Manager,Central,Madhya Pradesh,Bhopal,Active,1280274.0,1.47
+EMP0638,Pooja Yadav,Female,51,pooja.yadav638@company.in,9252134982,Retail Sales,Regional Sales Manager,Central,Uttar Pradesh,Kanpur,Resigned,1095413.58,2.41
+EMP0639,Rohan Das,Male,24,rohan.das639@company.in,9398958388,Channel Sales,Sales Manager,Central,Maharashtra,Pune,Active,494828.18,4.55
+EMP0640,Kavya Iyer,Female,41,kavya.iyer640@company.in,9371709024,Inside Sales,Key Account Manager,South,Uttar Pradesh,Noida,Resigned,222398.33,4.51
+EMP0641,Ananya Mishra,Male,25,ananya.mishra641@company.in,9405325170,Inside Sales,Sales Executive,North,Delhi,New Delhi,Active,1458860.81,1.27
+EMP0642,Meera Mishra,Female,38,meera.mishra642@company.in,9061944222,Inside Sales,Business Development Executive,East,Gujarat,Surat,Active,672843.08,5.2
+EMP0643,Neha Patel,Female,24,neha.patel643@company.in,9019125708,Sales,Senior Sales Executive,South,Tamil Nadu,Madurai,Resigned,1230486.88,5.68
+EMP0644,Pooja Gupta,Female,58,pooja.gupta644@company.in,9348674467,Sales,Key Account Manager,South,Telangana,Warangal,Active,818481.65,5.26
+EMP0645,Kavya Yadav,Female,38,kavya.yadav645@company.in,9301269052,Retail Sales,Area Sales Manager,Central,Maharashtra,Pune,Active,432000.01,6.43
+EMP0646,Meera Gupta,Female,48,meera.gupta646@company.in,9939486101,Retail Sales,Sales Manager,South,Maharashtra,Mumbai,Resigned,1475274.08,3.45
+EMP0647,Kavya Mehta,Female,45,kavya.mehta647@company.in,9204991311,Channel Sales,Sales Manager,Central,Bihar,Gaya,Active,1353464.34,2.16
+EMP0648,Pooja Verma,Female,30,pooja.verma648@company.in,9560520739,Enterprise Sales,Regional Sales Manager,East,Madhya Pradesh,Gwalior,Active,949456.74,7.15
+EMP0649,Meera Das,Male,45,meera.das649@company.in,9454278388,Retail Sales,Key Account Manager,Central,Gujarat,Vadodara,Resigned,943942.02,7.42
+EMP0650,Aarav Das,Male,51,aarav.das650@company.in,9962218395,Enterprise Sales,Sales Executive,South,Tamil Nadu,Madurai,Active,411192.4,7.24
+EMP0651,Meera Yadav,Male,51,meera.yadav651@company.in,9330244130,Sales,Sales Executive,East,Uttar Pradesh,Noida,Active,171157.7,3.93
+EMP0652,Arjun Singh,Female,40,arjun.singh652@company.in,9593781688,Inside Sales,Business Development Executive,North,Madhya Pradesh,Indore,Active,375231.62,1.16
+EMP0653,Meera Sharma,Female,30,meera.sharma653@company.in,9306741706,Sales,Area Sales Manager,Central,Delhi,New Delhi,Active,1029109.62,2.55
+EMP0654,Karan Kumar,Female,47,karan.kumar654@company.in,9043219131,Inside Sales,Sales Manager,North,Uttar Pradesh,Noida,Active,232581.87,2.09
+EMP0655,Shreya Mishra,Male,43,shreya.mishra655@company.in,9534721267,Sales,Business Development Executive,North,Gujarat,Ahmedabad,Active,435390.25,4.76
+EMP0656,Neha Reddy,Female,24,neha.reddy656@company.in,9375685222,Inside Sales,Senior Sales Executive,South,Gujarat,Ahmedabad,Active,780194.72,7.03
+EMP0657,Amit Kumar,Male,44,amit.kumar657@company.in,9847342424,Retail Sales,Regional Sales Manager,Central,Bihar,Gaya,Active,754722.26,6.96
+EMP0658,Priya Verma,Male,26,priya.verma658@company.in,9534199796,Enterprise Sales,Regional Sales Manager,West,Gujarat,Vadodara,Active,987042.67,2.03
+EMP0659,Ananya Mehta,Male,27,ananya.mehta659@company.in,9843124130,Inside Sales,Key Account Manager,West,Tamil Nadu,Coimbatore,Inactive,594279.44,4.74
+EMP0660,Shreya Sharma,Male,35,shreya.sharma660@company.in,9907669993,Channel Sales,Key Account Manager,East,Delhi,New Delhi,Active,191561.87,6.07
+EMP0661,Ananya Reddy,Male,46,ananya.reddy661@company.in,9777295689,Enterprise Sales,Regional Sales Manager,West,Delhi,New Delhi,Active,323110.43,2.86
+EMP0662,Rohan Kumar,Female,44,rohan.kumar662@company.in,9134051457,Sales,Business Development Executive,West,Delhi,New Delhi,Resigned,393804.88,1.27
+EMP0663,Sneha Kumar,Male,37,sneha.kumar663@company.in,9417201996,Inside Sales,Key Account Manager,South,Uttar Pradesh,Lucknow,Active,744194.68,6.57
+EMP0664,Aarav Sharma,Male,23,aarav.sharma664@company.in,9245125248,Inside Sales,Sales Manager,West,Uttar Pradesh,Lucknow,Active,578452.65,7.74
+EMP0665,Vikram Mishra,Male,31,vikram.mishra665@company.in,9840766408,Retail Sales,Sales Executive,Central,Madhya Pradesh,Indore,Active,558540.08,5.29
+EMP0666,Sneha Mishra,Female,47,sneha.mishra666@company.in,9456966662,Inside Sales,Sales Manager,South,Telangana,Hyderabad,Active,1087206.2,7.25
+EMP0667,Meera Nair,Male,40,meera.nair667@company.in,9113525441,Channel Sales,Sales Manager,South,Kerala,Kozhikode,Active,563908.75,6.84
+EMP0668,Sneha Iyer,Female,24,sneha.iyer668@company.in,9317123890,Inside Sales,Key Account Manager,Central,Madhya Pradesh,Bhopal,Active,836982.94,4.25
+EMP0669,Pooja Joshi,Female,55,pooja.joshi669@company.in,9034071014,Sales,Sales Executive,South,Gujarat,Ahmedabad,Active,350269.61,6.36
+EMP0670,Kavya Mishra,Male,49,kavya.mishra670@company.in,9300197119,Enterprise Sales,Area Sales Manager,West,Madhya Pradesh,Gwalior,Active,1434664.81,7.62
+EMP0671,Kavya Iyer,Male,57,kavya.iyer671@company.in,9090327667,Enterprise Sales,Key Account Manager,South,Delhi,New Delhi,Active,409703.67,6.27
+EMP0672,Amit Yadav,Female,21,amit.yadav672@company.in,9409715994,Enterprise Sales,Area Sales Manager,West,Madhya Pradesh,Bhopal,Active,1154810.02,4.27
+EMP0673,Rohan Verma,Male,37,rohan.verma673@company.in,9915294073,Sales,Area Sales Manager,South,Maharashtra,Pune,Active,570728.99,7.93
+EMP0674,Kavya Singh,Male,46,kavya.singh674@company.in,9263786771,Sales,Regional Sales Manager,East,Uttar Pradesh,Kanpur,Active,934493.43,4.54
+EMP0675,Rohan Das,Female,44,rohan.das675@company.in,9800768294,Retail Sales,Key Account Manager,Central,Kerala,Kozhikode,Active,752454.04,5.86
+EMP0676,Meera Gupta,Male,24,meera.gupta676@company.in,9343861080,Enterprise Sales,Area Sales Manager,Central,Gujarat,Ahmedabad,Active,554118.15,7.72
+EMP0677,Aarav Mishra,Male,27,aarav.mishra677@company.in,9872196684,Inside Sales,Regional Sales Manager,West,Gujarat,Vadodara,Active,784241.56,4.93
+EMP0678,Aarav Reddy,Female,29,aarav.reddy678@company.in,9904669593,Retail Sales,Area Sales Manager,Central,Uttar Pradesh,Lucknow,Active,451015.56,3.85
+EMP0679,Aarav Gupta,Female,37,aarav.gupta679@company.in,9347321393,Channel Sales,Senior Sales Executive,Central,Madhya Pradesh,Bhopal,Active,711199.83,6.51
+EMP0680,Pooja Iyer,Female,34,pooja.iyer680@company.in,9540033559,Sales,Senior Sales Executive,North,Tamil Nadu,Chennai,Active,206760.47,5.19
+EMP0681,Priya Gupta,Female,23,priya.gupta681@company.in,9663640936,Channel Sales,Key Account Manager,South,Tamil Nadu,Chennai,Active,490797.33,5.04
+EMP0682,Aarav Sharma,Female,28,aarav.sharma682@company.in,9125931637,Enterprise Sales,Sales Executive,West,Kerala,Kozhikode,Active,774044.58,3.11
+EMP0683,Ananya Kumar,Female,59,ananya.kumar683@company.in,9766836841,Channel Sales,Area Sales Manager,Central,Tamil Nadu,Coimbatore,Active,315833.97,1.59
+EMP0684,Priya Reddy,Male,35,priya.reddy684@company.in,9496072622,Enterprise Sales,Sales Executive,Central,Kerala,Kochi,Active,562510.13,4.47
+EMP0685,Pooja Mishra,Male,51,pooja.mishra685@company.in,9421337745,Sales,Business Development Executive,West,Kerala,Kochi,Inactive,845222.74,1.92
+EMP0686,Shreya Singh,Female,29,shreya.singh686@company.in,9138425242,Inside Sales,Senior Sales Executive,Central,Uttar Pradesh,Lucknow,Resigned,183755.55,6.5
+EMP0687,Priya Mishra,Male,53,priya.mishra687@company.in,9837969610,Inside Sales,Area Sales Manager,South,Maharashtra,Nagpur,Resigned,1116163.25,7.19
+EMP0688,Aarav Mishra,Female,37,aarav.mishra688@company.in,9075777966,Enterprise Sales,Area Sales Manager,North,Bihar,Gaya,Active,490392.05,3.67
+EMP0689,Meera Yadav,Female,49,meera.yadav689@company.in,9094849895,Retail Sales,Area Sales Manager,West,Maharashtra,Mumbai,Active,188453.14,7.19
+EMP0690,Vikram Sharma,Female,54,vikram.sharma690@company.in,9560217811,Enterprise Sales,Key Account Manager,North,Bihar,Patna,Active,1247421.52,1.83
+EMP0691,Arjun Iyer,Female,46,arjun.iyer691@company.in,9844793866,Channel Sales,Key Account Manager,East,Bihar,Patna,Active,1459753.43,4.86
+EMP0692,Amit Sharma,Female,43,amit.sharma692@company.in,9131760113,Retail Sales,Sales Executive,West,Uttar Pradesh,Noida,Active,668317.95,2.88
+EMP0693,Ananya Gupta,Male,49,ananya.gupta693@company.in,9439923931,Channel Sales,Key Account Manager,Central,Maharashtra,Pune,Active,290229.62,5.97
+EMP0694,Rohan Yadav,Male,41,rohan.yadav694@company.in,9142313872,Sales,Sales Executive,East,Delhi,New Delhi,Active,369067.97,7.25
+EMP0695,Sneha Gupta,Female,52,sneha.gupta695@company.in,9340068015,Enterprise Sales,Sales Executive,West,Karnataka,Hubballi,Resigned,1013223.26,4.13
+EMP0696,Amit Sharma,Male,37,amit.sharma696@company.in,9491279434,Enterprise Sales,Regional Sales Manager,West,Maharashtra,Nagpur,Active,1466646.97,5.93
+EMP0697,Arjun Iyer,Female,53,arjun.iyer697@company.in,9380032620,Inside Sales,Key Account Manager,East,Delhi,New Delhi,Active,683353.04,2.24
+EMP0698,Kavya Nair,Female,49,kavya.nair698@company.in,9352732356,Inside Sales,Area Sales Manager,South,Uttar Pradesh,Noida,Inactive,567896.78,7.45
+EMP0699,Priya Joshi,Male,41,priya.joshi699@company.in,9497665669,Enterprise Sales,Regional Sales Manager,South,Telangana,Warangal,Inactive,1148599.23,7.1
+EMP0700,Karan Sharma,Male,28,karan.sharma700@company.in,9905872325,Sales,Key Account Manager,Central,Maharashtra,Mumbai,Resigned,1216830.04,3.85
+EMP0701,Kavya Mehta,Female,45,kavya.mehta701@company.in,9081077376,Channel Sales,Senior Sales Executive,Central,Madhya Pradesh,Indore,Inactive,763453.16,4.32
+EMP0702,Pooja Nair,Female,21,pooja.nair702@company.in,9001039833,Retail Sales,Sales Executive,North,Bihar,Patna,Active,1020095.01,5.2
+EMP0703,Neha Yadav,Male,29,neha.yadav703@company.in,9042336979,Channel Sales,Business Development Executive,Central,Tamil Nadu,Chennai,Active,1442377.75,7.97
+EMP0704,Rohan Singh,Female,50,rohan.singh704@company.in,9449146156,Channel Sales,Sales Executive,West,Delhi,New Delhi,Inactive,758095.34,3.26
+EMP0705,Shreya Nair,Male,45,shreya.nair705@company.in,9077643999,Enterprise Sales,Regional Sales Manager,West,Uttar Pradesh,Noida,Active,502737.94,6.26
+EMP0706,Rohan Gupta,Male,33,rohan.gupta706@company.in,9745124123,Channel Sales,Senior Sales Executive,West,Bihar,Gaya,Active,211377.25,2.1
+EMP0707,Vikram Gupta,Male,41,vikram.gupta707@company.in,9770490011,Sales,Area Sales Manager,East,Karnataka,Hubballi,Active,691803.52,1.2
+EMP0708,Rohan Rao,Male,48,rohan.rao708@company.in,9673754652,Channel Sales,Sales Executive,West,Delhi,New Delhi,Active,360046.94,7.72
+EMP0709,Meera Singh,Female,59,meera.singh709@company.in,9158536240,Enterprise Sales,Sales Manager,North,Uttar Pradesh,Noida,Active,1324246.69,4.14
+EMP0710,Amit Rao,Female,35,amit.rao710@company.in,9918086915,Enterprise Sales,Key Account Manager,Central,Karnataka,Mysuru,Active,231603.35,6.24
+EMP0711,Shreya Joshi,Female,51,shreya.joshi711@company.in,9070452616,Enterprise Sales,Business Development Executive,East,Madhya Pradesh,Gwalior,Inactive,278973.88,3.77
+EMP0712,Amit Iyer,Male,38,amit.iyer712@company.in,9269386039,Retail Sales,Regional Sales Manager,South,Kerala,Kochi,Active,319264.66,2.33
+EMP0713,Aarav Verma,Female,58,aarav.verma713@company.in,9605152628,Retail Sales,Key Account Manager,West,Tamil Nadu,Coimbatore,Active,745681.93,5.7
+EMP0714,Priya Das,Male,44,priya.das714@company.in,9122044948,Retail Sales,Business Development Executive,South,Karnataka,Mangaluru,Active,608859.36,7.3
+EMP0715,Pooja Yadav,Female,38,pooja.yadav715@company.in,9071213024,Enterprise Sales,Sales Executive,West,Delhi,New Delhi,Inactive,511141.01,6.74
+EMP0716,Ananya Verma,Female,47,ananya.verma716@company.in,9935540267,Enterprise Sales,Sales Manager,West,Kerala,Kozhikode,Active,931238.36,2.45
+EMP0717,Kavya Verma,Female,22,kavya.verma717@company.in,9705901284,Enterprise Sales,Senior Sales Executive,West,Madhya Pradesh,Bhopal,Inactive,432264.54,4.17
+EMP0718,Ananya Das,Male,29,ananya.das718@company.in,9507466657,Sales,Area Sales Manager,South,Karnataka,Hubballi,Active,357865.37,3.64
+EMP0719,Aarav Gupta,Female,56,aarav.gupta719@company.in,9543855156,Sales,Senior Sales Executive,East,Tamil Nadu,Coimbatore,Active,679140.79,4.59
+EMP0720,Aarav Nair,Female,42,aarav.nair720@company.in,9249402206,Sales,Key Account Manager,West,Telangana,Hyderabad,Active,950915.98,2.63
+EMP0721,Aarav Singh,Female,24,aarav.singh721@company.in,9744977044,Sales,Key Account Manager,Central,Karnataka,Bengaluru,Active,624966.31,2.63
+EMP0722,Shreya Gupta,Male,29,shreya.gupta722@company.in,9919908585,Enterprise Sales,Sales Executive,East,Kerala,Kochi,Active,602893.42,1.58
+EMP0723,Aarav Iyer,Male,45,aarav.iyer723@company.in,9234583501,Inside Sales,Senior Sales Executive,West,Bihar,Gaya,Resigned,272290.23,1.79
+EMP0724,Priya Sharma,Male,23,priya.sharma724@company.in,9006405536,Inside Sales,Sales Executive,West,Uttar Pradesh,Lucknow,Active,1180577.42,1.7
+EMP0725,Rohan Rao,Female,38,rohan.rao725@company.in,9107559984,Inside Sales,Key Account Manager,East,Karnataka,Bengaluru,Resigned,1250995.54,5.33
+EMP0726,Neha Gupta,Male,55,neha.gupta726@company.in,9335639585,Retail Sales,Sales Executive,East,Tamil Nadu,Coimbatore,Active,1484326.34,4.29
+EMP0727,Amit Nair,Male,47,amit.nair727@company.in,9122747513,Sales,Area Sales Manager,Central,Kerala,Kochi,Active,1067561.43,3.46
+EMP0728,Kavya Mishra,Female,35,kavya.mishra728@company.in,9426946187,Channel Sales,Senior Sales Executive,West,Delhi,New Delhi,Inactive,302019.65,7.38
+EMP0729,Karan Rao,Female,38,karan.rao729@company.in,9506207616,Retail Sales,Key Account Manager,Central,Uttar Pradesh,Lucknow,Active,1291920.32,7.62
+EMP0730,Shreya Joshi,Female,48,shreya.joshi730@company.in,9488160258,Enterprise Sales,Senior Sales Executive,West,Maharashtra,Mumbai,Inactive,1194409.47,2.02
+EMP0731,Neha Das,Female,40,neha.das731@company.in,9871708874,Channel Sales,Business Development Executive,East,Bihar,Gaya,Active,1412784.54,7.08
+EMP0732,Rohan Patel,Male,36,rohan.patel732@company.in,9619851770,Inside Sales,Sales Executive,North,Madhya Pradesh,Bhopal,Resigned,502091.38,5.78
+EMP0733,Vikram Sharma,Female,27,vikram.sharma733@company.in,9704102601,Enterprise Sales,Area Sales Manager,West,Bihar,Gaya,Active,443297.49,7.8
+EMP0734,Karan Reddy,Female,56,karan.reddy734@company.in,9102100184,Sales,Business Development Executive,East,Tamil Nadu,Madurai,Active,510915.36,5.52
+EMP0735,Neha Gupta,Female,30,neha.gupta735@company.in,9837715419,Inside Sales,Key Account Manager,Central,Maharashtra,Mumbai,Active,835613.75,7.99
+EMP0736,Sneha Nair,Female,35,sneha.nair736@company.in,9551330124,Retail Sales,Key Account Manager,East,Maharashtra,Pune,Active,952947.89,3.44
+EMP0737,Sneha Reddy,Male,50,sneha.reddy737@company.in,9182530857,Enterprise Sales,Key Account Manager,South,Telangana,Hyderabad,Active,1147417.04,2.48
+EMP0738,Sneha Verma,Male,25,sneha.verma738@company.in,9127311576,Inside Sales,Senior Sales Executive,North,Tamil Nadu,Coimbatore,Active,1258794.76,4.58
+EMP0739,Vikram Joshi,Male,22,vikram.joshi739@company.in,9565297248,Retail Sales,Business Development Executive,East,Uttar Pradesh,Lucknow,Inactive,246391.62,7.11
+EMP0740,Sneha Reddy,Male,34,sneha.reddy740@company.in,9243164683,Channel Sales,Sales Executive,Central,Karnataka,Mysuru,Active,694967.03,3.77
+EMP0741,Meera Kumar,Male,35,meera.kumar741@company.in,9336455594,Channel Sales,Business Development Executive,Central,Gujarat,Vadodara,Active,176503.57,6.13
+EMP0742,Arjun Iyer,Male,40,arjun.iyer742@company.in,9959482156,Channel Sales,Sales Executive,East,Delhi,New Delhi,Active,1201790.65,6.07
+EMP0743,Karan Sharma,Female,28,karan.sharma743@company.in,9728729424,Sales,Key Account Manager,West,Madhya Pradesh,Indore,Active,505823.48,2.46
+EMP0744,Neha Patel,Male,49,neha.patel744@company.in,9729919186,Inside Sales,Sales Executive,East,Gujarat,Ahmedabad,Active,1257911.77,4.16
+EMP0745,Aarav Sharma,Female,42,aarav.sharma745@company.in,9327758907,Sales,Area Sales Manager,Central,Karnataka,Hubballi,Resigned,1123378.4,5.5
+EMP0746,Ananya Reddy,Female,56,ananya.reddy746@company.in,9585048452,Enterprise Sales,Sales Manager,Central,Gujarat,Vadodara,Active,1120365.2,2.51
+EMP0747,Shreya Iyer,Male,29,shreya.iyer747@company.in,9991370471,Enterprise Sales,Business Development Executive,South,Gujarat,Vadodara,Active,214372.24,1.43
+EMP0748,Rohan Yadav,Female,45,rohan.yadav748@company.in,9931226753,Channel Sales,Sales Manager,North,Maharashtra,Nagpur,Active,289075.91,1.5
+EMP0749,Shreya Singh,Female,22,shreya.singh749@company.in,9257744926,Channel Sales,Regional Sales Manager,North,Bihar,Patna,Inactive,984050.63,6.26
+EMP0750,Shreya Mehta,Female,58,shreya.mehta750@company.in,9881383792,Retail Sales,Sales Executive,East,Tamil Nadu,Coimbatore,Inactive,1124200.01,1.99
+EMP0751,Kavya Joshi,Female,47,kavya.joshi751@company.in,9569950209,Inside Sales,Sales Executive,Central,Maharashtra,Nagpur,Resigned,1374608.52,5.89
+EMP0752,Amit Kumar,Female,37,amit.kumar752@company.in,9917726618,Retail Sales,Senior Sales Executive,West,Tamil Nadu,Coimbatore,Active,157606.93,1.21
+EMP0753,Kavya Rao,Male,37,kavya.rao753@company.in,9977653080,Inside Sales,Sales Manager,Central,Karnataka,Mysuru,Inactive,1055826.16,5.69
+EMP0754,Meera Nair,Male,56,meera.nair754@company.in,9244437230,Sales,Key Account Manager,South,Maharashtra,Mumbai,Inactive,612941.54,2.36
+EMP0755,Rahul Singh,Female,43,rahul.singh755@company.in,9647954363,Channel Sales,Business Development Executive,North,Kerala,Kochi,Active,1088303.16,4.01
+EMP0756,Rahul Mehta,Male,26,rahul.mehta756@company.in,9454602506,Inside Sales,Sales Manager,South,Maharashtra,Pune,Active,789016.94,6.21
+EMP0757,Pooja Nair,Male,44,pooja.nair757@company.in,9555471630,Channel Sales,Business Development Executive,East,Madhya Pradesh,Gwalior,Inactive,1447932.27,3.99
+EMP0758,Vikram Das,Female,37,vikram.das758@company.in,9389513539,Inside Sales,Business Development Executive,East,Madhya Pradesh,Gwalior,Active,555798.02,5.6
+EMP0759,Amit Mishra,Male,30,amit.mishra759@company.in,9028327040,Channel Sales,Key Account Manager,South,Maharashtra,Nagpur,Active,453828.77,3.88
+EMP0760,Arjun Sharma,Male,26,arjun.sharma760@company.in,9560615749,Retail Sales,Sales Manager,West,Tamil Nadu,Madurai,Active,391253.26,5.09
+EMP0761,Sneha Joshi,Male,53,sneha.joshi761@company.in,9940301137,Enterprise Sales,Regional Sales Manager,North,Bihar,Patna,Active,303816.55,1.59
+EMP0762,Pooja Iyer,Male,37,pooja.iyer762@company.in,9091651310,Inside Sales,Sales Manager,West,Maharashtra,Pune,Active,415411.08,7.02
+EMP0763,Pooja Nair,Male,25,pooja.nair763@company.in,9879897538,Inside Sales,Sales Executive,South,Bihar,Gaya,Active,1296884.08,4.5
+EMP0764,Arjun Yadav,Female,26,arjun.yadav764@company.in,9544163273,Retail Sales,Area Sales Manager,North,Tamil Nadu,Madurai,Inactive,870522.89,3.37
+EMP0765,Arjun Singh,Male,28,arjun.singh765@company.in,9588858241,Inside Sales,Business Development Executive,Central,Gujarat,Vadodara,Active,749916.19,6.95
+EMP0766,Karan Mehta,Male,46,karan.mehta766@company.in,9709635847,Channel Sales,Senior Sales Executive,West,Karnataka,Mangaluru,Active,945664.27,4.97
+EMP0767,Kavya Rao,Male,21,kavya.rao767@company.in,9854550483,Retail Sales,Sales Executive,South,Uttar Pradesh,Kanpur,Active,275901.16,7.45
+EMP0768,Ananya Yadav,Female,22,ananya.yadav768@company.in,9883295203,Sales,Senior Sales Executive,East,Mp,Gwalior,Resigned,644716.47,1.3
+EMP0769,Sneha Verma,Female,42,sneha.verma769@company.in,9289784234,Sales,Sales Executive,East,Tamil Nadu,Coimbatore,Active,482797.04,4.95
+EMP0770,Shreya Das,Male,40,shreya.das770@company.in,9151916069,Channel Sales,Sales Executive,North,Maharashtra,Nagpur,Active,1166270.44,3.56
+EMP0771,Rahul Yadav,Male,31,rahul.yadav771@company.in,9387740815,Enterprise Sales,Regional Sales Manager,Central,Karnataka,Hubballi,Resigned,912761.18,3.3
+EMP0772,Priya Das,Female,59,priya.das772@company.in,9348593789,Channel Sales,Senior Sales Executive,East,Tamil Nadu,Madurai,Resigned,1060495.45,3.83
+EMP0773,Ananya Sharma,Female,56,ananya.sharma773@company.in,9119273692,Enterprise Sales,Area Sales Manager,Central,Gujarat,Surat,Active,283676.22,6.31
+EMP0774,Priya Sharma,Female,40,priya.sharma774@company.in,9271877231,Enterprise Sales,Area Sales Manager,Central,Uttar Pradesh,Noida,Active,913506.4,6.85
+EMP0775,Priya Patel,Male,33,priya.patel775@company.in,9009270938,Inside Sales,Senior Sales Executive,East,Tamil Nadu,Madurai,Active,208585.54,1.46
+EMP0776,Ananya Yadav,Male,38,ananya.yadav776@company.in,9176649711,Channel Sales,Key Account Manager,North,Karnataka,Mysuru,Resigned,155780.37,7.2
+EMP0777,Meera Nair,Male,26,meera.nair777@company.in,9631986072,Inside Sales,Area Sales Manager,Central,Uttar Pradesh,Lucknow,Active,475976.71,1.44
+EMP0778,Pooja Singh,Female,35,pooja.singh778@company.in,9385776290,Channel Sales,Business Development Executive,South,Gujarat,Surat,Active,908203.92,5.85
+EMP0779,Kavya Gupta,Female,49,kavya.gupta779@company.in,9754226455,Sales,Sales Executive,South,Tamil Nadu,Chennai,Active,1296334.46,2.65
+EMP0780,Amit Mehta,Male,34,amit.mehta780@company.in,9855083102,Retail Sales,Business Development Executive,North,Madhya Pradesh,Indore,Active,284389.85,3.14
+EMP0781,Sneha Das,Female,50,sneha.das781@company.in,9639888951,Enterprise Sales,Sales Manager,West,Uttar Pradesh,Kanpur,Resigned,1178081.09,5.87
+EMP0782,Karan Nair,Female,30,karan.nair782@company.in,9872037291,Inside Sales,Regional Sales Manager,Central,Kerala,Kozhikode,Active,1130736.58,2.45
+EMP0783,Rahul Nair,Male,49,rahul.nair783@company.in,9310820174,Retail Sales,Key Account Manager,Central,Gujarat,Ahmedabad,Active,518051.19,4.55
+EMP0784,Neha Nair,Male,38,neha.nair784@company.in,9556517387,Retail Sales,Sales Manager,South,Up,Kanpur,Active,1444241.95,1.15
+EMP0785,Meera Das,Male,44,meera.das785@company.in,9926913548,Enterprise Sales,Area Sales Manager,Central,Maharashtra,Mumbai,Active,1441799.4,7.15
+EMP0786,Neha Yadav,Female,54,neha.yadav786@company.in,9127269987,Sales,Key Account Manager,South,Tamil Nadu,Chennai,Active,1065293.3,7.18
+EMP0787,Shreya Singh,Female,22,shreya.singh787@company.in,9344430972,Enterprise Sales,Sales Executive,North,Telangana,Warangal,Inactive,1072574.65,2.96
+EMP0788,Vikram Iyer,Female,56,vikram.iyer788@company.in,9925282175,Channel Sales,Key Account Manager,East,Kerala,Kochi,Active,397612.0,7.25
+EMP0789,Meera Nair,Female,25,meera.nair789@company.in,9185788797,Retail Sales,Business Development Executive,East,Bihar,Gaya,Active,731467.44,4.51
+EMP0790,Kavya Verma,Female,37,kavya.verma790@company.in,9834617194,Channel Sales,Area Sales Manager,South,Delhi,New Delhi,Active,988530.1,2.15
+EMP0791,Priya Das,Male,49,priya.das791@company.in,9931810798,Sales,Key Account Manager,South,Gujarat,Ahmedabad,Active,1181475.05,1.59
+EMP0792,Rahul Das,Male,37,rahul.das792@company.in,9394116650,Inside Sales,Business Development Executive,West,Kerala,Kozhikode,Active,1190057.57,3.6
+EMP0793,Ananya Das,Male,21,ananya.das793@company.in,9981065204,Enterprise Sales,Regional Sales Manager,West,Telangana,Warangal,Active,427521.83,1.5
+EMP0794,Ananya Kumar,Female,33,ananya.kumar794@company.in,9413149198,Enterprise Sales,Regional Sales Manager,North,Delhi,New Delhi,Active,852840.33,3.74
+EMP0795,Aarav Rao,Female,50,aarav.rao795@company.in,9821948577,Channel Sales,Senior Sales Executive,South,Gujarat,Surat,Active,1209088.68,5.17
+EMP0796,Sneha Joshi,Female,31,sneha.joshi796@company.in,9730772242,Channel Sales,Key Account Manager,North,Maharashtra,Nagpur,Active,220191.13,3.1
+EMP0797,Kavya Joshi,Female,44,kavya.joshi797@company.in,9048315127,Retail Sales,Senior Sales Executive,East,Bihar,Patna,Active,440618.24,2.96
+EMP0798,Amit Singh,Male,57,amit.singh798@company.in,9184683805,Enterprise Sales,Business Development Executive,East,Tamil Nadu,Chennai,Active,193666.14,5.53
+EMP0799,Kavya Rao,Female,47,kavya.rao799@company.in,9565132346,Sales,Key Account Manager,East,Maharashtra,Pune,Resigned,497411.68,2.89
+EMP0800,Shreya Patel,Female,30,shreya.patel800@company.in,9863293228,Inside Sales,Sales Executive,West,Kerala,Kozhikode,Resigned,402507.63,7.05
+EMP0801,Vikram Yadav,Female,59,vikram.yadav801@company.in,9198511208,Enterprise Sales,Sales Manager,West,Delhi,New Delhi,Active,1310136.3,1.71
+EMP0802,Neha Kumar,Female,53,neha.kumar802@company.in,9586427938,Channel Sales,Regional Sales Manager,Central,Karnataka,Hubballi,Active,1248974.08,7.68
+EMP0803,Sneha Nair,Male,36,sneha.nair803@company.in,9262672153,Channel Sales,Key Account Manager,South,Telangana,Warangal,Inactive,548758.96,1.15
+EMP0804,Rahul Iyer,Male,47,rahul.iyer804@company.in,9652608355,Retail Sales,Sales Manager,West,Bihar,Gaya,Active,1013543.68,4.99
+EMP0805,Neha Iyer,Male,53,neha.iyer805@company.in,9421287214,Inside Sales,Area Sales Manager,Central,Madhya Pradesh,Bhopal,Active,490752.94,1.8
+EMP0806,Aarav Joshi,Female,42,aarav.joshi806@company.in,9966797777,Sales,Sales Manager,Central,Kerala,Kozhikode,Active,1042945.13,6.94
+EMP0807,Shreya Das,Male,31,shreya.das807@company.in,9531121074,Enterprise Sales,Sales Executive,Central,Kerala,Kochi,Resigned,637995.75,3.76
+EMP0808,Sneha Joshi,Female,24,sneha.joshi808@company.in,9999196847,Channel Sales,Regional Sales Manager,North,Uttar Pradesh,Lucknow,Active,1462550.73,4.91
+EMP0809,Pooja Mehta,Female,22,pooja.mehta809@company.in,9012614169,Channel Sales,Key Account Manager,South,Bihar,Patna,Active,1492908.52,5.0
+EMP0810,Rahul Joshi,Male,25,rahul.joshi810@company.in,9434056716,Sales,Key Account Manager,East,Madhya Pradesh,Indore,Resigned,569911.18,3.18
+EMP0811,Vikram Singh,Male,38,vikram.singh811@company.in,9190453344,Sales,Sales Executive,Central,Gujarat,Vadodara,Resigned,1215249.88,6.07
+EMP0812,Meera Singh,Male,35,meera.singh812@company.in,9711640669,Inside Sales,Area Sales Manager,Central,Telangana,Hyderabad,Active,256355.8,2.94
+EMP0813,Amit Singh,Female,51,amit.singh813@company.in,9102960648,Enterprise Sales,Sales Executive,North,Karnataka,Mangaluru,Active,1312174.67,4.42
+EMP0814,Kavya Kumar,Male,24,kavya.kumar814@company.in,9192010732,Sales,Senior Sales Executive,East,Uttar Pradesh,Lucknow,Active,550977.31,6.38
+EMP0815,Sneha Sharma,Male,57,sneha.sharma815@company.in,9040983816,Inside Sales,Business Development Executive,South,Karnataka,Mangaluru,Active,1376685.01,6.66
+EMP0816,Amit Kumar,Female,35,amit.kumar816@company.in,9894597212,Sales,Key Account Manager,South,Bihar,Gaya,Active,396764.52,7.66
+EMP0817,Kavya Reddy,Male,36,kavya.reddy817@company.in,9471256306,Inside Sales,Sales Executive,North,Bihar,Gaya,Active,993154.16,7.74
+EMP0818,Ananya Patel,Male,32,ananya.patel818@company.in,9201626497,Channel Sales,Sales Manager,North,Gujarat,Ahmedabad,Active,937610.84,7.9
+EMP0819,Karan Gupta,Female,53,karan.gupta819@company.in,9721324797,Retail Sales,Key Account Manager,Central,Bihar,Patna,Inactive,497104.8,5.33
+EMP0820,Vikram Rao,Male,21,vikram.rao820@company.in,9554309752,Insidesales,Sales Manager,West,Madhya Pradesh,Gwalior,Active,289721.63,2.77
+EMP0821,Priya Mehta,Male,30,priya.mehta821@company.in,9390831026,Retail Sales,Senior Sales Executive,South,Karnataka,Mysuru,Active,1248397.64,5.33
+EMP0822,Meera Rao,Male,22,meera.rao822@company.in,9827120563,Sales,Sales Manager,North,Kerala,Kozhikode,Inactive,1144267.18,7.48
+EMP0823,Shreya Singh,Male,30,shreya.singh823@company.in,9544596861,Sales,Key Account Manager,South,Maharashtra,Mumbai,Active,986589.4,3.0
+EMP0824,Ananya Verma,Male,54,ananya.verma824@company.in,9041671630,Retail Sales,Key Account Manager,East,Delhi,New Delhi,Inactive,250957.4,7.42
+EMP0825,Amit Kumar,Male,43,amit.kumar825@company.in,9038973093,Retail Sales,Regional Sales Manager,East,Bihar,Patna,Active,425761.2,4.82
+EMP0826,Rahul Yadav,Male,46,rahul.yadav826@company.in,9950927471,Sales,Key Account Manager,East,Telangana,Warangal,Active,1040632.99,5.03
+EMP0827,Karan Mehta,Male,56,karan.mehta827@company.in,9423419897,Inside Sales,Regional Sales Manager,South,Madhya Pradesh,Gwalior,Active,807369.96,6.53
+EMP0828,Kavya Yadav,Male,33,kavya.yadav828@company.in,9821490589,Sales,Key Account Manager,East,Madhya Pradesh,Gwalior,Resigned,747470.59,5.84
+EMP0829,Priya Kumar,Male,39,priya.kumar829@company.in,9259960209,Retail Sales,Business Development Executive,North,Delhi,New Delhi,Active,583313.14,3.94
+EMP0830,Ananya Mehta,Male,54,ananya.mehta830@company.in,9408998582,Inside Sales,Business Development Executive,West,Delhi,New Delhi,Resigned,176053.83,5.57
+EMP0831,Karan Nair,Male,42,karan.nair831@company.in,9448071659,Enterprise Sales,Area Sales Manager,Central,Karnataka,Bengaluru,Inactive,1338393.21,7.75
+EMP0832,Ananya Gupta,Female,22,ananya.gupta832@company.in,9471033823,Retail Sales,Senior Sales Executive,West,Karnataka,Mysuru,Active,348153.97,7.79
+EMP0833,Pooja Das,Male,24,pooja.das833@company.in,9004701672,Retail Sales,Area Sales Manager,Central,Madhya Pradesh,Bhopal,Active,698146.18,3.59
+EMP0834,Rahul Reddy,Female,26,rahul.reddy834@company.in,9641292443,Sales,Regional Sales Manager,East,Kerala,Kochi,Active,386805.24,1.99
+EMP0835,Shreya Patel,Male,56,shreya.patel835@company.in,9637698043,Sales,Regional Sales Manager,North,Delhi,New Delhi,Active,780685.08,5.93
+EMP0836,Kavya Singh,Female,56,kavya.singh836@company.in,9253159485,Retail Sales,Sales Manager,Central,Madhya Pradesh,Indore,Active,1400817.9,1.07
+EMP0837,Amit Nair,Male,24,amit.nair837@company.in,9982219203,Channel Sales,Senior Sales Executive,East,Kerala,Kochi,Active,788154.31,3.17
+EMP0838,Pooja Kumar,Female,32,pooja.kumar838@company.in,9365289847,Sales,Key Account Manager,West,Gujarat,Ahmedabad,Resigned,642860.2,4.21
+EMP0839,Sneha Gupta,Female,59,sneha.gupta839@company.in,9330609932,Retail Sales,Sales Manager,West,Telangana,Hyderabad,Active,465386.46,4.8
+EMP0840,Neha Yadav,Female,42,neha.yadav840@company.in,9691328615,Sales,Area Sales Manager,East,Karnataka,Hubballi,Active,334945.72,4.96
+EMP0841,Rohan Iyer,Male,55,rohan.iyer841@company.in,9682219085,Retail Sales,Business Development Executive,North,Gujarat,Ahmedabad,Resigned,1403618.54,7.83
+EMP0842,Rohan Das,Male,59,rohan.das842@company.in,9635827639,Channel Sales,Sales Manager,South,Gujarat,Surat,Active,1305097.37,4.36
+EMP0843,Neha Mehta,Female,32,neha.mehta843@company.in,9359178676,Retail Sales,Senior Sales Executive,West,Tamil Nadu,Madurai,Resigned,232054.58,7.29
+EMP0844,Pooja Iyer,Male,32,pooja.iyer844@company.in,9600367980,Inside Sales,Area Sales Manager,East,Madhya Pradesh,Bhopal,Active,1051269.76,4.15
+EMP0845,Neha Joshi,Male,29,neha.joshi845@company.in,9265669029,Sales,Business Development Executive,East,Karnataka,Bengaluru,Inactive,207963.81,4.0
+EMP0846,Ananya Singh,Male,33,ananya.singh846@company.in,9775960848,Enterprise Sales,Regional Sales Manager,East,Maharashtra,Pune,Active,215936.19,7.15
+EMP0847,Neha Rao,Male,54,neha.rao847@company.in,9362077569,Retail Sales,Senior Sales Executive,Central,Telangana,Warangal,Active,1448131.61,5.05
+EMP0848,Aarav Reddy,Male,34,aarav.reddy848@company.in,9362703793,Enterprise Sales,Senior Sales Executive,West,Madhya Pradesh,Indore,Inactive,1090067.04,6.4
+EMP0849,Shreya Singh,Male,25,shreya.singh849@company.in,9149280395,Sales,Sales Manager,East,Tamil Nadu,Chennai,Resigned,1202506.38,7.12
+EMP0850,Vikram Nair,Male,58,vikram.nair850@company.in,9912348502,Channel Sales,Key Account Manager,South,Delhi,New Delhi,Inactive,1020861.63,3.56
+EMP0851,Priya Nair,Female,27,priya.n-air851@company.in,9382773630,Sales,Regional Sales Manager,North,Tamil Nadu,Madurai,Active,503876.92,4.03
+EMP0852,Neha Iyer,Female,32,neha.iyer852@company.in,9836442894,Retail Sales,Senior Sales Executive,North,Uttar Pradesh,Noida,Active,1057140.79,1.7
+EMP0853,Karan Gupta,Female,44,karan.gupta853@company.in,9715662812,Retail Sales,Senior Sales Executive,East,Tamil Nadu,Coimbatore,Active,722985.75,2.02
+EMP0854,Kavya Das,Male,36,kavya.das854@company.in,9977620405,Retail Sales,Key Account Manager,West,Madhya Pradesh,Bhopal,Active,304336.2,6.18
+EMP0855,Meera Yadav,Male,27,meera.yadav@855@company.in,9144645822,Enterprise Sales,Area Sales Manager,West,Madhya Pradesh,Indore,Active,254667.41,6.64
+EMP0856,Karan Yadav,Female,37,karan.yadav856@company.in,9113624848,Sales,Sales Executive,Central,Delhi,New Delhi,Resigned,1157459.18,2.53
+EMP0857,Amit Joshi,Male,45,amit.joshi857@company.in,9923617402,Sales,Business Development Executive,North,Bihar,Patna,Resigned,184895.7,7.93
+EMP0858,Shreya Iyer,Female,22,shreya.iyer858@company.in,9310274345,Channel Sales,Area Sales Manager,East,Karnataka,Mangaluru,Active,689809.24,3.53
+EMP0859,Priya Joshi,Female,41,priya.joshi859@company.in,9600018484,Enterprise Sales,Sales Manager,Central,Delhi,New Delhi,Active,915001.06,5.58
+EMP0860,Rohan Sharma,Male,32,rohan.sharma860@company.in,9991565787,Channel Sales,Senior Sales Executive,South,Maharashtra,Mumbai,Active,1479795.69,7.22
+EMP0861,Neha Iyer,Female,36,neha.iyer861@company.in,9355701156,Enterprise Sales,Business Development Executive,West,Madhya Pradesh,Bhopal,Resigned,394039.39,5.14
+EMP0862,Rahul Iyer,Male,30,rahul.iyer862@company.in,9627314077,Retail Sales,Sales Executive,West,Telangana,Hyderabad,Active,1186715.69,6.97
+EMP0863,Sneha Singh,Female,31,sneha.singh863@company.in,9133972210,Sales,Sales Executive,East,Uttar Pradesh,Kanpur,Active,574004.46,2.34
+EMP0864,Shreya Gupta,Male,32,shreya.gupta864@company.in,9661074912,Enterprise Sales,Regional Sales Manager,Central,Gujarat,Ahmedabad,Active,1014839.09,3.9
+EMP0865,Karan Yadav,Female,57,karan.yadav865@company.in,9379802365,Enterprise Sales,Senior Sales Executive,East,Bihar,Gaya,Resigned,1308677.63,2.39
+EMP0866,Pooja Mehta,Male,36,pooja.mehta866@company.in,9913306699,Enterprise Sales,Sales Executive,East,Telangana,Hyderabad,Inactive,376938.44,3.42
+EMP0867,Arjun Reddy,Male,39,arjun.reddy867@company.in,9624736617,Enterprise Sales,Area Sales Manager,South,Gujarat,Surat,Active,625899.92,5.68
+EMP0868,Ananya Mishra,Male,46,ananya.mishra868@company.in,9257917017,Channel Sales,Key Account Manager,Central,Telangana,Hyderabad,Active,520368.97,5.89
+EMP0869,Ananya Das,Male,50,ananya.das869@company.in,9141481866,Channel Sales,Key Account Manager,South,Uttar Pradesh,Noida,Resigned,951461.35,6.64
+EMP0870,Pooja Reddy,Male,39,pooja.reddy870@company.in,9772870735,Channel Sales,Senior Sales Executive,North,Gujarat,Vadodara,Active,1064777.79,1.27
+EMP0871,Vikram Reddy,Male,59,vikram.reddy871@company.in,9213648968,Sales,Area Sales Manager,South,Madhya Pradesh,Bhopal,Inactive,1414252.38,7.72
+EMP0872,Amit Patel,Male,44,amit.patel872@company.in,9721059048,Retail Sales,Sales Executive,Central,Delhi,New Delhi,Active,403778.23,4.79
+EMP0873,Karan Joshi,Female,43,karan.joshi873@company.in,9968452017,Channel Sales,Sales Executive,South,Bihar,Patna,Active,1460483.02,2.78
+EMP0874,Kavya Joshi,Female,33,kavya.joshi874@company.in,9671238450,Inside Sales,Regional Sales Manager,West,Tamil Nadu,Madurai,Active,1352178.36,3.08
+EMP0875,Aarav Sharma,Male,27,aarav.sharma875@company.in,9339212703,Channel Sales,Senior Sales Executive,North,Maharashtra,Pune,Resigned,575989.09,2.51
+EMP0876,Vikram Yadav,Female,41,vikram.yadav876@company.in,9875254046,Sales,Area Sales Manager,North,Bihar,Patna,Active,579403.33,2.06
+EMP0877,Pooja Verma,Male,27,pooja.verma877@company.in,9266704986,Sales,Sales Manager,Central,Tamil Nadu,Coimbatore,Active,169292.54,6.13
+EMP0878,Aarav Nair,Male,24,aarav.nair878@company.in,9387996238,Channel Sales,Area Sales Manager,West,Bihar,Patna,Resigned,404031.65,3.32
+EMP0879,Rahul Verma,Female,49,rahul.verma879@company.in,9530671103,Channel Sales,Area Sales Manager,West,Gujarat,Surat,Active,1396051.13,3.28
+EMP0880,Rohan Yadav,Male,40,rohan.yadav880@company.in,9875746763,Channel Sales,Business Development Executive,South,Karnataka,Bengaluru,Active,873072.82,5.07
+EMP0881,Pooja Mishra,Male,23,pooja.mishra881@company.in,9153442326,Sales,Key Account Manager,West,Maharashtra,Pune,Active,745543.86,4.16
+EMP0882,Meera Mehta,Male,24,meera.mehta882@company.in,9644574251,Inside Sales,Area Sales Manager,East,Telangana,Warangal,Active,827900.41,7.04
+EMP0883,Aarav Joshi,Female,21,aarav.joshi883@company.in,9607919458,Channel Sales,Regional Sales Manager,East,Kerala,Kochi,Inactive,761179.33,6.55
+EMP0884,Karan Nair,Male,21,karan.nair884@company.in,9270054529,Inside Sales,Senior Sales Executive,South,Uttar Pradesh,Lucknow,Active,1314401.74,2.39
+EMP0885,Rohan Reddy,Female,23,rohan.reddy885@company.in,9258040022,Inside Sales,Sales Manager,West,Uttar Pradesh,Noida,Resigned,1295815.83,4.58
+EMP0886,Vikram Sharma,Male,49,vikram.sharma886@company.in,9011153709,Inside Sales,Senior Sales Executive,East,Uttar Pradesh,Lucknow,Active,1429156.02,1.29
+EMP0887,Rohan Das,Male,58,rohan.das887@company.in,9707608216,Retail Sales,Sales Manager,North,Uttar Pradesh,Lucknow,Active,1117918.82,5.08
+EMP0888,Sneha Verma,Female,26,sneha.verma888@company.in,9632422371,Inside Sales,Sales Manager,East,Karnataka,Mangaluru,Active,172764.87,2.06
+EMP0889,Neha Kumar,Female,38,neha.kumar889@company.in,9790980006,Inside Sales,Area Sales Manager,Central,Delhi,New Delhi,Active,1407914.53,4.66
+EMP0890,Rohan Verma,Female,57,rohan.verma890@company.in,9887733133,Retail Sales,Senior Sales Executive,South,Gujarat,Surat,Active,1034690.2,4.42
+EMP0891,Neha Yadav,Female,27,neha.yadav891@company.in,9568296921,Inside Sales,Key Account Manager,West,Delhi,New Delhi,Active,1183333.49,6.21
+EMP0892,Amit Mehta,Male,49,amit.mehta892@company.in,9499484953,Enterprise Sales,Regional Sales Manager,North,Maharashtra,Pune,Active,782206.28,7.01
+EMP0893,Neha Gupta,Female,34,neha.gupta893@company.in,9172965491,Enterprise Sales,Business Development Executive,West,Karnataka,Hubballi,Active,1093552.34,8.0
+EMP0894,Karan Mehta,Female,46,karan.mehta894@company.in,9458909280,Sales,Sales Executive,Central,Madhya Pradesh,Gwalior,Active,864406.63,4.15
+EMP0895,Rahul Rao,Male,39,rahul.rao895@company.in,9232185283,Inside Sales,Key Account Manager,South,Maharashtra,Nagpur,Active,856992.82,1.55
+EMP0896,Neha Iyer,Female,37,neha.iyer896@company.in,9161602458,Sales,Sales Manager,Central,Tamil Nadu,Madurai,Active,162941.12,1.12
+EMP0897,Vikram Yadav,Male,29,vikram.yadav897@company.in,9642288309,Channel Sales,Regional Sales Manager,South,Telangana,Hyderabad,Active,1318885.99,7.57
+EMP0898,Shreya Iyer,Female,32,shreya.iyer898@company.in,9375262643,Retail Sales,Area Sales Manager,South,Uttar Pradesh,Noida,Resigned,1220566.74,7.92
+EMP0899,Karan Rao,Female,53,karan.rao899@company.in,9643890325,Channel Sales,Key Account Manager,Central,Tamil Nadu,Coimbatore,Active,1455250.51,5.7
+EMP0900,Shreya Joshi,Female,23,shreya.joshi900@company.in,9343349885,Retail Sales,Area Sales Manager,East,Maharashtra,Mumbai,Active,971231.19,3.54
+EMP0901,Priya Verma,Female,37,priya.verma901@company.in,9136894910,Enterprise Sales,Regional Sales Manager,Central,Bihar,Gaya,Resigned,1117046.89,7.99
+EMP0902,Aarav Kumar,Female,21,aarav.kumar902@company.in,9293334838,Sales,Sales Executive,Central,Madhya Pradesh,Indore,Active,889109.38,3.44
+EMP0903,Pooja Verma,Male,36,pooja.verma903@company.in,9290303280,Retail Sales,Sales Executive,West,Maharashtra,Mumbai,Active,649077.16,2.49
+EMP0904,Amit Verma,Female,27,amit.verma904@company.in,9588118040,Sales,Regional Sales Manager,South,Karnataka,Mysuru,Active,512310.79,4.29
+EMP0905,Arjun Gupta,Female,55,arjun.gupta905@company.in,9639476679,Retail Sales,Sales Manager,South,Gujarat,Surat,Active,1054042.57,1.96
+EMP0906,Neha Mishra,Male,43,neha.mishra906@company.in,9986738072,Sales,Senior Sales Executive,Central,Madhya Pradesh,Indore,Inactive,349202.81,4.31
+EMP0907,Neha Mishra,Male,36,neha.mishra907@company.in,9809241233,Retail Sales,Sales Executive,North,Delhi,New Delhi,Active,1288578.72,7.59
+EMP0908,Vikram Sharma,Male,53,vikram.sharma908@company.in,9074791398,Channel Sales,Sales Manager,East,Madhya Pradesh,Bhopal,Active,1222394.64,5.57
+EMP0909,Arjun Sharma,Male,46,arjun.sharma909@company.in,9556609477,Retail Sales,Sales Manager,West,Kerala,Kochi,Active,630177.98,3.25
+EMP0910,Amit Sharma,Male,59,amit.sharma910@company.in,9317331002,Channel Sales,Sales Executive,Central,Maharashtra,Pune,Active,1226759.12,1.24
+EMP0911,Neha Iyer,Female,58,neha.iyer911@company.in,9381529317,Enterprise Sales,Sales Executive,South,Telangana,Warangal,Active,1357353.07,2.62
+EMP0912,Neha Iyer,Female,40,neha.iyer912@company.in,9707668961,Sales,Sales Executive,Central,Kerala,Kochi,Active,252888.47,5.57
+EMP0913,Pooja Singh,Male,26,pooja.singh913@company.in,9817818685,Enterprise Sales,Senior Sales Executive,North,Karnataka,Mysuru,Active,1077615.4,4.49
+EMP0914,Ananya Yadav,Female,28,ananya.yadav914@company.in,9408522907,Enterprise Sales,Area Sales Manager,North,Bihar,Gaya,Active,401278.41,3.04
+EMP0915,Ananya Gupta,Male,32,ananya.gupta915@company.in,9057983188,Inside Sales,Sales Manager,Central,Bihar,Patna,Active,326093.26,6.58
+EMP0916,Shreya Yadav,Female,27,shreya.yadav916@company.in,9834153465,Enterprise Sales,Regional Sales Manager,Central,Tamil Nadu,Coimbatore,Active,1048787.67,3.6
+EMP0917,Ananya Iyer,Female,36,ananya.iyer917@company.in,9795602090,Inside Sales,Area Sales Manager,East,Madhya Pradesh,Gwalior,Active,1148007.95,6.59
+EMP0918,Meera Kumar,Male,27,meera.kumar918@company.in,9859328656,Channel Sales,Sales Manager,E,Madhya Pradesh,Indore,Active,927029.12,4.24
+EMP0919,Ananya Mehta,Male,26,ananya.mehta919@company.in,9049856304,Enterprise Sales,Area Sales Manager,North,Maharashtra,Pune,Active,1036671.91,5.27
+EMP0920,Ananya Yadav,Male,36,ananya.yadav920@company.in,9801192929,Channel Sales,Senior Sales Executive,South,Bihar,Gaya,Active,793879.48,7.91
+EMP0921,Sneha Nair,Female,49,sneha.nair921@company.in,9510246992,Sales,Senior Sales Executive,West,Bihar,Gaya,Inactive,1136952.44,4.24
+EMP0922,Rohan Rao,Male,48,rohan.rao922@company.in,9573854244,Inside Sales,Area Sales Manager,West,Kerala,Kochi,Active,1276507.44,6.27
+EMP0923,Arjun Reddy,Female,59,arjun.reddy923@company.in,9815248204,Sales,Key Account Manager,East,Bihar,Gaya,Active,1460018.16,6.65
+EMP0924,Aarav Mishra,Male,23,aarav.mishra924@company.in,9577183310,Enterprise Sales,Key Account Manager,East,Gujarat,Ahmedabad,Active,1074790.43,2.38
+EMP0925,Aarav Iyer,Female,59,aarav.iyer925@company.in,9781947255,Channel Sales,Sales Manager,East,Bihar,Patna,Active,1370028.64,2.24
+EMP0926,Amit Verma,Female,31,amit.verma926@company.in,9715678421,Sales,Senior Sales Executive,South,Gujarat,Surat,Active,1432368.5,1.76
+EMP0927,Vikram Joshi,Female,29,vikram.joshi927@company.in,9437773013,Enterprise Sales,Senior Sales Executive,East,Gujarat,Ahmedabad,Inactive,463983.37,7.17
+EMP0928,Kavya Yadav,Male,40,kavya.yadav928@company.in,9027399176,Retail Sales,Senior Sales Executive,North,Bihar,Patna,Active,1163430.44,7.64
+EMP0929,Shreya Mishra,Female,35,shreya.mishra929@company.in,9483297083,Retail Sales,Sales Executive,East,Kerala,Kozhikode,Active,1480794.45,5.58
+EMP0930,Vikram Patel,Male,44,vikram.patel930@company.in,9035564435,Enterprise Sales,Key Account Manager,South,Uttar Pradesh,Noida,Resigned,618408.15,1.71
+EMP0931,Rohan Gupta,Female,49,rohan.gupta931@company.in,9119688679,Retail Sales,Sales Executive,South,Madhya Pradesh,Indore,Active,1244871.75,2.1
+EMP0932,Amit Nair,Female,57,amit.nair932@company.in,9309855168,Retail Sales,Area Sales Manager,Central,Maharashtra,Nagpur,Active,1046749.62,7.29
+EMP0933,Aarav Singh,Female,53,aarav.singh933@company.in,9928175564,Inside Sales,Sales Manager,West,Maharashtra,Pune,Active,1176874.72,2.27
+EMP0934,Rohan Rao,Female,21,rohan.rao934@company.in,9476420623,Channel Sales,Business Development Executive,West,Telangana,Warangal,Active,205868.66,1.23
+EMP0935,Aarav Sharma,Female,53,aarav.sharma935@company.in,9116873129,Channel Sales,Sales Executive,Central,Kerala,Kochi,Active,1414216.13,3.75
+EMP0936,Arjun Mishra,Female,24,arjun.mishra936@company.in,9516495559,Inside Sales,Senior Sales Executive,West,Gujarat,Ahmedabad,Active,998704.4,7.2
+EMP0937,Amit Sharma,Male,49,amit.sharma937@company.in,9010462744,Channel Sales,Business Development Executive,South,Uttar Pradesh,Lucknow,Active,865735.94,3.67
+EMP0938,Vikram Mehta,Female,56,vikram.mehta938@company.in,9713901600,Enterprise Sales,Area Sales Manager,West,Kerala,Kozhikode,Inactive,291423.65,6.85
+EMP0939,Amit Singh,Female,56,amit.singh939@company.in,9057423754,Channel Sales,Sales Executive,South,Uttar Pradesh,Kanpur,Active,646980.35,1.27
+EMP0940,Arjun Reddy,Male,37,arjun.reddy940@company.in,9801843881,Retail Sales,Area Sales Manager,East,Kerala,Kozhikode,Active,300832.57,2.97
+EMP0941,Rahul Singh,Female,58,rahul.singh941@company.in,9546408219,Enterprise Sales,Area Sales Manager,South,Madhya Pradesh,Indore,Resigned,1117452.65,3.98
+EMP0942,Rahul Mishra,Female,57,rahul.mishra942@company.in,9601513956,Enterprise Sales,Business Development Executive,Central,Delhi,New Delhi,Active,1296477.19,3.47
+EMP0943,Sneha Sharma,Male,52,sneha.sharma943@company.in,9565452841,Inside Sales,Senior Sales Executive,South,Karnataka,Bengaluru,Active,917268.79,7.23
+EMP0944,Sneha Patel,Male,24,sneha.patel944@company.in,9144159302,Sales,Senior Sales Executive,Central,Telangana,Hyderabad,Active,1482875.99,6.54
+EMP0945,Meera Rao,Female,52,meera.rao945@company.in,9977582115,Retail Sales,Sales Manager,Central,Madhya Pradesh,Gwalior,Active,1162921.79,4.84
+EMP0946,Rohan Gupta,Female,48,rohan.gupta946@company.in,9612834867,Retail Sales,Sales Manager,East,Maharashtra,Pune,Active,1181984.36,6.3
+EMP0947,Priya Iyer,Female,21,priya.iyer947@company.in,9024891007,Enterprise Sales,Senior Sales Executive,South,Maharashtra,Mumbai,Active,1079491.45,1.52
+EMP0948,Priya Yadav,Male,48,priya.yadav948@company.in,9211475849,Inside Sales,Sales Executive,West,Uttar Pradesh,Noida,Active,1487478.82,6.3
+EMP0949,Karan Kumar,Female,38,karan.kumar949@company.in,9975928326,Inside Sales,Business Development Executive,North,Maharashtra,Mumbai,Inactive,593221.57,4.3
+EMP0950,Pooja Joshi,Female,55,pooja.joshi950@company.in,9373833406,Sales,Area Sales Manager,North,Tamil Nadu,Madurai,Active,1373245.26,2.59
+EMP0951,Shreya Reddy,Female,21,shreya.reddy951@company.in,9916962079,Retail Sales,Key Account Manager,East,Gujarat,Ahmedabad,Active,350593.03,3.96
+EMP0952,Amit Rao,Male,52,amit.rao952@company.in,9297598851,Sales,Senior Sales Executive,East,Maharashtra,Mumbai,Active,551643.23,5.09
+EMP0953,Vikram Joshi,Female,33,vikram.joshi953@company.in,9697833699,Retail Sales,Sales Executive,East,Tamil Nadu,Chennai,Active,1026934.28,1.35
+EMP0954,Karan Nair,Female,33,karan.nair954@company.in,9856390852,Inside Sales,Senior Sales Executive,West,Karnataka,Mysuru,Active,340125.13,5.79
+EMP0955,Amit Verma,Male,29,amit.verma955@company.in,9483120400,Retail Sales,Sales Manager,Central,Gujarat,Surat,Active,313656.27,4.91
+EMP0956,Shreya Das,Female,55,shreya.das956@company.in,9388485779,Inside Sales,Area Sales Manager,North,Gujarat,Ahmedabad,Active,983566.38,5.02
+EMP0957,Ananya Nair,Male,34,ananya.nair957@company.in,9192921156,Inside Sales,Sales Executive,West,Madhya Pradesh,Bhopal,Active,296889.98,7.52
+EMP0958,Pooja Mehta,Male,30,pooja.mehta958@company.in,9180447555,Inside Sales,Key Account Manager,North,Delhi,New Delhi,Active,676357.93,3.82
+EMP0959,Aarav Kumar,Female,27,aarav.kumar959@company.in,9847782286,Inside Sales,Key Account Manager,North,Maharashtra,Mumbai,Active,653961.72,4.95
+EMP0960,Amit Nair,Female,26,amit.nair960@company.in,9178255197,Channel Sales,Sales Manager,East,Delhi,New Delhi,Active,981941.32,7.35
+EMP0961,Amit Kumar,Female,22,amit.kumar961@company.in,9745091385,Enterprise Sales,Senior Sales Executive,Central,Uttar Pradesh,Lucknow,Inactive,499135.34,3.28
+EMP0962,Pooja Sharma,Male,50,pooja.sharma962@company.in,9136682659,Enterprise Sales,Business Development Executive,North,Bihar,Gaya,Resigned,1292084.98,3.19
+EMP0963,Kavya Mishra,Female,41,kavya.mishra963@company.in,9928123903,Inside Sales,Sales Executive,South,Delhi,New Delhi,A,158758.91,5.95
+EMP0964,Priya Iyer,Male,46,priya.iyer964@company.in,9034853147,Retail Sales,Sales Executive,West,Maharashtra,Nagpur,Active,855090.79,3.52
+EMP0965,Rohan Reddy,Male,22,rohan.reddy965@company.in,9052073969,Enterprise Sales,Key Account Manager,West,Kerala,Kochi,Active,634171.56,6.25
+EMP0966,Vikram Verma,Male,31,vikram.verma966@company.in,9152304372,Enterprise Sales,Sales Executive,Central,Delhi,New Delhi,Active,358811.66,4.37
+EMP0967,Karan Verma,Male,34,karan.verma967@company.in,9479313389,Retail Sales,Regional Sales Manager,South,Maharashtra,Pune,Inactive,791505.03,2.14
+EMP0968,Arjun Singh,Male,56,arjun.singh968@company.in,9695353727,Channel Sales,Senior Sales Executive,North,Gujarat,Surat,Active,482376.44,3.06
+EMP0969,Rahul Joshi,Male,58,rahul.joshi969@company.in,9063858031,Inside Sales,Sales Executive,East,Karnataka,Mysuru,Active,749310.43,5.18
+EMP0970,Ananya Kumar,Male,48,ananya.kumar970@company.in,9799565436,Inside Sales,Senior Sales Executive,South,Maharashtra,Mumbai,Resigned,1266026.51,7.0
+EMP0971,Arjun Patel,Female,35,arjun.patel971@company.in,9349013793,Retail Sales,Sales Manager,West,Madhya Pradesh,Bhopal,Inactive,378992.53,5.88
+EMP0972,Kavya Gupta,Female,32,kavya.gupta972@company.in,9267617592,Inside Sales,Key Account Manager,East,Gujarat,Ahmedabad,Active,882590.03,3.61
+EMP0973,Amit Singh,Female,30,amit.singh973@company.in,9913364769,Sales,Key Account Manager,North,Telangana,Hyderabad,Active,1058702.96,2.25
+EMP0974,Pooja Gupta,Male,58,pooja.gupta974@company.in,9344333101,Inside Sales,Sales Executive,West,Maharashtra,Nagpur,Active,770246.04,5.36
+EMP0975,Shreya Yadav,Male,33,shreya.yadav975@company.in,9674365529,Inside Sales,Business Development Executive,North,Madhya Pradesh,Indore,Active,702613.0,5.63
+EMP0976,Arjun Gupta,Male,35,arjun.gupta976@company.in,9656987539,Sales,Key Account Manager,Central,Uttar Pradesh,Noida,Active,667101.77,2.09
+EMP0977,Karan Gupta,Male,28,karan.gupta977@company.in,9785129501,Retail Sales,Regional Sales Manager,East,Delhi,New Delhi,Active,588233.28,2.28
+EMP0978,Kavya Das,Male,45,kavya.das978@company.in,9148685694,Sales,Sales Executive,South,Madhya Pradesh,Bhopal,Active,1300906.06,5.38
+EMP0979,Karan Joshi,Male,48,karan.joshi979@company.in,9237228490,Retail Sales,Sales Manager,South,Telangana,Hyderabad,Active,435193.89,2.32
+EMP0980,Pooja Gupta,Female,53,pooja.gupta980@company.in,9083259893,Sales,Key Account Manager,Central,Gujarat,Surat,Active,352920.59,3.45
+EMP0981,Kavya Singh,Female,37,kavya.singh981@company.in,9533281092,Channel Sales,Key Account Manager,West,Bihar,Patna,I,342568.64,6.69
+EMP0982,Priya Yadav,Male,48,priya.yadav982@company.in,9459808534,Channel Sales,Sales Executive,Central,Bihar,Gaya,Active,826852.11,5.24
+EMP0983,Neha Das,Male,24,neha.das983@company.in,9832291927,Retail Sales,Senior Sales Executive,East,Uttar Pradesh,Noida,Resigned,1119786.3,3.44
+EMP0984,Vikram Sharma,Male,35,vikram.sharma984@company.in,9651117603,Retail Sales,Area Sales Manager,South,Maharashtra,Pune,Active,848321.79,6.87
+EMP0985,Vikram Yadav,Female,32,vikram.yadav985@company.in,9927558715,Sales,Business Development Executive,North,Karnataka,Mysuru,Active,844226.66,2.46
+EMP0986,Amit Sharma,Female,32,amit.sharma986@company.in,9917132812,Inside Sales,Regional Sales Manager,East,Kerala,Kozhikode,Active,1292007.91,3.5
+EMP0987,Sneha Yadav,Female,51,sneha.yadav987@company.in,9455815835,Sales,Business Development Executive,West,Kerala,Kochi,Inactive,420896.56,6.55
+EMP0988,Rahul Verma,Male,24,rahul.verma988@company.in,9568198455,Retail Sales,Sales Manager,East,Uttar Pradesh,Kanpur,Active,477777.66,7.81
+EMP0989,Shreya Rao,Male,52,shreya.rao989@company.in,9577405681,Inside Sales,Business Development Executive,South,Tamil Nadu,Chennai,Inactive,911860.58,6.99
+EMP0990,Rohan Joshi,Female,48,rohan.joshi990@company.in,91629-73382,Sales,Key Account Manager,South,Tamil Nadu,Chennai,Active,639807.04,5.29
+EMP0991,Amit Sharma,F,44,amit.sharma991@company.in,9996966185,Enterprise Sales,Sales Executive,East,Telangana,Warangal,Inactive,1341517.59,7.77
+EMP0992,Arjun Sharma,Female,26,arjun.sharma992@company.in,9395488020,Inside Sales,Sales Manager,N,Tamil Nadu,Madurai,Inactive,1074551.55,7.65
+EMP0993,Arjun Kumar,Female,35,arjun.kumar993@company.in,9393538826,Inside Sales,Business Development Executive,West,Gujarat,Surat,R,1373460.99,6.95
+EMP0994,Karan Das,Female,50,karan.das994@company.in,9770020097,Sales,Sales Executive,South,Uttar Pradesh,Lucknow,Resigned,1078185.62,1.24
+EMP0995,Vikram Yadav,Male,45,vikram.yadav995@company.in,9541170796,Channel Sales,Sales Manager,West,Kerala,Kozhikode,Inactive,907206.42,7.55
+EMP0996,Arjun Iyer,Female,53,arjun.iyer996@company.in,9663024169,Enterprise Sales,Key Account Manager,West,Kerala,Kochi,Active,160392.03,6.81
+EMP0997,Rohan Reddy,Female,43,rohan.reddy997@company.in,9547118052,Channel Sales,Business Development Executive,C,Gujarat,Vadodara,Active,1421280.43,2.4
+EMP0998,Pooja Joshi,Male,36,pooja.joshi998@company.in,9529661091,Inside Sales,Sales Manager,South,Maharashtra,Nagpur,Active,377503.72,3.39
+EMP0999,Amit Sharma,Female,51,amit.sharma999@company.in,96178/91414,Inside Sales,Regional Sales Manager,South,Bihar,Gaya,Active,312258.58,7.09
+EMP1000,Kavya Iyer,Male,27,kavya.iyer1000@company.in,9341701265,Retail Sales,Business Development Executive,West,Delhi,New Delhi,Active,755549.06,2.56
+EMP1001,Rahul Mehta,Female,52,rahul.mehta1001@company.in,9224251786,Retail Sales,Sales Manager,South,Gujarat,Surat,Resigned,1298486.42,3.06

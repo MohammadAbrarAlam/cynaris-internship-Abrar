@@ -1,0 +1,1002 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,State,Product_ID,Product_Name,Category,Brand,Quantity,Unit_Price,Discount_Percent,Payment_Mode,Order_Status,Shipping_Days,Customer_Rating,Total_Amount
+FK202500001,2025-02-14,CUST0303,Rohan Das,Mumbai,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2551.54,5,UPI,Delivered,2,5.0,2423.96
+FK202500002,2025-08-03,CUST0113,Sneha Iyer,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,2,17121.34,20,Net Banking,Delivered,4,5.0,27394.14
+FK202500003,2025-03-21,CUST0111,Neha Patel,Patna,Bihar,P005,T-Shirt,Fashion,Roadster,1,745.79,5,UPI,Delivered,6,3.0,708.5
+FK202500004,2025-10-02,CUST0064,Rohan Das,Kolkata,West Bengal,P002,Laptop,Electronics,HP,1,50906.72,10,UPI,Delivered,1,4.0,45816.05
+FK202500005,2025-02-10,CUST0438,Ananya Gupta,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,3,3286.46,25,UPI,Delivered,4,3.0,7394.54
+FK202500006,2025-12-10,CUST0137,Pooja Nair,Chennai,Tamil Nadu,P007,Running Shoes,Footwear,Puma,4,3638.44,10,UPI,Delivered,6,2.0,13098.38
+FK202500007,2025-11-24,CUST0353,Vikram Reddy,Ahmedabad,Gujarat,P010,Office Chair,Furniture,Green Soul,2,8648.84,5,Credit Card,Delivered,7,3.0,16432.8
+FK202500008,2025-05-18,CUST0034,Ananya Gupta,Pune,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2280.94,0,Net Banking,Shipped,7,,2280.94
+FK202500009,2025-05-16,CUST0072,Ananya Gupta,Kochi,Kerala,P015,Cricket Bat,Sports,SG,3,2082.91,15,Net Banking,Delivered,8,2.0,5311.42
+FK202500010,2025-09-10,CUST0047,Aarav Sharma,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,4,3512.07,15,UPI,Delivered,3,5.0,11941.04
+FK202500011,2025-11-02,CUST0240,Vikram Reddy,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,2,1933.66,15,Debit Card,Delivered,7,4.0,3287.22
+FK202500012,2025-11-25,CUST0175,Priya Verma,Indore,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,1,3358.92,0,Debit Card,Delivered,9,3.0,3358.92
+FK202500013,2025-09-14,CUST0391,Rahul Singh,Delhi,Delhi,P007,Running Shoes,Footwear,Puma,4,3151.6,25,Net Banking,Shipped,5,,9454.8
+FK202500014,2025-03-24,CUST0277,Vikram Reddy,Mumbai,Maharashtra,P015,Cricket Bat,Sports,SG,3,2387.37,20,UPI,Delivered,3,3.0,5729.69
+FK202500015,2025-05-03,CUST0030,Ananya Gupta,Pune,Maharashtra,P010,Office Chair,Furniture,Green Soul,4,7686.42,10,Net Banking,Shipped,5,,27671.11
+FK202500016,2025-10-09,CUST0085,Mohammad Khan,Mumbai,Maharashtra,P002,Laptop,Electronics,HP,4,56135.31,20,Net Banking,Delivered,3,4.0,179632.99
+FK202500017,2025-07-24,CUST0344,Karan Mehta,Lucknow,Uttar Pradesh,P014,Water Bottle,Home & Kitchen,Milton,4,666.18,20,Debit Card,Delivered,4,3.0,2131.78
+FK202500018,2025-10-11,CUST0118,Aisha Ahmed,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,4,1203.68,5,Credit Card,Delivered,1,5.0,4573.98
+FK202500019,2025-09-21,CUST0122,Mohammad Khan,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,1,17106.61,0,Cash on Delivery,Shipped,2,,17106.61
+FK202500020,2025-07-28,CUST0098,Priya Verma,Jaipur,Rajasthan,P004,Smartwatch,Electronics,Noise,2,2647.84,20,UPI,Delivered,4,4.0,4236.54
+FK202500021,2025-12-11,CUST0335,Karan Mehta,Kolkata,West Bengal,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2383.65,15,UPI,Shipped,1,,6078.31
+FK202500022,2025-08-18,CUST0072,Rohan Das,Kolkata,West Bengal,P001,Smartphone,Electronics,Samsung,3,19370.35,0,Credit Card,Delivered,4,5.0,58111.05
+FK202500023,2025-01-26,CUST0334,Vikram Reddy,Bhopal,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,2,763.58,0,UPI,Delivered,9,1.0,1527.16
+FK202500024,2025-03-26,CUST0195,Aarav Sharma,Patna,Bihar,P002,Laptop,Electronics,HP,2,48702.6,15,Cash on Delivery,Delivered,7,1.0,82794.42
+FK202500025,2025-10-12,CUST0339,Pooja Nair,Patna,Bihar,P005,T-Shirt,Fashion,Roadster,4,672.97,25,Cash on Delivery,Cancelled,0,,2018.91
+FK202500026,2025-06-10,CUST0030,Aarav Sharma,Hyderabad,Telangana,P003,Bluetooth Headphones,Electronics,boAt,3,1706.21,0,Net Banking,Delivered,9,1.0,5118.63
+FK202500027,2025-11-01,CUST0035,Karan Mehta,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,2,1185.36,20,Credit Card,Delivered,3,1.0,1896.58
+FK202500028,2025-10-17,CUST0268,Neha Patel,Mumbai,Maharashtra,P007,Running Shoes,Footwear,Puma,2,3594.74,0,Debit Card,Delivered,7,5.0,7189.48
+FK202500029,2025-06-11,CUST0385,Priya Verma,Ahmedabad,Gujarat,P004,Smartwatch,Electronics,Noise,3,2381.28,15,UPI,Delivered,5,4.0,6072.26
+FK202500030,2025-02-05,CUST0126,Neha Patel,Lucknow,Uttar Pradesh,P008,Backpack,Accessories,Wildcraft,1,1190.04,5,Debit Card,Delivered,3,3.0,1130.54
+FK202500031,2025-12-06,CUST0054,Rahul Singh,Bhopal,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,3,1862.22,25,Debit Card,Delivered,9,3.0,4189.99
+FK202500032,2025-12-18,CUST0325,Mohammad Khan,Mumbai,Maharashtra,P002,Laptop,Electronics,HP,2,49915.66,20,Net Banking,Delivered,6,2.0,79865.06
+FK202500033,2025-01-02,CUST0171,Rahul Singh,Chennai,Tamil Nadu,P008,Backpack,Accessories,Wildcraft,1,1195.48,15,Debit Card,Shipped,1,,1016.16
+FK202500034,2025-12-20,CUST0077,Vikram Reddy,Kochi,Kerala,P003,Bluetooth Headphones,Electronics,boAt,4,1838.47,15,UPI,Delivered,2,1.0,6250.8
+FK202500035,2025-04-18,CUST0350,Ananya Gupta,Pune,Maharashtra,P014,Water Bottle,Home & Kitchen,Milton,2,595.74,0,UPI,Delivered,1,3.0,1191.48
+FK202500036,2025-04-01,CUST0212,Aarav Sharma,Patna,Bihar,P006,Jeans,Fashion,Levis,4,2227.37,25,Credit Card,Delivered,4,2.0,6682.11
+FK202500037,2025-03-23,CUST0404,Pooja Nair,Pune,Maharashtra,P012,LED TV,Electronics,LG,4,34447.74,25,UPI,Shipped,5,,103343.22
+FK202500038,2025-06-06,CUST0421,Ananya Gupta,Indore,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,1,3810.03,5,Credit Card,Delivered,8,3.0,3619.53
+FK202500039,2025-06-29,CUST0329,Vikram Reddy,Ahmedabad,Gujarat,P001,Smartphone,Electronics,Samsung,2,17777.93,10,Cash on Delivery,Shipped,5,,32000.27
+FK202500040,2025-04-02,CUST0298,Mohammad Khan,Indore,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2655.92,0,UPI,Shipped,5,,7967.76
+FK202500041,2025-07-17,CUST0296,Ananya Gupta,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,4,50754.66,10,Debit Card,Delivered,9,1.0,182716.78
+FK202500042,2025-08-09,CUST0036,Karan Mehta,Kochi,Kerala,P001,Smartphone,Electronics,Samsung,4,16206.7,20,Debit Card,Delivered,4,3.0,51861.44
+FK202500043,2025-07-26,CUST0357,Mohammad Khan,Pune,Maharashtra,P010,Office Chair,Furniture,Green Soul,1,8995.94,10,Net Banking,Delivered,7,3.0,8096.35
+FK202500044,2025-10-19,CUST0155,Rohan Das,Hyderabad,Telangana,P003,Bluetooth Headphones,Electronics,boAt,4,1883.31,15,Net Banking,Delivered,3,5.0,6403.25
+FK202500045,2025-08-27,CUST0227,Sneha Iyer,Bengaluru,Karnataka,P014,Water Bottle,Home & Kitchen,Milton,3,576.91,15,Credit Card,Shipped,6,,1471.12
+FK202500046,2025-05-01,CUST0345,Mohammad Khan,Bhopal,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,2,3343.83,10,Credit Card,Delivered,6,1.0,6018.89
+FK202500047,2025-11-09,CUST0436,Priya Verma,Hyderabad,Telangana,P013,Sunglasses,Fashion,Fastrack,2,904.47,5,Cash on Delivery,Returned,0,,1718.49
+FK202500048,2025-12-02,CUST0353,Aarav Sharma,Ahmedabad,Gujarat,P007,Running Shoes,Footwear,Puma,2,3702.07,15,UPI,Delivered,4,2.0,6293.52
+FK202500049,2025-05-08,CUST0435,Priya Verma,Kolkata,West Bengal,P013,Sunglasses,Fashion,Fastrack,2,937.76,25,Cash on Delivery,Delivered,1,5.0,1406.64
+FK202500050,2025-09-16,CUST0219,Vikram Reddy,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,4,1884.36,20,Cash on Delivery,Delivered,8,5.0,6029.95
+FK202500051,2025-09-24,CUST0249,Karan Mehta,Delhi,Delhi,P015,Cricket Bat,Sports,SG,4,2197.83,5,Credit Card,Shipped,5,,8351.75
+FK202500052,2025-02-11,CUST0071,Rahul Singh,Bhopal,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,1,738.83,5,Credit Card,Delivered,6,5.0,701.89
+FK202500053,2025-08-27,CUST0213,Aarav Sharma,Kochi,Kerala,P007,Running Shoes,Footwear,Puma,2,3692.89,0,Credit Card,Delivered,6,5.0,7385.78
+FK202500054,2025-01-11,CUST0439,Aisha Ahmed,Kolkata,West Bengal,P014,Water Bottle,Home & Kitchen,Milton,4,658.34,20,Cash on Delivery,Cancelled,0,,2106.69
+FK202500055,2025-10-03,CUST0383,Pooja Nair,Bengaluru,Karnataka,P008,Backpack,Accessories,Wildcraft,3,1254.44,15,Net Banking,Shipped,7,,3198.82
+FK202500056,2025-06-22,CUST0343,Karan Mehta,Lucknow,Uttar Pradesh,P013,Sunglasses,Fashion,Fastrack,2,1006.4,10,Cash on Delivery,Delivered,1,4.0,1811.52
+FK202500057,2025-10-16,CUST0340,Aarav Sharma,Delhi,Delhi,P012,LED TV,Electronics,LG,4,35273.57,20,UPI,Delivered,7,5.0,112875.42
+FK202500058,2025-04-19,CUST0233,Neha Patel,Kolkata,West Bengal,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2617.7,5,Debit Card,Delivered,7,3.0,4973.63
+FK202500059,2025-01-10,CUST0384,Vikram Reddy,Kolkata,West Bengal,P013,Sunglasses,Fashion,Fastrack,3,1064.38,15,UPI,Delivered,2,4.0,2714.17
+FK202500060,2025-04-13,CUST0430,Aarav Sharma,Hyderabad,Telangana,P006,Jeans,Fashion,Levis,1,2142.67,25,Net Banking,Delivered,1,2.0,1607.0
+FK202500061,2025-12-25,CUST0132,Neha Patel,Hyderabad,Telangana,P003,Bluetooth Headphones,Electronics,boAt,2,1807.53,0,Credit Card,Delivered,4,4.0,3615.06
+FK202500062,2025-02-25,CUST0297,Aarav Sharma,Lucknow,Uttar Pradesh,P010,Office Chair,Furniture,Green Soul,1,9104.47,5,Debit Card,Returned,0,,8649.25
+FK202500063,2025-12-23,CUST0396,Mohammad Khan,Ahmedabad,Gujarat,P010,Office Chair,Furniture,Green Soul,4,8391.74,25,Net Banking,Delivered,4,1.0,25175.22
+FK202500064,2025-11-28,CUST0175,Aarav Sharma,Mumbai,Maharashtra,P013,Sunglasses,Fashion,Fastrack,1,975.41,15,Cash on Delivery,Delivered,2,5.0,829.1
+FK202500065,2025-08-11,CUST0091,Pooja Nair,Bhopal,Madhya Pradesh,P014,Water Bottle,Home & Kitchen,Milton,1,596.23,10,Net Banking,Delivered,8,2.0,536.61
+FK202500066,2025-02-14,CUST0143,Sneha Iyer,Chennai,Tamil Nadu,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2405.45,25,Credit Card,Delivered,6,2.0,7216.35
+FK202500067,2025-09-07,CUST0109,Neha Patel,Bhopal,Madhya Pradesh,P013,Sunglasses,Fashion,Fastrack,4,973.03,15,Debit Card,Shipped,3,,3308.3
+FK202500068,2025-02-13,CUST0124,Pooja Nair,Chennai,Tamil Nadu,P006,Jeans,Fashion,Levis,3,2043.53,20,Cash on Delivery,Cancelled,0,,4904.47
+FK202500069,2025-02-17,CUST0151,Ananya Gupta,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,2,1366.46,25,Cash on Delivery,Delivered,8,1.0,2049.69
+FK202500070,2025-08-06,CUST0382,Vikram Reddy,Hyderabad,Telangana,P012,LED TV,Electronics,LG,3,33474.28,10,Debit Card,Delivered,9,3.0,90380.56
+FK202500071,2025-03-03,CUST0381,Vikram Reddy,Kochi,Kerala,P006,Jeans,Fashion,Levis,4,1918.24,10,Credit Card,Delivered,4,3.0,6905.66
+FK202500072,2025-09-26,CUST0306,Mohammad Khan,Hyderabad,Telangana,P004,Smartwatch,Electronics,Noise,4,2402.07,20,UPI,Returned,0,,7686.62
+FK202500073,2025-05-21,CUST0024,Aarav Sharma,Hyderabad,Telangana,P014,Water Bottle,Home & Kitchen,Milton,3,569.08,5,Net Banking,Delivered,9,2.0,1621.88
+FK202500074,2025-05-26,CUST0241,Sneha Iyer,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,2,727.19,15,Cash on Delivery,Delivered,1,5.0,1236.22
+FK202500075,2025-09-09,CUST0038,Aisha Ahmed,Delhi,Delhi,P006,Jeans,Fashion,Levis,1,1910.13,15,UPI,Delivered,2,4.0,1623.61
+FK202500076,2025-11-02,CUST0405,Aisha Ahmed,Delhi,Delhi,P003,Bluetooth Headphones,Electronics,boAt,3,1653.73,5,Credit Card,Delivered,7,5.0,4713.13
+FK202500077,2025-10-19,CUST0318,Aarav Sharma,Jaipur,Rajasthan,P013,Sunglasses,Fashion,Fastrack,4,998.11,15,Net Banking,Delivered,7,3.0,3393.57
+FK202500078,2025-03-30,CUST0283,Priya Verma,Mumbai,Maharashtra,P012,LED TV,Electronics,LG,2,33203.63,10,Credit Card,Delivered,3,2.0,59766.53
+FK202500079,2025-12-28,CUST0145,Pooja Nair,Kolkata,West Bengal,P001,Smartphone,Electronics,Samsung,4,18929.91,15,Cash on Delivery,Delivered,4,3.0,64361.69
+FK202500080,2025-02-28,CUST0279,Ananya Gupta,Ahmedabad,Gujarat,P002,Laptop,Electronics,HP,2,57369.54,25,Credit Card,Delivered,4,4.0,86054.31
+FK202500081,2025-08-13,CUST0064,Sneha Iyer,Chennai,Tamil Nadu,P015,Cricket Bat,Sports,SG,2,2014.56,5,Debit Card,Shipped,5,,3827.66
+FK202500082,2025-06-15,CUST0310,Mohammad Khan,Kolkata,West Bengal,P012,LED TV,Electronics,LG,3,32323.32,15,UPI,Delivered,1,4.0,82424.47
+FK202500083,2025-03-31,CUST0241,Vikram Reddy,Hyderabad,Telangana,P002,Laptop,Electronics,HP,1,58235.11,25,Cash on Delivery,Shipped,1,,43676.33
+FK202500084,2025-08-29,CUST0179,Rohan Das,Chennai,Tamil Nadu,P015,Cricket Bat,Sports,SG,2,2462.52,15,Debit Card,Delivered,8,1.0,4186.28
+FK202500085,2025-12-06,CUST0206,Vikram Reddy,Ahmedabad,Gujarat,P006,Jeans,Fashion,Levis,1,2176.31,10,UPI,Delivered,8,3.0,1958.68
+FK202500086,2025-07-26,CUST0443,Vikram Reddy,Mumbai,Maharashtra,P008,Backpack,Accessories,Wildcraft,3,1241.23,0,UPI,Returned,0,,3723.69
+FK202500087,2025-01-27,CUST0105,Mohammad Khan,Indore,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2378.19,5,Net Banking,Delivered,8,4.0,9037.12
+FK202500088,2025-06-09,CUST0283,Aarav Sharma,Chennai,Tamil Nadu,P003,Bluetooth Headphones,Electronics,boAt,4,1968.82,15,Net Banking,Delivered,4,2.0,6693.99
+FK202500089,2025-09-13,CUST0367,Mohammad Khan,Mumbai,Maharashtra,P007,Running Shoes,Footwear,Puma,2,3912.92,0,Net Banking,Delivered,2,2.0,7825.84
+FK202500090,2025-07-16,CUST0098,Aisha Ahmed,Chennai,Tamil Nadu,P012,LED TV,Electronics,LG,4,34676.46,15,Net Banking,Delivered,9,2.0,117899.96
+FK202500091,2025-01-02,CUST0145,Pooja Nair,Delhi,Delhi,P012,LED TV,Electronics,LG,1,30744.78,15,Debit Card,Delivered,9,3.0,26133.06
+FK202500092,2025-10-10,CUST0391,Vikram Reddy,Lucknow,Uttar Pradesh,P014,Water Bottle,Home & Kitchen,Milton,4,653.12,15,Cash on Delivery,Delivered,6,3.0,2220.61
+FK202500093,2025-01-23,CUST0163,Pooja Nair,Pune,Maharashtra,P008,Backpack,Accessories,Wildcraft,2,1449.39,5,Cash on Delivery,Delivered,4,4.0,2753.84
+FK202500094,2025-09-11,CUST0019,Rahul Singh,Patna,Bihar,P012,LED TV,Electronics,LG,4,31517.99,25,Net Banking,Shipped,3,,94553.97
+FK202500095,2025-03-15,CUST0210,Karan Mehta,Pune,Maharashtra,P010,Office Chair,Furniture,Green Soul,1,9284.74,15,Credit Card,Delivered,8,1.0,7892.03
+FK202500096,2025-12-12,CUST0440,Vikram Reddy,Bhopal,Madhya Pradesh,P002,Laptop,Electronics,HP,3,50673.14,25,Cash on Delivery,Delivered,2,3.0,114014.56
+FK202500097,2025-04-27,CUST0383,Priya Verma,Ahmedabad,Gujarat,P006,Jeans,Fashion,Levis,4,2182.76,0,Cash on Delivery,Delivered,4,3.0,8731.04
+FK202500098,2025-06-16,CUST0408,Aarav Sharma,Patna,Bihar,P002,Laptop,Electronics,HP,1,51875.68,25,Debit Card,Delivered,1,1.0,38906.76
+FK202500099,2025-03-31,CUST0041,Aisha Ahmed,Pune,Maharashtra,P006,Jeans,Fashion,Levis,4,1863.12,20,Cash on Delivery,Delivered,3,2.0,5961.98
+FK202500100,2025-08-24,CUST0131,Karan Mehta,Ahmedabad,Gujarat,P010,Office Chair,Furniture,Green Soul,2,8580.64,20,UPI,Delivered,8,3.0,13729.02
+FK202500101,2025-06-26,CUST0301,Mohammad Khan,Patna,Bihar,P015,Cricket Bat,Sports,SG,4,2416.19,25,Cash on Delivery,Delivered,2,4.0,7248.57
+FK202500102,2025-09-05,CUST0055,Ananya Gupta,Chennai,Tamil Nadu,P012,LED TV,Electronics,LG,4,34750.94,5,Cash on Delivery,Returned,0,,132053.57
+FK202500103,2025-01-05,CUST0290,Karan Mehta,Pune,Maharashtra,P010,Office Chair,Furniture,Green Soul,3,9506.33,10,UPI,Delivered,7,3.0,25667.09
+FK202500104,2025-06-30,CUST0113,Karan Mehta,Lucknow,Uttar Pradesh,P015,Cricket Bat,Sports,SG,4,2383.09,10,Credit Card,Delivered,4,5.0,8579.12
+FK202500105,2025-01-18,CUST0297,Neha Patel,Chennai,Tamil Nadu,P010,Office Chair,Furniture,Green Soul,2,8824.82,25,Credit Card,Delivered,5,4.0,13237.23
+FK202500106,2025-09-29,CUST0257,Mohammad Khan,Chennai,Tamil Nadu,P002,Laptop,Electronics,HP,3,55351.18,5,Credit Card,Delivered,9,3.0,157750.86
+FK202500107,2025-08-28,CUST0039,Rahul Singh,Indore,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,4,777.86,10,Credit Card,Delivered,6,1.0,2800.3
+FK202500108,2025-05-16,CUST0275,Priya Verma,Ahmedabad,Gujarat,P014,Water Bottle,Home & Kitchen,Milton,4,666.57,20,Cash on Delivery,Delivered,7,1.0,2133.02
+FK202500109,2025-02-25,CUST0346,Ananya Gupta,Ahmedabad,Gujarat,P006,Jeans,Fashion,Levis,3,2056.18,25,Cash on Delivery,Cancelled,0,,4626.4
+FK202500110,2025-11-29,CUST0210,Priya Verma,Lucknow,Uttar Pradesh,P001,Smartphone,Electronics,Samsung,3,19824.41,5,Credit Card,Delivered,8,3.0,56499.57
+FK202500111,2025-07-18,CUST0233,Neha Patel,Bengaluru,Karnataka,P001,Smartphone,Electronics,Samsung,3,20143.87,0,Net Banking,Delivered,9,2.0,60431.61
+FK202500112,2025-07-28,CUST0144,Aarav Sharma,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,2,3830.67,25,Debit Card,Delivered,8,5.0,5746.01
+FK202500113,2025-11-27,CUST0184,Aarav Sharma,Bhopal,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,4,2772.81,10,Cash on Delivery,Delivered,6,5.0,9982.12
+FK202500114,2025-01-11,CUST0026,Neha Patel,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,1,775.04,15,Credit Card,Delivered,4,5.0,658.78
+FK202500115,2025-06-18,CUST0397,Rahul Singh,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,2,1647.17,20,Net Banking,Delivered,4,2.0,2635.47
+FK202500116,2025-12-05,CUST0444,Aarav Sharma,Chennai,Tamil Nadu,P001,Smartphone,Electronics,Samsung,2,20110.61,20,Credit Card,Delivered,3,1.0,32176.98
+FK202500117,2025-08-04,CUST0270,Priya Verma,Pune,Maharashtra,P001,Smartphone,Electronics,Samsung,2,18531.86,0,UPI,Delivered,1,2.0,37063.72
+FK202500118,2025-01-23,CUST0373,Karan Mehta,Bhopal,Madhya Pradesh,P008,Backpack,Accessories,Wildcraft,3,1315.77,0,Net Banking,Delivered,4,5.0,3947.31
+FK202500119,2025-12-18,CUST0056,Sneha Iyer,Bhopal,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,1,638.45,15,Cash on Delivery,Shipped,7,,542.68
+FK202500120,2025-07-15,CUST0306,Vikram Reddy,Mumbai,Maharashtra,P002,Laptop,Electronics,HP,3,53758.92,0,Debit Card,Delivered,9,3.0,161276.76
+FK202500121,2025-08-09,CUST0232,Ananya Gupta,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,4,1197.44,25,Cash on Delivery,Delivered,9,2.0,3592.32
+FK202500122,2025-12-07,CUST0131,Neha Patel,Indore,Madhya Pradesh,P006,Jeans,Fashion,Levis,4,1974.45,25,Credit Card,Delivered,7,3.0,5923.35
+FK202500123,2025-03-08,CUST0285,Aarav Sharma,Bhopal,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2208.17,0,Net Banking,Delivered,2,3.0,2208.17
+FK202500124,2025-05-28,CUST0308,Mohammad Khan,Jaipur,Rajasthan,P009,Mixer Grinder,Home Appliances,Prestige,3,3351.69,15,Debit Card,Delivered,7,1.0,8546.81
+FK202500125,2025-10-12,CUST0189,Priya Verma,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,2,48570.11,15,Debit Card,Delivered,2,3.0,82569.19
+FK202500126,2025-11-08,CUST0337,Pooja Nair,Hyderabad,Telangana,P010,Office Chair,Furniture,Green Soul,4,9230.44,20,Debit Card,Delivered,9,1.0,29537.41
+FK202500127,2025-06-29,CUST0004,Rahul Singh,Delhi,Delhi,P001,Smartphone,Electronics,Samsung,3,18982.69,10,Credit Card,Cancelled,0,,51253.26
+FK202500128,2025-09-29,CUST0111,Rohan Das,Ahmedabad,Gujarat,P010,Office Chair,Furniture,Green Soul,4,7780.12,25,Cash on Delivery,Delivered,1,1.0,23340.36
+FK202500129,2025-03-21,CUST0081,Aisha Ahmed,Pune,Maharashtra,P008,Backpack,Accessories,Wildcraft,2,1274.85,25,UPI,Delivered,2,1.0,1912.27
+FK202500130,2025-05-20,CUST0111,Vikram Reddy,Mumbai,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2393.96,15,UPI,Delivered,8,4.0,6104.6
+FK202500131,2025-01-24,CUST0113,Rohan Das,Kolkata,West Bengal,P006,Jeans,Fashion,Levis,1,1923.67,25,Net Banking,Delivered,9,3.0,1442.75
+FK202500132,2025-06-17,CUST0062,Aarav Sharma,Bengaluru,Karnataka,P001,Smartphone,Electronics,Samsung,2,17393.62,5,Cash on Delivery,Delivered,5,3.0,33047.88
+FK202500133,2025-12-09,CUST0413,Neha Patel,Kolkata,West Bengal,P012,LED TV,Electronics,LG,2,29709.47,20,UPI,Delivered,9,5.0,47535.15
+FK202500134,2025-06-10,CUST0295,Rohan Das,Indore,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,1,3484.89,15,Net Banking,Cancelled,0,,2962.16
+FK202500135,2025-11-13,CUST0236,Pooja Nair,Kochi,Kerala,P007,Running Shoes,Footwear,Puma,4,3371.96,15,Debit Card,Delivered,6,2.0,11464.66
+FK202500136,2025-06-08,CUST0382,Neha Patel,Kolkata,West Bengal,P002,Laptop,Electronics,HP,1,49583.54,20,Credit Card,Delivered,2,4.0,39666.83
+FK202500137,2025-06-28,CUST0180,Pooja Nair,Patna,Bihar,P006,Jeans,Fashion,Levis,2,1832.69,25,Credit Card,Delivered,9,2.0,2749.03
+FK202500138,2025-11-18,CUST0253,Sneha Iyer,Mumbai,Maharashtra,P004,Smartwatch,Electronics,Noise,2,2390.78,5,Net Banking,Delivered,2,2.0,4542.48
+FK202500139,2025-03-19,CUST0226,Priya Verma,Lucknow,Uttar Pradesh,P013,Sunglasses,Fashion,Fastrack,4,1048.8,20,Cash on Delivery,Delivered,6,3.0,3356.16
+FK202500140,2025-06-08,CUST0237,Sneha Iyer,Ahmedabad,Gujarat,P008,Backpack,Accessories,Wildcraft,3,1396.68,20,UPI,Delivered,9,1.0,3352.03
+FK202500141,2025-08-25,CUST0298,Vikram Reddy,Pune,Maharashtra,P001,Smartphone,Electronics,Samsung,3,16503.85,0,UPI,Delivered,9,4.0,49511.55
+FK202500142,2025-02-22,CUST0416,Neha Patel,Patna,Bihar,P008,Backpack,Accessories,Wildcraft,2,1260.99,15,UPI,Delivered,1,4.0,2143.68
+FK202500143,2025-09-25,CUST0313,Rahul Singh,Ahmedabad,Gujarat,P009,Mixer Grinder,Home Appliances,Prestige,2,2907.56,25,Debit Card,Delivered,8,5.0,4361.34
+FK202500144,2025-02-03,CUST0169,Priya Verma,Chennai,Tamil Nadu,P006,Jeans,Fashion,Levis,4,1978.87,10,Net Banking,Delivered,1,3.0,7123.93
+FK202500145,2025-11-05,CUST0448,Rahul Singh,Kolkata,West Bengal,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2293.05,25,Debit Card,Returned,0,,5159.36
+FK202500146,2025-12-24,CUST0340,Rohan Das,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,2,57287.58,10,Credit Card,Returned,0,,103117.64
+FK202500147,2025-12-10,CUST0360,Pooja Nair,Kochi,Kerala,P010,Office Chair,Furniture,Green Soul,1,8228.92,15,Net Banking,Delivered,6,2.0,6994.58
+FK202500148,2025-06-24,CUST0393,Sneha Iyer,Ahmedabad,Gujarat,P002,Laptop,Electronics,HP,4,52617.11,0,Credit Card,Delivered,3,2.0,210468.44
+FK202500149,2025-01-20,CUST0339,Neha Patel,Delhi,Delhi,P004,Smartwatch,Electronics,Noise,2,2292.44,0,Net Banking,Delivered,9,5.0,4584.88
+FK202500150,2025-08-13,CUST0023,Rohan Das,Lucknow,Uttar Pradesh,P003,Bluetooth Headphones,Electronics,boAt,4,1681.08,5,Debit Card,Shipped,3,,6388.1
+FK202500151,2025-10-01,CUST0123,Mohammad Khan,Kochi,Kerala,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2671.94,20,Cash on Delivery,Delivered,8,2.0,4275.1
+FK202500152,2025-08-25,CUST0394,Mohammad Khan,Indore,Madhya Pradesh,P015,Cricket Bat,Sports,SG,2,2158.04,20,Cash on Delivery,Returned,0,,3452.86
+FK202500153,2025-05-09,CUST0027,Karan Mehta,Jaipur,Rajasthan,P009,Mixer Grinder,Home Appliances,Prestige,4,3560.25,5,Cash on Delivery,Shipped,3,,13528.95
+FK202500154,2025-02-12,CUST0391,Rahul Singh,Pune,Maharashtra,P014,Water Bottle,Home & Kitchen,Milton,1,632.85,20,Debit Card,Shipped,5,,506.28
+FK202500155,2025-04-24,CUST0419,Sneha Iyer,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,2,1406.6,0,Debit Card,Cancelled,0,,2813.2
+FK202500156,2025-07-11,CUST0115,Aarav Sharma,Bengaluru,Karnataka,P015,Cricket Bat,Sports,SG,4,2005.78,20,Debit Card,Delivered,7,1.0,6418.5
+FK202500157,2025-12-28,CUST0241,Sneha Iyer,Mumbai,Maharashtra,P015,Cricket Bat,Sports,SG,3,2363.03,5,Net Banking,Delivered,8,2.0,6734.64
+FK202500158,2025-02-26,CUST0398,Mohammad Khan,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,1,17213.46,5,Credit Card,Delivered,9,4.0,16352.79
+FK202500159,2025-02-02,CUST0057,Sneha Iyer,Mumbai,Maharashtra,P005,T-Shirt,Fashion,Roadster,1,665.77,25,Net Banking,Shipped,8,,499.33
+FK202500160,2025-10-20,CUST0214,Rahul Singh,Bengaluru,Karnataka,P009,Mixer Grinder,Home Appliances,Prestige,2,3385.86,10,UPI,Delivered,6,2.0,6094.55
+FK202500161,2025-01-11,CUST0200,Sneha Iyer,Pune,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,1,3551.2,20,UPI,Delivered,9,5.0,2840.96
+FK202500162,2025-05-04,CUST0376,Karan Mehta,Kolkata,West Bengal,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2293.93,0,UPI,Delivered,2,3.0,6881.79
+FK202500163,2025-12-23,CUST0246,Karan Mehta,Lucknow,Uttar Pradesh,P013,Sunglasses,Fashion,Fastrack,3,928.42,10,Credit Card,Delivered,3,4.0,2506.73
+FK202500164,2025-04-13,CUST0022,Neha Patel,Delhi,Delhi,P013,Sunglasses,Fashion,Fastrack,1,1056.47,15,Debit Card,Delivered,4,1.0,898.0
+FK202500165,2025-12-02,CUST0170,Mohammad Khan,Kolkata,West Bengal,P009,Mixer Grinder,Home Appliances,Prestige,4,3058.33,25,UPI,Delivered,6,1.0,9174.99
+FK202500166,2025-04-06,CUST0255,Pooja Nair,Pune,Maharashtra,P013,Sunglasses,Fashion,Fastrack,4,1094.59,25,Cash on Delivery,Delivered,7,3.0,3283.77
+FK202500167,2025-04-03,CUST0280,Mohammad Khan,Patna,Bihar,P006,Jeans,Fashion,Levis,3,2151.43,25,Debit Card,Delivered,7,5.0,4840.72
+FK202500168,2025-12-20,CUST0228,Neha Patel,Mumbai,Maharashtra,P002,Laptop,Electronics,HP,3,54360.92,10,Cash on Delivery,Delivered,7,2.0,146774.48
+FK202500169,2025-12-10,CUST0327,Rohan Das,Kochi,Kerala,P001,Smartphone,Electronics,Samsung,3,18634.81,15,Debit Card,Delivered,1,1.0,47518.77
+FK202500170,2025-01-18,CUST0065,Priya Verma,Patna,Bihar,P009,Mixer Grinder,Home Appliances,Prestige,2,3550.76,5,Credit Card,Shipped,8,,6746.44
+FK202500171,2025-07-09,CUST0191,Sneha Iyer,Ahmedabad,Gujarat,P013,Sunglasses,Fashion,Fastrack,3,978.69,20,UPI,Delivered,3,4.0,2348.86
+FK202500172,2025-04-06,CUST0256,Vikram Reddy,Delhi,Delhi,P010,Office Chair,Furniture,Green Soul,3,8394.32,25,Cash on Delivery,Delivered,2,1.0,18887.22
+FK202500173,2025-05-27,CUST0356,Sneha Iyer,Jaipur,Rajasthan,P015,Cricket Bat,Sports,SG,1,2106.7,10,Credit Card,Delivered,4,5.0,1896.03
+FK202500174,2025-12-08,CUST0178,Pooja Nair,Delhi,Delhi,P002,Laptop,Electronics,HP,1,51971.37,25,UPI,Delivered,2,3.0,38978.53
+FK202500175,2025-09-18,CUST0115,Priya Verma,Jaipur,Rajasthan,P009,Mixer Grinder,Home Appliances,Prestige,3,3507.5,5,Credit Card,Delivered,3,3.0,9996.38
+FK202500176,2025-10-10,CUST0067,Aisha Ahmed,Delhi,Delhi,P013,Sunglasses,Fashion,Fastrack,2,1072.81,0,UPI,Delivered,6,4.0,2145.62
+FK202500177,2025-10-22,CUST0038,Rahul Singh,Chennai,Tamil Nadu,P002,Laptop,Electronics,HP,4,58235.37,25,Debit Card,Delivered,7,4.0,174706.11
+FK202500178,2025-04-04,CUST0394,Rahul Singh,Mumbai,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2405.96,20,Cash on Delivery,Delivered,9,5.0,7699.07
+FK202500179,2025-06-15,CUST0364,Ananya Gupta,Indore,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,1,3465.3,20,Debit Card,Delivered,3,2.0,2772.24
+FK202500180,2025-05-21,CUST0065,Karan Mehta,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,1,3056.43,25,Debit Card,Cancelled,0,,2292.32
+FK202500181,2025-12-04,CUST0320,Pooja Nair,Jaipur,Rajasthan,P010,Office Chair,Furniture,Green Soul,1,8589.81,5,Net Banking,Delivered,3,2.0,8160.32
+FK202500182,2025-10-20,CUST0214,Aisha Ahmed,Indore,Madhya Pradesh,P006,Jeans,Fashion,Levis,1,2162.02,0,UPI,Delivered,5,2.0,2162.02
+FK202500183,2025-08-21,CUST0038,Pooja Nair,Ahmedabad,Gujarat,P008,Backpack,Accessories,Wildcraft,3,1352.54,10,UPI,Delivered,7,3.0,3651.86
+FK202500184,2025-06-13,CUST0376,Neha Patel,Bhopal,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,4,1811.76,5,Cash on Delivery,Delivered,3,3.0,6884.69
+FK202500185,2025-05-17,CUST0231,Ananya Gupta,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,3,1823.93,0,Credit Card,Delivered,8,1.0,5471.79
+FK202500186,2025-10-23,CUST0370,Neha Patel,Bengaluru,Karnataka,P002,Laptop,Electronics,HP,3,57615.2,20,Credit Card,Delivered,3,3.0,138276.48
+FK202500187,2025-01-12,CUST0047,Rohan Das,Delhi,Delhi,P013,Sunglasses,Fashion,Fastrack,4,1117.99,15,Net Banking,Delivered,5,4.0,3801.17
+FK202500188,2025-12-01,CUST0345,Sneha Iyer,Hyderabad,Telangana,P008,Backpack,Accessories,Wildcraft,2,1335.81,0,Debit Card,Delivered,8,5.0,2671.62
+FK202500189,2025-01-24,CUST0206,Aarav Sharma,Bengaluru,Karnataka,P009,Mixer Grinder,Home Appliances,Prestige,1,3183.37,10,Net Banking,Delivered,7,3.0,2865.03
+FK202500190,2025-05-24,CUST0423,Aisha Ahmed,Hyderabad,Telangana,P009,Mixer Grinder,Home Appliances,Prestige,3,3269.47,0,Net Banking,Delivered,8,5.0,9808.41
+FK202500191,2025-04-12,CUST0309,Vikram Reddy,Delhi,Delhi,P002,Laptop,Electronics,HP,1,51306.26,10,Cash on Delivery,Delivered,6,2.0,46175.63
+FK202500192,2025-08-22,CUST0077,Aisha Ahmed,Bengaluru,Karnataka,P009,Mixer Grinder,Home Appliances,Prestige,1,2907.4,25,Net Banking,Delivered,8,5.0,2180.55
+FK202500193,2025-06-22,CUST0260,Vikram Reddy,Pune,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,3,1684.35,20,Net Banking,Delivered,5,5.0,4042.44
+FK202500194,2025-10-26,CUST0158,Pooja Nair,Kochi,Kerala,P008,Backpack,Accessories,Wildcraft,3,1304.81,0,UPI,Delivered,2,4.0,3914.43
+FK202500195,2025-09-03,CUST0088,Vikram Reddy,Bhopal,Madhya Pradesh,P010,Office Chair,Furniture,Green Soul,3,9458.42,20,Net Banking,Delivered,1,5.0,22700.21
+FK202500196,2025-01-10,CUST0226,Neha Patel,Indore,Madhya Pradesh,P013,Sunglasses,Fashion,Fastrack,4,931.58,25,Cash on Delivery,Delivered,2,2.0,2794.74
+FK202500197,2025-02-01,CUST0362,Rahul Singh,Kolkata,West Bengal,P003,Bluetooth Headphones,Electronics,boAt,2,1782.51,20,Net Banking,Cancelled,0,,2852.02
+FK202500198,2025-08-24,CUST0273,Neha Patel,Jaipur,Rajasthan,P004,Smartwatch,Electronics,Noise,3,2798.97,15,Net Banking,Delivered,6,2.0,7137.37
+FK202500199,2025-05-23,CUST0286,Mohammad Khan,Ahmedabad,Gujarat,P006,Jeans,Fashion,Levis,3,2067.4,5,Credit Card,Cancelled,0,,5892.09
+FK202500200,2025-06-28,CUST0287,Pooja Nair,Patna,Bihar,P005,T-Shirt,Fashion,Roadster,3,737.5,25,Debit Card,Delivered,6,4.0,1659.38
+FK202500201,2025-05-29,CUST0022,Mohammad Khan,Mumbai,Maharashtra,P005,T-Shirt,Fashion,Roadster,4,766.85,15,UPI,Shipped,3,,2607.29
+FK202500202,2025-10-15,CUST0357,Mohammad Khan,Bhopal,Madhya Pradesh,P006,Jeans,Fashion,Levis,3,2127.76,5,Credit Card,Delivered,9,3.0,6064.12
+FK202500203,2025-04-26,CUST0327,Ananya Gupta,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,2,49573.72,25,UPI,Cancelled,0,,74360.58
+FK202500204,2025-10-09,CUST0081,Rohan Das,Kolkata,West Bengal,P002,Laptop,Electronics,HP,3,55006.58,0,Cash on Delivery,Delivered,3,1.0,165019.74
+FK202500205,2025-11-30,CUST0294,Ananya Gupta,Ahmedabad,Gujarat,P008,Backpack,Accessories,Wildcraft,2,1385.12,10,Net Banking,Delivered,1,1.0,2493.22
+FK202500206,2025-07-23,CUST0404,Sneha Iyer,Kochi,Kerala,P012,LED TV,Electronics,LG,1,35229.14,5,Credit Card,Delivered,3,1.0,33467.68
+FK202500207,2025-05-26,CUST0233,Karan Mehta,Kochi,Kerala,P015,Cricket Bat,Sports,SG,3,2404.34,0,Net Banking,Delivered,2,3.0,7213.02
+FK202500208,2025-03-25,CUST0375,Sneha Iyer,Bhopal,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,2,3479.15,15,Debit Card,Delivered,2,3.0,5914.56
+FK202500209,2025-11-09,CUST0439,Karan Mehta,Delhi,Delhi,P012,LED TV,Electronics,LG,1,33985.79,10,Cash on Delivery,Delivered,4,2.0,30587.21
+FK202500210,2025-06-15,CUST0128,Aarav Sharma,Kolkata,West Bengal,P014,Water Bottle,Home & Kitchen,Milton,3,550.53,25,Debit Card,Delivered,3,4.0,1238.69
+FK202500211,2025-12-01,CUST0185,Pooja Nair,Hyderabad,Telangana,P007,Running Shoes,Footwear,Puma,4,3729.33,10,Credit Card,Delivered,1,3.0,13425.59
+FK202500212,2025-12-20,CUST0061,Karan Mehta,Ahmedabad,Gujarat,P001,Smartphone,Electronics,Samsung,1,18042.96,5,Debit Card,Delivered,9,3.0,17140.81
+FK202500213,2025-07-11,CUST0213,Pooja Nair,Lucknow,Uttar Pradesh,P006,Jeans,Fashion,Levis,2,1895.47,5,Net Banking,Delivered,8,5.0,3601.39
+FK202500214,2025-08-17,CUST0271,Pooja Nair,Bhopal,Madhya Pradesh,P015,Cricket Bat,Sports,SG,2,2348.74,25,Debit Card,Delivered,2,5.0,3523.11
+FK202500215,2025-04-14,CUST0294,Vikram Reddy,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,1,47506.51,20,Credit Card,Cancelled,0,,38005.21
+FK202500216,2025-09-19,CUST0229,Aarav Sharma,Pune,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,4,1666.03,5,Cash on Delivery,Delivered,8,1.0,6330.91
+FK202500217,2025-07-22,CUST0131,Aarav Sharma,Jaipur,Rajasthan,P003,Bluetooth Headphones,Electronics,boAt,4,1800.89,0,Credit Card,Delivered,5,1.0,7203.56
+FK202500218,2025-08-30,CUST0017,Mohammad Khan,Mumbai,Maharashtra,P010,Office Chair,Furniture,Green Soul,1,8442.31,25,Cash on Delivery,Delivered,1,1.0,6331.73
+FK202500219,2025-07-15,CUST0230,Rohan Das,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,2,1923.27,25,Cash on Delivery,Delivered,7,3.0,2884.9
+FK202500220,2025-09-28,CUST0066,Pooja Nair,Ahmedabad,Gujarat,P002,Laptop,Electronics,HP,2,54276.43,10,Credit Card,Delivered,9,4.0,97697.57
+FK202500221,2025-09-30,CUST0195,Ananya Gupta,Bengaluru,Karnataka,P014,Water Bottle,Home & Kitchen,Milton,1,668.05,15,Credit Card,Delivered,9,4.0,567.84
+FK202500222,2025-11-11,CUST0393,Aarav Sharma,Pune,Maharashtra,P008,Backpack,Accessories,Wildcraft,2,1247.88,25,Credit Card,Delivered,1,4.0,1871.82
+FK202500223,2025-01-23,CUST0206,Sneha Iyer,Mumbai,Maharashtra,P004,Smartwatch,Electronics,Noise,1,2576.67,15,Credit Card,Delivered,1,2.0,2190.17
+FK202500224,2025-11-03,CUST0396,Karan Mehta,Hyderabad,Telangana,P009,Mixer Grinder,Home Appliances,Prestige,1,2978.66,10,Debit Card,Delivered,6,5.0,2680.79
+FK202500225,2025-02-01,CUST0286,Aisha Ahmed,Chennai,Tamil Nadu,P004,Smartwatch,Electronics,Noise,2,2792.13,20,Credit Card,Delivered,5,3.0,4467.41
+FK202500226,2025-11-26,CUST0344,Rohan Das,Ahmedabad,Gujarat,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2453.49,0,Net Banking,Returned,0,,9813.96
+FK202500227,2025-05-04,CUST0435,Ananya Gupta,Kochi,Kerala,P006,Jeans,Fashion,Levis,4,1978.64,10,Debit Card,Delivered,9,4.0,7123.1
+FK202500228,2025-09-29,CUST0069,Rohan Das,Kochi,Kerala,P014,Water Bottle,Home & Kitchen,Milton,2,645.29,0,Credit Card,Delivered,7,5.0,1290.58
+FK202500229,2025-10-02,CUST0371,Ananya Gupta,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,3,728.55,15,UPI,Shipped,2,,1857.8
+FK202500230,2025-04-22,CUST0246,Ananya Gupta,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,1,763.45,5,Debit Card,Shipped,9,,725.28
+FK202500231,2025-12-23,CUST0310,Pooja Nair,Bengaluru,Karnataka,P005,T-Shirt,Fashion,Roadster,2,773.22,25,Credit Card,Delivered,8,2.0,1159.83
+FK202500232,2025-05-14,CUST0185,Vikram Reddy,Hyderabad,Telangana,P007,Running Shoes,Footwear,Puma,3,3746.08,15,Cash on Delivery,Delivered,6,3.0,9552.5
+FK202500233,2025-07-09,CUST0161,Rohan Das,Mumbai,Maharashtra,P008,Backpack,Accessories,Wildcraft,4,1386.76,10,UPI,Cancelled,0,,4992.34
+FK202500234,2025-03-20,CUST0101,Neha Patel,Indore,Madhya Pradesh,P010,Office Chair,Furniture,Green Soul,2,9036.14,0,Credit Card,Delivered,7,3.0,18072.28
+FK202500235,2025-06-22,CUST0132,Sneha Iyer,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,2,3533.45,25,Cash on Delivery,Cancelled,0,,5300.17
+FK202500236,2025-11-25,CUST0031,Vikram Reddy,Delhi,Delhi,P008,Backpack,Accessories,Wildcraft,3,1217.47,25,UPI,Delivered,3,5.0,2739.31
+FK202500237,2025-03-12,CUST0432,Karan Mehta,Indore,Madhya Pradesh,P014,Water Bottle,Home & Kitchen,Milton,1,663.66,25,Credit Card,Delivered,1,4.0,497.75
+FK202500238,2025-11-23,CUST0342,Aisha Ahmed,Kochi,Kerala,P002,Laptop,Electronics,HP,2,46904.58,20,Cash on Delivery,Delivered,1,5.0,75047.33
+FK202500239,2025-05-21,CUST0275,Mohammad Khan,Bhopal,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2163.49,20,UPI,Delivered,1,5.0,1730.79
+FK202500240,2025-03-18,CUST0124,Ananya Gupta,Indore,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,4,3447.54,5,Net Banking,Delivered,2,5.0,13100.65
+FK202500241,2025-10-17,CUST0125,Pooja Nair,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,3,3068.2,15,Credit Card,Delivered,7,4.0,7823.91
+FK202500242,2025-07-14,CUST0194,Vikram Reddy,Ahmedabad,Gujarat,P005,T-Shirt,Fashion,Roadster,1,729.63,25,Cash on Delivery,Delivered,2,4.0,547.22
+FK202500243,2025-10-17,CUST0440,Priya Verma,Ahmedabad,Gujarat,P001,Smartphone,Electronics,Samsung,1,18983.27,0,Net Banking,Delivered,7,3.0,18983.27
+FK202500244,2025-05-19,CUST0024,Priya Verma,Bengaluru,Karnataka,P015,Cricket Bat,Sports,SG,2,2082.33,25,Debit Card,Shipped,8,,3123.49
+FK202500245,2025-03-15,CUST0386,Pooja Nair,Jaipur,Rajasthan,P015,Cricket Bat,Sports,SG,1,2066.81,10,Cash on Delivery,Delivered,4,5.0,1860.13
+FK202500246,2025-06-19,CUST0197,Pooja Nair,Mumbai,Maharashtra,P015,Cricket Bat,Sports,SG,3,2058.63,5,Credit Card,Delivered,7,5.0,5867.1
+FK202500247,2025-02-08,CUST0175,Aisha Ahmed,Kochi,Kerala,P013,Sunglasses,Fashion,Fastrack,1,1009.16,10,Net Banking,Delivered,7,2.0,908.24
+FK202500248,2025-09-09,CUST0117,Neha Patel,Kolkata,West Bengal,P010,Office Chair,Furniture,Green Soul,3,7705.4,10,Net Banking,Shipped,8,,20804.58
+FK202500249,2025-02-07,CUST0043,Mohammad Khan,Kolkata,West Bengal,P007,Running Shoes,Footwear,Puma,2,3672.32,25,Credit Card,Delivered,5,2.0,5508.48
+FK202500250,2025-06-07,CUST0228,Neha Patel,Kochi,Kerala,P007,Running Shoes,Footwear,Puma,2,3718.47,10,Debit Card,Delivered,2,1.0,6693.25
+FK202500251,2025-02-22,CUST0014,Priya Verma,Delhi,Delhi,P002,Laptop,Electronics,HP,1,48943.76,15,Debit Card,Delivered,9,4.0,41602.2
+FK202500252,2025-10-14,CUST0125,Aisha Ahmed,Mumbai,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,3,3488.06,0,Net Banking,Delivered,7,1.0,10464.18
+FK202500253,2025-02-02,CUST0086,Rohan Das,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,4,1687.12,10,Debit Card,Delivered,8,2.0,6073.63
+FK202500254,2025-11-01,CUST0316,Ananya Gupta,Chennai,Tamil Nadu,P007,Running Shoes,Footwear,Puma,4,3751.58,10,Cash on Delivery,Delivered,4,4.0,13505.69
+FK202500255,2025-08-14,CUST0172,Rohan Das,Delhi,Delhi,P002,Laptop,Electronics,HP,3,46877.42,15,Net Banking,Delivered,7,3.0,119537.42
+FK202500256,2025-07-23,CUST0164,Mohammad Khan,Chennai,Tamil Nadu,P003,Bluetooth Headphones,Electronics,boAt,3,1858.87,25,Cash on Delivery,Delivered,6,2.0,4182.46
+FK202500257,2025-07-06,CUST0059,Aisha Ahmed,Patna,Bihar,P010,Office Chair,Furniture,Green Soul,2,8259.41,10,Credit Card,Shipped,7,,14866.94
+FK202500258,2025-08-13,CUST0409,Mohammad Khan,Jaipur,Rajasthan,P010,Office Chair,Furniture,Green Soul,2,8924.8,20,UPI,Delivered,8,2.0,14279.68
+FK202500259,2025-12-04,CUST0079,Pooja Nair,Indore,Madhya Pradesh,P014,Water Bottle,Home & Kitchen,Milton,4,627.78,5,Cash on Delivery,Delivered,4,3.0,2385.56
+FK202500260,2025-09-17,CUST0446,Pooja Nair,Kolkata,West Bengal,P013,Sunglasses,Fashion,Fastrack,1,997.8,20,Cash on Delivery,Delivered,7,5.0,798.24
+FK202500261,2025-05-08,CUST0337,Karan Mehta,Bengaluru,Karnataka,P009,Mixer Grinder,Home Appliances,Prestige,3,3373.95,20,Debit Card,Delivered,2,1.0,8097.48
+FK202500262,2025-08-09,CUST0055,Aarav Sharma,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,1,1843.04,25,UPI,Delivered,7,3.0,1382.28
+FK202500263,2025-06-26,CUST0013,Sneha Iyer,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,2,697.65,15,UPI,Delivered,9,2.0,1186.0
+FK202500264,2025-08-22,CUST0402,Ananya Gupta,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,1,646.95,25,Net Banking,Delivered,5,3.0,485.21
+FK202500265,2025-06-03,CUST0023,Pooja Nair,Pune,Maharashtra,P008,Backpack,Accessories,Wildcraft,4,1197.0,25,UPI,Delivered,6,1.0,3591.0
+FK202500266,2025-09-22,CUST0090,Vikram Reddy,Indore,Madhya Pradesh,P001,Smartphone,Electronics,Samsung,3,18765.96,25,Credit Card,Shipped,4,,42223.41
+FK202500267,2025-04-06,CUST0328,Karan Mehta,Jaipur,Rajasthan,P006,Jeans,Fashion,Levis,4,2220.61,5,Cash on Delivery,Shipped,3,,8438.32
+FK202500268,2025-05-23,CUST0386,Pooja Nair,Bengaluru,Karnataka,P007,Running Shoes,Footwear,Puma,2,3495.17,15,UPI,Delivered,4,2.0,5941.79
+FK202500269,2025-09-28,CUST0328,Neha Patel,Mumbai,Maharashtra,P010,Office Chair,Furniture,Green Soul,2,8334.03,5,Net Banking,Delivered,5,4.0,15834.66
+FK202500270,2025-03-30,CUST0417,Karan Mehta,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,4,3600.96,10,Debit Card,Delivered,8,5.0,12963.46
+FK202500271,2025-04-04,CUST0192,Pooja Nair,Lucknow,Uttar Pradesh,P015,Cricket Bat,Sports,SG,1,2305.3,10,Credit Card,Delivered,5,1.0,2074.77
+FK202500272,2025-11-22,CUST0276,Pooja Nair,Kolkata,West Bengal,P009,Mixer Grinder,Home Appliances,Prestige,4,3299.88,20,Credit Card,Delivered,3,4.0,10559.62
+FK202500273,2025-01-28,CUST0444,Neha Patel,Delhi,Delhi,P009,Mixer Grinder,Home Appliances,Prestige,4,3083.34,5,UPI,Delivered,8,5.0,11716.69
+FK202500274,2025-12-17,CUST0252,Rohan Das,Delhi,Delhi,P008,Backpack,Accessories,Wildcraft,2,1402.07,20,Cash on Delivery,Delivered,8,4.0,2243.31
+FK202500275,2025-10-03,CUST0148,Rahul Singh,Delhi,Delhi,P008,Backpack,Accessories,Wildcraft,1,1330.68,5,Cash on Delivery,Delivered,5,2.0,1264.15
+FK202500276,2025-07-07,CUST0278,Aarav Sharma,Kochi,Kerala,P010,Office Chair,Furniture,Green Soul,4,8677.99,0,Cash on Delivery,Delivered,5,5.0,34711.96
+FK202500277,2025-08-19,CUST0135,Neha Patel,Hyderabad,Telangana,P009,Mixer Grinder,Home Appliances,Prestige,4,2952.1,25,UPI,Delivered,5,1.0,8856.3
+FK202500278,2025-11-20,CUST0220,Rahul Singh,Indore,Madhya Pradesh,P008,Backpack,Accessories,Wildcraft,1,1390.76,5,Net Banking,Delivered,6,5.0,1321.22
+FK202500279,2025-11-02,CUST0276,Rahul Singh,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,2,1942.16,0,Debit Card,Delivered,9,3.0,3884.32
+FK202500280,2025-12-14,CUST0418,Priya Verma,Chennai,Tamil Nadu,P012,LED TV,Electronics,LG,3,32832.06,20,Credit Card,Returned,0,,78796.94
+FK202500281,2025-12-26,CUST0444,Rahul Singh,Patna,Bihar,P013,Sunglasses,Fashion,Fastrack,4,1101.03,10,Credit Card,Shipped,3,,3963.71
+FK202500282,2025-11-20,CUST0138,Karan Mehta,Kochi,Kerala,P003,Bluetooth Headphones,Electronics,boAt,3,1948.08,25,Cash on Delivery,Delivered,3,5.0,4383.18
+FK202500283,2025-08-21,CUST0250,Neha Patel,Bhopal,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,1,3636.85,0,Net Banking,Delivered,5,3.0,3636.85
+FK202500284,2025-10-01,CUST0204,Ananya Gupta,Indore,Madhya Pradesh,P001,Smartphone,Electronics,Samsung,1,19094.49,15,Cash on Delivery,Delivered,6,1.0,16230.32
+FK202500285,2025-09-06,CUST0404,Neha Patel,Hyderabad,Telangana,P014,Water Bottle,Home & Kitchen,Milton,4,574.49,10,UPI,Delivered,3,5.0,2068.16
+FK202500286,2025-04-14,CUST0353,Rahul Singh,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,4,16264.47,5,Debit Card,Delivered,1,4.0,61804.99
+FK202500287,2025-01-27,CUST0203,Karan Mehta,Indore,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,3,1656.96,10,Debit Card,Delivered,6,2.0,4473.79
+FK202500288,2025-09-02,CUST0040,Rahul Singh,Kochi,Kerala,P012,LED TV,Electronics,LG,2,31821.79,0,Net Banking,Delivered,1,2.0,63643.58
+FK202500289,2025-12-22,CUST0068,Sneha Iyer,Jaipur,Rajasthan,P004,Smartwatch,Electronics,Noise,4,2255.11,25,UPI,Delivered,2,4.0,6765.33
+FK202500290,2025-03-12,CUST0196,Rahul Singh,Kolkata,West Bengal,P004,Smartwatch,Electronics,Noise,1,2651.92,0,Credit Card,Delivered,6,3.0,2651.92
+FK202500291,2025-07-30,CUST0316,Karan Mehta,Jaipur,Rajasthan,P002,Laptop,Electronics,HP,1,53782.05,5,Cash on Delivery,Delivered,4,2.0,51092.95
+FK202500292,2025-08-08,CUST0162,Rahul Singh,Hyderabad,Telangana,P014,Water Bottle,Home & Kitchen,Milton,1,657.25,5,Credit Card,Delivered,7,3.0,624.39
+FK202500293,2025-12-04,CUST0449,Mohammad Khan,Ahmedabad,Gujarat,P005,T-Shirt,Fashion,Roadster,1,667.26,20,Credit Card,Delivered,5,1.0,533.81
+FK202500294,2025-07-17,CUST0058,Ananya Gupta,Lucknow,Uttar Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,2,3406.48,10,Cash on Delivery,Delivered,4,4.0,6131.66
+FK202500295,2025-06-12,CUST0068,Rohan Das,Lucknow,Uttar Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2438.94,0,Net Banking,Returned,0,,2438.94
+FK202500296,2025-05-15,CUST0111,Aarav Sharma,Pune,Maharashtra,P007,Running Shoes,Footwear,Puma,2,3736.23,0,UPI,Delivered,2,1.0,7472.46
+FK202500297,2025-02-12,CUST0328,Vikram Reddy,Kolkata,West Bengal,P013,Sunglasses,Fashion,Fastrack,3,1037.25,20,Net Banking,Delivered,7,4.0,2489.4
+FK202500298,2025-10-02,CUST0168,Rohan Das,Delhi,Delhi,P010,Office Chair,Furniture,Green Soul,3,7806.33,0,Net Banking,Delivered,4,2.0,23418.99
+FK202500299,2025-05-06,CUST0045,Rohan Das,Patna,Bihar,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2323.77,15,UPI,Delivered,4,1.0,1975.2
+FK202500300,2025-01-07,CUST0363,Rahul Singh,Lucknow,Uttar Pradesh,P008,Backpack,Accessories,Wildcraft,1,1257.49,25,UPI,Delivered,3,1.0,943.12
+FK202500301,2025-05-18,CUST0376,Priya Verma,Bhopal,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,3,1827.11,25,UPI,Delivered,6,2.0,4111.0
+FK202500302,2025-08-22,CUST0262,Neha Patel,Patna,Bihar,P006,Jeans,Fashion,Levis,4,1918.71,0,UPI,Delivered,2,4.0,7674.84
+FK202500303,2025-09-18,CUST0002,Aarav Sharma,Indore,Madhya Pradesh,P008,Backpack,Accessories,Wildcraft,2,1274.18,10,UPI,Delivered,2,2.0,2293.52
+FK202500304,2025-12-02,CUST0215,Ananya Gupta,Bengaluru,Karnataka,P004,Smartwatch,Electronics,Noise,4,2450.19,5,Debit Card,Delivered,1,5.0,9310.72
+FK202500305,2025-12-11,CUST0027,Rahul Singh,Kolkata,West Bengal,P004,Smartwatch,Electronics,Noise,3,2399.19,0,Credit Card,Delivered,2,5.0,7197.57
+FK202500306,2025-06-09,CUST0168,Priya Verma,Jaipur,Rajasthan,P013,Sunglasses,Fashion,Fastrack,1,1108.79,0,Net Banking,Shipped,5,,1108.79
+FK202500307,2025-08-26,CUST0189,Aisha Ahmed,Bengaluru,Karnataka,P008,Backpack,Accessories,Wildcraft,3,1226.45,20,Cash on Delivery,Shipped,4,,2943.48
+FK202500308,2025-01-04,CUST0210,Aarav Sharma,Patna,Bihar,P013,Sunglasses,Fashion,Fastrack,2,1060.08,20,Credit Card,Delivered,4,2.0,1696.13
+FK202500309,2025-02-23,CUST0106,Vikram Reddy,Pune,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,1,3549.5,0,Credit Card,Delivered,7,3.0,3549.5
+FK202500310,2025-04-29,CUST0433,Vikram Reddy,Bhopal,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,1,3897.76,5,Cash on Delivery,Delivered,2,1.0,3702.87
+FK202500311,2025-11-23,CUST0420,Rohan Das,Pune,Maharashtra,P012,LED TV,Electronics,LG,4,35660.87,0,UPI,Delivered,9,2.0,142643.48
+FK202500312,2025-07-21,CUST0359,Pooja Nair,Lucknow,Uttar Pradesh,P010,Office Chair,Furniture,Green Soul,1,8463.42,5,Debit Card,Delivered,5,3.0,8040.25
+FK202500313,2025-02-24,CUST0085,Sneha Iyer,Bhopal,Madhya Pradesh,P006,Jeans,Fashion,Levis,3,1901.84,5,Cash on Delivery,Delivered,2,2.0,5420.24
+FK202500314,2025-03-03,CUST0047,Rahul Singh,Kolkata,West Bengal,P006,Jeans,Fashion,Levis,1,2034.79,5,Debit Card,Delivered,8,3.0,1933.05
+FK202500315,2025-07-22,CUST0263,Aarav Sharma,Kochi,Kerala,P014,Water Bottle,Home & Kitchen,Milton,1,567.44,10,Debit Card,Delivered,4,3.0,510.7
+FK202500316,2025-10-09,CUST0128,Priya Verma,Indore,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,2,633.88,15,Cash on Delivery,Shipped,9,,1077.6
+FK202500317,2025-03-08,CUST0102,Rohan Das,Patna,Bihar,P002,Laptop,Electronics,HP,2,48189.43,0,Debit Card,Shipped,4,,96378.86
+FK202500318,2025-02-08,CUST0012,Priya Verma,Ahmedabad,Gujarat,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2467.47,10,Credit Card,Cancelled,0,,2220.72
+FK202500319,2025-06-19,CUST0063,Aarav Sharma,Ahmedabad,Gujarat,P015,Cricket Bat,Sports,SG,4,2371.7,0,Cash on Delivery,Cancelled,0,,9486.8
+FK202500320,2025-03-30,CUST0182,Ananya Gupta,Delhi,Delhi,P001,Smartphone,Electronics,Samsung,4,19453.87,15,Credit Card,Delivered,7,4.0,66143.16
+FK202500321,2025-09-13,CUST0211,Vikram Reddy,Chennai,Tamil Nadu,P005,T-Shirt,Fashion,Roadster,4,764.95,0,Cash on Delivery,Delivered,4,3.0,3059.8
+FK202500322,2025-11-19,CUST0411,Vikram Reddy,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,3,17716.74,15,UPI,Delivered,9,2.0,45177.69
+FK202500323,2025-07-18,CUST0139,Rahul Singh,Patna,Bihar,P007,Running Shoes,Footwear,Puma,3,3518.35,15,UPI,Delivered,9,3.0,8971.79
+FK202500324,2025-07-03,CUST0393,Aisha Ahmed,Lucknow,Uttar Pradesh,P006,Jeans,Fashion,Levis,2,1811.99,10,Credit Card,Delivered,8,5.0,3261.58
+FK202500325,2025-10-22,CUST0434,Rohan Das,Mumbai,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,2,1880.12,10,Debit Card,Delivered,1,2.0,3384.22
+FK202500326,2025-01-15,CUST0361,Pooja Nair,Indore,Madhya Pradesh,P015,Cricket Bat,Sports,SG,2,2065.23,20,Debit Card,Delivered,6,5.0,3304.37
+FK202500327,2025-10-05,CUST0159,Rahul Singh,Lucknow,Uttar Pradesh,P010,Office Chair,Furniture,Green Soul,2,8703.01,5,Cash on Delivery,Shipped,8,,16535.72
+FK202500328,2025-06-19,CUST0315,Ananya Gupta,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,1,17121.19,5,Credit Card,Delivered,8,1.0,16265.13
+FK202500329,2025-12-27,CUST0073,Priya Verma,Kochi,Kerala,P006,Jeans,Fashion,Levis,2,2203.16,10,Net Banking,Delivered,3,5.0,3965.69
+FK202500330,2025-06-04,CUST0166,Rahul Singh,Pune,Maharashtra,P014,Water Bottle,Home & Kitchen,Milton,1,588.33,25,Credit Card,Delivered,2,3.0,441.25
+FK202500331,2025-07-02,CUST0115,Karan Mehta,Kolkata,West Bengal,P012,LED TV,Electronics,LG,4,33370.23,5,Net Banking,Delivered,9,5.0,126806.87
+FK202500332,2025-12-26,CUST0294,Rohan Das,Delhi,Delhi,P014,Water Bottle,Home & Kitchen,Milton,4,579.53,25,Net Banking,Delivered,3,1.0,1738.59
+FK202500333,2025-03-14,CUST0170,Pooja Nair,Delhi,Delhi,P001,Smartphone,Electronics,Samsung,3,19847.31,20,UPI,Delivered,2,4.0,47633.54
+FK202500334,2025-08-17,CUST0006,Mohammad Khan,Pune,Maharashtra,P004,Smartwatch,Electronics,Noise,3,2342.34,0,Credit Card,Shipped,6,,7027.02
+FK202500335,2025-08-13,CUST0376,Rohan Das,Kochi,Kerala,P004,Smartwatch,Electronics,Noise,1,2442.76,0,Credit Card,Delivered,1,4.0,2442.76
+FK202500336,2025-10-23,CUST0334,Karan Mehta,Kolkata,West Bengal,P015,Cricket Bat,Sports,SG,4,2406.78,10,Credit Card,Delivered,2,4.0,8664.41
+FK202500337,2025-02-23,CUST0038,Neha Patel,Bhopal,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,1,1936.48,0,Credit Card,Delivered,6,3.0,1936.48
+FK202500338,2025-02-17,CUST0174,Aisha Ahmed,Kolkata,West Bengal,P015,Cricket Bat,Sports,SG,2,2334.28,20,Net Banking,Cancelled,0,,3734.85
+FK202500339,2025-01-28,CUST0052,Neha Patel,Bhopal,Madhya Pradesh,P015,Cricket Bat,Sports,SG,1,2188.76,25,Credit Card,Delivered,7,2.0,1641.57
+FK202500340,2025-10-20,CUST0282,Sneha Iyer,Kolkata,West Bengal,P004,Smartwatch,Electronics,Noise,3,2613.33,10,Credit Card,Delivered,1,4.0,7055.99
+FK202500341,2025-04-13,CUST0050,Aarav Sharma,Pune,Maharashtra,P001,Smartphone,Electronics,Samsung,1,17893.32,10,Credit Card,Shipped,8,,16103.99
+FK202500342,2025-07-23,CUST0242,Sneha Iyer,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,3,2006.91,15,Debit Card,Shipped,5,,5117.62
+FK202500343,2025-05-15,CUST0226,Sneha Iyer,Ahmedabad,Gujarat,P002,Laptop,Electronics,HP,4,48915.04,15,Debit Card,Delivered,8,1.0,166311.14
+FK202500344,2025-12-09,CUST0177,Vikram Reddy,Indore,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,3,2560.34,5,Cash on Delivery,Delivered,2,1.0,7296.97
+FK202500345,2025-10-02,CUST0352,Sneha Iyer,Lucknow,Uttar Pradesh,P013,Sunglasses,Fashion,Fastrack,2,1020.77,15,Net Banking,Shipped,7,,1735.31
+FK202500346,2025-01-18,CUST0258,Aisha Ahmed,Hyderabad,Telangana,P015,Cricket Bat,Sports,SG,4,2124.64,15,Net Banking,Cancelled,0,,7223.78
+FK202500347,2025-04-09,CUST0065,Aarav Sharma,Lucknow,Uttar Pradesh,P013,Sunglasses,Fashion,Fastrack,2,925.54,15,Cash on Delivery,Delivered,3,2.0,1573.42
+FK202500348,2025-02-04,CUST0045,Rohan Das,Ahmedabad,Gujarat,P002,Laptop,Electronics,HP,4,49109.96,25,Net Banking,Delivered,5,3.0,147329.88
+FK202500349,2025-10-28,CUST0268,Rohan Das,Jaipur,Rajasthan,P007,Running Shoes,Footwear,Puma,3,3808.51,20,UPI,Delivered,1,5.0,9140.42
+FK202500350,2025-10-16,CUST0400,Priya Verma,Delhi,Delhi,P007,Running Shoes,Footwear,Puma,2,3585.25,20,Debit Card,Delivered,2,1.0,5736.4
+FK202500351,2025-11-08,CUST0243,Aarav Sharma,Jaipur,Rajasthan,P014,Water Bottle,Home & Kitchen,Milton,3,654.79,10,Credit Card,Delivered,8,5.0,1767.93
+FK202500352,2025-06-19,CUST0354,Ananya Gupta,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,2,724.17,25,UPI,Delivered,1,4.0,1086.25
+FK202500353,2025-05-24,CUST0432,Sneha Iyer,Bhopal,Madhya Pradesh,P012,LED TV,Electronics,LG,3,35115.1,0,UPI,Delivered,5,3.0,105345.3
+FK202500354,2025-08-02,CUST0310,Karan Mehta,Hyderabad,Telangana,P014,Water Bottle,Home & Kitchen,Milton,2,578.7,25,UPI,Delivered,6,3.0,868.05
+FK202500355,2025-01-29,CUST0264,Rahul Singh,Bhopal,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,2,2752.39,15,UPI,Delivered,9,3.0,4679.06
+FK202500356,2025-03-30,CUST0099,Ananya Gupta,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,4,649.96,20,UPI,Shipped,1,,2079.87
+FK202500357,2025-08-26,CUST0259,Rohan Das,Bengaluru,Karnataka,P004,Smartwatch,Electronics,Noise,4,2277.81,10,UPI,Delivered,5,3.0,8200.12
+FK202500358,2025-10-10,CUST0180,Neha Patel,Bengaluru,Karnataka,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2356.66,20,Credit Card,Delivered,8,5.0,3770.66
+FK202500359,2025-11-28,CUST0116,Karan Mehta,Chennai,Tamil Nadu,P014,Water Bottle,Home & Kitchen,Milton,1,576.67,15,Credit Card,Delivered,4,2.0,490.17
+FK202500360,2025-11-04,CUST0411,Aarav Sharma,Ahmedabad,Gujarat,P005,T-Shirt,Fashion,Roadster,4,708.03,25,Credit Card,Delivered,3,2.0,2124.09
+FK202500361,2025-06-28,CUST0236,Mohammad Khan,Lucknow,Uttar Pradesh,P005,T-Shirt,Fashion,Roadster,3,738.71,25,Credit Card,Delivered,7,4.0,1662.1
+FK202500362,2025-11-28,CUST0305,Aisha Ahmed,Chennai,Tamil Nadu,P008,Backpack,Accessories,Wildcraft,4,1336.13,0,Debit Card,Delivered,6,5.0,5344.52
+FK202500363,2025-11-24,CUST0167,Mohammad Khan,Ahmedabad,Gujarat,P005,T-Shirt,Fashion,Roadster,1,703.18,10,Debit Card,Returned,0,,632.86
+FK202500364,2025-07-26,CUST0339,Neha Patel,Kochi,Kerala,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2259.45,20,Credit Card,Delivered,1,5.0,5422.68
+FK202500365,2025-07-27,CUST0199,Pooja Nair,Bengaluru,Karnataka,P012,LED TV,Electronics,LG,4,35822.18,10,UPI,Cancelled,0,,128959.85
+FK202500366,2025-12-10,CUST0184,Vikram Reddy,Kochi,Kerala,P010,Office Chair,Furniture,Green Soul,2,8291.72,25,Debit Card,Delivered,9,4.0,12437.58
+FK202500367,2025-04-04,CUST0349,Neha Patel,Delhi,Delhi,P014,Water Bottle,Home & Kitchen,Milton,2,577.81,15,UPI,Delivered,5,5.0,982.28
+FK202500368,2025-05-14,CUST0300,Mohammad Khan,Pune,Maharashtra,P004,Smartwatch,Electronics,Noise,2,2659.32,10,Cash on Delivery,Delivered,6,3.0,4786.78
+FK202500369,2025-04-10,CUST0257,Priya Verma,Mumbai,Maharashtra,P014,Water Bottle,Home & Kitchen,Milton,4,546.17,25,Cash on Delivery,Delivered,2,4.0,1638.51
+FK202500370,2025-07-29,CUST0292,Sneha Iyer,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,4,2918.06,5,Credit Card,Delivered,4,3.0,11088.63
+FK202500371,2025-11-21,CUST0030,Aarav Sharma,Indore,Madhya Pradesh,P006,Jeans,Fashion,Levis,2,2141.66,15,Cash on Delivery,Delivered,3,3.0,3640.82
+FK202500372,2025-11-11,CUST0223,Karan Mehta,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,2,717.72,5,Cash on Delivery,Delivered,2,2.0,1363.67
+FK202500373,2025-06-14,CUST0388,Vikram Reddy,Kolkata,West Bengal,P007,Running Shoes,Footwear,Puma,4,3444.17,0,Credit Card,Delivered,6,1.0,13776.68
+FK202500374,2025-03-08,CUST0053,Rohan Das,Ahmedabad,Gujarat,P001,Smartphone,Electronics,Samsung,1,18681.68,5,Net Banking,Delivered,6,3.0,17747.6
+FK202500375,2025-09-24,CUST0306,Vikram Reddy,Chennai,Tamil Nadu,P010,Office Chair,Furniture,Green Soul,2,7772.09,0,Debit Card,Delivered,5,4.0,15544.18
+FK202500376,2025-07-26,CUST0010,Ananya Gupta,Ahmedabad,Gujarat,P007,Running Shoes,Footwear,Puma,2,3412.93,15,Credit Card,Delivered,4,2.0,5801.98
+FK202500377,2025-12-31,CUST0334,Aarav Sharma,Delhi,Delhi,P012,LED TV,Electronics,LG,2,33967.9,20,Cash on Delivery,Delivered,2,3.0,54348.64
+FK202500378,2025-12-01,CUST0429,Aarav Sharma,Ahmedabad,Gujarat,P015,Cricket Bat,Sports,SG,3,2353.28,20,UPI,Delivered,1,1.0,5647.87
+FK202500379,2025-04-16,CUST0356,Karan Mehta,Mumbai,Maharashtra,P012,LED TV,Electronics,LG,4,31927.97,0,UPI,Delivered,8,2.0,127711.88
+FK202500380,2025-02-23,CUST0262,Pooja Nair,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,1,730.98,10,Net Banking,Delivered,3,4.0,657.88
+FK202500381,2025-09-25,CUST0104,Neha Patel,Chennai,Tamil Nadu,P002,Laptop,Electronics,HP,1,55777.66,15,Cash on Delivery,Delivered,4,3.0,47411.01
+FK202500382,2025-05-01,CUST0002,Aarav Sharma,Delhi,Delhi,P005,T-Shirt,Fashion,Roadster,1,713.39,5,UPI,Delivered,8,3.0,677.72
+FK202500383,2025-05-12,CUST0330,Ananya Gupta,Mumbai,Maharashtra,P015,Cricket Bat,Sports,SG,4,2052.19,0,Cash on Delivery,Delivered,2,1.0,8208.76
+FK202500384,2025-07-04,CUST0411,Karan Mehta,Chennai,Tamil Nadu,P005,T-Shirt,Fashion,Roadster,4,636.8,5,Debit Card,Shipped,5,,2419.84
+FK202500385,2025-06-18,CUST0184,Sneha Iyer,Kochi,Kerala,P007,Running Shoes,Footwear,Puma,1,3222.23,0,Net Banking,Delivered,3,2.0,3222.23
+FK202500386,2025-08-22,CUST0140,Rohan Das,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,1,686.4,10,Cash on Delivery,Delivered,7,4.0,617.76
+FK202500387,2025-08-02,CUST0303,Sneha Iyer,Kolkata,West Bengal,P013,Sunglasses,Fashion,Fastrack,2,923.95,25,Net Banking,Delivered,3,1.0,1385.93
+FK202500388,2025-09-07,CUST0058,Rohan Das,Bhopal,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2482.78,10,Cash on Delivery,Delivered,3,4.0,4469.0
+FK202500389,2025-10-17,CUST0115,Karan Mehta,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,3,18793.7,0,Debit Card,Delivered,9,5.0,56381.1
+FK202500390,2025-03-18,CUST0430,Vikram Reddy,Jaipur,Rajasthan,P009,Mixer Grinder,Home Appliances,Prestige,1,3184.72,25,Net Banking,Delivered,6,4.0,2388.54
+FK202500391,2025-02-08,CUST0385,Sneha Iyer,Bengaluru,Karnataka,P001,Smartphone,Electronics,Samsung,2,18202.05,15,Debit Card,Shipped,3,,30943.48
+FK202500392,2025-05-01,CUST0041,Sneha Iyer,Pune,Maharashtra,P004,Smartwatch,Electronics,Noise,3,2277.69,5,Cash on Delivery,Delivered,7,4.0,6491.42
+FK202500393,2025-12-01,CUST0010,Priya Verma,Lucknow,Uttar Pradesh,P013,Sunglasses,Fashion,Fastrack,4,918.45,15,Cash on Delivery,Delivered,2,4.0,3122.73
+FK202500394,2025-11-23,CUST0156,Vikram Reddy,Bengaluru,Karnataka,P007,Running Shoes,Footwear,Puma,1,3784.87,20,Net Banking,Returned,0,,3027.9
+FK202500395,2025-08-21,CUST0170,Vikram Reddy,Ahmedabad,Gujarat,P004,Smartwatch,Electronics,Noise,4,2772.7,10,Net Banking,Shipped,4,,9981.72
+FK202500396,2025-06-24,CUST0182,Karan Mehta,Bhopal,Madhya Pradesh,P010,Office Chair,Furniture,Green Soul,3,8988.76,0,Debit Card,Delivered,4,1.0,26966.28
+FK202500397,2025-03-13,CUST0421,Pooja Nair,Jaipur,Rajasthan,P009,Mixer Grinder,Home Appliances,Prestige,3,3374.28,0,Cash on Delivery,Shipped,8,,10122.84
+FK202500398,2025-02-25,CUST0388,Rohan Das,Chennai,Tamil Nadu,P002,Laptop,Electronics,HP,2,48945.5,15,UPI,Delivered,4,3.0,83207.35
+FK202500399,2025-09-13,CUST0003,Vikram Reddy,Ahmedabad,Gujarat,P015,Cricket Bat,Sports,SG,1,2353.72,15,UPI,Delivered,9,2.0,2000.66
+FK202500400,2025-02-23,CUST0199,Karan Mehta,Kolkata,West Bengal,P009,Mixer Grinder,Home Appliances,Prestige,4,3530.76,5,Net Banking,Delivered,3,2.0,13416.89
+FK202500401,2025-05-08,CUST0141,Rohan Das,Pune,Maharashtra,P010,Office Chair,Furniture,Green Soul,4,8432.9,20,Debit Card,Cancelled,0,,26985.28
+FK202500402,2025-12-26,CUST0281,Neha Patel,Bhopal,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,2,650.35,20,Net Banking,Delivered,9,3.0,1040.56
+FK202500403,2025-12-30,CUST0333,Rahul Singh,Hyderabad,Telangana,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2270.73,25,Net Banking,Delivered,6,2.0,3406.1
+FK202500404,2025-05-27,CUST0450,Rohan Das,Kochi,Kerala,P009,Mixer Grinder,Home Appliances,Prestige,3,3380.09,10,UPI,Delivered,7,5.0,9126.24
+FK202500405,2025-03-24,CUST0147,Karan Mehta,Mumbai,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,1,3148.13,0,Debit Card,Delivered,4,3.0,3148.13
+FK202500406,2025-07-03,CUST0417,Sneha Iyer,Indore,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,1,1893.48,10,UPI,Delivered,9,1.0,1704.13
+FK202500407,2025-12-21,CUST0341,Aarav Sharma,Indore,Madhya Pradesh,P010,Office Chair,Furniture,Green Soul,2,9038.31,20,Cash on Delivery,Delivered,9,3.0,14461.3
+FK202500408,2025-11-14,CUST0445,Sneha Iyer,Kolkata,West Bengal,P007,Running Shoes,Footwear,Puma,3,3892.58,0,Credit Card,Delivered,5,2.0,11677.74
+FK202500409,2025-05-31,CUST0230,Rahul Singh,Ahmedabad,Gujarat,P015,Cricket Bat,Sports,SG,3,2345.47,20,UPI,Delivered,4,2.0,5629.13
+FK202500410,2025-03-24,CUST0300,Mohammad Khan,Delhi,Delhi,P003,Bluetooth Headphones,Electronics,boAt,1,1769.37,15,UPI,Delivered,5,2.0,1503.96
+FK202500411,2025-10-21,CUST0282,Neha Patel,Bhopal,Madhya Pradesh,P006,Jeans,Fashion,Levis,2,1816.67,10,UPI,Delivered,5,4.0,3270.01
+FK202500412,2025-08-01,CUST0279,Vikram Reddy,Kochi,Kerala,P013,Sunglasses,Fashion,Fastrack,3,1014.57,5,Cash on Delivery,Delivered,9,2.0,2891.52
+FK202500413,2025-04-22,CUST0386,Aisha Ahmed,Pune,Maharashtra,P002,Laptop,Electronics,HP,2,56906.06,25,Net Banking,Delivered,6,3.0,85359.09
+FK202500414,2025-12-16,CUST0165,Rohan Das,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,1,1201.89,10,UPI,Delivered,4,1.0,1081.7
+FK202500415,2025-09-21,CUST0412,Vikram Reddy,Chennai,Tamil Nadu,P007,Running Shoes,Footwear,Puma,3,3168.12,20,Cash on Delivery,Shipped,6,,7603.49
+FK202500416,2025-03-27,CUST0396,Vikram Reddy,Bengaluru,Karnataka,P008,Backpack,Accessories,Wildcraft,3,1425.81,5,Net Banking,Delivered,2,1.0,4063.56
+FK202500417,2025-04-16,CUST0276,Pooja Nair,Ahmedabad,Gujarat,P001,Smartphone,Electronics,Samsung,1,17034.69,25,Cash on Delivery,Delivered,7,1.0,12776.02
+FK202500418,2025-02-14,CUST0038,Aarav Sharma,Indore,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2554.36,5,Credit Card,Delivered,6,1.0,2426.64
+FK202500419,2025-07-28,CUST0199,Sneha Iyer,Chennai,Tamil Nadu,P013,Sunglasses,Fashion,Fastrack,1,1025.47,5,Cash on Delivery,Cancelled,0,,974.2
+FK202500420,2025-01-24,CUST0359,Priya Verma,Pune,Maharashtra,P007,Running Shoes,Footwear,Puma,1,3448.93,0,Debit Card,Delivered,2,5.0,3448.93
+FK202500421,2025-08-13,CUST0196,Rohan Das,Jaipur,Rajasthan,P015,Cricket Bat,Sports,SG,1,2120.28,25,UPI,Delivered,2,3.0,1590.21
+FK202500422,2025-06-01,CUST0325,Rahul Singh,Delhi,Delhi,P008,Backpack,Accessories,Wildcraft,2,1208.08,15,Debit Card,Shipped,9,,2053.74
+FK202500423,2025-03-05,CUST0022,Aarav Sharma,Patna,Bihar,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2665.5,0,Net Banking,Delivered,9,2.0,7996.5
+FK202500424,2025-07-31,CUST0331,Vikram Reddy,Kolkata,West Bengal,P010,Office Chair,Furniture,Green Soul,1,8219.77,25,Credit Card,Delivered,6,2.0,6164.83
+FK202500425,2025-01-28,CUST0436,Vikram Reddy,Delhi,Delhi,P003,Bluetooth Headphones,Electronics,boAt,2,1864.29,10,Cash on Delivery,Delivered,3,5.0,3355.72
+FK202500426,2025-09-07,CUST0170,Neha Patel,Jaipur,Rajasthan,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2313.46,0,Credit Card,Delivered,4,5.0,2313.46
+FK202500427,2025-09-06,CUST0231,Neha Patel,Ahmedabad,Gujarat,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2212.82,20,Net Banking,Delivered,4,3.0,3540.51
+FK202500428,2025-03-28,CUST0003,Neha Patel,Chennai,Tamil Nadu,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2458.61,10,Credit Card,Shipped,7,,4425.5
+FK202500429,2025-08-25,CUST0229,Neha Patel,Hyderabad,Telangana,P013,Sunglasses,Fashion,Fastrack,4,959.91,10,Debit Card,Delivered,6,4.0,3455.68
+FK202500430,2025-10-03,CUST0101,Mohammad Khan,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,1,1219.33,20,UPI,Delivered,5,2.0,975.46
+FK202500431,2025-04-19,CUST0019,Vikram Reddy,Mumbai,Maharashtra,P012,LED TV,Electronics,LG,1,34781.09,25,Debit Card,Delivered,7,5.0,26085.82
+FK202500432,2025-05-29,CUST0069,Sneha Iyer,Jaipur,Rajasthan,P009,Mixer Grinder,Home Appliances,Prestige,4,3340.35,5,Net Banking,Delivered,4,5.0,12693.33
+FK202500433,2025-03-13,CUST0229,Rahul Singh,Mumbai,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,4,3136.16,0,Credit Card,Delivered,3,5.0,12544.64
+FK202500434,2025-01-21,CUST0113,Sneha Iyer,Lucknow,Uttar Pradesh,P010,Office Chair,Furniture,Green Soul,2,9026.17,15,Credit Card,Cancelled,0,,15344.49
+FK202500435,2025-08-29,CUST0233,Aarav Sharma,Chennai,Tamil Nadu,P002,Laptop,Electronics,HP,3,49477.17,25,UPI,Delivered,6,4.0,111323.63
+FK202500436,2025-10-24,CUST0279,Aisha Ahmed,Pune,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2531.57,20,Credit Card,Delivered,5,3.0,2025.26
+FK202500437,2025-09-22,CUST0129,Rohan Das,Ahmedabad,Gujarat,P007,Running Shoes,Footwear,Puma,4,3430.3,25,Credit Card,Shipped,2,,10290.9
+FK202500438,2025-01-04,CUST0257,Rahul Singh,Kolkata,West Bengal,P009,Mixer Grinder,Home Appliances,Prestige,3,3455.33,10,Cash on Delivery,Delivered,8,5.0,9329.39
+FK202500439,2025-07-05,CUST0309,Pooja Nair,Hyderabad,Telangana,P003,Bluetooth Headphones,Electronics,boAt,1,1823.76,10,UPI,Delivered,3,2.0,1641.38
+FK202500440,2025-04-18,CUST0303,Rahul Singh,Hyderabad,Telangana,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2588.3,25,Cash on Delivery,Delivered,8,4.0,7764.9
+FK202500441,2025-10-21,CUST0076,Aarav Sharma,Hyderabad,Telangana,P001,Smartphone,Electronics,Samsung,1,16706.43,20,Credit Card,Delivered,9,1.0,13365.14
+FK202500442,2025-04-21,CUST0230,Aisha Ahmed,Delhi,Delhi,P005,T-Shirt,Fashion,Roadster,4,721.27,20,Cash on Delivery,Delivered,5,1.0,2308.06
+FK202500443,2025-12-04,CUST0262,Mohammad Khan,Bhopal,Madhya Pradesh,P014,Water Bottle,Home & Kitchen,Milton,2,568.01,15,Credit Card,Delivered,3,5.0,965.62
+FK202500444,2025-07-17,CUST0068,Priya Verma,Ahmedabad,Gujarat,P012,LED TV,Electronics,LG,3,35293.36,20,UPI,Delivered,4,4.0,84704.06
+FK202500445,2025-11-04,CUST0020,Vikram Reddy,Jaipur,Rajasthan,P004,Smartwatch,Electronics,Noise,4,2704.58,20,Net Banking,Delivered,8,5.0,8654.66
+FK202500446,2025-10-04,CUST0424,Aarav Sharma,Mumbai,Maharashtra,P013,Sunglasses,Fashion,Fastrack,1,1005.09,5,Cash on Delivery,Cancelled,0,,954.84
+FK202500447,2025-07-15,CUST0180,Aisha Ahmed,Kolkata,West Bengal,P009,Mixer Grinder,Home Appliances,Prestige,3,3495.88,25,Net Banking,Delivered,4,4.0,7865.73
+FK202500448,2025-02-12,CUST0146,Aisha Ahmed,Kolkata,West Bengal,P002,Laptop,Electronics,HP,2,49711.69,5,Net Banking,Cancelled,0,,94452.21
+FK202500449,2025-03-02,CUST0267,Aarav Sharma,Chennai,Tamil Nadu,P007,Running Shoes,Footwear,Puma,2,3153.31,25,Cash on Delivery,Shipped,9,,4729.97
+FK202500450,2025-10-02,CUST0217,Aisha Ahmed,Hyderabad,Telangana,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2375.87,0,Debit Card,Delivered,5,3.0,7127.61
+FK202500451,2025-04-02,CUST0190,Vikram Reddy,Chennai,Tamil Nadu,P010,Office Chair,Furniture,Green Soul,4,9061.8,15,Net Banking,Delivered,9,4.0,30810.12
+FK202500452,2025-04-28,CUST0229,Pooja Nair,Chennai,Tamil Nadu,P008,Backpack,Accessories,Wildcraft,3,1334.18,25,Credit Card,Delivered,3,1.0,3001.9
+FK202500453,2025-07-19,CUST0326,Aarav Sharma,Hyderabad,Telangana,P002,Laptop,Electronics,HP,4,55792.77,20,UPI,Delivered,1,2.0,178536.86
+FK202500454,2025-07-09,CUST0041,Aisha Ahmed,Delhi,Delhi,P014,Water Bottle,Home & Kitchen,Milton,4,661.11,15,UPI,Delivered,5,2.0,2247.77
+FK202500455,2025-11-24,CUST0254,Sneha Iyer,Kolkata,West Bengal,P012,LED TV,Electronics,LG,4,33122.32,20,UPI,Delivered,1,2.0,105991.42
+FK202500456,2025-03-28,CUST0346,Aarav Sharma,Indore,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,3,2357.11,20,Debit Card,Delivered,4,5.0,5657.06
+FK202500457,2025-07-24,CUST0181,Karan Mehta,Ahmedabad,Gujarat,P004,Smartwatch,Electronics,Noise,1,2786.61,0,Cash on Delivery,Returned,0,,2786.61
+FK202500458,2025-05-26,CUST0372,Vikram Reddy,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,2,3547.65,25,Net Banking,Delivered,2,5.0,5321.48
+FK202500459,2025-01-03,CUST0134,Rahul Singh,Pune,Maharashtra,P006,Jeans,Fashion,Levis,3,1898.62,5,Cash on Delivery,Delivered,7,5.0,5411.07
+FK202500460,2025-09-20,CUST0132,Vikram Reddy,Mumbai,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,1,3234.23,10,Net Banking,Cancelled,0,,2910.81
+FK202500461,2025-08-23,CUST0349,Sneha Iyer,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,4,777.66,20,Net Banking,Delivered,4,3.0,2488.51
+FK202500462,2025-06-11,CUST0212,Neha Patel,Bengaluru,Karnataka,P014,Water Bottle,Home & Kitchen,Milton,4,554.42,0,Net Banking,Delivered,4,2.0,2217.68
+FK202500463,2025-10-11,CUST0092,Sneha Iyer,Bengaluru,Karnataka,P009,Mixer Grinder,Home Appliances,Prestige,3,3054.77,0,Debit Card,Delivered,6,1.0,9164.31
+FK202500464,2025-04-13,CUST0121,Pooja Nair,Hyderabad,Telangana,P006,Jeans,Fashion,Levis,3,1879.48,25,Credit Card,Delivered,4,4.0,4228.83
+FK202500465,2025-03-21,CUST0399,Priya Verma,Chennai,Tamil Nadu,P014,Water Bottle,Home & Kitchen,Milton,2,569.3,5,UPI,Shipped,6,,1081.67
+FK202500466,2025-09-04,CUST0191,Aisha Ahmed,Mumbai,Maharashtra,P015,Cricket Bat,Sports,SG,4,2277.09,20,Debit Card,Cancelled,0,,7286.69
+FK202500467,2025-03-07,CUST0028,Vikram Reddy,Lucknow,Uttar Pradesh,P008,Backpack,Accessories,Wildcraft,3,1309.36,20,Cash on Delivery,Delivered,4,5.0,3142.46
+FK202500468,2025-08-23,CUST0062,Pooja Nair,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,1,1312.7,15,Net Banking,Shipped,3,,1115.8
+FK202500469,2025-07-05,CUST0314,Mohammad Khan,Pune,Maharashtra,P008,Backpack,Accessories,Wildcraft,1,1172.48,5,Credit Card,Delivered,2,3.0,1113.86
+FK202500470,2025-08-06,CUST0108,Rohan Das,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,2,3069.66,20,Debit Card,Delivered,3,4.0,4911.46
+FK202500471,2025-05-19,CUST0412,Ananya Gupta,Indore,Madhya Pradesh,P006,Jeans,Fashion,Levis,4,1922.08,5,Net Banking,Delivered,4,1.0,7303.9
+FK202500472,2025-08-04,CUST0256,Rahul Singh,Indore,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,4,3300.03,25,Net Banking,Delivered,1,2.0,9900.09
+FK202500473,2025-02-20,CUST0354,Rahul Singh,Kochi,Kerala,P009,Mixer Grinder,Home Appliances,Prestige,3,3432.87,10,UPI,Delivered,1,4.0,9268.75
+FK202500474,2025-07-04,CUST0185,Vikram Reddy,Indore,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,3,2512.1,25,Net Banking,Delivered,6,3.0,5652.22
+FK202500475,2025-10-22,CUST0333,Karan Mehta,Patna,Bihar,P015,Cricket Bat,Sports,SG,3,2146.56,15,Net Banking,Delivered,4,5.0,5473.73
+FK202500476,2025-07-15,CUST0315,Mohammad Khan,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,3,1760.62,25,Cash on Delivery,Delivered,8,1.0,3961.39
+FK202500477,2025-02-10,CUST0083,Neha Patel,Delhi,Delhi,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2498.23,10,Credit Card,Delivered,7,1.0,4496.81
+FK202500478,2025-07-05,CUST0383,Aisha Ahmed,Pune,Maharashtra,P006,Jeans,Fashion,Levis,3,2111.53,20,Net Banking,Delivered,5,4.0,5067.67
+FK202500479,2025-12-25,CUST0384,Priya Verma,Kolkata,West Bengal,P008,Backpack,Accessories,Wildcraft,2,1221.65,0,Credit Card,Delivered,4,3.0,2443.3
+FK202500480,2025-09-26,CUST0392,Priya Verma,Kolkata,West Bengal,P003,Bluetooth Headphones,Electronics,boAt,1,1657.84,15,UPI,Delivered,1,4.0,1409.16
+FK202500481,2025-08-15,CUST0321,Rahul Singh,Lucknow,Uttar Pradesh,P005,T-Shirt,Fashion,Roadster,2,642.07,15,Credit Card,Delivered,4,3.0,1091.52
+FK202500482,2025-08-28,CUST0446,Vikram Reddy,Indore,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,2,2900.11,25,Debit Card,Delivered,6,4.0,4350.16
+FK202500483,2025-08-11,CUST0269,Karan Mehta,Bhopal,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,2,3562.56,25,Net Banking,Delivered,8,5.0,5343.84
+FK202500484,2025-05-14,CUST0080,Mohammad Khan,Pune,Maharashtra,P005,T-Shirt,Fashion,Roadster,4,712.09,0,UPI,Delivered,6,4.0,2848.36
+FK202500485,2025-06-03,CUST0005,Rohan Das,Jaipur,Rajasthan,P001,Smartphone,Electronics,Samsung,2,17561.78,15,Debit Card,Delivered,8,4.0,29855.03
+FK202500486,2025-07-22,CUST0128,Rahul Singh,Hyderabad,Telangana,P010,Office Chair,Furniture,Green Soul,1,8675.16,5,Cash on Delivery,Delivered,9,4.0,8241.4
+FK202500487,2025-12-22,CUST0351,Mohammad Khan,Kolkata,West Bengal,P014,Water Bottle,Home & Kitchen,Milton,2,573.76,15,Debit Card,Delivered,9,5.0,975.39
+FK202500488,2025-11-23,CUST0234,Aisha Ahmed,Kochi,Kerala,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2378.01,0,Cash on Delivery,Delivered,5,1.0,7134.03
+FK202500489,2025-04-06,CUST0053,Mohammad Khan,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,4,657.98,0,Debit Card,Delivered,9,1.0,2631.92
+FK202500490,2025-04-22,CUST0176,Rohan Das,Kochi,Kerala,P003,Bluetooth Headphones,Electronics,boAt,4,1907.93,5,Debit Card,Delivered,1,4.0,7250.13
+FK202500491,2025-02-11,CUST0432,Rahul Singh,Patna,Bihar,P013,Sunglasses,Fashion,Fastrack,4,1118.43,15,UPI,Delivered,1,3.0,3802.66
+FK202500492,2025-01-07,CUST0063,Pooja Nair,Patna,Bihar,P005,T-Shirt,Fashion,Roadster,4,640.08,15,Credit Card,Delivered,5,4.0,2176.27
+FK202500493,2025-12-07,CUST0107,Sneha Iyer,Patna,Bihar,P007,Running Shoes,Footwear,Puma,4,3339.36,0,Cash on Delivery,Delivered,2,5.0,13357.44
+FK202500494,2025-03-04,CUST0130,Sneha Iyer,Chennai,Tamil Nadu,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2243.75,25,Debit Card,Delivered,9,5.0,5048.44
+FK202500495,2025-05-01,CUST0325,Rohan Das,Pune,Maharashtra,P004,Smartwatch,Electronics,Noise,1,2725.01,5,Debit Card,Returned,0,,2588.76
+FK202500496,2025-01-22,CUST0298,Pooja Nair,Delhi,Delhi,P001,Smartphone,Electronics,Samsung,3,18515.4,15,Cash on Delivery,Shipped,1,,47214.27
+FK202500497,2025-12-18,CUST0317,Neha Patel,Lucknow,Uttar Pradesh,P012,LED TV,Electronics,LG,2,31414.65,0,UPI,Delivered,8,1.0,62829.3
+FK202500498,2025-10-13,CUST0404,Karan Mehta,Pune,Maharashtra,P001,Smartphone,Electronics,Samsung,2,18977.26,0,Debit Card,Delivered,4,3.0,37954.52
+FK202500499,2025-01-21,CUST0249,Pooja Nair,Bhopal,Madhya Pradesh,P013,Sunglasses,Fashion,Fastrack,2,903.79,15,Cash on Delivery,Delivered,3,3.0,1536.44
+FK202500500,2025-05-21,CUST0445,Aisha Ahmed,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,4,3013.6,5,Net Banking,Delivered,6,4.0,11451.68
+FK202500501,2025-11-23,CUST0260,Rohan Das,Mumbai,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,2,1797.96,10,Credit Card,Delivered,8,1.0,3236.33
+FK202500502,2025-07-18,CUST0098,Vikram Reddy,Bengaluru,Karnataka,P015,Cricket Bat,Sports,SG,3,2355.59,5,Cash on Delivery,Delivered,2,5.0,6713.43
+FK202500503,2025-02-19,CUST0268,Karan Mehta,Jaipur,Rajasthan,P013,Sunglasses,Fashion,Fastrack,2,1033.83,10,UPI,Delivered,6,1.0,1860.89
+FK202500504,2025-02-20,CUST0017,Aisha Ahmed,Indore,Madhya Pradesh,P001,Smartphone,Electronics,Samsung,2,16907.41,0,Cash on Delivery,Delivered,8,2.0,33814.82
+FK202500505,2025-04-17,CUST0336,Sneha Iyer,Bhopal,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2185.92,5,UPI,Delivered,2,1.0,6229.87
+FK202500506,2025-08-01,CUST0421,Neha Patel,Patna,Bihar,P008,Backpack,Accessories,Wildcraft,1,1272.25,25,UPI,Cancelled,0,,954.19
+FK202500507,2025-04-21,CUST0266,Priya Verma,Lucknow,Uttar Pradesh,P014,Water Bottle,Home & Kitchen,Milton,3,608.81,25,UPI,Delivered,5,1.0,1369.82
+FK202500508,2025-10-13,CUST0213,Pooja Nair,Hyderabad,Telangana,P012,LED TV,Electronics,LG,4,30133.8,20,UPI,Delivered,3,5.0,96428.16
+FK202500509,2025-04-03,CUST0282,Rohan Das,Ahmedabad,Gujarat,P013,Sunglasses,Fashion,Fastrack,3,1047.34,25,Net Banking,Delivered,2,2.0,2356.51
+FK202500510,2025-10-09,CUST0167,Neha Patel,Ahmedabad,Gujarat,P006,Jeans,Fashion,Levis,2,2033.9,20,Cash on Delivery,Delivered,6,3.0,3254.24
+FK202500511,2025-07-12,CUST0393,Vikram Reddy,Ahmedabad,Gujarat,P013,Sunglasses,Fashion,Fastrack,4,1080.67,10,Debit Card,Delivered,9,2.0,3890.41
+FK202500512,2025-01-09,CUST0266,Rahul Singh,Bhopal,Madhya Pradesh,P006,Jeans,Fashion,Levis,4,2221.21,0,Debit Card,Delivered,5,5.0,8884.84
+FK202500513,2025-09-19,CUST0285,Aisha Ahmed,Chennai,Tamil Nadu,P001,Smartphone,Electronics,Samsung,2,17050.7,10,Net Banking,Delivered,5,5.0,30691.26
+FK202500514,2025-05-08,CUST0120,Mohammad Khan,Mumbai,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,1,1802.31,5,Debit Card,Delivered,6,5.0,1712.19
+FK202500515,2025-03-30,CUST0250,Pooja Nair,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,4,53310.1,5,Net Banking,Delivered,6,4.0,202578.38
+FK202500516,2025-06-28,CUST0419,Rohan Das,Mumbai,Maharashtra,P014,Water Bottle,Home & Kitchen,Milton,3,544.02,20,Cash on Delivery,Delivered,1,3.0,1305.65
+FK202500517,2025-01-28,CUST0157,Vikram Reddy,Indore,Madhya Pradesh,P015,Cricket Bat,Sports,SG,1,2400.98,5,UPI,Delivered,1,4.0,2280.93
+FK202500518,2025-08-17,CUST0386,Aisha Ahmed,Jaipur,Rajasthan,P006,Jeans,Fashion,Levis,2,1942.83,25,Net Banking,Delivered,1,4.0,2914.24
+FK202500519,2025-09-01,CUST0293,Pooja Nair,Mumbai,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,2,3184.08,15,UPI,Delivered,6,1.0,5412.94
+FK202500520,2025-09-04,CUST0287,Ananya Gupta,Kolkata,West Bengal,P009,Mixer Grinder,Home Appliances,Prestige,3,2939.9,20,Cash on Delivery,Delivered,3,2.0,7055.76
+FK202500521,2025-05-17,CUST0398,Rohan Das,Ahmedabad,Gujarat,P007,Running Shoes,Footwear,Puma,2,3581.08,25,Debit Card,Delivered,4,1.0,5371.62
+FK202500522,2025-06-14,CUST0177,Aisha Ahmed,Lucknow,Uttar Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2219.42,15,UPI,Delivered,6,2.0,1886.51
+FK202500523,2025-11-16,CUST0075,Sneha Iyer,Chennai,Tamil Nadu,P013,Sunglasses,Fashion,Fastrack,2,1116.17,20,UPI,Shipped,8,,1785.87
+FK202500524,2025-01-28,CUST0125,Aisha Ahmed,Indore,Madhya Pradesh,P015,Cricket Bat,Sports,SG,2,2076.65,10,Credit Card,Delivered,2,1.0,3737.97
+FK202500525,2025-08-19,CUST0242,Aarav Sharma,Indore,Madhya Pradesh,P014,Water Bottle,Home & Kitchen,Milton,3,540.91,25,Debit Card,Shipped,5,,1217.05
+FK202500526,2025-11-15,CUST0374,Rahul Singh,Kochi,Kerala,P004,Smartwatch,Electronics,Noise,2,2362.09,20,UPI,Delivered,9,4.0,3779.34
+FK202500527,2025-08-27,CUST0336,Aarav Sharma,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,1,3345.75,0,UPI,Delivered,5,1.0,3345.75
+FK202500528,2025-05-30,CUST0445,Karan Mehta,Ahmedabad,Gujarat,P007,Running Shoes,Footwear,Puma,3,3659.45,25,Cash on Delivery,Delivered,2,1.0,8233.76
+FK202500529,2025-02-15,CUST0096,Ananya Gupta,Kolkata,West Bengal,P004,Smartwatch,Electronics,Noise,1,2747.13,15,Net Banking,Shipped,9,,2335.06
+FK202500530,2025-03-22,CUST0010,Neha Patel,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,1,1180.46,20,Debit Card,Delivered,8,4.0,944.37
+FK202500531,2025-07-18,CUST0418,Aarav Sharma,Ahmedabad,Gujarat,P006,Jeans,Fashion,Levis,3,1902.98,20,Net Banking,Delivered,1,3.0,4567.15
+FK202500532,2025-09-24,CUST0348,Aisha Ahmed,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,2,681.66,15,Credit Card,Delivered,2,4.0,1158.82
+FK202500533,2025-06-18,CUST0230,Vikram Reddy,Hyderabad,Telangana,P007,Running Shoes,Footwear,Puma,2,3477.38,10,Credit Card,Cancelled,0,,6259.28
+FK202500534,2025-06-08,CUST0353,Pooja Nair,Ahmedabad,Gujarat,P004,Smartwatch,Electronics,Noise,2,2569.57,25,Net Banking,Shipped,3,,3854.36
+FK202500535,2025-02-04,CUST0286,Vikram Reddy,Delhi,Delhi,P015,Cricket Bat,Sports,SG,4,2461.91,5,UPI,Delivered,3,3.0,9355.26
+FK202500536,2025-07-30,CUST0156,Sneha Iyer,Pune,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,2,1907.92,10,Debit Card,Shipped,7,,3434.26
+FK202500537,2025-10-18,CUST0314,Ananya Gupta,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,2,1662.28,5,Net Banking,Delivered,5,5.0,3158.33
+FK202500538,2025-11-06,CUST0241,Pooja Nair,Hyderabad,Telangana,P004,Smartwatch,Electronics,Noise,1,2447.59,25,Debit Card,Delivered,3,5.0,1835.69
+FK202500539,2025-07-29,CUST0392,Aarav Sharma,Indore,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,4,1814.61,5,Debit Card,Delivered,4,1.0,6895.52
+FK202500540,2025-09-08,CUST0353,Neha Patel,Hyderabad,Telangana,P007,Running Shoes,Footwear,Puma,2,3732.42,0,Cash on Delivery,Delivered,8,5.0,7464.84
+FK202500541,2025-07-21,CUST0314,Pooja Nair,Hyderabad,Telangana,P015,Cricket Bat,Sports,SG,4,2175.96,0,Net Banking,Delivered,7,3.0,8703.84
+FK202500542,2025-09-23,CUST0276,Rohan Das,Jaipur,Rajasthan,P010,Office Chair,Furniture,Green Soul,1,8623.61,15,UPI,Delivered,1,2.0,7330.07
+FK202500543,2025-08-25,CUST0086,Rohan Das,Kolkata,West Bengal,P009,Mixer Grinder,Home Appliances,Prestige,1,3013.65,15,Debit Card,Delivered,5,3.0,2561.6
+FK202500544,2025-04-03,CUST0399,Aisha Ahmed,Bengaluru,Karnataka,P010,Office Chair,Furniture,Green Soul,2,8516.89,25,Net Banking,Delivered,9,1.0,12775.33
+FK202500545,2025-02-16,CUST0129,Neha Patel,Kolkata,West Bengal,P003,Bluetooth Headphones,Electronics,boAt,4,1748.09,0,Credit Card,Delivered,4,4.0,6992.36
+FK202500546,2025-09-26,CUST0363,Rohan Das,Kochi,Kerala,P012,LED TV,Electronics,LG,1,29441.99,25,Net Banking,Delivered,6,1.0,22081.49
+FK202500547,2025-12-04,CUST0442,Rahul Singh,Delhi,Delhi,P010,Office Chair,Furniture,Green Soul,4,8679.15,0,Credit Card,Delivered,6,5.0,34716.6
+FK202500548,2025-05-28,CUST0321,Rahul Singh,Delhi,Delhi,P014,Water Bottle,Home & Kitchen,Milton,2,640.46,0,UPI,Delivered,5,4.0,1280.92
+FK202500549,2025-10-06,CUST0414,Aarav Sharma,Delhi,Delhi,P015,Cricket Bat,Sports,SG,2,1981.71,10,Net Banking,Delivered,8,4.0,3567.08
+FK202500550,2025-02-10,CUST0308,Aisha Ahmed,Bhopal,Madhya Pradesh,P015,Cricket Bat,Sports,SG,2,2084.97,25,UPI,Delivered,7,4.0,3127.45
+FK202500551,2025-01-26,CUST0095,Rahul Singh,Jaipur,Rajasthan,P004,Smartwatch,Electronics,Noise,3,2590.87,20,UPI,Shipped,4,,6218.09
+FK202500552,2025-02-14,CUST0026,Priya Verma,Pune,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2236.76,0,Cash on Delivery,Delivered,5,3.0,2236.76
+FK202500553,2025-08-22,CUST0384,Aisha Ahmed,Delhi,Delhi,P003,Bluetooth Headphones,Electronics,boAt,3,1861.99,25,Debit Card,Delivered,9,2.0,4189.48
+FK202500554,2025-08-07,CUST0432,Vikram Reddy,Bengaluru,Karnataka,P015,Cricket Bat,Sports,SG,1,2351.96,10,UPI,Delivered,7,1.0,2116.76
+FK202500555,2025-04-18,CUST0357,Ananya Gupta,Bhopal,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,2,647.86,10,Net Banking,Delivered,7,5.0,1166.15
+FK202500556,2025-11-08,CUST0435,Neha Patel,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,1,18115.31,25,Debit Card,Delivered,5,4.0,13586.48
+FK202500557,2025-09-10,CUST0414,Rahul Singh,Lucknow,Uttar Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,3,3532.68,20,Net Banking,Delivered,9,4.0,8478.43
+FK202500558,2025-04-17,CUST0410,Aisha Ahmed,Kochi,Kerala,P004,Smartwatch,Electronics,Noise,3,2788.59,0,Cash on Delivery,Delivered,8,1.0,8365.77
+FK202500559,2025-05-11,CUST0405,Priya Verma,Bengaluru,Karnataka,P007,Running Shoes,Footwear,Puma,3,3418.25,25,Debit Card,Delivered,4,3.0,7691.06
+FK202500560,2025-10-19,CUST0316,Aarav Sharma,Jaipur,Rajasthan,P005,T-Shirt,Fashion,Roadster,3,747.05,0,Credit Card,Delivered,6,4.0,2241.15
+FK202500561,2025-01-19,CUST0331,Rahul Singh,Pune,Maharashtra,P004,Smartwatch,Electronics,Noise,3,2757.25,15,Cash on Delivery,Cancelled,0,,7030.99
+FK202500562,2025-07-31,CUST0381,Aarav Sharma,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,4,1973.26,20,Net Banking,Shipped,8,,6314.43
+FK202500563,2025-02-03,CUST0077,Mohammad Khan,Lucknow,Uttar Pradesh,P005,T-Shirt,Fashion,Roadster,3,714.48,0,UPI,Delivered,6,3.0,2143.44
+FK202500564,2025-12-28,CUST0440,Neha Patel,Kolkata,West Bengal,P006,Jeans,Fashion,Levis,2,2050.21,15,UPI,Delivered,2,3.0,3485.36
+FK202500565,2025-09-26,CUST0155,Rahul Singh,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,1,705.54,5,UPI,Delivered,5,2.0,670.26
+FK202500566,2025-09-14,CUST0079,Ananya Gupta,Patna,Bihar,P006,Jeans,Fashion,Levis,1,2141.16,0,Debit Card,Delivered,1,4.0,2141.16
+FK202500567,2025-12-13,CUST0068,Ananya Gupta,Bhopal,Madhya Pradesh,P015,Cricket Bat,Sports,SG,3,2355.36,5,UPI,Delivered,2,5.0,6712.78
+FK202500568,2025-08-28,CUST0024,Priya Verma,Kolkata,West Bengal,P008,Backpack,Accessories,Wildcraft,1,1170.27,0,Net Banking,Delivered,2,3.0,1170.27
+FK202500569,2025-04-13,CUST0099,Mohammad Khan,Ahmedabad,Gujarat,P013,Sunglasses,Fashion,Fastrack,3,904.04,10,Debit Card,Delivered,4,3.0,2440.91
+FK202500570,2025-01-08,CUST0319,Vikram Reddy,Pune,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,4,3352.47,10,Net Banking,Delivered,5,1.0,12068.89
+FK202500571,2025-05-06,CUST0088,Priya Verma,Hyderabad,Telangana,P002,Laptop,Electronics,HP,3,53084.74,10,Debit Card,Delivered,5,5.0,143328.8
+FK202500572,2025-07-16,CUST0028,Priya Verma,Pune,Maharashtra,P010,Office Chair,Furniture,Green Soul,4,7744.86,0,Cash on Delivery,Delivered,1,1.0,30979.44
+FK202500573,2025-02-10,CUST0387,Sneha Iyer,Delhi,Delhi,P007,Running Shoes,Footwear,Puma,4,3623.53,10,Net Banking,Delivered,4,5.0,13044.71
+FK202500574,2025-04-29,CUST0115,Rahul Singh,Mumbai,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,4,1658.52,10,Net Banking,Delivered,8,4.0,5970.67
+FK202500575,2025-09-07,CUST0016,Priya Verma,Pune,Maharashtra,P005,T-Shirt,Fashion,Roadster,4,657.3,25,Cash on Delivery,Delivered,6,4.0,1971.9
+FK202500576,2025-10-22,CUST0066,Vikram Reddy,Pune,Maharashtra,P002,Laptop,Electronics,HP,4,52076.6,5,UPI,Delivered,6,5.0,197891.08
+FK202500577,2025-08-25,CUST0206,Aisha Ahmed,Indore,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,1,3399.95,25,Cash on Delivery,Delivered,5,5.0,2549.96
+FK202500578,2025-12-22,CUST0303,Rohan Das,Lucknow,Uttar Pradesh,P004,Smartwatch,Electronics,Noise,2,2551.37,15,Cash on Delivery,Delivered,6,2.0,4337.33
+FK202500579,2025-09-07,CUST0059,Aisha Ahmed,Patna,Bihar,P010,Office Chair,Furniture,Green Soul,3,8668.27,5,Net Banking,Delivered,2,5.0,24704.57
+FK202500580,2025-11-03,CUST0056,Karan Mehta,Pune,Maharashtra,P008,Backpack,Accessories,Wildcraft,1,1404.02,5,Net Banking,Delivered,7,1.0,1333.82
+FK202500581,2025-03-13,CUST0298,Karan Mehta,Indore,Madhya Pradesh,P013,Sunglasses,Fashion,Fastrack,4,971.06,25,UPI,Delivered,2,2.0,2913.18
+FK202500582,2025-04-16,CUST0349,Neha Patel,Delhi,Delhi,P013,Sunglasses,Fashion,Fastrack,2,998.65,10,Debit Card,Delivered,8,2.0,1797.57
+FK202500583,2025-10-26,CUST0005,Aisha Ahmed,Patna,Bihar,P010,Office Chair,Furniture,Green Soul,3,9367.6,15,Net Banking,Delivered,6,1.0,23887.38
+FK202500584,2025-01-01,CUST0361,Vikram Reddy,Indore,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,2,3805.34,0,Debit Card,Delivered,9,1.0,7610.68
+FK202500585,2025-12-31,CUST0196,Rohan Das,Indore,Madhya Pradesh,P002,Laptop,Electronics,HP,3,56703.38,5,Cash on Delivery,Delivered,7,3.0,161604.63
+FK202500586,2025-07-04,CUST0431,Rohan Das,Jaipur,Rajasthan,P007,Running Shoes,Footwear,Puma,2,3659.07,15,Credit Card,Delivered,9,4.0,6220.42
+FK202500587,2025-12-03,CUST0224,Rahul Singh,Indore,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,2,649.75,0,UPI,Delivered,3,4.0,1299.5
+FK202500588,2025-04-03,CUST0233,Vikram Reddy,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,4,1960.62,25,Cash on Delivery,Delivered,7,5.0,5881.86
+FK202500589,2025-09-13,CUST0434,Pooja Nair,Indore,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,4,3150.84,5,Credit Card,Delivered,1,5.0,11973.19
+FK202500590,2025-10-18,CUST0248,Pooja Nair,Jaipur,Rajasthan,P012,LED TV,Electronics,LG,3,31692.3,20,Debit Card,Delivered,1,1.0,76061.52
+FK202500591,2025-08-27,CUST0265,Priya Verma,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,4,57802.28,0,Net Banking,Delivered,9,3.0,231209.12
+FK202500592,2025-10-24,CUST0160,Aisha Ahmed,Lucknow,Uttar Pradesh,P015,Cricket Bat,Sports,SG,1,2098.69,25,UPI,Delivered,2,5.0,1574.02
+FK202500593,2025-10-21,CUST0376,Neha Patel,Pune,Maharashtra,P015,Cricket Bat,Sports,SG,1,2206.93,20,Cash on Delivery,Cancelled,0,,1765.54
+FK202500594,2025-05-14,CUST0032,Karan Mehta,Patna,Bihar,P006,Jeans,Fashion,Levis,3,1926.29,0,Cash on Delivery,Delivered,5,5.0,5778.87
+FK202500595,2025-05-27,CUST0249,Priya Verma,Delhi,Delhi,P010,Office Chair,Furniture,Green Soul,1,8877.32,10,Credit Card,Shipped,1,,7989.59
+FK202500596,2025-02-27,CUST0310,Rahul Singh,Mumbai,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,3,3057.44,20,Net Banking,Delivered,5,1.0,7337.86
+FK202500597,2025-04-03,CUST0410,Vikram Reddy,Delhi,Delhi,P012,LED TV,Electronics,LG,4,31403.16,5,UPI,Delivered,4,4.0,119332.01
+FK202500598,2025-07-16,CUST0122,Karan Mehta,Mumbai,Maharashtra,P006,Jeans,Fashion,Levis,2,2061.01,5,Cash on Delivery,Shipped,7,,3915.92
+FK202500599,2025-11-25,CUST0136,Priya Verma,Ahmedabad,Gujarat,P012,LED TV,Electronics,LG,2,30284.43,25,UPI,Shipped,1,,45426.65
+FK202500600,2025-07-14,CUST0350,Pooja Nair,Bhopal,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,4,1808.59,15,Cash on Delivery,Delivered,9,2.0,6149.21
+FK202500601,2025-12-14,CUST0162,Vikram Reddy,Chennai,Tamil Nadu,P008,Backpack,Accessories,Wildcraft,2,1320.69,15,UPI,Delivered,8,4.0,2245.17
+FK202500602,2025-05-19,CUST0137,Priya Verma,Jaipur,Rajasthan,P002,Laptop,Electronics,HP,3,57738.74,15,Debit Card,Delivered,5,3.0,147233.79
+FK202500603,2025-06-22,CUST0347,Pooja Nair,Lucknow,Uttar Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2403.47,25,Credit Card,Delivered,4,5.0,7210.41
+FK202500604,2025-02-23,CUST0351,Sneha Iyer,Jaipur,Rajasthan,P006,Jeans,Fashion,Levis,1,2094.98,0,Debit Card,Delivered,2,5.0,2094.98
+FK202500605,2025-11-01,CUST0337,Ananya Gupta,Kochi,Kerala,P004,Smartwatch,Electronics,Noise,3,2388.54,0,Net Banking,Delivered,2,1.0,7165.62
+FK202500606,2025-12-23,CUST0095,Mohammad Khan,Mumbai,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2205.61,20,Debit Card,Delivered,3,1.0,1764.49
+FK202500607,2025-03-24,CUST0400,Priya Verma,Ahmedabad,Gujarat,P008,Backpack,Accessories,Wildcraft,1,1351.65,10,Debit Card,Delivered,6,3.0,1216.49
+FK202500608,2025-08-14,CUST0036,Sneha Iyer,Bengaluru,Karnataka,P013,Sunglasses,Fashion,Fastrack,4,984.5,0,Credit Card,Delivered,5,2.0,3938.0
+FK202500609,2025-11-11,CUST0330,Priya Verma,Kolkata,West Bengal,P010,Office Chair,Furniture,Green Soul,2,8857.05,0,Cash on Delivery,Delivered,7,2.0,17714.1
+FK202500610,2025-01-10,CUST0255,Rahul Singh,Chennai,Tamil Nadu,P012,LED TV,Electronics,LG,1,29045.42,0,UPI,Delivered,5,4.0,29045.42
+FK202500611,2025-01-02,CUST0264,Pooja Nair,Bengaluru,Karnataka,P015,Cricket Bat,Sports,SG,4,2108.96,25,Cash on Delivery,Delivered,7,5.0,6326.88
+FK202500612,2025-12-19,CUST0419,Sneha Iyer,Kolkata,West Bengal,P008,Backpack,Accessories,Wildcraft,4,1410.31,0,UPI,Delivered,1,4.0,5641.24
+FK202500613,2025-10-01,CUST0437,Neha Patel,Jaipur,Rajasthan,P010,Office Chair,Furniture,Green Soul,3,8273.53,10,UPI,Delivered,2,3.0,22338.53
+FK202500614,2025-06-03,CUST0357,Rohan Das,Bhopal,Madhya Pradesh,P014,Water Bottle,Home & Kitchen,Milton,3,624.47,5,UPI,Delivered,7,2.0,1779.74
+FK202500615,2025-01-19,CUST0099,Aarav Sharma,Kochi,Kerala,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2416.87,25,Net Banking,Delivered,4,2.0,5437.96
+FK202500616,2025-08-19,CUST0009,Aarav Sharma,Bhopal,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,4,2284.65,20,Debit Card,Delivered,8,5.0,7310.88
+FK202500617,2025-08-23,CUST0348,Vikram Reddy,Pune,Maharashtra,P001,Smartphone,Electronics,Samsung,1,17805.81,5,Credit Card,Shipped,9,,16915.52
+FK202500618,2025-08-30,CUST0317,Aarav Sharma,Lucknow,Uttar Pradesh,P012,LED TV,Electronics,LG,2,35310.7,0,Credit Card,Delivered,8,1.0,70621.4
+FK202500619,2025-08-22,CUST0313,Rahul Singh,Ahmedabad,Gujarat,P012,LED TV,Electronics,LG,2,28901.13,25,Net Banking,Delivered,5,1.0,43351.69
+FK202500620,2025-02-02,CUST0412,Ananya Gupta,Indore,Madhya Pradesh,P002,Laptop,Electronics,HP,1,48106.22,20,Cash on Delivery,Shipped,4,,38484.98
+FK202500621,2025-04-20,CUST0392,Aarav Sharma,Patna,Bihar,P006,Jeans,Fashion,Levis,4,1941.69,25,Net Banking,Delivered,3,3.0,5825.07
+FK202500622,2025-10-11,CUST0085,Sneha Iyer,Pune,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,1,1667.82,5,Credit Card,Delivered,3,3.0,1584.43
+FK202500623,2025-09-07,CUST0042,Aarav Sharma,Lucknow,Uttar Pradesh,P015,Cricket Bat,Sports,SG,1,2044.55,25,UPI,Delivered,3,1.0,1533.41
+FK202500624,2025-11-24,CUST0139,Vikram Reddy,Mumbai,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,3,1784.82,15,Cash on Delivery,Delivered,4,2.0,4551.29
+FK202500625,2025-02-15,CUST0322,Mohammad Khan,Hyderabad,Telangana,P007,Running Shoes,Footwear,Puma,2,3619.08,0,Debit Card,Delivered,8,5.0,7238.16
+FK202500626,2025-11-13,CUST0186,Vikram Reddy,Bengaluru,Karnataka,P007,Running Shoes,Footwear,Puma,2,3296.82,20,Net Banking,Returned,0,,5274.91
+FK202500627,2025-09-12,CUST0091,Rahul Singh,Bhopal,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,2,2402.03,5,UPI,Delivered,3,4.0,4563.86
+FK202500628,2025-02-23,CUST0380,Aarav Sharma,Ahmedabad,Gujarat,P001,Smartphone,Electronics,Samsung,3,17328.86,15,Net Banking,Delivered,8,1.0,44188.59
+FK202500629,2025-10-31,CUST0297,Neha Patel,Delhi,Delhi,P003,Bluetooth Headphones,Electronics,boAt,1,1812.08,0,Cash on Delivery,Delivered,4,4.0,1812.08
+FK202500630,2025-07-31,CUST0446,Ananya Gupta,Kochi,Kerala,P004,Smartwatch,Electronics,Noise,3,2376.53,0,Cash on Delivery,Delivered,2,2.0,7129.59
+FK202500631,2025-04-21,CUST0313,Sneha Iyer,Hyderabad,Telangana,P015,Cricket Bat,Sports,SG,1,2207.96,15,Credit Card,Delivered,7,2.0,1876.77
+FK202500632,2025-06-21,CUST0066,Aarav Sharma,Pune,Maharashtra,P007,Running Shoes,Footwear,Puma,2,3501.46,5,Net Banking,Delivered,5,2.0,6652.77
+FK202500633,2025-04-23,CUST0152,Aisha Ahmed,Chennai,Tamil Nadu,P001,Smartphone,Electronics,Samsung,2,16639.99,15,Credit Card,Delivered,3,3.0,28287.98
+FK202500634,2025-07-30,CUST0439,Vikram Reddy,Patna,Bihar,P013,Sunglasses,Fashion,Fastrack,2,1026.16,20,Cash on Delivery,Shipped,2,,1641.86
+FK202500635,2025-05-07,CUST0168,Rohan Das,Hyderabad,Telangana,P014,Water Bottle,Home & Kitchen,Milton,4,649.4,10,Net Banking,Delivered,7,2.0,2337.84
+FK202500636,2025-08-29,CUST0376,Vikram Reddy,Lucknow,Uttar Pradesh,P004,Smartwatch,Electronics,Noise,2,2752.57,0,UPI,Delivered,1,1.0,5505.14
+FK202500637,2025-09-11,CUST0124,Priya Verma,Jaipur,Rajasthan,P007,Running Shoes,Footwear,Puma,4,3518.03,25,Net Banking,Shipped,8,,10554.09
+FK202500638,2025-01-09,CUST0246,Karan Mehta,Bengaluru,Karnataka,P013,Sunglasses,Fashion,Fastrack,4,1107.88,5,Debit Card,Delivered,4,1.0,4209.94
+FK202500639,2025-03-12,CUST0448,Pooja Nair,Kochi,Kerala,P003,Bluetooth Headphones,Electronics,boAt,4,1959.74,25,Cash on Delivery,Delivered,8,4.0,5879.22
+FK202500640,2025-12-20,CUST0171,Vikram Reddy,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,3,1868.22,25,UPI,Delivered,2,4.0,4203.49
+FK202500641,2025-11-14,CUST0172,Pooja Nair,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,3,736.45,20,UPI,Delivered,4,1.0,1767.48
+FK202500642,2025-01-21,CUST0188,Neha Patel,Ahmedabad,Gujarat,P009,Mixer Grinder,Home Appliances,Prestige,3,3505.14,0,Credit Card,Delivered,8,5.0,10515.42
+FK202500643,2025-10-04,CUST0059,Karan Mehta,Jaipur,Rajasthan,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2456.08,5,Cash on Delivery,Delivered,6,2.0,2333.28
+FK202500644,2025-12-15,CUST0217,Mohammad Khan,Patna,Bihar,P012,LED TV,Electronics,LG,2,34102.34,5,UPI,Delivered,5,5.0,64794.45
+FK202500645,2025-12-30,CUST0273,Karan Mehta,Pune,Maharashtra,P002,Laptop,Electronics,HP,3,51975.58,20,Net Banking,Delivered,2,4.0,124741.39
+FK202500646,2025-02-03,CUST0097,Sneha Iyer,Chennai,Tamil Nadu,P015,Cricket Bat,Sports,SG,4,2280.54,25,UPI,Cancelled,0,,6841.62
+FK202500647,2025-12-23,CUST0076,Sneha Iyer,Kolkata,West Bengal,P002,Laptop,Electronics,HP,2,50098.98,0,Credit Card,Delivered,5,1.0,100197.96
+FK202500648,2025-06-27,CUST0216,Sneha Iyer,Hyderabad,Telangana,P014,Water Bottle,Home & Kitchen,Milton,1,577.73,25,UPI,Delivered,3,4.0,433.3
+FK202500649,2025-11-27,CUST0172,Rohan Das,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,1,632.49,5,Net Banking,Shipped,9,,600.87
+FK202500650,2025-08-23,CUST0156,Aisha Ahmed,Ahmedabad,Gujarat,P006,Jeans,Fashion,Levis,3,2012.9,25,Credit Card,Delivered,9,4.0,4529.03
+FK202500651,2025-01-25,CUST0076,Neha Patel,Patna,Bihar,P015,Cricket Bat,Sports,SG,3,2063.12,10,Debit Card,Delivered,6,3.0,5570.42
+FK202500652,2025-03-24,CUST0122,Priya Verma,Delhi,Delhi,P008,Backpack,Accessories,Wildcraft,2,1372.52,10,UPI,Delivered,3,2.0,2470.54
+FK202500653,2025-12-07,CUST0163,Neha Patel,Lucknow,Uttar Pradesh,P006,Jeans,Fashion,Levis,2,1992.99,10,Credit Card,Delivered,9,1.0,3587.38
+FK202500654,2025-07-27,CUST0256,Rahul Singh,Bhopal,Madhya Pradesh,P006,Jeans,Fashion,Levis,2,2033.79,0,Cash on Delivery,Cancelled,0,,4067.58
+FK202500655,2025-11-28,CUST0362,Mohammad Khan,Pune,Maharashtra,P015,Cricket Bat,Sports,SG,2,1982.08,25,Cash on Delivery,Delivered,9,3.0,2973.12
+FK202500656,2025-08-15,CUST0174,Pooja Nair,Chennai,Tamil Nadu,P015,Cricket Bat,Sports,SG,2,2366.99,25,UPI,Cancelled,0,,3550.48
+FK202500657,2025-11-13,CUST0431,Ananya Gupta,Bhopal,Madhya Pradesh,P012,LED TV,Electronics,LG,1,29781.54,20,Cash on Delivery,Delivered,1,4.0,23825.23
+FK202500658,2025-05-23,CUST0101,Aarav Sharma,Mumbai,Maharashtra,P006,Jeans,Fashion,Levis,3,1823.3,25,UPI,Delivered,9,2.0,4102.42
+FK202500659,2025-07-21,CUST0100,Sneha Iyer,Indore,Madhya Pradesh,P009,Mixer Grinder,Home Appliances,Prestige,4,3356.65,0,Debit Card,Returned,0,,13426.6
+FK202500660,2025-07-17,CUST0191,Aarav Sharma,Lucknow,Uttar Pradesh,P010,Office Chair,Furniture,Green Soul,1,9348.8,10,Debit Card,Delivered,7,3.0,8413.92
+FK202500661,2025-08-15,CUST0148,Rahul Singh,Pune,Maharashtra,P006,Jeans,Fashion,Levis,3,2229.0,20,Cash on Delivery,Delivered,8,4.0,5349.6
+FK202500662,2025-09-01,CUST0445,Vikram Reddy,Kolkata,West Bengal,P012,LED TV,Electronics,LG,2,34682.0,20,Debit Card,Delivered,4,3.0,55491.2
+FK202500663,2025-03-31,CUST0285,Sneha Iyer,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,4,47811.85,15,Net Banking,Delivered,5,4.0,162560.29
+FK202500664,2025-06-04,CUST0428,Aisha Ahmed,Delhi,Delhi,P013,Sunglasses,Fashion,Fastrack,2,939.98,15,Debit Card,Delivered,8,1.0,1597.97
+FK202500665,2025-03-05,CUST0335,Karan Mehta,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,4,1233.26,0,Debit Card,Delivered,5,4.0,4933.04
+FK202500666,2025-09-10,CUST0035,Aisha Ahmed,Delhi,Delhi,P007,Running Shoes,Footwear,Puma,4,3847.13,25,Debit Card,Delivered,2,3.0,11541.39
+FK202500667,2025-09-20,CUST0376,Aisha Ahmed,Bhopal,Madhya Pradesh,P010,Office Chair,Furniture,Green Soul,4,9273.81,25,UPI,Delivered,2,3.0,27821.43
+FK202500668,2025-03-25,CUST0028,Mohammad Khan,Chennai,Tamil Nadu,P014,Water Bottle,Home & Kitchen,Milton,2,615.75,5,Debit Card,Delivered,3,3.0,1169.92
+FK202500669,2025-04-10,CUST0393,Karan Mehta,Ahmedabad,Gujarat,P007,Running Shoes,Footwear,Puma,3,3186.6,10,Credit Card,Delivered,2,5.0,8603.82
+FK202500670,2025-05-19,CUST0351,Pooja Nair,Mumbai,Maharashtra,P013,Sunglasses,Fashion,Fastrack,2,1018.6,10,Debit Card,Shipped,5,,1833.48
+FK202500671,2025-09-06,CUST0211,Neha Patel,Jaipur,Rajasthan,P002,Laptop,Electronics,HP,3,56218.72,0,Credit Card,Delivered,5,3.0,168656.16
+FK202500672,2025-11-11,CUST0354,Vikram Reddy,Hyderabad,Telangana,P002,Laptop,Electronics,HP,2,52558.7,5,Net Banking,Shipped,9,,99861.53
+FK202500673,2025-09-03,CUST0179,Mohammad Khan,Jaipur,Rajasthan,P012,LED TV,Electronics,LG,1,31738.12,0,Debit Card,Delivered,3,1.0,31738.12
+FK202500674,2025-12-30,CUST0156,Aarav Sharma,Indore,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,4,1972.33,20,UPI,Delivered,6,2.0,6311.46
+FK202500675,2025-08-06,CUST0354,Priya Verma,Delhi,Delhi,P004,Smartwatch,Electronics,Noise,2,2628.43,10,UPI,Delivered,3,1.0,4731.17
+FK202500676,2025-10-31,CUST0031,Sneha Iyer,Patna,Bihar,P001,Smartphone,Electronics,Samsung,4,19199.04,0,UPI,Delivered,1,5.0,76796.16
+FK202500677,2025-11-05,CUST0106,Aisha Ahmed,Chennai,Tamil Nadu,P015,Cricket Bat,Sports,SG,1,2012.06,25,Credit Card,Delivered,2,1.0,1509.05
+FK202500678,2025-10-24,CUST0179,Neha Patel,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,3,1631.59,5,Credit Card,Shipped,5,,4650.03
+FK202500679,2025-04-22,CUST0367,Ananya Gupta,Jaipur,Rajasthan,P014,Water Bottle,Home & Kitchen,Milton,2,605.64,0,Debit Card,Delivered,1,5.0,1211.28
+FK202500680,2025-09-16,CUST0436,Pooja Nair,Patna,Bihar,P003,Bluetooth Headphones,Electronics,boAt,1,2005.54,0,Cash on Delivery,Cancelled,0,,2005.54
+FK202500681,2025-08-06,CUST0110,Vikram Reddy,Kochi,Kerala,P006,Jeans,Fashion,Levis,2,1992.46,0,Credit Card,Delivered,6,4.0,3984.92
+FK202500682,2025-12-27,CUST0148,Vikram Reddy,Mumbai,Maharashtra,P007,Running Shoes,Footwear,Puma,3,3244.26,0,UPI,Delivered,8,3.0,9732.78
+FK202500683,2025-04-26,CUST0284,Rohan Das,Pune,Maharashtra,P002,Laptop,Electronics,HP,4,48123.87,10,Debit Card,Delivered,5,4.0,173245.93
+FK202500684,2025-07-08,CUST0092,Aarav Sharma,Kolkata,West Bengal,P014,Water Bottle,Home & Kitchen,Milton,2,652.01,15,Cash on Delivery,Cancelled,0,,1108.42
+FK202500685,2025-07-22,CUST0206,Pooja Nair,Mumbai,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2391.29,25,Net Banking,Delivered,2,2.0,7173.87
+FK202500686,2025-04-30,CUST0430,Rohan Das,Kochi,Kerala,P002,Laptop,Electronics,HP,2,47540.29,5,Cash on Delivery,Delivered,7,1.0,90326.55
+FK202500687,2025-07-02,CUST0244,Karan Mehta,Patna,Bihar,P005,T-Shirt,Fashion,Roadster,3,745.4,25,Net Banking,Cancelled,0,,1677.15
+FK202500688,2025-09-12,CUST0119,Karan Mehta,Bhopal,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,3,3262.55,15,Credit Card,Delivered,5,4.0,8319.5
+FK202500689,2025-11-06,CUST0348,Neha Patel,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,1,19488.04,15,Credit Card,Delivered,3,4.0,16564.83
+FK202500690,2025-04-14,CUST0151,Karan Mehta,Lucknow,Uttar Pradesh,P005,T-Shirt,Fashion,Roadster,1,746.0,25,Cash on Delivery,Delivered,8,4.0,559.5
+FK202500691,2025-03-02,CUST0197,Sneha Iyer,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,3,1324.12,20,Debit Card,Delivered,1,4.0,3177.89
+FK202500692,2025-09-09,CUST0221,Rahul Singh,Kolkata,West Bengal,P014,Water Bottle,Home & Kitchen,Milton,4,599.67,0,Debit Card,Delivered,5,2.0,2398.68
+FK202500693,2025-10-20,CUST0241,Sneha Iyer,Kolkata,West Bengal,P012,LED TV,Electronics,LG,4,34178.64,20,Net Banking,Delivered,9,5.0,109371.65
+FK202500694,2025-12-13,CUST0181,Mohammad Khan,Delhi,Delhi,P014,Water Bottle,Home & Kitchen,Milton,1,590.68,15,Debit Card,Delivered,7,5.0,502.08
+FK202500695,2025-07-14,CUST0050,Rohan Das,Bengaluru,Karnataka,P001,Smartphone,Electronics,Samsung,1,16707.66,10,Debit Card,Delivered,1,3.0,15036.89
+FK202500696,2025-02-13,CUST0353,Priya Verma,Kolkata,West Bengal,P006,Jeans,Fashion,Levis,3,1823.93,5,Debit Card,Delivered,5,5.0,5198.2
+FK202500697,2025-09-21,CUST0216,Mohammad Khan,Pune,Maharashtra,P002,Laptop,Electronics,HP,2,47025.51,10,UPI,Delivered,7,5.0,84645.92
+FK202500698,2025-02-20,CUST0414,Sneha Iyer,Bhopal,Madhya Pradesh,P012,LED TV,Electronics,LG,1,35739.78,15,UPI,Delivered,6,5.0,30378.81
+FK202500699,2025-03-27,CUST0315,Mohammad Khan,Ahmedabad,Gujarat,P012,LED TV,Electronics,LG,2,31165.21,20,Debit Card,Shipped,6,,49864.34
+FK202500700,2025-04-20,CUST0148,Mohammad Khan,Hyderabad,Telangana,P007,Running Shoes,Footwear,Puma,4,3638.25,0,UPI,Shipped,9,,14553.0
+FK202500701,2025-02-18,CUST0304,Neha Patel,Lucknow,Uttar Pradesh,P005,T-Shirt,Fashion,Roadster,4,752.83,20,Debit Card,Delivered,2,5.0,2409.06
+FK202500702,2025-09-16,CUST0412,Mohammad Khan,Lucknow,Uttar Pradesh,P002,Laptop,Electronics,HP,4,51686.09,10,Cash on Delivery,Shipped,5,,186069.92
+FK202500703,2025-12-10,CUST0391,Vikram Reddy,Jaipur,Rajasthan,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2265.64,15,Credit Card,Delivered,9,4.0,5777.38
+FK202500704,2025-11-23,CUST0273,Aisha Ahmed,Bengaluru,Karnataka,P015,Cricket Bat,Sports,SG,2,2259.19,5,Cash on Delivery,Delivered,8,3.0,4292.46
+FK202500705,2025-12-17,CUST0392,Mohammad Khan,Lucknow,Uttar Pradesh,P015,Cricket Bat,Sports,SG,1,2232.78,10,Cash on Delivery,Delivered,4,2.0,2009.5
+FK202500706,2025-05-12,CUST0352,Aisha Ahmed,Pune,Maharashtra,P007,Running Shoes,Footwear,Puma,1,3637.08,15,Credit Card,Delivered,5,2.0,3091.52
+FK202500707,2025-09-06,CUST0287,Rohan Das,Hyderabad,Telangana,P007,Running Shoes,Footwear,Puma,1,3264.54,0,Cash on Delivery,Delivered,5,4.0,3264.54
+FK202500708,2025-04-01,CUST0330,Aarav Sharma,Bengaluru,Karnataka,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2244.14,5,Cash on Delivery,Delivered,5,5.0,4263.87
+FK202500709,2025-07-28,CUST0187,Karan Mehta,Bengaluru,Karnataka,P013,Sunglasses,Fashion,Fastrack,1,1088.02,0,UPI,Delivered,5,1.0,1088.02
+FK202500710,2025-12-07,CUST0425,Aisha Ahmed,Indore,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,2,3330.8,20,Net Banking,Delivered,2,5.0,5329.28
+FK202500711,2025-10-27,CUST0378,Rohan Das,Bhopal,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,1,665.71,0,Credit Card,Delivered,6,3.0,665.71
+FK202500712,2025-07-29,CUST0131,Aisha Ahmed,Kolkata,West Bengal,P015,Cricket Bat,Sports,SG,2,2049.83,5,UPI,Delivered,5,4.0,3894.68
+FK202500713,2025-12-16,CUST0127,Mohammad Khan,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,3,1369.04,0,Credit Card,Delivered,7,4.0,4107.12
+FK202500714,2025-12-20,CUST0404,Karan Mehta,Bhopal,Madhya Pradesh,P006,Jeans,Fashion,Levis,3,2160.32,0,Credit Card,Delivered,1,1.0,6480.96
+FK202500715,2025-05-02,CUST0440,Sneha Iyer,Jaipur,Rajasthan,P005,T-Shirt,Fashion,Roadster,4,676.66,25,Cash on Delivery,Delivered,2,5.0,2029.98
+FK202500716,2025-11-20,CUST0163,Karan Mehta,Kolkata,West Bengal,P001,Smartphone,Electronics,Samsung,3,17391.52,5,Cash on Delivery,Delivered,3,4.0,49565.83
+FK202500717,2025-08-05,CUST0449,Priya Verma,Bengaluru,Karnataka,P013,Sunglasses,Fashion,Fastrack,3,1089.53,15,Credit Card,Delivered,7,3.0,2778.3
+FK202500718,2025-08-21,CUST0356,Aarav Sharma,Chennai,Tamil Nadu,P012,LED TV,Electronics,LG,1,31277.07,20,UPI,Delivered,9,3.0,25021.66
+FK202500719,2025-11-18,CUST0157,Neha Patel,Ahmedabad,Gujarat,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2492.72,25,Net Banking,Delivered,7,2.0,3739.08
+FK202500720,2025-11-29,CUST0391,Rahul Singh,Mumbai,Maharashtra,P002,Laptop,Electronics,HP,2,49655.46,25,Net Banking,Returned,0,,74483.19
+FK202500721,2025-06-17,CUST0410,Mohammad Khan,Kolkata,West Bengal,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2398.39,25,Credit Card,Delivered,3,5.0,5396.38
+FK202500722,2025-10-20,CUST0115,Aarav Sharma,Kolkata,West Bengal,P002,Laptop,Electronics,HP,3,48880.81,15,UPI,Cancelled,0,,124646.07
+FK202500723,2025-07-25,CUST0317,Rohan Das,Jaipur,Rajasthan,P015,Cricket Bat,Sports,SG,2,2418.91,15,Net Banking,Delivered,3,1.0,4112.15
+FK202500724,2025-03-02,CUST0008,Pooja Nair,Delhi,Delhi,P005,T-Shirt,Fashion,Roadster,1,776.43,5,Net Banking,Cancelled,0,,737.61
+FK202500725,2025-05-17,CUST0148,Pooja Nair,Patna,Bihar,P007,Running Shoes,Footwear,Puma,4,3785.91,15,Cash on Delivery,Delivered,4,2.0,12872.09
+FK202500726,2025-08-03,CUST0093,Rohan Das,Delhi,Delhi,P007,Running Shoes,Footwear,Puma,4,3808.29,20,Credit Card,Delivered,5,2.0,12186.53
+FK202500727,2025-07-09,CUST0299,Karan Mehta,Chennai,Tamil Nadu,P001,Smartphone,Electronics,Samsung,3,17132.52,15,Cash on Delivery,Cancelled,0,,43687.93
+FK202500728,2025-07-23,CUST0352,Ananya Gupta,Bengaluru,Karnataka,P002,Laptop,Electronics,HP,4,48323.86,10,Cash on Delivery,Returned,0,,173965.9
+FK202500729,2025-08-30,CUST0182,Aisha Ahmed,Kolkata,West Bengal,P012,LED TV,Electronics,LG,3,29314.31,20,Net Banking,Delivered,6,2.0,70354.34
+FK202500730,2025-12-10,CUST0190,Rahul Singh,Kochi,Kerala,P012,LED TV,Electronics,LG,1,28837.74,20,Net Banking,Delivered,5,4.0,23070.19
+FK202500731,2025-03-09,CUST0046,Neha Patel,Lucknow,Uttar Pradesh,P001,Smartphone,Electronics,Samsung,2,17230.75,20,Net Banking,Delivered,6,4.0,27569.2
+FK202500732,2025-09-13,CUST0447,Mohammad Khan,Delhi,Delhi,P007,Running Shoes,Footwear,Puma,3,3239.04,0,Debit Card,Returned,0,,9717.12
+FK202500733,2025-06-10,CUST0224,Rahul Singh,Kolkata,West Bengal,P015,Cricket Bat,Sports,SG,3,2416.95,10,Debit Card,Delivered,5,5.0,6525.76
+FK202500734,2025-04-07,CUST0077,Aarav Sharma,Bhopal,Madhya Pradesh,P012,LED TV,Electronics,LG,2,32711.95,25,Credit Card,Delivered,8,1.0,49067.93
+FK202500735,2025-01-21,CUST0227,Neha Patel,Bengaluru,Karnataka,P003,Bluetooth Headphones,Electronics,boAt,4,1723.05,25,Net Banking,Delivered,2,4.0,5169.15
+FK202500736,2025-06-28,CUST0048,Ananya Gupta,Bhopal,Madhya Pradesh,P008,Backpack,Accessories,Wildcraft,4,1201.25,25,Debit Card,Shipped,2,,3603.75
+FK202500737,2025-01-03,CUST0270,Aisha Ahmed,Indore,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,2,1916.97,10,Credit Card,Delivered,4,5.0,3450.55
+FK202500738,2025-05-26,CUST0349,Karan Mehta,Mumbai,Maharashtra,P007,Running Shoes,Footwear,Puma,2,3740.49,25,UPI,Delivered,6,1.0,5610.73
+FK202500739,2025-08-21,CUST0322,Mohammad Khan,Pune,Maharashtra,P007,Running Shoes,Footwear,Puma,1,3793.39,5,Net Banking,Delivered,8,4.0,3603.72
+FK202500740,2025-10-19,CUST0067,Ananya Gupta,Bengaluru,Karnataka,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2672.04,25,UPI,Delivered,8,3.0,6012.09
+FK202500741,2025-07-15,CUST0048,Rohan Das,Ahmedabad,Gujarat,P013,Sunglasses,Fashion,Fastrack,3,970.13,0,Debit Card,Delivered,9,5.0,2910.39
+FK202500742,2025-11-28,CUST0386,Karan Mehta,Hyderabad,Telangana,P003,Bluetooth Headphones,Electronics,boAt,4,1655.32,5,Credit Card,Delivered,7,3.0,6290.22
+FK202500743,2025-12-17,CUST0309,Rahul Singh,Chennai,Tamil Nadu,P002,Laptop,Electronics,HP,4,55964.59,25,Debit Card,Shipped,5,,167893.77
+FK202500744,2025-05-18,CUST0289,Aisha Ahmed,Mumbai,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2430.68,15,Cash on Delivery,Delivered,7,4.0,6198.23
+FK202500745,2025-01-21,CUST0263,Neha Patel,Patna,Bihar,P002,Laptop,Electronics,HP,4,56077.78,20,Cash on Delivery,Delivered,7,1.0,179448.9
+FK202500746,2025-05-29,CUST0240,Rohan Das,Hyderabad,Telangana,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2651.39,20,UPI,Delivered,9,1.0,4242.22
+FK202500747,2025-09-25,CUST0219,Mohammad Khan,Patna,Bihar,P015,Cricket Bat,Sports,SG,4,2125.39,5,Net Banking,Delivered,5,2.0,8076.48
+FK202500748,2025-02-18,CUST0238,Karan Mehta,Jaipur,Rajasthan,P001,Smartphone,Electronics,Samsung,1,19832.52,20,Net Banking,Delivered,7,4.0,15866.02
+FK202500749,2025-12-05,CUST0237,Rahul Singh,Chennai,Tamil Nadu,P014,Water Bottle,Home & Kitchen,Milton,3,572.69,0,Credit Card,Delivered,1,1.0,1718.07
+FK202500750,2025-11-16,CUST0414,Mohammad Khan,Kolkata,West Bengal,P014,Water Bottle,Home & Kitchen,Milton,1,550.08,25,Debit Card,Delivered,8,4.0,412.56
+FK202500751,2025-08-11,CUST0274,Aarav Sharma,Indore,Madhya Pradesh,P015,Cricket Bat,Sports,SG,2,2082.16,0,UPI,Delivered,5,1.0,4164.32
+FK202500752,2025-09-07,CUST0156,Aisha Ahmed,Mumbai,Maharashtra,P007,Running Shoes,Footwear,Puma,1,3281.3,15,Net Banking,Delivered,7,5.0,2789.11
+FK202500753,2025-02-27,CUST0418,Aarav Sharma,Kochi,Kerala,P006,Jeans,Fashion,Levis,4,2152.96,0,Credit Card,Delivered,1,2.0,8611.84
+FK202500754,2025-04-08,CUST0045,Mohammad Khan,Bengaluru,Karnataka,P014,Water Bottle,Home & Kitchen,Milton,2,602.5,5,Cash on Delivery,Delivered,7,5.0,1144.75
+FK202500755,2025-12-26,CUST0228,Sneha Iyer,Bhopal,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,4,1628.64,5,Cash on Delivery,Cancelled,0,,6188.83
+FK202500756,2025-06-20,CUST0005,Priya Verma,Indore,Madhya Pradesh,P001,Smartphone,Electronics,Samsung,4,18517.5,5,Cash on Delivery,Delivered,7,1.0,70366.5
+FK202500757,2025-09-07,CUST0205,Sneha Iyer,Indore,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,4,3716.49,20,Net Banking,Delivered,5,1.0,11892.77
+FK202500758,2025-06-11,CUST0284,Priya Verma,Kochi,Kerala,P010,Office Chair,Furniture,Green Soul,4,8083.66,0,Debit Card,Delivered,7,5.0,32334.64
+FK202500759,2025-12-24,CUST0224,Aarav Sharma,Ahmedabad,Gujarat,P015,Cricket Bat,Sports,SG,4,2410.34,0,Credit Card,Delivered,6,4.0,9641.36
+FK202500760,2025-12-17,CUST0174,Aisha Ahmed,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,2,701.26,15,Cash on Delivery,Delivered,4,5.0,1192.14
+FK202500761,2025-03-24,CUST0319,Ananya Gupta,Chennai,Tamil Nadu,P003,Bluetooth Headphones,Electronics,boAt,4,2000.08,25,Debit Card,Delivered,6,4.0,6000.24
+FK202500762,2025-09-09,CUST0052,Rohan Das,Kochi,Kerala,P012,LED TV,Electronics,LG,1,33496.08,5,Cash on Delivery,Delivered,3,5.0,31821.28
+FK202500763,2025-12-13,CUST0082,Rahul Singh,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,2,714.73,0,Net Banking,Delivered,5,3.0,1429.46
+FK202500764,2025-04-25,CUST0250,Mohammad Khan,Patna,Bihar,P001,Smartphone,Electronics,Samsung,1,17537.43,0,Debit Card,Delivered,2,5.0,17537.43
+FK202500765,2025-11-06,CUST0343,Priya Verma,Pune,Maharashtra,P013,Sunglasses,Fashion,Fastrack,1,1068.35,20,UPI,Delivered,3,5.0,854.68
+FK202500766,2025-11-09,CUST0313,Priya Verma,Bhopal,Madhya Pradesh,P015,Cricket Bat,Sports,SG,4,2445.92,0,Net Banking,Returned,0,,9783.68
+FK202500767,2025-03-22,CUST0373,Mohammad Khan,Jaipur,Rajasthan,P001,Smartphone,Electronics,Samsung,1,16861.5,0,Cash on Delivery,Shipped,6,,16861.5
+FK202500768,2025-03-12,CUST0063,Ananya Gupta,Jaipur,Rajasthan,P013,Sunglasses,Fashion,Fastrack,4,1060.1,0,Cash on Delivery,Delivered,6,3.0,4240.4
+FK202500769,2025-02-13,CUST0137,Neha Patel,Patna,Bihar,P007,Running Shoes,Footwear,Puma,1,3337.94,15,Cash on Delivery,Delivered,9,2.0,2837.25
+FK202500770,2025-08-08,CUST0212,Rohan Das,Ahmedabad,Gujarat,P006,Jeans,Fashion,Levis,2,1865.78,20,Cash on Delivery,Delivered,4,2.0,2985.25
+FK202500771,2025-02-05,CUST0044,Neha Patel,Jaipur,Rajasthan,P014,Water Bottle,Home & Kitchen,Milton,3,663.47,15,Debit Card,Delivered,1,5.0,1691.85
+FK202500772,2025-01-30,CUST0324,Pooja Nair,Patna,Bihar,P007,Running Shoes,Footwear,Puma,2,3483.24,15,Net Banking,Delivered,3,5.0,5921.51
+FK202500773,2025-06-26,CUST0005,Mohammad Khan,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,4,765.32,25,Net Banking,Delivered,5,3.0,2295.96
+FK202500774,2025-12-24,CUST0177,Karan Mehta,Delhi,Delhi,P010,Office Chair,Furniture,Green Soul,4,8484.37,5,Cash on Delivery,Shipped,8,,32240.61
+FK202500775,2025-10-04,CUST0146,Ananya Gupta,Hyderabad,Telangana,P013,Sunglasses,Fashion,Fastrack,3,917.62,20,UPI,Delivered,3,5.0,2202.29
+FK202500776,2025-10-31,CUST0133,Ananya Gupta,Jaipur,Rajasthan,P009,Mixer Grinder,Home Appliances,Prestige,3,3247.02,25,Debit Card,Delivered,1,5.0,7305.8
+FK202500777,2025-03-05,CUST0025,Karan Mehta,Kolkata,West Bengal,P012,LED TV,Electronics,LG,1,33953.18,10,UPI,Delivered,9,3.0,30557.86
+FK202500778,2025-11-01,CUST0120,Neha Patel,Chennai,Tamil Nadu,P008,Backpack,Accessories,Wildcraft,1,1298.6,5,Debit Card,Shipped,9,,1233.67
+FK202500779,2025-09-22,CUST0299,Ananya Gupta,Ahmedabad,Gujarat,P005,T-Shirt,Fashion,Roadster,2,738.95,20,Debit Card,Delivered,2,3.0,1182.32
+FK202500780,2025-03-08,CUST0244,Ananya Gupta,Mumbai,Maharashtra,P008,Backpack,Accessories,Wildcraft,2,1372.47,15,Cash on Delivery,Delivered,1,4.0,2333.2
+FK202500781,2025-09-13,CUST0326,Rohan Das,Pune,Maharashtra,P002,Laptop,Electronics,HP,4,53529.46,20,Cash on Delivery,Delivered,5,5.0,171294.27
+FK202500782,2025-03-08,CUST0361,Vikram Reddy,Bhopal,Madhya Pradesh,P012,LED TV,Electronics,LG,4,34599.64,5,Net Banking,Delivered,8,4.0,131478.63
+FK202500783,2025-03-02,CUST0309,Rohan Das,Kochi,Kerala,P002,Laptop,Electronics,HP,2,52010.15,0,UPI,Delivered,9,3.0,104020.3
+FK202500784,2025-06-05,CUST0151,Sneha Iyer,Pune,Maharashtra,P002,Laptop,Electronics,HP,3,47260.83,5,UPI,Delivered,5,3.0,134693.37
+FK202500785,2025-04-21,CUST0094,Pooja Nair,Delhi,Delhi,P013,Sunglasses,Fashion,Fastrack,2,1071.36,15,Cash on Delivery,Delivered,5,3.0,1821.31
+FK202500786,2025-08-20,CUST0173,Rohan Das,Mumbai,Maharashtra,P001,Smartphone,Electronics,Samsung,3,16467.56,0,Cash on Delivery,Delivered,5,5.0,49402.68
+FK202500787,2025-03-18,CUST0444,Pooja Nair,Kochi,Kerala,P014,Water Bottle,Home & Kitchen,Milton,2,639.51,20,Debit Card,Delivered,8,4.0,1023.22
+FK202500788,2025-05-23,CUST0331,Priya Verma,Patna,Bihar,P002,Laptop,Electronics,HP,4,51229.97,15,Credit Card,Delivered,1,4.0,174181.9
+FK202500789,2025-11-13,CUST0278,Aisha Ahmed,Bengaluru,Karnataka,P012,LED TV,Electronics,LG,3,32749.75,0,UPI,Delivered,2,2.0,98249.25
+FK202500790,2025-12-04,CUST0273,Rahul Singh,Jaipur,Rajasthan,P010,Office Chair,Furniture,Green Soul,2,9053.54,20,UPI,Shipped,2,,14485.66
+FK202500791,2025-02-13,CUST0414,Vikram Reddy,Patna,Bihar,P005,T-Shirt,Fashion,Roadster,2,666.82,25,Net Banking,Shipped,8,,1000.23
+FK202500792,2025-01-13,CUST0441,Vikram Reddy,Kolkata,West Bengal,P006,Jeans,Fashion,Levis,1,2015.24,0,Debit Card,Delivered,3,4.0,2015.24
+FK202500793,2025-04-04,CUST0131,Priya Verma,Chennai,Tamil Nadu,P007,Running Shoes,Footwear,Puma,1,3237.35,0,Credit Card,Delivered,5,2.0,3237.35
+FK202500794,2025-07-19,CUST0051,Neha Patel,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,2,638.16,10,Credit Card,Delivered,1,3.0,1148.69
+FK202500795,2025-10-28,CUST0122,Sneha Iyer,Pune,Maharashtra,P007,Running Shoes,Footwear,Puma,3,3438.16,0,Net Banking,Delivered,4,5.0,10314.48
+FK202500796,2025-07-28,CUST0034,Sneha Iyer,Jaipur,Rajasthan,P013,Sunglasses,Fashion,Fastrack,4,1107.75,10,UPI,Delivered,8,5.0,3987.9
+FK202500797,2025-10-12,CUST0334,Rahul Singh,Ahmedabad,Gujarat,P007,Running Shoes,Footwear,Puma,2,3852.48,0,Debit Card,Delivered,2,2.0,7704.96
+FK202500798,2025-10-04,CUST0087,Ananya Gupta,Kolkata,West Bengal,P010,Office Chair,Furniture,Green Soul,4,7806.91,25,Net Banking,Delivered,3,3.0,23420.73
+FK202500799,2025-11-14,CUST0149,Karan Mehta,Jaipur,Rajasthan,P007,Running Shoes,Footwear,Puma,4,3181.27,15,Credit Card,Returned,0,,10816.32
+FK202500800,2025-06-29,CUST0432,Karan Mehta,Bengaluru,Karnataka,P001,Smartphone,Electronics,Samsung,4,17282.28,10,Credit Card,Shipped,7,,62216.21
+FK202500801,2025-02-15,CUST0203,Pooja Nair,Indore,Madhya Pradesh,P010,Office Chair,Furniture,Green Soul,3,7735.06,25,UPI,Delivered,2,3.0,17403.89
+FK202500802,2025-11-22,CUST0134,Pooja Nair,Delhi,Delhi,P014,Water Bottle,Home & Kitchen,Milton,3,654.84,5,Cash on Delivery,Delivered,6,3.0,1866.29
+FK202500803,2025-06-18,CUST0009,Pooja Nair,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,3,681.64,15,Credit Card,Cancelled,0,,1738.18
+FK202500804,2025-12-23,CUST0361,Sneha Iyer,Bengaluru,Karnataka,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2162.26,0,Cash on Delivery,Delivered,7,5.0,8649.04
+FK202500805,2025-07-12,CUST0424,Aisha Ahmed,Mumbai,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,1,3259.21,25,Debit Card,Delivered,2,3.0,2444.41
+FK202500806,2025-08-16,CUST0005,Ananya Gupta,Delhi,Delhi,P007,Running Shoes,Footwear,Puma,1,3245.14,10,UPI,Cancelled,0,,2920.63
+FK202500807,2025-09-10,CUST0186,Aarav Sharma,Chennai,Tamil Nadu,P013,Sunglasses,Fashion,Fastrack,3,941.19,20,Debit Card,Delivered,4,2.0,2258.86
+FK202500808,2025-09-14,CUST0253,Rahul Singh,Kochi,Kerala,P008,Backpack,Accessories,Wildcraft,2,1171.14,25,Net Banking,Delivered,5,5.0,1756.71
+FK202500809,2025-10-19,CUST0439,Ananya Gupta,Ahmedabad,Gujarat,P004,Smartwatch,Electronics,Noise,2,2285.95,5,Net Banking,Delivered,3,3.0,4343.3
+FK202500810,2025-05-10,CUST0349,Vikram Reddy,Patna,Bihar,P012,LED TV,Electronics,LG,3,30150.63,25,Cash on Delivery,Delivered,9,5.0,67838.92
+FK202500811,2025-03-04,CUST0349,Vikram Reddy,Kolkata,West Bengal,P001,Smartphone,Electronics,Samsung,1,19581.28,10,Cash on Delivery,Delivered,7,3.0,17623.15
+FK202500812,2025-08-18,CUST0162,Aarav Sharma,Pune,Maharashtra,P008,Backpack,Accessories,Wildcraft,1,1421.67,5,Cash on Delivery,Delivered,7,5.0,1350.59
+FK202500813,2025-04-26,CUST0354,Rohan Das,Pune,Maharashtra,P004,Smartwatch,Electronics,Noise,1,2734.05,0,UPI,Returned,0,,2734.05
+FK202500814,2025-09-03,CUST0222,Aarav Sharma,Hyderabad,Telangana,P015,Cricket Bat,Sports,SG,2,2059.61,10,Net Banking,Delivered,2,1.0,3707.3
+FK202500815,2025-01-28,CUST0421,Neha Patel,Ahmedabad,Gujarat,P013,Sunglasses,Fashion,Fastrack,3,1083.83,5,Net Banking,Delivered,4,3.0,3088.92
+FK202500816,2025-10-24,CUST0064,Priya Verma,Hyderabad,Telangana,P013,Sunglasses,Fashion,Fastrack,1,1069.59,20,UPI,Delivered,2,4.0,855.67
+FK202500817,2025-08-15,CUST0029,Mohammad Khan,Bengaluru,Karnataka,P015,Cricket Bat,Sports,SG,4,2131.63,25,Net Banking,Delivered,3,1.0,6394.89
+FK202500818,2025-07-25,CUST0050,Aisha Ahmed,Kolkata,West Bengal,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2213.76,0,Cash on Delivery,Delivered,5,4.0,2213.76
+FK202500819,2025-06-23,CUST0334,Karan Mehta,Indore,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,1,2499.38,15,UPI,Shipped,2,,2124.47
+FK202500820,2025-04-10,CUST0294,Rahul Singh,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,3,1337.09,0,Net Banking,Delivered,2,5.0,4011.27
+FK202500821,2025-01-23,CUST0031,Rahul Singh,Pune,Maharashtra,P005,T-Shirt,Fashion,Roadster,4,703.13,20,Debit Card,Delivered,4,2.0,2250.02
+FK202500822,2025-06-08,CUST0309,Neha Patel,Kolkata,West Bengal,P010,Office Chair,Furniture,Green Soul,3,8231.92,20,Debit Card,Delivered,3,4.0,19756.61
+FK202500823,2025-01-28,CUST0217,Neha Patel,Bengaluru,Karnataka,P006,Jeans,Fashion,Levis,2,1824.31,20,Credit Card,Shipped,9,,2918.9
+FK202500824,2025-11-04,CUST0355,Neha Patel,Ahmedabad,Gujarat,P004,Smartwatch,Electronics,Noise,2,2681.9,10,Net Banking,Delivered,8,4.0,4827.42
+FK202500825,2025-04-23,CUST0002,Karan Mehta,Pune,Maharashtra,P010,Office Chair,Furniture,Green Soul,3,8432.96,5,Credit Card,Delivered,1,4.0,24033.94
+FK202500826,2025-04-16,CUST0205,Rahul Singh,Hyderabad,Telangana,P012,LED TV,Electronics,LG,4,33192.4,5,UPI,Delivered,6,4.0,126131.12
+FK202500827,2025-04-10,CUST0324,Aisha Ahmed,Bengaluru,Karnataka,P006,Jeans,Fashion,Levis,1,1956.49,20,Debit Card,Delivered,5,4.0,1565.19
+FK202500828,2025-06-23,CUST0434,Vikram Reddy,Bengaluru,Karnataka,P001,Smartphone,Electronics,Samsung,2,16983.39,5,Credit Card,Delivered,5,2.0,32268.44
+FK202500829,2025-01-11,CUST0426,Karan Mehta,Hyderabad,Telangana,P003,Bluetooth Headphones,Electronics,boAt,1,1689.73,10,Credit Card,Cancelled,0,,1520.76
+FK202500830,2025-07-10,CUST0339,Rahul Singh,Ahmedabad,Gujarat,P007,Running Shoes,Footwear,Puma,1,3409.58,5,Net Banking,Delivered,4,3.0,3239.1
+FK202500831,2025-04-09,CUST0273,Rohan Das,Lucknow,Uttar Pradesh,P013,Sunglasses,Fashion,Fastrack,4,1092.15,0,Debit Card,Delivered,3,2.0,4368.6
+FK202500832,2025-11-12,CUST0301,Ananya Gupta,Lucknow,Uttar Pradesh,P006,Jeans,Fashion,Levis,4,2228.76,5,Net Banking,Cancelled,0,,8469.29
+FK202500833,2025-09-18,CUST0300,Sneha Iyer,Patna,Bihar,P005,T-Shirt,Fashion,Roadster,2,679.49,0,Credit Card,Delivered,5,2.0,1358.98
+FK202500834,2025-11-27,CUST0385,Vikram Reddy,Mumbai,Maharashtra,P012,LED TV,Electronics,LG,4,34368.62,20,Debit Card,Delivered,9,4.0,109979.58
+FK202500835,2025-08-31,CUST0138,Aisha Ahmed,Jaipur,Rajasthan,P008,Backpack,Accessories,Wildcraft,4,1220.25,25,Cash on Delivery,Delivered,8,4.0,3660.75
+FK202500836,2025-04-22,CUST0157,Rohan Das,Patna,Bihar,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2269.4,5,Cash on Delivery,Delivered,4,4.0,2155.93
+FK202500837,2025-08-16,CUST0266,Neha Patel,Delhi,Delhi,P010,Office Chair,Furniture,Green Soul,3,8125.97,0,Credit Card,Delivered,2,3.0,24377.91
+FK202500838,2025-07-29,CUST0189,Sneha Iyer,Bengaluru,Karnataka,P010,Office Chair,Furniture,Green Soul,4,8607.93,10,Debit Card,Delivered,8,4.0,30988.55
+FK202500839,2025-02-12,CUST0151,Vikram Reddy,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,1,656.71,5,Net Banking,Delivered,2,3.0,623.87
+FK202500840,2025-01-20,CUST0280,Ananya Gupta,Ahmedabad,Gujarat,P009,Mixer Grinder,Home Appliances,Prestige,1,3433.25,5,Debit Card,Delivered,2,3.0,3261.59
+FK202500841,2025-04-08,CUST0362,Aisha Ahmed,Ahmedabad,Gujarat,P004,Smartwatch,Electronics,Noise,3,2387.51,25,Credit Card,Shipped,5,,5371.9
+FK202500842,2025-07-27,CUST0421,Aisha Ahmed,Patna,Bihar,P014,Water Bottle,Home & Kitchen,Milton,3,540.22,10,UPI,Delivered,6,4.0,1458.59
+FK202500843,2025-04-30,CUST0265,Aisha Ahmed,Ahmedabad,Gujarat,P008,Backpack,Accessories,Wildcraft,2,1416.43,5,Net Banking,Delivered,4,4.0,2691.22
+FK202500844,2025-12-24,CUST0214,Ananya Gupta,Bhopal,Madhya Pradesh,P013,Sunglasses,Fashion,Fastrack,4,973.97,0,Cash on Delivery,Delivered,4,4.0,3895.88
+FK202500845,2025-01-05,CUST0256,Karan Mehta,Indore,Madhya Pradesh,P008,Backpack,Accessories,Wildcraft,1,1276.18,20,Debit Card,Shipped,5,,1020.94
+FK202500846,2025-06-16,CUST0301,Aarav Sharma,Hyderabad,Telangana,P006,Jeans,Fashion,Levis,4,1986.32,15,Net Banking,Delivered,9,3.0,6753.49
+FK202500847,2025-04-15,CUST0201,Priya Verma,Bengaluru,Karnataka,P013,Sunglasses,Fashion,Fastrack,2,932.88,10,Net Banking,Delivered,7,4.0,1679.18
+FK202500848,2025-11-24,CUST0156,Priya Verma,Hyderabad,Telangana,P007,Running Shoes,Footwear,Puma,4,3232.73,20,Credit Card,Returned,0,,10344.74
+FK202500849,2025-04-12,CUST0036,Rohan Das,Ahmedabad,Gujarat,P002,Laptop,Electronics,HP,2,47166.76,25,Debit Card,Delivered,1,2.0,70750.14
+FK202500850,2025-01-06,CUST0088,Neha Patel,Hyderabad,Telangana,P004,Smartwatch,Electronics,Noise,3,2612.76,0,Cash on Delivery,Delivered,6,5.0,7838.28
+FK202500851,2025-04-16,CUST0067,Ananya Gupta,Delhi,Delhi,P007,Running Shoes,Footwear,Puma,1,3248.51,15,Debit Card,Delivered,2,4.0,2761.23
+FK202500852,2025-10-28,CUST0104,Vikram Reddy,Indore,Madhya Pradesh,P007,Running Shoes,Footwear,Puma,4,3271.33,20,Cash on Delivery,Cancelled,0,,10468.26
+FK202500853,2025-05-07,CUST0270,Neha Patel,Hyderabad,Telangana,P005,T-Shirt,Fashion,Roadster,1,781.51,15,Net Banking,Delivered,7,5.0,664.28
+FK202500854,2025-06-27,CUST0359,Pooja Nair,Bhopal,Madhya Pradesh,P015,Cricket Bat,Sports,SG,4,2203.94,0,Debit Card,Delivered,5,4.0,8815.76
+FK202500855,2025-08-23,CUST0197,Karan Mehta,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,2,3468.6,5,Credit Card,Shipped,7,,6590.34
+FK202500856,2025-11-18,CUST0276,Mohammad Khan,Lucknow,Uttar Pradesh,P012,LED TV,Electronics,LG,1,31570.6,0,UPI,Delivered,3,3.0,31570.6
+FK202500857,2025-10-11,CUST0063,Neha Patel,Kochi,Kerala,P012,LED TV,Electronics,LG,2,35197.5,15,UPI,Returned,0,,59835.75
+FK202500858,2025-08-25,CUST0014,Priya Verma,Mumbai,Maharashtra,P013,Sunglasses,Fashion,Fastrack,3,989.23,5,Cash on Delivery,Delivered,9,1.0,2819.31
+FK202500859,2025-12-30,CUST0070,Neha Patel,Pune,Maharashtra,P007,Running Shoes,Footwear,Puma,4,3807.86,15,Cash on Delivery,Delivered,5,1.0,12946.72
+FK202500860,2025-08-30,CUST0421,Mohammad Khan,Bhopal,Madhya Pradesh,P008,Backpack,Accessories,Wildcraft,1,1192.69,25,Credit Card,Delivered,8,2.0,894.52
+FK202500861,2025-03-28,CUST0040,Karan Mehta,Indore,Madhya Pradesh,P003,Bluetooth Headphones,Electronics,boAt,1,1860.37,5,UPI,Delivered,9,4.0,1767.35
+FK202500862,2025-04-21,CUST0227,Pooja Nair,Chennai,Tamil Nadu,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2392.67,5,UPI,Delivered,1,5.0,4546.07
+FK202500863,2025-07-13,CUST0393,Ananya Gupta,Ahmedabad,Gujarat,P014,Water Bottle,Home & Kitchen,Milton,1,590.58,10,Credit Card,Delivered,1,1.0,531.52
+FK202500864,2025-04-09,CUST0349,Karan Mehta,Hyderabad,Telangana,P006,Jeans,Fashion,Levis,2,1839.29,15,UPI,Delivered,1,3.0,3126.79
+FK202500865,2025-06-15,CUST0288,Karan Mehta,Mumbai,Maharashtra,P004,Smartwatch,Electronics,Noise,2,2648.21,0,Credit Card,Delivered,2,3.0,5296.42
+FK202500866,2025-06-15,CUST0089,Aarav Sharma,Hyderabad,Telangana,P010,Office Chair,Furniture,Green Soul,4,9405.79,0,Cash on Delivery,Delivered,2,3.0,37623.16
+FK202500867,2025-07-08,CUST0023,Priya Verma,Pune,Maharashtra,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2365.49,15,Credit Card,Delivered,5,5.0,2010.67
+FK202500868,2025-02-18,CUST0308,Neha Patel,Chennai,Tamil Nadu,P007,Running Shoes,Footwear,Puma,4,3905.87,0,Cash on Delivery,Delivered,3,3.0,15623.48
+FK202500869,2025-02-04,CUST0172,Aarav Sharma,Patna,Bihar,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2335.32,25,Net Banking,Delivered,6,4.0,3502.98
+FK202500870,2025-12-27,CUST0007,Ananya Gupta,Lucknow,Uttar Pradesh,P015,Cricket Bat,Sports,SG,4,2165.07,25,UPI,Delivered,9,5.0,6495.21
+FK202500871,2025-02-10,CUST0031,Rahul Singh,Patna,Bihar,P010,Office Chair,Furniture,Green Soul,1,8227.55,25,Debit Card,Delivered,4,5.0,6170.66
+FK202500872,2025-08-16,CUST0379,Neha Patel,Chennai,Tamil Nadu,P008,Backpack,Accessories,Wildcraft,2,1212.44,5,Credit Card,Delivered,4,5.0,2303.64
+FK202500873,2025-04-28,CUST0434,Pooja Nair,Pune,Maharashtra,P005,T-Shirt,Fashion,Roadster,1,709.2,15,Debit Card,Delivered,5,1.0,602.82
+FK202500874,2025-12-18,CUST0357,Pooja Nair,Hyderabad,Telangana,P006,Jeans,Fashion,Levis,2,2036.28,25,Credit Card,Returned,0,,3054.42
+FK202500875,2025-09-09,CUST0036,Ananya Gupta,Indore,Madhya Pradesh,P010,Office Chair,Furniture,Green Soul,4,8625.15,5,UPI,Delivered,1,1.0,32775.57
+FK202500876,2025-09-17,CUST0041,Rohan Das,Delhi,Delhi,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2226.3,5,Cash on Delivery,Delivered,4,2.0,4229.97
+FK202500877,2025-10-23,CUST0230,Karan Mehta,Delhi,Delhi,P005,T-Shirt,Fashion,Roadster,2,666.76,5,Credit Card,Delivered,5,3.0,1266.84
+FK202500878,2025-08-14,CUST0217,Vikram Reddy,Indore,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,4,641.4,10,Net Banking,Delivered,3,4.0,2309.04
+FK202500879,2025-02-12,CUST0389,Mohammad Khan,Kolkata,West Bengal,P012,LED TV,Electronics,LG,2,34570.01,15,Net Banking,Delivered,7,4.0,58769.02
+FK202500880,2025-10-15,CUST0311,Sneha Iyer,Delhi,Delhi,P009,Mixer Grinder,Home Appliances,Prestige,2,3061.13,15,UPI,Delivered,5,4.0,5203.92
+FK202500881,2025-09-09,CUST0208,Rohan Das,Delhi,Delhi,P006,Jeans,Fashion,Levis,4,1885.17,5,Cash on Delivery,Delivered,9,3.0,7163.65
+FK202500882,2025-02-06,CUST0210,Aarav Sharma,Pune,Maharashtra,P012,LED TV,Electronics,LG,4,32246.44,25,UPI,Returned,0,,96739.32
+FK202500883,2025-06-28,CUST0261,Pooja Nair,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,2,3298.61,15,Cash on Delivery,Cancelled,0,,5607.64
+FK202500884,2025-05-05,CUST0245,Aarav Sharma,Kochi,Kerala,P011,Cookware Set,Home & Kitchen,Wonderchef,3,2527.73,25,Debit Card,Delivered,7,2.0,5687.39
+FK202500885,2025-05-11,CUST0127,Aisha Ahmed,Kochi,Kerala,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2528.26,25,Net Banking,Delivered,8,2.0,1896.2
+FK202500886,2025-12-28,CUST0301,Priya Verma,Indore,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2166.51,0,Net Banking,Delivered,7,4.0,4333.02
+FK202500887,2025-09-30,CUST0338,Rohan Das,Hyderabad,Telangana,P015,Cricket Bat,Sports,SG,4,2060.26,15,Net Banking,Delivered,5,5.0,7004.88
+FK202500888,2025-11-22,CUST0294,Neha Patel,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,4,744.81,25,Credit Card,Shipped,2,,2234.43
+FK202500889,2025-09-09,CUST0001,Priya Verma,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,2,772.12,15,UPI,Delivered,1,2.0,1312.6
+FK202500890,2025-04-01,CUST0192,Rahul Singh,Kochi,Kerala,P013,Sunglasses,Fashion,Fastrack,4,1014.48,25,Credit Card,Delivered,7,2.0,3043.44
+FK202500891,2025-04-13,CUST0031,Pooja Nair,Bhopal,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,2,2526.44,0,Credit Card,Delivered,4,2.0,5052.88
+FK202500892,2025-02-10,CUST0151,Priya Verma,Patna,Bihar,P013,Sunglasses,Fashion,Fastrack,2,956.1,15,Cash on Delivery,Delivered,2,2.0,1625.37
+FK202500893,2025-01-05,CUST0032,Mohammad Khan,Chennai,Tamil Nadu,P002,Laptop,Electronics,HP,1,50714.22,20,UPI,Delivered,8,1.0,40571.38
+FK202500894,2025-11-05,CUST0267,Mohammad Khan,Lucknow,Uttar Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2211.13,20,Cash on Delivery,Shipped,7,,1768.9
+FK202500895,2025-05-03,CUST0185,Karan Mehta,Patna,Bihar,P008,Backpack,Accessories,Wildcraft,3,1341.82,10,Cash on Delivery,Delivered,6,3.0,3622.91
+FK202500896,2025-08-22,CUST0446,Pooja Nair,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,1,3899.87,10,Cash on Delivery,Shipped,1,,3509.88
+FK202500897,2025-12-25,CUST0385,Ananya Gupta,Indore,Madhya Pradesh,P012,LED TV,Electronics,LG,2,28980.79,0,Debit Card,Shipped,5,,57961.58
+FK202500898,2025-11-21,CUST0185,Aarav Sharma,Lucknow,Uttar Pradesh,P008,Backpack,Accessories,Wildcraft,4,1316.25,25,Debit Card,Delivered,6,1.0,3948.75
+FK202500899,2025-08-08,CUST0244,Karan Mehta,Bhopal,Madhya Pradesh,P011,Cookware Set,Home & Kitchen,Wonderchef,2,2480.37,15,UPI,Delivered,2,3.0,4216.63
+FK202500900,2025-09-16,CUST0017,Rahul Singh,Kolkata,West Bengal,P012,LED TV,Electronics,LG,3,33074.5,25,Cash on Delivery,Delivered,9,5.0,74417.62
+FK202500901,2025-08-28,CUST0087,Sneha Iyer,Mumbai,Maharashtra,P013,Sunglasses,Fashion,Fastrack,3,1082.03,20,UPI,Returned,0,,2596.87
+FK202500902,2025-08-11,CUST0367,Aarav Sharma,Ahmedabad,Gujarat,P008,Backpack,Accessories,Wildcraft,2,1238.65,5,Credit Card,Delivered,2,1.0,2353.43
+FK202500903,2025-12-07,CUST0070,Vikram Reddy,Pune,Maharashtra,P015,Cricket Bat,Sports,SG,4,2350.89,5,Cash on Delivery,Delivered,8,1.0,8933.38
+FK202500904,2025-07-13,CUST0368,Pooja Nair,Patna,Bihar,P002,Laptop,Electronics,HP,3,56775.0,20,Cash on Delivery,Delivered,2,3.0,136260.0
+FK202500905,2025-02-27,CUST0046,Neha Patel,Ahmedabad,Gujarat,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2586.86,5,Net Banking,Delivered,5,1.0,9830.07
+FK202500906,2025-10-23,CUST0378,Aarav Sharma,Hyderabad,Telangana,P015,Cricket Bat,Sports,SG,1,2257.25,5,Debit Card,Shipped,7,,2144.39
+FK202500907,2025-09-24,CUST0340,Aisha Ahmed,Lucknow,Uttar Pradesh,P001,Smartphone,Electronics,Samsung,2,19554.59,15,Net Banking,Delivered,6,2.0,33242.8
+FK202500908,2025-09-13,CUST0349,Sneha Iyer,Mumbai,Maharashtra,P004,Smartwatch,Electronics,Noise,4,2255.05,15,Credit Card,Delivered,5,2.0,7667.17
+FK202500909,2025-09-15,CUST0353,Priya Verma,Chennai,Tamil Nadu,P010,Office Chair,Furniture,Green Soul,2,9047.0,25,Debit Card,Delivered,6,3.0,13570.5
+FK202500910,2025-06-20,CUST0079,Pooja Nair,Kochi,Kerala,P014,Water Bottle,Home & Kitchen,Milton,4,622.26,5,Credit Card,Delivered,7,1.0,2364.59
+FK202500911,2025-04-02,CUST0439,Sneha Iyer,Kochi,Kerala,P014,Water Bottle,Home & Kitchen,Milton,2,631.4,0,Cash on Delivery,Cancelled,0,,1262.8
+FK202500912,2025-06-28,CUST0388,Rohan Das,Indore,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,2,781.51,20,Cash on Delivery,Delivered,7,4.0,1250.42
+FK202500913,2025-02-19,CUST0068,Neha Patel,Jaipur,Rajasthan,P002,Laptop,Electronics,HP,3,50030.25,5,Net Banking,Delivered,9,4.0,142586.21
+FK202500914,2025-03-12,CUST0227,Pooja Nair,Patna,Bihar,P014,Water Bottle,Home & Kitchen,Milton,1,651.09,25,Cash on Delivery,Delivered,3,5.0,488.32
+FK202500915,2025-10-22,CUST0053,Karan Mehta,Delhi,Delhi,P005,T-Shirt,Fashion,Roadster,2,662.65,25,Credit Card,Delivered,1,3.0,993.97
+FK202500916,2025-01-27,CUST0061,Vikram Reddy,Kolkata,West Bengal,P007,Running Shoes,Footwear,Puma,2,3861.9,0,Debit Card,Delivered,8,2.0,7723.8
+FK202500917,2025-07-23,CUST0251,Mohammad Khan,Kolkata,West Bengal,P010,Office Chair,Furniture,Green Soul,2,8822.44,15,Net Banking,Delivered,2,2.0,14998.15
+FK202500918,2025-05-21,CUST0324,Karan Mehta,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,4,1927.24,25,Cash on Delivery,Delivered,8,4.0,5781.72
+FK202500919,2025-01-12,CUST0301,Aisha Ahmed,Bengaluru,Karnataka,P006,Jeans,Fashion,Levis,1,1850.39,0,Net Banking,Delivered,9,2.0,1850.39
+FK202500920,2025-10-20,CUST0065,Priya Verma,Chennai,Tamil Nadu,P008,Backpack,Accessories,Wildcraft,1,1396.11,5,Debit Card,Delivered,7,3.0,1326.3
+FK202500921,2025-09-29,CUST0251,Priya Verma,Kochi,Kerala,P002,Laptop,Electronics,HP,2,51436.98,25,Net Banking,Delivered,9,5.0,77155.47
+FK202500922,2025-03-02,CUST0093,Aisha Ahmed,Lucknow,Uttar Pradesh,P014,Water Bottle,Home & Kitchen,Milton,1,638.4,5,Credit Card,Returned,0,,606.48
+FK202500923,2025-02-14,CUST0288,Mohammad Khan,Jaipur,Rajasthan,P001,Smartphone,Electronics,Samsung,4,19370.03,0,UPI,Delivered,4,2.0,77480.12
+FK202500924,2025-06-03,CUST0024,Vikram Reddy,Mumbai,Maharashtra,P002,Laptop,Electronics,HP,3,50959.12,20,Debit Card,Delivered,1,2.0,122301.89
+FK202500925,2025-11-07,CUST0276,Vikram Reddy,Jaipur,Rajasthan,P011,Cookware Set,Home & Kitchen,Wonderchef,4,2233.84,15,Credit Card,Delivered,9,3.0,7595.06
+FK202500926,2025-11-05,CUST0283,Ananya Gupta,Mumbai,Maharashtra,P012,LED TV,Electronics,LG,1,30469.19,5,Net Banking,Delivered,4,2.0,28945.73
+FK202500927,2025-07-15,CUST0333,Rahul Singh,Chennai,Tamil Nadu,P006,Jeans,Fashion,Levis,2,2119.75,15,Cash on Delivery,Delivered,5,3.0,3603.57
+FK202500928,2025-11-19,CUST0376,Mohammad Khan,Mumbai,Maharashtra,P008,Backpack,Accessories,Wildcraft,3,1362.44,25,Credit Card,Delivered,4,1.0,3065.49
+FK202500929,2025-01-14,CUST0310,Ananya Gupta,Pune,Maharashtra,P012,LED TV,Electronics,LG,2,31754.59,5,UPI,Delivered,7,4.0,60333.72
+FK202500930,2025-06-20,CUST0399,Mohammad Khan,Mumbai,Maharashtra,P005,T-Shirt,Fashion,Roadster,1,734.28,15,Credit Card,Delivered,2,3.0,624.14
+FK202500931,2025-02-23,CUST0401,Priya Verma,Patna,Bihar,P014,Water Bottle,Home & Kitchen,Milton,2,575.16,0,Credit Card,Delivered,4,4.0,1150.32
+FK202500932,2025-05-25,CUST0283,Mohammad Khan,Kochi,Kerala,P009,Mixer Grinder,Home Appliances,Prestige,3,3294.53,15,Net Banking,Delivered,6,5.0,8401.05
+FK202500933,2025-11-01,CUST0436,Rohan Das,Bengaluru,Karnataka,P002,Laptop,Electronics,HP,2,50437.88,15,Cash on Delivery,Delivered,9,5.0,85744.4
+FK202500934,2025-07-13,CUST0291,Pooja Nair,Delhi,Delhi,P010,Office Chair,Furniture,Green Soul,3,7667.76,20,Debit Card,Delivered,3,2.0,18402.62
+FK202500935,2025-04-04,CUST0225,Neha Patel,Kochi,Kerala,P001,Smartphone,Electronics,Samsung,3,19001.71,5,Cash on Delivery,Delivered,7,4.0,54154.87
+FK202500936,2025-04-28,CUST0157,Karan Mehta,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,3,3550.64,20,UPI,Cancelled,0,,8521.54
+FK202500937,2025-03-26,CUST0295,Aarav Sharma,Kolkata,West Bengal,P005,T-Shirt,Fashion,Roadster,3,759.08,25,UPI,Delivered,4,1.0,1707.93
+FK202500938,2025-08-06,CUST0347,Vikram Reddy,Chennai,Tamil Nadu,P012,LED TV,Electronics,LG,4,34490.76,0,Credit Card,Returned,0,,137963.04
+FK202500939,2025-12-26,CUST0274,Pooja Nair,Bhopal,Madhya Pradesh,P008,Backpack,Accessories,Wildcraft,1,1284.98,20,Debit Card,Delivered,1,4.0,1027.98
+FK202500940,2025-03-31,CUST0039,Neha Patel,Kochi,Kerala,P004,Smartwatch,Electronics,Noise,1,2584.06,5,Credit Card,Delivered,9,2.0,2454.86
+FK202500941,2025-12-14,CUST0128,Vikram Reddy,Pune,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,1,3177.6,15,UPI,Delivered,2,3.0,2700.96
+FK202500942,2025-06-06,CUST0330,Vikram Reddy,Chennai,Tamil Nadu,P005,T-Shirt,Fashion,Roadster,4,674.24,5,UPI,Delivered,7,2.0,2562.11
+FK202500943,2025-07-01,CUST0055,Aarav Sharma,Bhopal,Madhya Pradesh,P015,Cricket Bat,Sports,SG,4,2007.83,0,Debit Card,Delivered,6,3.0,8031.32
+FK202500944,2025-02-13,CUST0271,Vikram Reddy,Kochi,Kerala,P015,Cricket Bat,Sports,SG,2,2174.6,0,Credit Card,Delivered,8,2.0,4349.2
+FK202500945,2025-07-11,CUST0154,Neha Patel,Mumbai,Maharashtra,P007,Running Shoes,Footwear,Puma,4,3154.42,25,Cash on Delivery,Delivered,8,4.0,9463.26
+FK202500946,2025-03-13,CUST0182,Pooja Nair,Delhi,Delhi,P015,Cricket Bat,Sports,SG,3,2032.61,15,Cash on Delivery,Delivered,8,2.0,5183.16
+FK202500947,2025-06-19,CUST0017,Rahul Singh,Pune,Maharashtra,P001,Smartphone,Electronics,Samsung,2,16638.24,10,Credit Card,Delivered,7,4.0,29948.83
+FK202500948,2025-07-24,CUST0257,Pooja Nair,Ahmedabad,Gujarat,P008,Backpack,Accessories,Wildcraft,3,1203.05,15,Cash on Delivery,Delivered,3,3.0,3067.78
+FK202500949,2025-12-17,CUST0122,Aarav Sharma,Mumbai,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,1,1933.91,5,Debit Card,Delivered,9,1.0,1837.21
+FK202500950,2025-05-07,CUST0317,Rahul Singh,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,1,3483.44,10,Net Banking,Delivered,2,4.0,3135.1
+FK202500951,2025-05-07,CUST0342,Rohan Das,Hyderabad,Telangana,P003,Bluetooth Headphones,Electronics,boAt,3,1923.62,10,Credit Card,Returned,0,,5193.77
+FK202500952,2025-11-19,CUST0325,Rahul Singh,Kochi,Kerala,P008,Backpack,Accessories,Wildcraft,1,1369.47,20,Credit Card,Delivered,4,5.0,1095.58
+FK202500953,2025-08-07,CUST0010,Aisha Ahmed,Delhi,Delhi,P002,Laptop,Electronics,HP,4,47238.91,5,Credit Card,Cancelled,0,,179507.86
+FK202500954,2025-06-22,CUST0219,Sneha Iyer,Indore,Madhya Pradesh,P002,Laptop,Electronics,HP,1,51151.23,20,UPI,Delivered,4,2.0,40920.98
+FK202500955,2025-05-07,CUST0164,Aarav Sharma,Kolkata,West Bengal,P009,Mixer Grinder,Home Appliances,Prestige,1,3094.22,10,Credit Card,Delivered,6,4.0,2784.8
+FK202500956,2025-11-07,CUST0052,Rohan Das,Bengaluru,Karnataka,P001,Smartphone,Electronics,Samsung,1,18815.31,10,Credit Card,Delivered,8,3.0,16933.78
+FK202500957,2025-03-08,CUST0170,Neha Patel,Bhopal,Madhya Pradesh,P005,T-Shirt,Fashion,Roadster,3,680.51,0,Debit Card,Delivered,1,5.0,2041.53
+FK202500958,2025-02-24,CUST0067,Karan Mehta,Patna,Bihar,P012,LED TV,Electronics,LG,3,30477.3,10,Net Banking,Delivered,7,1.0,82288.71
+FK202500959,2025-02-08,CUST0280,Aisha Ahmed,Bengaluru,Karnataka,P002,Laptop,Electronics,HP,2,49007.09,15,Debit Card,Cancelled,0,,83312.05
+FK202500960,2025-03-07,CUST0099,Rohan Das,Kochi,Kerala,P005,T-Shirt,Fashion,Roadster,4,781.29,5,Net Banking,Delivered,3,1.0,2968.9
+FK202500961,2025-02-04,CUST0248,Rohan Das,Chennai,Tamil Nadu,P012,LED TV,Electronics,LG,3,35100.19,15,Net Banking,Delivered,2,4.0,89505.48
+FK202500962,2025-01-24,CUST0290,Aarav Sharma,Jaipur,Rajasthan,P015,Cricket Bat,Sports,SG,1,2060.8,10,Credit Card,Delivered,3,3.0,1854.72
+FK202500963,2025-03-26,CUST0225,Vikram Reddy,Indore,Madhya Pradesh,P012,LED TV,Electronics,LG,4,32284.98,20,Cash on Delivery,Shipped,2,,103311.94
+FK202500964,2025-10-20,CUST0112,Aisha Ahmed,Patna,Bihar,P009,Mixer Grinder,Home Appliances,Prestige,4,3162.2,10,UPI,Delivered,1,2.0,11383.92
+FK202500965,2025-06-01,CUST0363,Mohammad Khan,Patna,Bihar,P015,Cricket Bat,Sports,SG,4,2223.85,25,Net Banking,Delivered,5,2.0,6671.55
+FK202500966,2025-03-10,CUST0139,Aarav Sharma,Delhi,Delhi,P002,Laptop,Electronics,HP,2,47321.81,5,Credit Card,Delivered,3,3.0,89911.44
+FK202500967,2025-02-12,CUST0362,Vikram Reddy,Hyderabad,Telangana,P014,Water Bottle,Home & Kitchen,Milton,1,539.28,10,Debit Card,Delivered,6,3.0,485.35
+FK202500968,2025-07-02,CUST0113,Pooja Nair,Delhi,Delhi,P012,LED TV,Electronics,LG,4,35124.28,10,Debit Card,Delivered,1,1.0,126447.41
+FK202500969,2025-11-17,CUST0325,Aisha Ahmed,Chennai,Tamil Nadu,P003,Bluetooth Headphones,Electronics,boAt,1,1832.81,20,Net Banking,Delivered,7,3.0,1466.25
+FK202500970,2025-08-17,CUST0119,Pooja Nair,Indore,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,4,2371.35,10,Cash on Delivery,Delivered,7,2.0,8536.86
+FK202500971,2025-10-19,CUST0252,Pooja Nair,Delhi,Delhi,P006,Jeans,Fashion,Levis,4,1840.3,5,Credit Card,Delivered,3,2.0,6993.14
+FK202500972,2025-02-05,CUST0074,Priya Verma,Chennai,Tamil Nadu,P011,Cookware Set,Home & Kitchen,Wonderchef,1,2323.76,5,Cash on Delivery,Shipped,4,,2207.57
+FK202500973,2025-02-21,CUST0194,Rohan Das,Bhopal,Madhya Pradesh,P004,Smartwatch,Electronics,Noise,4,2305.13,20,UPI,Delivered,1,5.0,7376.42
+FK202500974,2025-03-09,CUST0128,Priya Verma,Indore,Madhya Pradesh,P002,Laptop,Electronics,HP,1,55533.82,25,Debit Card,Cancelled,0,,41650.36
+FK202500975,2025-02-24,CUST0278,Pooja Nair,Ahmedabad,Gujarat,P003,Bluetooth Headphones,Electronics,boAt,1,1933.79,0,Debit Card,Cancelled,0,,1933.79
+FK202500976,2025-06-07,CUST0170,Sneha Iyer,Kochi,Kerala,P014,Water Bottle,Home & Kitchen,Milton,1,565.76,15,Credit Card,Delivered,8,2.0,480.9
+FK202500977,2025-10-06,CUST0152,Priya Verma,Bengaluru,Karnataka,P004,Smartwatch,Electronics,Noise,3,2595.12,0,Net Banking,Delivered,1,1.0,7785.36
+FK202500978,2025-03-17,CUST0181,Karan Mehta,Indore,Madhya Pradesh,P015,Cricket Bat,Sports,SG,4,2048.65,5,Debit Card,Delivered,7,4.0,7784.87
+FK202500979,2025-09-09,CUST0087,Priya Verma,Ahmedabad,Gujarat,P004,Smartwatch,Electronics,Noise,4,2627.72,25,Credit Card,Shipped,2,,7883.16
+FK202500980,2025-11-06,CUST0078,Rahul Singh,Chennai,Tamil Nadu,P002,Laptop,Electronics,HP,3,47672.76,10,Cash on Delivery,Delivered,2,1.0,128716.45
+FK202500981,2025-11-16,CUST0419,Mohammad Khan,Pune,Maharashtra,P009,Mixer Grinder,Home Appliances,Prestige,2,3358.32,5,Debit Card,Shipped,5,,6380.81
+FK202500982,2025-01-02,CUST0442,Rahul Singh,Mumbai,Maharashtra,P015,Cricket Bat,Sports,SG,3,2423.46,25,Credit Card,Delivered,5,1.0,5452.78
+FK202500983,2025-10-23,CUST0219,Pooja Nair,Delhi,Delhi,P006,Jeans,Fashion,Levis,4,1995.55,15,Debit Card,Shipped,2,,6784.87
+FK202500984,2025-09-11,CUST0218,Sneha Iyer,Mumbai,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,3,2013.93,5,Cash on Delivery,Delivered,6,3.0,5739.7
+FK202500985,2025-07-16,CUST0215,Vikram Reddy,Patna,Bihar,P010,Office Chair,Furniture,Green Soul,3,7908.47,25,Cash on Delivery,Cancelled,0,,17794.06
+FK202500986,2025-10-23,CUST0398,Pooja Nair,Jaipur,Rajasthan,P009,Mixer Grinder,Home Appliances,Prestige,4,3254.86,5,Credit Card,Delivered,7,5.0,12368.47
+FK202500987,2025-01-09,CUST0186,Vikram Reddy,Mumbai,Maharashtra,P012,LED TV,Electronics,LG,2,31346.43,5,Cash on Delivery,Returned,0,,59558.22
+FK202500988,2025-05-31,CUST0236,Rahul Singh,Mumbai,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,1,1980.9,10,Net Banking,Shipped,3,,1782.81
+FK202500989,2025-12-23,CUST0361,Rahul Singh,Kolkata,West Bengal,P015,Cricket Bat,Sports,SG,2,2082.0,5,Cash on Delivery,Delivered,3,1.0,3955.8
+FK202500990,2025-11-01,CUST0446,Rahul Singh,Bengaluru,Karnataka,P012,LED TV,Electronics,LG,4,31416.66,25,UPI,Delivered,2,4.0,94249.98
+FK202500991,2025-04-04,CUST0241,Pooja Nair,Pune,Maharashtra,P003,Bluetooth Headphones,Electronics,boAt,2,1651.28,0,Credit Card,Delivered,7,2.0,3302.56
+FK202500992,2025-02-26,CUST0080,Aarav Sharma,Jaipur,Rajasthan,P012,LED TV,Electronics,LG,3,32110.1,25,UPI,Delivered,1,3.0,72247.72
+FK202500993,2025-10-11,CUST0365,Mohammad Khan,Patna,Bihar,P010,Office Chair,Furniture,Green Soul,2,8591.16,0,Net Banking,Delivered,7,4.0,17182.32
+FK202500994,2025-07-13,CUST0065,Pooja Nair,Chennai,Tamil Nadu,P009,Mixer Grinder,Home Appliances,Prestige,2,3178.26,5,Credit Card,Delivered,2,5.0,6038.69
+FK202500995,2025-11-06,CUST0431,Priya Verma,Lucknow,Uttar Pradesh,P007,Running Shoes,Footwear,Puma,1,3317.61,5,Cash on Delivery,Shipped,9,,3151.73
+FK202500996,2025-04-10,CUST0139,Priya Verma,Pune,Maharashtra,P008,Backpack,Accessories,Wildcraft,4,1405.51,5,UPI,Delivered,6,4.0,5340.94
+FK202500997,2025-04-19,CUST0306,Aarav Sharma,Pune,Maharashtra,P002,Laptop,Electronics,HP,3,47120.88,10,Debit Card,Delivered,2,1.0,127226.38
+FK202500998,2025-10-17,CUST0023,Aisha Ahmed,Jaipur,Rajasthan,P004,Smartwatch,Electronics,Noise,2,2601.11,0,Cash on Delivery,Delivered,2,5.0,5202.22
+FK202500999,2025-07-23,CUST0257,Ananya Gupta,Bengaluru,Karnataka,P001,Smartphone,Electronics,Samsung,3,16569.12,10,Debit Card,Delivered,6,3.0,44736.62
+FK202501000,2025-09-15,CUST0052,Vikram Reddy,Kolkata,West Bengal,P013,Sunglasses,Fashion,Fastrack,3,1113.13,25,Credit Card,Delivered,6,4.0,2504.54
+FK202501001,2025-02-10,CUST0321,Priya Verma,Lucknow,Uttar Pradesh,P001,Smartphone,Electronics,Samsung,4,18088.73,0,Credit Card,Delivered,3,4.0,72354.92
